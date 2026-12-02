@@ -1,0 +1,495 @@
+{
+  "season": "2026",
+  "retrieved_at": "2026-12-02T17:45:38Z",
+  "rounds_completed": 22,
+  "rounds_upcoming": 1,
+  "sources": [
+    {
+      "source_name": "Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "source_name": "Formula1.com (read-only cross-check)",
+      "source_url": "https://www.formula1.com/en/results/2026/races",
+      "licence": "Read-only verification"
+    },
+    {
+      "source_name": "Jolpica-F1 (read-only cross-check)",
+      "source_url": "https://api.jolpi.ca/ergast/f1/2026.json",
+      "licence": "Read-only verification"
+    }
+  ],
+  "podium_mismatches": [],
+  "driver_standings_diff": [],
+  "rounds": [
+    {
+      "round": 1,
+      "raceName": "Australian Grand Prix",
+      "date": "2026-03-08",
+      "status": "completed",
+      "archive_podium": [
+        "George Russell",
+        "Andrea Kimi Antonelli",
+        "Charles Leclerc"
+      ],
+      "formula1_com_podium": [
+        "George Russell",
+        "Kimi Antonelli",
+        "Charles Leclerc"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1279/australia/race-result",
+      "wikipedia_winner": "George Russell",
+      "wikipedia_pole": "George Russell",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 2,
+      "raceName": "Chinese Grand Prix",
+      "date": "2026-03-15",
+      "status": "completed",
+      "archive_podium": [
+        "Andrea Kimi Antonelli",
+        "George Russell",
+        "Lewis Hamilton"
+      ],
+      "formula1_com_podium": [
+        "Kimi Antonelli",
+        "George Russell",
+        "Lewis Hamilton"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1280/china/race-result",
+      "wikipedia_winner": "Kimi Antonelli",
+      "wikipedia_pole": "Kimi Antonelli",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 3,
+      "raceName": "Japanese Grand Prix",
+      "date": "2026-03-29",
+      "status": "completed",
+      "archive_podium": [
+        "Andrea Kimi Antonelli",
+        "Oscar Piastri",
+        "Charles Leclerc"
+      ],
+      "formula1_com_podium": [
+        "Kimi Antonelli",
+        "Oscar Piastri",
+        "Charles Leclerc"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1281/japan/race-result",
+      "wikipedia_winner": "Kimi Antonelli",
+      "wikipedia_pole": "Kimi Antonelli",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 4,
+      "raceName": "Miami Grand Prix",
+      "date": "2026-05-03",
+      "status": "completed",
+      "archive_podium": [
+        "Andrea Kimi Antonelli",
+        "Lando Norris",
+        "Oscar Piastri"
+      ],
+      "formula1_com_podium": [
+        "Kimi Antonelli",
+        "Lando Norris",
+        "Oscar Piastri"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1284/miami/race-result",
+      "wikipedia_winner": "Kimi Antonelli",
+      "wikipedia_pole": "Kimi Antonelli",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 5,
+      "raceName": "Canadian Grand Prix",
+      "date": "2026-05-24",
+      "status": "completed",
+      "archive_podium": [
+        "Andrea Kimi Antonelli",
+        "Lewis Hamilton",
+        "Max Verstappen"
+      ],
+      "formula1_com_podium": [
+        "Kimi Antonelli",
+        "Lewis Hamilton",
+        "Max Verstappen"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1285/canada/race-result",
+      "wikipedia_winner": "Kimi Antonelli",
+      "wikipedia_pole": "George Russell",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 6,
+      "raceName": "Monaco Grand Prix",
+      "date": "2026-06-07",
+      "status": "completed",
+      "archive_podium": [
+        "Andrea Kimi Antonelli",
+        "Lewis Hamilton",
+        "Isack Hadjar"
+      ],
+      "formula1_com_podium": [
+        "Kimi Antonelli",
+        "Lewis Hamilton",
+        "Isack Hadjar"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1286/monaco/race-result",
+      "wikipedia_winner": "Kimi Antonelli",
+      "wikipedia_pole": "Kimi Antonelli",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 7,
+      "raceName": "Barcelona Grand Prix",
+      "date": "2026-06-14",
+      "status": "completed",
+      "archive_podium": [
+        "Lewis Hamilton",
+        "George Russell",
+        "Lando Norris"
+      ],
+      "formula1_com_podium": [
+        "Lewis Hamilton",
+        "George Russell",
+        "Lando Norris"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1287/barcelona-catalunya/race-result",
+      "wikipedia_winner": "Lewis Hamilton",
+      "wikipedia_pole": "George Russell",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 8,
+      "raceName": "Austrian Grand Prix",
+      "date": "2026-06-28",
+      "status": "completed",
+      "archive_podium": [
+        "George Russell",
+        "Max Verstappen",
+        "Andrea Kimi Antonelli"
+      ],
+      "formula1_com_podium": [
+        "George Russell",
+        "Max Verstappen",
+        "Kimi Antonelli"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1288/austria/race-result",
+      "wikipedia_winner": "George Russell",
+      "wikipedia_pole": "George Russell",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 9,
+      "raceName": "British Grand Prix",
+      "date": "2026-07-05",
+      "status": "completed",
+      "archive_podium": [
+        "Charles Leclerc",
+        "George Russell",
+        "Lewis Hamilton"
+      ],
+      "formula1_com_podium": [
+        "Charles Leclerc",
+        "George Russell",
+        "Lewis Hamilton"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1289/great-britain/race-result",
+      "wikipedia_winner": "Charles Leclerc",
+      "wikipedia_pole": "Kimi Antonelli",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 10,
+      "raceName": "Belgian Grand Prix",
+      "date": "2026-07-19",
+      "status": "completed",
+      "archive_podium": [
+        "Andrea Kimi Antonelli",
+        "Charles Leclerc",
+        "Max Verstappen"
+      ],
+      "formula1_com_podium": [
+        "Kimi Antonelli",
+        "Charles Leclerc",
+        "Max Verstappen"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1290/belgium/race-result",
+      "wikipedia_winner": "Kimi Antonelli",
+      "wikipedia_pole": "Kimi Antonelli",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 11,
+      "raceName": "Hungarian Grand Prix",
+      "date": "2026-07-26",
+      "status": "completed",
+      "archive_podium": [
+        "Lando Norris",
+        "Max Verstappen",
+        "Andrea Kimi Antonelli"
+      ],
+      "formula1_com_podium": [
+        "Lando Norris",
+        "Max Verstappen",
+        "Kimi Antonelli"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1291/hungary/race-result",
+      "wikipedia_winner": "Lando Norris",
+      "wikipedia_pole": "Lando Norris",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 12,
+      "raceName": "Dutch Grand Prix",
+      "date": "2026-08-23",
+      "status": "completed",
+      "archive_podium": [
+        "Lando Norris",
+        "Andrea Kimi Antonelli",
+        "George Russell"
+      ],
+      "formula1_com_podium": [
+        "Lando Norris",
+        "Kimi Antonelli",
+        "George Russell"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1292/netherlands/race-result",
+      "wikipedia_winner": "Lando Norris",
+      "wikipedia_pole": "Lando Norris",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 13,
+      "raceName": "Italian Grand Prix",
+      "date": "2026-09-06",
+      "status": "completed",
+      "archive_podium": [
+        "Andrea Kimi Antonelli",
+        "George Russell",
+        "Max Verstappen"
+      ],
+      "formula1_com_podium": [
+        "Kimi Antonelli",
+        "George Russell",
+        "Max Verstappen"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1293/italy/race-result",
+      "wikipedia_winner": "Kimi Antonelli",
+      "wikipedia_pole": "Pierre Gasly",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 14,
+      "raceName": "Spanish Grand Prix",
+      "date": "2026-09-13",
+      "status": "completed",
+      "archive_podium": [
+        "Andrea Kimi Antonelli",
+        "Max Verstappen",
+        "Lando Norris"
+      ],
+      "formula1_com_podium": [
+        "Kimi Antonelli",
+        "Max Verstappen",
+        "Lando Norris"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1294/spain/race-result",
+      "wikipedia_winner": "Kimi Antonelli",
+      "wikipedia_pole": "Lando Norris",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 15,
+      "raceName": "Azerbaijan Grand Prix",
+      "date": "2026-09-26",
+      "status": "completed",
+      "archive_podium": [
+        "George Russell",
+        "Max Verstappen",
+        "Isack Hadjar"
+      ],
+      "formula1_com_podium": [
+        "George Russell",
+        "Max Verstappen",
+        "Isack Hadjar"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1295/azerbaijan/race-result",
+      "wikipedia_winner": "George Russell",
+      "wikipedia_pole": "George Russell",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 16,
+      "raceName": "Bahrain Grand Prix in Malaysia",
+      "date": "2026-10-04",
+      "status": "completed",
+      "archive_podium": [
+        "Max Verstappen",
+        "Andrea Kimi Antonelli",
+        "Lewis Hamilton"
+      ],
+      "formula1_com_podium": [
+        "Max Verstappen",
+        "Kimi Antonelli",
+        "Lewis Hamilton"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1308/bahrain/race-result",
+      "wikipedia_winner": "Max Verstappen",
+      "wikipedia_pole": "Max Verstappen",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 17,
+      "raceName": "Singapore Grand Prix",
+      "date": "2026-10-11",
+      "status": "completed",
+      "archive_podium": [
+        "Max Verstappen",
+        "Charles Leclerc",
+        "Andrea Kimi Antonelli"
+      ],
+      "formula1_com_podium": [
+        "Max Verstappen",
+        "Charles Leclerc",
+        "Kimi Antonelli"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1296/singapore/race-result",
+      "wikipedia_winner": "Max Verstappen",
+      "wikipedia_pole": "Max Verstappen",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 18,
+      "raceName": "United States Grand Prix",
+      "date": "2026-10-25",
+      "status": "completed",
+      "archive_podium": [
+        "Andrea Kimi Antonelli",
+        "Charles Leclerc",
+        "Max Verstappen"
+      ],
+      "formula1_com_podium": [
+        "Kimi Antonelli",
+        "Charles Leclerc",
+        "Max Verstappen"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1297/united-states/race-result",
+      "wikipedia_winner": "Kimi Antonelli",
+      "wikipedia_pole": "Kimi Antonelli",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 19,
+      "raceName": "Mexico City Grand Prix",
+      "date": "2026-11-01",
+      "status": "completed",
+      "archive_podium": [
+        "Max Verstappen",
+        "Lewis Hamilton",
+        "Andrea Kimi Antonelli"
+      ],
+      "formula1_com_podium": [
+        "Max Verstappen",
+        "Lewis Hamilton",
+        "Kimi Antonelli"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1298/mexico/race-result",
+      "wikipedia_winner": "Max Verstappen",
+      "wikipedia_pole": "Lewis Hamilton",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 20,
+      "raceName": "Brazilian Grand Prix",
+      "date": "2026-11-08",
+      "status": "completed",
+      "archive_podium": [
+        "Lando Norris",
+        "Max Verstappen",
+        "Isack Hadjar"
+      ],
+      "formula1_com_podium": [
+        "Lando Norris",
+        "Max Verstappen",
+        "Isack Hadjar"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1299/brazil/race-result",
+      "wikipedia_winner": "Lando Norris",
+      "wikipedia_pole": "Lando Norris",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 21,
+      "raceName": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "status": "completed",
+      "archive_podium": [
+        "Max Verstappen",
+        "Lando Norris",
+        "Oscar Piastri"
+      ],
+      "formula1_com_podium": [
+        "Max Verstappen",
+        "Lando Norris",
+        "Oscar Piastri"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1300/las-vegas/race-result",
+      "wikipedia_winner": "Max Verstappen",
+      "wikipedia_pole": "Max Verstappen",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 22,
+      "raceName": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "status": "completed",
+      "archive_podium": [
+        "Andrea Kimi Antonelli",
+        "George Russell",
+        "Oscar Piastri"
+      ],
+      "formula1_com_podium": [
+        "Kimi Antonelli",
+        "George Russell",
+        "Oscar Piastri"
+      ],
+      "formula1_com_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
+      "wikipedia_winner": "Kimi Antonelli",
+      "wikipedia_pole": "George Russell",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "verified": true
+    },
+    {
+      "round": 23,
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2026-12-06",
+      "status": "upcoming"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
     "xmlns": "",
     "series": "f1",
     "url": "https://api.jolpi.ca/ergast/f1/1952/2/results.json",
-    "limit": "30",
+    "limit": "100",
     "offset": "0",
     "total": "33",
     "RaceTable": {
@@ -773,6 +773,75 @@
               "grid": "27",
               "laps": "41",
               "status": "Supercharger"
+            },
+            {
+              "number": "12",
+              "position": "31",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "ascari",
+                "url": "http://en.wikipedia.org/wiki/Alberto_Ascari",
+                "givenName": "Alberto",
+                "familyName": "Ascari",
+                "dateOfBirth": "1918-07-13",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "grid": "19",
+              "laps": "40",
+              "status": "Wheel"
+            },
+            {
+              "number": "55",
+              "position": "32",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "ball",
+                "url": "http://en.wikipedia.org/wiki/Bobby_Ball_(auto_racer)",
+                "givenName": "Bobby",
+                "familyName": "Ball",
+                "dateOfBirth": "1925-08-26",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "stevens",
+                "url": "https://en.wikipedia.org/wiki/Myron_Stevens",
+                "name": "Stevens",
+                "nationality": "American"
+              },
+              "grid": "17",
+              "laps": "34",
+              "status": "Gearbox"
+            },
+            {
+              "number": "9",
+              "position": "33",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "linden",
+                "url": "http://en.wikipedia.org/wiki/Andy_Linden_(racing_driver)",
+                "givenName": "Andy",
+                "familyName": "Linden",
+                "dateOfBirth": "1922-04-05",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "grid": "2",
+              "laps": "20",
+              "status": "Oil pump"
             }
           ]
         }

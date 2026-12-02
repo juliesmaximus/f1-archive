@@ -3,7 +3,7 @@
     "xmlns": "",
     "series": "f1",
     "url": "https://api.jolpi.ca/ergast/f1/1953/9/results.json",
-    "limit": "30",
+    "limit": "100",
     "offset": "0",
     "total": "31",
     "RaceTable": {
@@ -482,7 +482,7 @@
                 "driverId": "marimon",
                 "url": "http://en.wikipedia.org/wiki/Onofre_Marim%C3%B3n",
                 "givenName": "Onofre",
-                "familyName": "Marim\u00f3n",
+                "familyName": "Marimón",
                 "dateOfBirth": "1923-12-19",
                 "nationality": "Argentine"
               },
@@ -665,7 +665,7 @@
               "Driver": {
                 "driverId": "bayol",
                 "url": "http://en.wikipedia.org/wiki/%C3%89lie_Bayol",
-                "givenName": "\u00c9lie",
+                "givenName": "Élie",
                 "familyName": "Bayol",
                 "dateOfBirth": "1914-02-28",
                 "nationality": "French"
@@ -725,6 +725,29 @@
               "grid": "30",
               "laps": "7",
               "status": "Fuel system"
+            },
+            {
+              "number": "14",
+              "position": "30",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "macklin",
+                "url": "http://en.wikipedia.org/wiki/Lance_Macklin",
+                "givenName": "Lance",
+                "familyName": "Macklin",
+                "dateOfBirth": "1919-09-02",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "hwm",
+                "url": "https://en.wikipedia.org/wiki/Hersham_and_Walton_Motors",
+                "name": "HWM",
+                "nationality": "British"
+              },
+              "grid": "27",
+              "laps": "6",
+              "status": "Engine"
             }
           ]
         }

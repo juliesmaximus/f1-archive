@@ -3,7 +3,7 @@
     "xmlns": "",
     "series": "f1",
     "url": "https://api.jolpi.ca/ergast/f1/1961/7/results.json",
-    "limit": "30",
+    "limit": "100",
     "offset": "0",
     "total": "38",
     "RaceTable": {
@@ -425,7 +425,7 @@
                 "driverId": "ricardo_rodriguez",
                 "url": "http://en.wikipedia.org/wiki/Ricardo_Rodr%C3%ADguez_(Formula_One)",
                 "givenName": "Ricardo",
-                "familyName": "Rodr\u00edguez",
+                "familyName": "Rodríguez",
                 "dateOfBirth": "1942-02-14",
                 "nationality": "Mexican"
               },
@@ -737,6 +737,190 @@
               "grid": "28",
               "laps": "1",
               "status": "Engine"
+            },
+            {
+              "number": "52",
+              "position": "31",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "lippi",
+                "url": "http://en.wikipedia.org/wiki/Roberto_Lippi",
+                "givenName": "Roberto",
+                "familyName": "Lippi",
+                "dateOfBirth": "1926-10-17",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "de_tomaso-osca",
+                "url": "https://en.wikipedia.org/wiki/De_Tomaso",
+                "name": "De Tomaso-Osca",
+                "nationality": "Italian"
+              },
+              "grid": "32",
+              "laps": "1",
+              "status": "Engine"
+            },
+            {
+              "number": "18",
+              "position": "32",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "ashmore",
+                "url": "http://en.wikipedia.org/wiki/Gerry_Ashmore",
+                "givenName": "Gerry",
+                "familyName": "Ashmore",
+                "dateOfBirth": "1936-07-25",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "lotus-climax",
+                "url": "https://en.wikipedia.org/wiki/Team_Lotus",
+                "name": "Lotus-Climax",
+                "nationality": "British"
+              },
+              "grid": "25",
+              "laps": "0",
+              "status": "Accident"
+            },
+            {
+              "number": "46",
+              "position": "34",
+              "positionText": "W",
+              "points": "0",
+              "Driver": {
+                "driverId": "barth",
+                "url": "http://en.wikipedia.org/wiki/Edgar_Barth",
+                "givenName": "Edgar",
+                "familyName": "Barth",
+                "dateOfBirth": "1917-01-26",
+                "nationality": "German"
+              },
+              "Constructor": {
+                "constructorId": "porsche",
+                "url": "https://en.wikipedia.org/wiki/Porsche_in_motorsport",
+                "name": "Porsche",
+                "nationality": "German"
+              },
+              "grid": "0",
+              "laps": "0",
+              "status": "Withdrew"
+            },
+            {
+              "number": "58",
+              "position": "35",
+              "positionText": "W",
+              "points": "0",
+              "Driver": {
+                "driverId": "natili",
+                "url": "http://en.wikipedia.org/wiki/Massimo_Natili",
+                "givenName": "Massimo",
+                "familyName": "Natili",
+                "dateOfBirth": "1935-07-28",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "cooper-maserati",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper-Maserati",
+                "nationality": "British"
+              },
+              "grid": "0",
+              "laps": "0",
+              "status": "Withdrew"
+            },
+            {
+              "number": "34",
+              "position": "36",
+              "positionText": "W",
+              "points": "0",
+              "Driver": {
+                "driverId": "thiele",
+                "url": "http://en.wikipedia.org/wiki/Alfonso_Thiele",
+                "givenName": "Alfonso",
+                "familyName": "Thiele",
+                "dateOfBirth": "1920-04-05",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "cooper-climax",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper-Climax",
+                "nationality": "British"
+              },
+              "grid": "0",
+              "laps": "0",
+              "status": "Withdrew"
+            },
+            {
+              "number": "64",
+              "position": "37",
+              "positionText": "W",
+              "points": "0",
+              "Driver": {
+                "driverId": "prinoth",
+                "url": "http://en.wikipedia.org/wiki/Ernesto_Prinoth",
+                "givenName": "Ernesto",
+                "familyName": "Prinoth",
+                "dateOfBirth": "1923-04-15",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "lotus-climax",
+                "url": "https://en.wikipedia.org/wiki/Team_Lotus",
+                "name": "Lotus-Climax",
+                "nationality": "British"
+              },
+              "grid": "0",
+              "laps": "0",
+              "status": "Withdrew"
+            },
+            {
+              "number": "66",
+              "position": "38",
+              "positionText": "W",
+              "points": "0",
+              "Driver": {
+                "driverId": "boffa",
+                "url": "http://en.wikipedia.org/wiki/Menato_Boffa",
+                "givenName": "Menato",
+                "familyName": "Boffa",
+                "dateOfBirth": "1930-01-04",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "cooper-climax",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper-Climax",
+                "nationality": "British"
+              },
+              "grid": "0",
+              "laps": "0",
+              "status": "Withdrew"
+            },
+            {
+              "number": "70",
+              "position": "39",
+              "positionText": "W",
+              "points": "0",
+              "Driver": {
+                "driverId": "may",
+                "url": "http://en.wikipedia.org/wiki/Michael_May_(racing_driver)",
+                "givenName": "Michael",
+                "familyName": "May",
+                "dateOfBirth": "1934-08-18",
+                "nationality": "Swiss"
+              },
+              "Constructor": {
+                "constructorId": "lotus-climax",
+                "url": "https://en.wikipedia.org/wiki/Team_Lotus",
+                "name": "Lotus-Climax",
+                "nationality": "British"
+              },
+              "grid": "0",
+              "laps": "0",
+              "status": "Withdrew"
             }
           ]
         }

@@ -3,7 +3,7 @@
     "xmlns": "",
     "series": "f1",
     "url": "https://api.jolpi.ca/ergast/f1/1950/3/results.json",
-    "limit": "30",
+    "limit": "100",
     "offset": "0",
     "total": "35",
     "RaceTable": {
@@ -720,6 +720,121 @@
               },
               "grid": "2",
               "laps": "64",
+              "status": "Oil leak"
+            },
+            {
+              "number": "61",
+              "position": "29",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "jackson",
+                "url": "http://en.wikipedia.org/wiki/Jimmy_Jackson_(driver)",
+                "givenName": "Jimmy",
+                "familyName": "Jackson",
+                "dateOfBirth": "1910-07-25",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "grid": "32",
+              "laps": "52",
+              "status": "Supercharger"
+            },
+            {
+              "number": "23",
+              "position": "30",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "hanks",
+                "url": "http://en.wikipedia.org/wiki/Sam_Hanks",
+                "givenName": "Sam",
+                "familyName": "Hanks",
+                "dateOfBirth": "1914-07-13",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "grid": "25",
+              "laps": "42",
+              "status": "Oil pressure"
+            },
+            {
+              "number": "14",
+              "position": "31",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "bettenhausen",
+                "url": "http://en.wikipedia.org/wiki/Tony_Bettenhausen",
+                "givenName": "Tony",
+                "familyName": "Bettenhausen",
+                "dateOfBirth": "1916-09-12",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "deidt",
+                "url": "https://en.wikipedia.org/wiki/Emil_Diedt",
+                "name": "Deidt",
+                "nationality": "American"
+              },
+              "grid": "8",
+              "laps": "30",
+              "status": "Wheel bearing"
+            },
+            {
+              "number": "45",
+              "position": "32",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "dick_rathmann",
+                "url": "http://en.wikipedia.org/wiki/Dick_Rathmann",
+                "givenName": "Dick",
+                "familyName": "Rathmann",
+                "dateOfBirth": "1924-01-06",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "watson",
+                "url": "https://en.wikipedia.org/wiki/A._J._Watson",
+                "name": "Watson",
+                "nationality": "American"
+              },
+              "grid": "18",
+              "laps": "25",
+              "status": "Stalled"
+            },
+            {
+              "number": "69",
+              "position": "33",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "dinsmore",
+                "url": "http://en.wikipedia.org/wiki/Duke_Dinsmore",
+                "givenName": "Duke",
+                "familyName": "Dinsmore",
+                "dateOfBirth": "1913-04-10",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "grid": "7",
+              "laps": "10",
               "status": "Oil leak"
             }
           ]

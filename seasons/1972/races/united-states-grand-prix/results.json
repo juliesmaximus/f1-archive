@@ -3,7 +3,7 @@
     "xmlns": "",
     "series": "f1",
     "url": "https://api.jolpi.ca/ergast/f1/1972/12/results.json",
-    "limit": "30",
+    "limit": "100",
     "offset": "0",
     "total": "31",
     "RaceTable": {
@@ -63,7 +63,7 @@
               "Driver": {
                 "driverId": "cevert",
                 "url": "http://en.wikipedia.org/wiki/Fran%C3%A7ois_Cevert",
-                "givenName": "Fran\u00e7ois",
+                "givenName": "François",
                 "familyName": "Cevert",
                 "dateOfBirth": "1944-02-25",
                 "nationality": "French"
@@ -737,6 +737,29 @@
               "grid": "9",
               "laps": "17",
               "status": "Suspension"
+            },
+            {
+              "number": "31",
+              "position": "31",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "bell",
+                "url": "http://en.wikipedia.org/wiki/Derek_Bell_(auto_racer)",
+                "givenName": "Derek",
+                "familyName": "Bell",
+                "dateOfBirth": "1941-10-31",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "tecno",
+                "url": "https://en.wikipedia.org/wiki/Tecno",
+                "name": "Tecno",
+                "nationality": "Italian"
+              },
+              "grid": "29",
+              "laps": "8",
+              "status": "Engine"
             }
           ]
         }

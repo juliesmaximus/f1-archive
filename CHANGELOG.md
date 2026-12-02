@@ -4,3 +4,9 @@ All notable additions and modifications to existing repository files are recorde
 
 ## 2026-12-02
 - **T0 (`23:01 IST`)**: Added `scripts/audit.py`, `DECISIONS.md`, `CHANGELOG.md`, and generated `audit/2026-12-02-baseline.txt` as the baseline archive audit snapshot.
+- **T1 (`23:16 IST`)**:
+  - Repaired 21 truncated `results.json` files (`limit=100` offset refetch from Jolpica): `1950/indianapolis-500` (30→35), `1951/indianapolis-500` (30→34), `1952/british-grand-prix` (30→32), `1952/indianapolis-500` (30→33), `1953/german-grand-prix` (30→36), `1953/indianapolis-500` (30→47), `1953/italian-grand-prix` (30→31), `1954/british-grand-prix` (30→34), `1954/indianapolis-500` (30→55), `1955/argentine-grand-prix` (30→35), `1955/indianapolis-500` (30→35), `1956/indianapolis-500` (30→34), `1957/indianapolis-500` (30→33), `1958/indianapolis-500` (30→33), `1959/indianapolis-500` (30→33), `1960/indianapolis-500` (30→33), `1961/british-grand-prix` (30→32), `1961/french-grand-prix` (30→31), `1961/german-grand-prix` (30→33), `1961/italian-grand-prix` (30→38), `1972/united-states-grand-prix` (30→31).
+  - Fixed `seasons/1975/races/south-african-grand-prix/results.json` (27→26 rows; removed DNQ `wilson_fittipaldi` per Wikipedia & Jolpica).
+  - Fixed `seasons/1977/races/german-grand-prix/results.json` (`MRData.total` 23→25 matching 25 Wikipedia race entries incl. Regazzoni and DSQ Hans Heyer).
+  - Populated `seasons/2026/races/qatar-grand-prix/results.json` and `qualifying.json` from Wikipedia (`CC BY-SA 4.0`), added `seasons/2026/crosscheck.json`, updated `seasons/2026/calendar.md`, `seasons/2026/standings.md`, and R19–R22 `notes.md`.
+  - Added `scripts/lib/http_client.py`, `scripts/repair_t1.py`, `.gitignore`, `data/known-exceptions.json`, `audit/gaps.json`, and `audit/2026-12-02-after-T1.txt`.

@@ -1,0 +1,82 @@
+{
+  "updated_at": "2026-12-02T17:44:28Z",
+  "winner_exceptions": {
+    "1951/french-grand-prix": {
+      "reason": "Shared drive win: Juan Manuel Fangio took over Luigi Fagioli's Alfa Romeo 159 and both were credited with the victory (4 pts each, plus 1 pt fastest lap to Fangio).",
+      "source_url": "https://en.wikipedia.org/wiki/1951_French_Grand_Prix",
+      "source_name": "Wikipedia",
+      "licence": "CC BY-SA 4.0",
+      "retrieved_at": "2026-12-02T17:44:28Z",
+      "verified": true
+    },
+    "1956/argentine-grand-prix": {
+      "reason": "Shared drive win: Juan Manuel Fangio took over Luigi Musso's Ferrari D50 and both were credited with the victory (4 pts each, plus 1 pt fastest lap to Fangio).",
+      "source_url": "https://en.wikipedia.org/wiki/1956_Argentine_Grand_Prix",
+      "source_name": "Wikipedia",
+      "licence": "CC BY-SA 4.0",
+      "retrieved_at": "2026-12-02T17:44:28Z",
+      "verified": true
+    },
+    "1957/british-grand-prix": {
+      "reason": "Shared drive win: Stirling Moss took over Tony Brooks's Vanwall and both were credited with the victory (4 pts each, plus 1 pt fastest lap to Moss).",
+      "source_url": "https://en.wikipedia.org/wiki/1957_British_Grand_Prix",
+      "source_name": "Wikipedia",
+      "licence": "CC BY-SA 4.0",
+      "retrieved_at": "2026-12-02T17:44:28Z",
+      "verified": true
+    }
+  },
+  "row_count_exceptions": {
+    "1977/german-grand-prix": {
+      "reason": "Wikipedia 1977 German Grand Prix classification lists 25 race participants (24 official grid starters including Clay Regazzoni who crashed on lap 0, plus Hans Heyer who started illegally from the pit lane after DNQ and was disqualified). Jolpica total=23 omits Regazzoni and Heyer.",
+      "source_url": "https://en.wikipedia.org/wiki/1977_German_Grand_Prix",
+      "source_name": "Wikipedia",
+      "licence": "CC BY-SA 4.0",
+      "retrieved_at": "2026-12-02T17:44:28Z",
+      "verified": true
+    }
+  },
+  "upcoming_races": {
+    "2026/abu-dhabi-grand-prix": {
+      "reason": "Scheduled for 2026-12-06; has not yet taken place as of 2026-12-02.",
+      "source_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "source_name": "Wikipedia",
+      "licence": "CC BY-SA 4.0",
+      "retrieved_at": "2026-12-02T17:44:28Z",
+      "verified": true
+    }
+  },
+  "grid_conflicts": {
+    "2014/abu-dhabi-grand-prix": {
+      "drivers": [
+        "vettel",
+        "ricciardo"
+      ],
+      "stored_grid": {
+        "vettel": "19",
+        "ricciardo": "20"
+      },
+      "actual_start": "pit_lane",
+      "verified": false,
+      "conflict_note": "Both Red Bull cars (Car #1 Sebastian Vettel, Car #3 Daniel Ricciardo) qualified 6th and 5th respectively, were excluded from qualifying for illegal front-wing flexibility, and broke parc ferme to replace wings, requiring both to start from the pit lane (PL). Formula1.com Starting Grid lists only 18 grid starters and omits both pit-lane cars; Wikipedia Qualifying table lists Final Grid 19 (Vettel) and 20 (Ricciardo) and Race table lists PL. FIA online documents portal starts at 2015, so 2014 FIA PDF is not hosted on fia.com/documents. Kept 19/20 order in results.json matching Wikipedia Final Grid column while flagging actual pit-lane start.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2014_Abu_Dhabi_Grand_Prix",
+        "https://www.formula1.com/en/results/2014/races/916/abu-dhabi/starting-grid"
+      ],
+      "retrieved_at": "2026-12-02T17:44:28Z"
+    },
+    "2023/qatar-grand-prix": {
+      "driver": "hulkenberg",
+      "allocated_grid": "14",
+      "actual_start_slot": "12",
+      "verified": true,
+      "resolution": "FIA Document 66 (Final Starting Grid.pdf) officially allocated Nico Hulkenberg (Car #27) to P14 and Carlos Sainz (Car #55) to P12. FIA Document 70 (Infringement - Car 27 - Incorrect starting location.pdf) confirms Sainz did not start and Hulkenberg erroneously lined up in Sainz's vacant P12 grid slot instead of P14, receiving a 10-second time penalty under Art. 48.1(c). Archive stores official allocated grid '14' with actual_start_slot='12' noted.",
+      "sources": [
+        "https://www.fia.com/sites/default/files/decision-document/2023%20Qatar%20Grand%20Prix%20-%20Final%20Starting%20Grid.pdf",
+        "https://www.fia.com/sites/default/files/decision-document/2023%20Qatar%20Grand%20Prix%20-%20Infringement%20-%20Car%2027%20-%20Incorrect%20starting%20location.pdf",
+        "https://en.wikipedia.org/wiki/2023_Qatar_Grand_Prix"
+      ],
+      "retrieved_at": "2026-12-02T17:44:28Z"
+    }
+  }
+}

@@ -3,7 +3,7 @@
     "xmlns": "",
     "series": "f1",
     "url": "https://api.jolpi.ca/ergast/f1/1953/7/results.json",
-    "limit": "30",
+    "limit": "100",
     "offset": "0",
     "total": "36",
     "RaceTable": {
@@ -18,11 +18,11 @@
           "Circuit": {
             "circuitId": "nurburgring",
             "url": "https://en.wikipedia.org/wiki/N%C3%BCrburgring",
-            "circuitName": "N\u00fcrburgring",
+            "circuitName": "Nürburgring",
             "Location": {
               "lat": "50.3356",
               "long": "6.9475",
-              "locality": "N\u00fcrburg",
+              "locality": "Nürburg",
               "country": "Germany"
             }
           },
@@ -513,7 +513,7 @@
                 "driverId": "marimon",
                 "url": "http://en.wikipedia.org/wiki/Onofre_Marim%C3%B3n",
                 "givenName": "Onofre",
-                "familyName": "Marim\u00f3n",
+                "familyName": "Marimón",
                 "dateOfBirth": "1923-12-19",
                 "nationality": "Argentine"
               },
@@ -733,6 +733,144 @@
               "grid": "27",
               "laps": "3",
               "status": "Retired"
+            },
+            {
+              "number": "41",
+              "position": "29",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "bechem",
+                "url": "http://en.wikipedia.org/wiki/G%C3%BCnther_Bechem",
+                "givenName": "Günther",
+                "familyName": "Bechem",
+                "dateOfBirth": "1921-12-21",
+                "nationality": "German"
+              },
+              "Constructor": {
+                "constructorId": "afm",
+                "url": "https://en.wikipedia.org/wiki/Alex_von_Falkenhausen_Motorenbau",
+                "name": "AFM",
+                "nationality": "German"
+              },
+              "grid": "30",
+              "laps": "2",
+              "status": "Retired"
+            },
+            {
+              "number": "10",
+              "position": "30",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "trintignant",
+                "url": "http://en.wikipedia.org/wiki/Maurice_Trintignant",
+                "givenName": "Maurice",
+                "familyName": "Trintignant",
+                "dateOfBirth": "1917-10-30",
+                "nationality": "French"
+              },
+              "Constructor": {
+                "constructorId": "gordini",
+                "url": "https://en.wikipedia.org/wiki/Gordini",
+                "name": "Gordini",
+                "nationality": "French"
+              },
+              "grid": "5",
+              "laps": "1",
+              "status": "Differential"
+            },
+            {
+              "number": "15",
+              "position": "31",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "salvadori",
+                "url": "http://en.wikipedia.org/wiki/Roy_Salvadori",
+                "givenName": "Roy",
+                "familyName": "Salvadori",
+                "dateOfBirth": "1922-05-12",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "connaught",
+                "url": "https://en.wikipedia.org/wiki/Connaught_Engineering",
+                "name": "Connaught",
+                "nationality": "British"
+              },
+              "grid": "13",
+              "laps": "1",
+              "status": "Engine"
+            },
+            {
+              "number": "32",
+              "position": "32",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "bauer",
+                "url": "http://en.wikipedia.org/wiki/Erwin_Bauer",
+                "givenName": "Erwin",
+                "familyName": "Bauer",
+                "dateOfBirth": "1912-07-17",
+                "nationality": "German"
+              },
+              "Constructor": {
+                "constructorId": "veritas",
+                "url": "https://en.wikipedia.org/wiki/Veritas_(automobile)",
+                "name": "Veritas",
+                "nationality": "German"
+              },
+              "grid": "33",
+              "laps": "1",
+              "status": "Retired"
+            },
+            {
+              "number": "21",
+              "position": "33",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "hans_stuck",
+                "url": "http://en.wikipedia.org/wiki/Hans_Von_Stuck",
+                "givenName": "Hans",
+                "familyName": "von Stuck",
+                "dateOfBirth": "1900-12-27",
+                "nationality": "German"
+              },
+              "Constructor": {
+                "constructorId": "afm",
+                "url": "https://en.wikipedia.org/wiki/Alex_von_Falkenhausen_Motorenbau",
+                "name": "AFM",
+                "nationality": "German"
+              },
+              "grid": "23",
+              "laps": "0",
+              "status": "Retired"
+            },
+            {
+              "number": "30",
+              "position": "34",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "loof",
+                "url": "http://en.wikipedia.org/wiki/Ernst_Loof",
+                "givenName": "Ernst",
+                "familyName": "Loof",
+                "dateOfBirth": "1907-07-04",
+                "nationality": "German"
+              },
+              "Constructor": {
+                "constructorId": "veritas",
+                "url": "https://en.wikipedia.org/wiki/Veritas_(automobile)",
+                "name": "Veritas",
+                "nationality": "German"
+              },
+              "grid": "31",
+              "laps": "0",
+              "status": "Fuel pump"
             }
           ]
         }

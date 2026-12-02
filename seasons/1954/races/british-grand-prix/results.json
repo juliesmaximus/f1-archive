@@ -3,7 +3,7 @@
     "xmlns": "",
     "series": "f1",
     "url": "https://api.jolpi.ca/ergast/f1/1954/5/results.json",
-    "limit": "30",
+    "limit": "100",
     "offset": "0",
     "total": "34",
     "RaceTable": {
@@ -36,8 +36,8 @@
               "Driver": {
                 "driverId": "gonzalez",
                 "url": "http://en.wikipedia.org/wiki/Jos%C3%A9_Froil%C3%A1n_Gonz%C3%A1lez",
-                "givenName": "Jos\u00e9 Froil\u00e1n",
-                "familyName": "Gonz\u00e1lez",
+                "givenName": "José Froilán",
+                "familyName": "González",
                 "dateOfBirth": "1922-10-05",
                 "nationality": "Argentine"
               },
@@ -91,7 +91,7 @@
                 "driverId": "marimon",
                 "url": "http://en.wikipedia.org/wiki/Onofre_Marim%C3%B3n",
                 "givenName": "Onofre",
-                "familyName": "Marim\u00f3n",
+                "familyName": "Marimón",
                 "dateOfBirth": "1923-12-19",
                 "nationality": "Argentine"
               },
@@ -228,7 +228,7 @@
               "Driver": {
                 "driverId": "andre_pilette",
                 "url": "http://en.wikipedia.org/wiki/Andr%C3%A9_Pilette",
-                "givenName": "Andr\u00e9",
+                "givenName": "André",
                 "familyName": "Pilette",
                 "dateOfBirth": "1918-10-06",
                 "nationality": "Belgian"
@@ -725,6 +725,98 @@
               "grid": "24",
               "laps": "4",
               "status": "Oil leak"
+            },
+            {
+              "number": "30",
+              "position": "29",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "brandon",
+                "url": "http://en.wikipedia.org/wiki/Eric_Brandon",
+                "givenName": "Eric",
+                "familyName": "Brandon",
+                "dateOfBirth": "1920-07-18",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "cooper",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper",
+                "nationality": "British"
+              },
+              "grid": "25",
+              "laps": "2",
+              "status": "Engine"
+            },
+            {
+              "number": "15",
+              "position": "30",
+              "positionText": "R",
+              "points": "0",
+              "Driver": {
+                "driverId": "rosier",
+                "url": "http://en.wikipedia.org/wiki/Louis_Rosier",
+                "givenName": "Louis",
+                "familyName": "Rosier",
+                "dateOfBirth": "1905-11-05",
+                "nationality": "French"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "grid": "31",
+              "laps": "2",
+              "status": "Engine"
+            },
+            {
+              "number": "27",
+              "position": "31",
+              "positionText": "W",
+              "points": "0",
+              "Driver": {
+                "driverId": "alan_brown",
+                "url": "http://en.wikipedia.org/wiki/Alan_Brown_(racing_driver)",
+                "givenName": "Alan",
+                "familyName": "Brown",
+                "dateOfBirth": "1919-11-20",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "cooper",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper",
+                "nationality": "British"
+              },
+              "grid": "26",
+              "laps": "0",
+              "status": "Withdrew"
+            },
+            {
+              "number": "30",
+              "position": "32",
+              "positionText": "W",
+              "points": "0",
+              "Driver": {
+                "driverId": "nuckey",
+                "url": "http://en.wikipedia.org/wiki/Rodney_Nuckey",
+                "givenName": "Rodney",
+                "familyName": "Nuckey",
+                "dateOfBirth": "1929-06-26",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "cooper",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper",
+                "nationality": "British"
+              },
+              "grid": "29",
+              "laps": "0",
+              "status": "Withdrew"
             }
           ]
         }

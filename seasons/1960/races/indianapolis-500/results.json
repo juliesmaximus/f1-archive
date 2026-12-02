@@ -3,7 +3,7 @@
     "xmlns": "",
     "series": "f1",
     "url": "https://api.jolpi.ca/ergast/f1/1960/3/results.json",
-    "limit": "30",
+    "limit": "100",
     "offset": "0",
     "total": "33",
     "RaceTable": {
@@ -769,6 +769,75 @@
               "grid": "5",
               "laps": "47",
               "status": "Engine"
+            },
+            {
+              "number": "97",
+              "position": "31",
+              "positionText": "31",
+              "points": "0",
+              "Driver": {
+                "driverId": "dick_rathmann",
+                "url": "http://en.wikipedia.org/wiki/Dick_Rathmann",
+                "givenName": "Dick",
+                "familyName": "Rathmann",
+                "dateOfBirth": "1924-01-06",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "watson",
+                "url": "https://en.wikipedia.org/wiki/A._J._Watson",
+                "name": "Watson",
+                "nationality": "American"
+              },
+              "grid": "4",
+              "laps": "42",
+              "status": "Brakes"
+            },
+            {
+              "number": "76",
+              "position": "32",
+              "positionText": "32",
+              "points": "0",
+              "Driver": {
+                "driverId": "herman",
+                "url": "http://en.wikipedia.org/wiki/Al_Herman",
+                "givenName": "Al",
+                "familyName": "Herman",
+                "dateOfBirth": "1927-03-15",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "ewing",
+                "url": "https://en.wikipedia.org/wiki/Wayne_Ewing",
+                "name": "Ewing",
+                "nationality": "American"
+              },
+              "grid": "30",
+              "laps": "34",
+              "status": "Clutch"
+            },
+            {
+              "number": "23",
+              "position": "33",
+              "positionText": "33",
+              "points": "0",
+              "Driver": {
+                "driverId": "dempsey_wilson",
+                "url": "http://en.wikipedia.org/wiki/Dempsey_Wilson",
+                "givenName": "Dempsey",
+                "familyName": "Wilson",
+                "dateOfBirth": "1927-03-11",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "grid": "33",
+              "laps": "11",
+              "status": "Magneto"
             }
           ]
         }

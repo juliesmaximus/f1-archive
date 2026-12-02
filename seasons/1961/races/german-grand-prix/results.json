@@ -3,7 +3,7 @@
     "xmlns": "",
     "series": "f1",
     "url": "https://api.jolpi.ca/ergast/f1/1961/6/results.json",
-    "limit": "30",
+    "limit": "100",
     "offset": "0",
     "total": "33",
     "RaceTable": {
@@ -18,11 +18,11 @@
           "Circuit": {
             "circuitId": "nurburgring",
             "url": "https://en.wikipedia.org/wiki/N%C3%BCrburgring",
-            "circuitName": "N\u00fcrburgring",
+            "circuitName": "Nürburgring",
             "Location": {
               "lat": "50.3356",
               "long": "6.9475",
-              "locality": "N\u00fcrburg",
+              "locality": "Nürburg",
               "country": "Germany"
             }
           },
@@ -753,6 +753,75 @@
                 "url": "https://en.wikipedia.org/wiki/Monteverdi_(automobile)",
                 "name": "MBM",
                 "nationality": "Swiss"
+              },
+              "grid": "0",
+              "laps": "0",
+              "status": "Withdrew"
+            },
+            {
+              "number": "34",
+              "position": "31",
+              "positionText": "W",
+              "points": "0",
+              "Driver": {
+                "driverId": "pirocchi",
+                "url": "http://en.wikipedia.org/wiki/Renato_Pirocchi",
+                "givenName": "Renato",
+                "familyName": "Pirocchi",
+                "dateOfBirth": "1933-03-26",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "cooper-climax",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper-Climax",
+                "nationality": "British"
+              },
+              "grid": "0",
+              "laps": "0",
+              "status": "Withdrew"
+            },
+            {
+              "number": "35",
+              "position": "32",
+              "positionText": "W",
+              "points": "0",
+              "Driver": {
+                "driverId": "duke",
+                "url": "http://en.wikipedia.org/wiki/Geoff_Duke",
+                "givenName": "Geoff",
+                "familyName": "Duke",
+                "dateOfBirth": "1923-03-29",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "cooper-climax",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper-Climax",
+                "nationality": "British"
+              },
+              "grid": "0",
+              "laps": "0",
+              "status": "Withdrew"
+            },
+            {
+              "number": "39",
+              "position": "33",
+              "positionText": "W",
+              "points": "0",
+              "Driver": {
+                "driverId": "campbell-jones",
+                "url": "http://en.wikipedia.org/wiki/John_Campbell-Jones",
+                "givenName": "John",
+                "familyName": "Campbell-Jones",
+                "dateOfBirth": "1930-01-21",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "cooper-climax",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper-Climax",
+                "nationality": "British"
               },
               "grid": "0",
               "laps": "0",

@@ -7,3 +7,16 @@ All autonomous technical and editorial decisions made where specifications left 
 - **Standings check scope in T0**: `scripts/audit.py` checks `driver_standings.json`, `driver_standings.cache.json`, or `standings_by_round.json` when available, and sums both race `results.json` points and `sprint.json` points. Seasons with only `standings.md` (`59` seasons at baseline) are reported as `markdown_only` until `T3` produces `standings_by_round.json`.
 - **Untracked baseline helper files**: Existing untracked `seasons/audit_archive_baseline.py` and `seasons/baseline-audit-output.json` present at session start were left untouched outside git commits.
 - **Exception registry path**: `data/known-exceptions.json` and `audit/standings-mismatches.json` are read optionally by `scripts/audit.py`; left unpopulated in T0 so `audit/2026-12-02-baseline.txt` captures the raw unadjusted repository state.
+
+## T1: Repair Truncated/Over-Stored Races, 2026 Qatar, and Grid Conflicts (2026-12-02 23:16 IST)
+- **21 truncated races**: Refetched from Jolpica with `limit=100` (existing `origin: jolpica` files repaired in place) and cross-checked against Wikipedia race classification tables. Note: Ergast/Jolpica includes shared-drive co-drivers as separate rows (e.g., 1955 Argentina 35 driver-rows vs 21 car entries), which matches the repo's row-per-driver convention.
+- **Over-stored races**:
+  - `1975/south-african-grand-prix`: Removed `wilson_fittipaldi` (DNQ on Wikipedia and omitted by Jolpica), bringing stored rows from 27 to 26.
+  - `1977/german-grand-prix`: Kept all 25 rows (24 grid starters including Clay Regazzoni + Hans Heyer DSQ illegal pit-lane start per Wikipedia) and updated `MRData.total` from `23` to `25` while preserving `source_total_jolpica: "23"` and logging the exception in `data/known-exceptions.json`.
+- **2026 Round 22 (Qatar) & Round 23 (Abu Dhabi)**:
+  - Populated `seasons/2026/races/qatar-grand-prix/results.json` and `qualifying.json` from Wikipedia (`2026_Qatar_Grand_Prix`, CC BY-SA 4.0) per the licence rule, and cross-checked against Jolpica and `formula1.com` (0 discrepancies).
+  - Did not copy Jolpica pit-stop rows into `qatar-grand-prix/pitstops.json` (Wikipedia does not publish pit-stop tables); recorded the cross-check count (`41` pit stops) in `audit/gaps.json`.
+  - Round 23 (Abu Dhabi, scheduled `2026-12-06`) has not run as of `2026-12-02` and is recorded under `upcoming_races` in `data/known-exceptions.json`.
+- **Grid conflicts**:
+  - `2023/qatar-grand-prix`: Verified against FIA Doc 66 (`Final Starting Grid.pdf`) and FIA Doc 70 (`Infringement - Car 27`). Stored official allocated grid `14` with `actual_start_slot: "12"` documented in `data/known-exceptions.json`.
+  - `2014/abu-dhabi-grand-prix`: `fia.com/documents` portal begins at 2015, so 2014 FIA PDFs are not hosted there. Cross-checked Wikipedia Qualifying (`Final grid`: Vettel 19, Ricciardo 20; Race: `PL`) and `formula1.com` Starting Grid (lists 18 grid cars, omits both pit-lane starters). Kept `19`/`20` in `results.json` with `verified: false` and full conflict note in `data/known-exceptions.json`.
