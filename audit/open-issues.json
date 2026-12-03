@@ -1,0 +1,2548 @@
+{
+  "generated_at": "2026-12-03T09:49:10Z",
+  "count": 316,
+  "issues": [
+    {
+      "type": "grid_conflict",
+      "race": "2014/abu-dhabi-grand-prix",
+      "drivers": [
+        "vettel",
+        "ricciardo"
+      ],
+      "stored_grid": {
+        "vettel": "19",
+        "ricciardo": "20"
+      },
+      "actual_start": "pit_lane",
+      "verified": false,
+      "conflict_note": "Both Red Bull cars (Car #1 Sebastian Vettel, Car #3 Daniel Ricciardo) qualified 6th and 5th respectively, were excluded from qualifying for illegal front-wing flexibility, and broke parc ferme to replace wings, requiring both to start from the pit lane (PL). Formula1.com Starting Grid lists only 18 grid starters and omits both pit-lane cars; Wikipedia Qualifying table lists Final Grid 19 (Vettel) and 20 (Ricciardo) and Race table lists PL. FIA online documents portal starts at 2015, so 2014 FIA PDF is not hosted on fia.com/documents. Kept 19/20 order in results.json matching Wikipedia Final Grid column while flagging actual pit-lane start.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2014_Abu_Dhabi_Grand_Prix",
+        "https://www.formula1.com/en/results/2014/races/916/abu-dhabi/starting-grid"
+      ],
+      "retrieved_at": "2026-12-02T17:44:28Z"
+    },
+    {
+      "type": "upcoming_race",
+      "race": "2026/abu-dhabi-grand-prix",
+      "reason": "Scheduled for 2026-12-06; has not yet taken place as of 2026-12-02.",
+      "source_url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "source_name": "Wikipedia",
+      "licence": "CC BY-SA 4.0",
+      "retrieved_at": "2026-12-02T17:44:28Z",
+      "verified": true
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "suzuki",
+      "file": "aguri-suzuki.json",
+      "field": "starts",
+      "archive": 65,
+      "wikipedia_infobox": 64
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "keller",
+      "file": "al-keller.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "prost",
+      "file": "alain-prost.json",
+      "field": "starts",
+      "archive": 198,
+      "wikipedia_infobox": 199
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "prost",
+      "file": "alain-prost.json",
+      "field": "poles",
+      "archive": 32,
+      "wikipedia_infobox": 33
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ascari",
+      "file": "alberto-ascari.json",
+      "field": "poles",
+      "archive": 15,
+      "wikipedia_infobox": 14
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ascari",
+      "file": "alberto-ascari.json",
+      "field": "fastest_laps",
+      "archive": 14,
+      "wikipedia_infobox": 12
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "nannini",
+      "file": "alessandro-nannini.json",
+      "field": "starts",
+      "archive": 77,
+      "wikipedia_infobox": 76
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "caffi",
+      "file": "alex-caffi.json",
+      "field": "starts",
+      "archive": 55,
+      "wikipedia_infobox": 56
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "wurz",
+      "file": "alexander-wurz.json",
+      "field": "starts",
+      "archive": 69,
+      "wikipedia_infobox": 28
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "lotterer",
+      "file": "andre-lotterer.json",
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 80
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "lotterer",
+      "file": "andre-lotterer.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 12
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "lotterer",
+      "file": "andre-lotterer.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 42
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "lotterer",
+      "file": "andre-lotterer.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 11
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "lotterer",
+      "file": "andre-lotterer.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "adamich",
+      "file": "andrea-de-adamich.json",
+      "field": "starts",
+      "archive": 31,
+      "wikipedia_infobox": 30
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "antonelli",
+      "file": "andrea-kimi-antonelli.json",
+      "field": "poles",
+      "archive": 8,
+      "wikipedia_infobox": 7
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "antonelli",
+      "file": "andrea-kimi-antonelli.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "montermini",
+      "file": "andrea-montermini.json",
+      "field": "starts",
+      "archive": 21,
+      "wikipedia_infobox": 19
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "davidson",
+      "file": "anthony-davidson.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 13
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "davidson",
+      "file": "anthony-davidson.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 31
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "davidson",
+      "file": "anthony-davidson.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "davidson",
+      "file": "anthony-davidson.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "foyt",
+      "file": "anthony-foyt.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 67
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "giovinazzi",
+      "file": "antonio-giovinazzi.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "giovinazzi",
+      "file": "antonio-giovinazzi.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 11
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "giovinazzi",
+      "file": "antonio-giovinazzi.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "bisch",
+      "file": "art-bisch.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "merzario",
+      "file": "arturo-merzario.json",
+      "field": "starts",
+      "archive": 56,
+      "wikipedia_infobox": 57
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "holland",
+      "file": "bill-holland.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 20
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "schindler",
+      "file": "bill-schindler.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "vukovich",
+      "file": "bill-vukovich.json",
+      "field": "wins",
+      "archive": 2,
+      "wikipedia_infobox": 4
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "sweikert",
+      "file": "bob-sweikert.json",
+      "field": "wins",
+      "archive": 1,
+      "wikipedia_infobox": 4
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ball",
+      "file": "bobby-ball.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "grim",
+      "file": "bobby-grim.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "rahal",
+      "file": "bobby-rahal.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 24
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "unser",
+      "file": "bobby-unser.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 35
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "brendon_hartley",
+      "file": "brendon-hartley.json",
+      "field": "starts",
+      "archive": 25,
+      "wikipedia_infobox": 90
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "brendon_hartley",
+      "file": "brendon-hartley.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 26
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "brendon_hartley",
+      "file": "brendon-hartley.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 56
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "brendon_hartley",
+      "file": "brendon-hartley.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 8
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "brendon_hartley",
+      "file": "brendon-hartley.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "mclaren",
+      "file": "bruce-mclaren.json",
+      "field": "starts",
+      "archive": 101,
+      "wikipedia_infobox": 100
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "bruno_senna",
+      "file": "bruno-senna.json",
+      "field": "starts",
+      "archive": 46,
+      "wikipedia_infobox": 42
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "tingelstad",
+      "file": "bud-tingelstad.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "pace",
+      "file": "carlos-pace.json",
+      "field": "starts",
+      "archive": 71,
+      "wikipedia_infobox": 72
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "sainz",
+      "file": "carlos-sainz.json",
+      "field": "poles",
+      "archive": 5,
+      "wikipedia_infobox": 6
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "leclerc",
+      "file": "charles-leclerc.json",
+      "field": "poles",
+      "archive": 24,
+      "wikipedia_infobox": 27
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "miller",
+      "file": "chet-miller.json",
+      "field": "poles",
+      "archive": 1,
+      "wikipedia_infobox": 0
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "danner",
+      "file": "christian-danner.json",
+      "field": "starts",
+      "archive": 37,
+      "wikipedia_infobox": 36
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "fittipaldi",
+      "file": "christian-fittipaldi.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 7
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "fittipaldi",
+      "file": "christian-fittipaldi.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "albers",
+      "file": "christijan-albers.json",
+      "field": "starts",
+      "archive": 46,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "stevenson",
+      "file": "chuck-stevenson.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 4
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "regazzoni",
+      "file": "clay-regazzoni.json",
+      "field": "starts",
+      "archive": 131,
+      "wikipedia_infobox": 132
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "regazzoni",
+      "file": "clay-regazzoni.json",
+      "field": "fastest_laps",
+      "archive": 14,
+      "wikipedia_infobox": 15
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "matta",
+      "file": "cristiano-da-matta.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 12
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kvyat",
+      "file": "daniil-kvyat.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kvyat",
+      "file": "daniil-kvyat.json",
+      "field": "podiums",
+      "archive": 3,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kvyat",
+      "file": "daniil-kvyat.json",
+      "field": "fastest_laps",
+      "archive": 1,
+      "wikipedia_infobox": 0
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ongais",
+      "file": "danny-ongais.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 6
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "sullivan",
+      "file": "danny-sullivan.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 17
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "branson",
+      "file": "don-branson.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 6
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "dinsmore",
+      "file": "duke-dinsmore.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "nalon",
+      "file": "duke-nalon.json",
+      "field": "poles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "irvine",
+      "file": "eddie-irvine.json",
+      "field": "starts",
+      "archive": 147,
+      "wikipedia_infobox": 145
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "sachs",
+      "file": "eddie-sachs.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 8
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "sachs",
+      "file": "eddie-sachs.json",
+      "field": "poles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "george",
+      "file": "elmer-george.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "emerson_fittipaldi",
+      "file": "emerson-fittipaldi.json",
+      "field": "starts",
+      "archive": 143,
+      "wikipedia_infobox": 144
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "comas",
+      "file": "erik-comas.json",
+      "field": "starts",
+      "archive": 58,
+      "wikipedia_infobox": 59
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "nasr",
+      "file": "felipe-nasr.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 16
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "nasr",
+      "file": "felipe-nasr.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 40
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "nasr",
+      "file": "felipe-nasr.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 15
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "nasr",
+      "file": "felipe-nasr.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "alonso",
+      "file": "fernando-alonso.json",
+      "field": "poles",
+      "archive": 23,
+      "wikipedia_infobox": 22
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "montagny",
+      "file": "franck-montagny.json",
+      "field": "starts",
+      "archive": 7,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "montagny",
+      "file": "franck-montagny.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "cevert",
+      "file": "francois-cevert.json",
+      "field": "starts",
+      "archive": 46,
+      "wikipedia_infobox": 47
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "agabashian",
+      "file": "fred-agabashian.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "agabashian",
+      "file": "fred-agabashian.json",
+      "field": "poles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "tarquini",
+      "file": "gabriele-tarquini.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 30
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "tarquini",
+      "file": "gabriele-tarquini.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 91
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "tarquini",
+      "file": "gabriele-tarquini.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 32
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "tarquini",
+      "file": "gabriele-tarquini.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "hocking",
+      "file": "gary-hocking.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 350
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "duke",
+      "file": "geoff-duke.json",
+      "field": "starts",
+      "archive": 0,
+      "wikipedia_infobox": 89
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "duke",
+      "file": "geoff-duke.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 350
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "george_amick",
+      "file": "george-amick.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "george_connor",
+      "file": "george-connor.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "follmer",
+      "file": "george-follmer.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "russell",
+      "file": "george-russell.json",
+      "field": "poles",
+      "archive": 12,
+      "wikipedia_infobox": 13
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "mitter",
+      "file": "gerhard-mitter.json",
+      "field": "starts",
+      "archive": 4,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "fisichella",
+      "file": "giancarlo-fisichella.json",
+      "field": "starts",
+      "archive": 230,
+      "wikipedia_infobox": 229
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "morbidelli",
+      "file": "gianni-morbidelli.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "garde",
+      "file": "giedo-van-der-garde.json",
+      "field": "starts",
+      "archive": 19,
+      "wikipedia_infobox": 27
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "herrmann",
+      "file": "hans-herrmann.json",
+      "field": "starts",
+      "archive": 17,
+      "wikipedia_infobox": 18
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "frentzen",
+      "file": "heinz-harald-frentzen.json",
+      "field": "starts",
+      "archive": 155,
+      "wikipedia_infobox": 156
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "pescarolo",
+      "file": "henri-pescarolo.json",
+      "field": "starts",
+      "archive": 56,
+      "wikipedia_infobox": 57
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "banks",
+      "file": "henry-banks.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ganley",
+      "file": "howden-ganley.json",
+      "field": "starts",
+      "archive": 36,
+      "wikipedia_infobox": 35
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "hahne",
+      "file": "hubert-hahne.json",
+      "field": "starts",
+      "archive": 2,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "rothengatter",
+      "file": "huub-rothengatter.json",
+      "field": "starts",
+      "archive": 26,
+      "wikipedia_infobox": 25
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ashley",
+      "file": "ian-ashley.json",
+      "field": "starts",
+      "archive": 5,
+      "wikipedia_infobox": 4
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ireland",
+      "file": "innes-ireland.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "hadjar",
+      "file": "isack-hadjar.json",
+      "field": "starts",
+      "archive": 43,
+      "wikipedia_infobox": 42
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "aitken",
+      "file": "jack-aitken.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "aitken",
+      "file": "jack-aitken.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 14
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "aitken",
+      "file": "jack-aitken.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 6
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "aitken",
+      "file": "jack-aitken.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "mcgrath",
+      "file": "jack-mcgrath.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 4
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "mcgrath",
+      "file": "jack-mcgrath.json",
+      "field": "poles",
+      "archive": 2,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ickx",
+      "file": "jacky-ickx.json",
+      "field": "starts",
+      "archive": 115,
+      "wikipedia_infobox": 116
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "laffite",
+      "file": "jacques-laffite.json",
+      "field": "podiums",
+      "archive": 33,
+      "wikipedia_infobox": 32
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "villeneuve",
+      "file": "jacques-villeneuve.json",
+      "field": "starts",
+      "archive": 164,
+      "wikipedia_infobox": 163
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "lammers",
+      "file": "jan-lammers.json",
+      "field": "starts",
+      "archive": 24,
+      "wikipedia_infobox": 23
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "magnussen",
+      "file": "jan-magnussen.json",
+      "field": "starts",
+      "archive": 25,
+      "wikipedia_infobox": 24
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "behra",
+      "file": "jean-behra.json",
+      "field": "starts",
+      "archive": 52,
+      "wikipedia_infobox": 53
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "vergne",
+      "file": "jean-eric-vergne.json",
+      "field": "starts",
+      "archive": 58,
+      "wikipedia_infobox": 151
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "vergne",
+      "file": "jean-eric-vergne.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 11
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "vergne",
+      "file": "jean-eric-vergne.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 38
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "vergne",
+      "file": "jean-eric-vergne.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 6
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "vergne",
+      "file": "jean-eric-vergne.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "beltoise",
+      "file": "jean-pierre-beltoise.json",
+      "field": "starts",
+      "archive": 85,
+      "wikipedia_infobox": 86
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "jarier",
+      "file": "jean-pierre-jarier.json",
+      "field": "starts",
+      "archive": 135,
+      "wikipedia_infobox": 134
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "button",
+      "file": "jenson-button.json",
+      "field": "starts",
+      "archive": 305,
+      "wikipedia_infobox": 306
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ambrosio",
+      "file": "jerome-d-ambrosio.json",
+      "field": "starts",
+      "archive": 20,
+      "wikipedia_infobox": 68
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "hoyt",
+      "file": "jerry-hoyt.json",
+      "field": "poles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "jerry_unser",
+      "file": "jerry-unser.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "clark",
+      "file": "jim-clark.json",
+      "field": "poles",
+      "archive": 34,
+      "wikipedia_infobox": 33
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "clark",
+      "file": "jim-clark.json",
+      "field": "fastest_laps",
+      "archive": 29,
+      "wikipedia_infobox": 28
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "hurtubise",
+      "file": "jim-hurtubise.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 4
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "hurtubise",
+      "file": "jim-hurtubise.json",
+      "field": "poles",
+      "archive": 1,
+      "wikipedia_infobox": 0
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "rathmann",
+      "file": "jim-rathmann.json",
+      "field": "wins",
+      "archive": 1,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "bryan",
+      "file": "jimmy-bryan.json",
+      "field": "wins",
+      "archive": 1,
+      "wikipedia_infobox": 19
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "bonnier",
+      "file": "jo-bonnier.json",
+      "field": "starts",
+      "archive": 105,
+      "wikipedia_infobox": 104
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "surtees",
+      "file": "john-surtees.json",
+      "field": "titles",
+      "archive": 1,
+      "wikipedia_infobox": 350
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "parsons",
+      "file": "johnnie-parsons.json",
+      "field": "wins",
+      "archive": 1,
+      "wikipedia_infobox": 11
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "cecotto",
+      "file": "johnny-cecotto.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1975
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "herbert",
+      "file": "johnny-herbert.json",
+      "field": "starts",
+      "archive": 161,
+      "wikipedia_infobox": 160
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "mantz",
+      "file": "johnny-mantz.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "mantz",
+      "file": "johnny-mantz.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "gavin",
+      "file": "johnny-servoz-gavin.json",
+      "field": "starts",
+      "archive": 11,
+      "wikipedia_infobox": 12
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "thomson",
+      "file": "johnny-thomson.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 7
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "chitwood",
+      "file": "joie-chitwood.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 7
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "jolyon_palmer",
+      "file": "jolyon-palmer.json",
+      "field": "starts",
+      "archive": 36,
+      "wikipedia_infobox": 35
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "palmer",
+      "file": "jonathan-palmer.json",
+      "field": "starts",
+      "archive": 84,
+      "wikipedia_infobox": 83
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "dolhem",
+      "file": "jose-dolhem.json",
+      "field": "starts",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "gonzalez",
+      "file": "jose-froilan-gonzalez.json",
+      "field": "fastest_laps",
+      "archive": 7,
+      "wikipedia_infobox": 6
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "fangio",
+      "file": "juan-manuel-fangio.json",
+      "field": "poles",
+      "archive": 36,
+      "wikipedia_infobox": 29
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "fangio",
+      "file": "juan-manuel-fangio.json",
+      "field": "fastest_laps",
+      "archive": 27,
+      "wikipedia_infobox": 23
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "montoya",
+      "file": "juan-pablo-montoya.json",
+      "field": "poles",
+      "archive": 12,
+      "wikipedia_infobox": 13
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "larson",
+      "file": "jud-larson.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "wilson",
+      "file": "justin-wilson.json",
+      "field": "starts",
+      "archive": 16,
+      "wikipedia_infobox": 120
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "wilson",
+      "file": "justin-wilson.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "wilson",
+      "file": "justin-wilson.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kobayashi",
+      "file": "kamui-kobayashi.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 19
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kobayashi",
+      "file": "kamui-kobayashi.json",
+      "field": "podiums",
+      "archive": 1,
+      "wikipedia_infobox": 50
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kobayashi",
+      "file": "kamui-kobayashi.json",
+      "field": "fastest_laps",
+      "archive": 1,
+      "wikipedia_infobox": 15
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kobayashi",
+      "file": "kamui-kobayashi.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "nakajima",
+      "file": "kazuki-nakajima.json",
+      "field": "starts",
+      "archive": 36,
+      "wikipedia_infobox": 59
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "nakajima",
+      "file": "kazuki-nakajima.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 17
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "nakajima",
+      "file": "kazuki-nakajima.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 36
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "nakajima",
+      "file": "kazuki-nakajima.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "nakajima",
+      "file": "kazuki-nakajima.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "andrews",
+      "file": "keith-andrews.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kevin_magnussen",
+      "file": "kevin-magnussen.json",
+      "field": "starts",
+      "archive": 184,
+      "wikipedia_infobox": 185
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kevin_magnussen",
+      "file": "kevin-magnussen.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kevin_magnussen",
+      "file": "kevin-magnussen.json",
+      "field": "podiums",
+      "archive": 1,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kevin_magnussen",
+      "file": "kevin-magnussen.json",
+      "field": "fastest_laps",
+      "archive": 3,
+      "wikipedia_infobox": 0
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "raikkonen",
+      "file": "kimi-raikkonen.json",
+      "field": "starts",
+      "archive": 351,
+      "wikipedia_infobox": 349
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "raikkonen",
+      "file": "kimi-raikkonen.json",
+      "field": "poles",
+      "archive": 19,
+      "wikipedia_infobox": 18
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "takahashi",
+      "file": "kunimitsu-takahashi.json",
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 129
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "leoni",
+      "file": "lamberto-leoni.json",
+      "field": "starts",
+      "archive": 2,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "macklin",
+      "file": "lance-macklin.json",
+      "field": "starts",
+      "archive": 12,
+      "wikipedia_infobox": 13
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "norris",
+      "file": "lando-norris.json",
+      "field": "starts",
+      "archive": 172,
+      "wikipedia_infobox": 173
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "perkins",
+      "file": "larry-perkins.json",
+      "field": "starts",
+      "archive": 10,
+      "wikipedia_infobox": 11
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "perkins",
+      "file": "larry-perkins.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 8
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "perkins",
+      "file": "larry-perkins.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 38
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "wallard",
+      "file": "lee-wallard.json",
+      "field": "wins",
+      "archive": 1,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "sutton",
+      "file": "len-sutton.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "hamilton",
+      "file": "lewis-hamilton.json",
+      "field": "poles",
+      "archive": 106,
+      "wikipedia_infobox": 105
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ruby",
+      "file": "lloyd-ruby.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 7
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "badoer",
+      "file": "luca-badoer.json",
+      "field": "starts",
+      "archive": 51,
+      "wikipedia_infobox": 50
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "grassi",
+      "file": "lucas-di-grassi.json",
+      "field": "starts",
+      "archive": 19,
+      "wikipedia_infobox": 18
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "grassi",
+      "file": "lucas-di-grassi.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 14
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "grassi",
+      "file": "lucas-di-grassi.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 42
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "grassi",
+      "file": "lucas-di-grassi.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 12
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "grassi",
+      "file": "lucas-di-grassi.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "burti",
+      "file": "luciano-burti.json",
+      "field": "starts",
+      "archive": 15,
+      "wikipedia_infobox": 14
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "manfred_winkelhock",
+      "file": "manfred-winkelhock.json",
+      "field": "starts",
+      "archive": 48,
+      "wikipedia_infobox": 47
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ayulo",
+      "file": "manny-ayulo.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ericsson",
+      "file": "marcus-ericsson.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "donohue",
+      "file": "mark-donohue.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "webber",
+      "file": "mark-webber.json",
+      "field": "poles",
+      "archive": 12,
+      "wikipedia_infobox": 13
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "markus_winkelhock",
+      "file": "markus-winkelhock.json",
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 18
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "teague",
+      "file": "marshall-teague.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 7
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "teague",
+      "file": "marshall-teague.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "donnelly",
+      "file": "martin-donnelly.json",
+      "field": "starts",
+      "archive": 14,
+      "wikipedia_infobox": 13
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "gregory",
+      "file": "masten-gregory.json",
+      "field": "starts",
+      "archive": 37,
+      "wikipedia_infobox": 38
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "rose",
+      "file": "mauri-rose.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 6
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "trintignant",
+      "file": "maurice-trintignant.json",
+      "field": "starts",
+      "archive": 82,
+      "wikipedia_infobox": 81
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "max_verstappen",
+      "file": "max-verstappen.json",
+      "field": "poles",
+      "archive": 54,
+      "wikipedia_infobox": 51
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "andretti",
+      "file": "michael-andretti.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 42
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "michael_schumacher",
+      "file": "michael-schumacher.json",
+      "field": "starts",
+      "archive": 307,
+      "wikipedia_infobox": 306
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "alboreto",
+      "file": "michele-alboreto.json",
+      "field": "poles",
+      "archive": 3,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "fisher",
+      "file": "mike-fisher.json",
+      "field": "starts",
+      "archive": 2,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "hailwood",
+      "file": "mike-hailwood.json",
+      "field": "starts",
+      "archive": 50,
+      "wikipedia_infobox": 152
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "hailwood",
+      "file": "mike-hailwood.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 250
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "nazaruk",
+      "file": "mike-nazaruk.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "fohr",
+      "file": "myron-fohr.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 4
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "galli",
+      "file": "nanni-galli.json",
+      "field": "starts",
+      "archive": 16,
+      "wikipedia_infobox": 17
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "pagani",
+      "file": "nello-pagani.json",
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 22
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "pagani",
+      "file": "nello-pagani.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1949
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "piquet_jr",
+      "file": "nelson-piquet-jr.json",
+      "field": "starts",
+      "archive": 28,
+      "wikipedia_infobox": 51
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "piquet_jr",
+      "file": "nelson-piquet-jr.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "piquet_jr",
+      "file": "nelson-piquet-jr.json",
+      "field": "podiums",
+      "archive": 1,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "piquet_jr",
+      "file": "nelson-piquet-jr.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 4
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "piquet_jr",
+      "file": "nelson-piquet-jr.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "larini",
+      "file": "nicola-larini.json",
+      "field": "starts",
+      "archive": 50,
+      "wikipedia_infobox": 49
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "lauda",
+      "file": "niki-lauda.json",
+      "field": "starts",
+      "archive": 170,
+      "wikipedia_infobox": 171
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "mazepin",
+      "file": "nikita-mazepin.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "mazepin",
+      "file": "nikita-mazepin.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "mazepin",
+      "file": "nikita-mazepin.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "farina",
+      "file": "nino-farina.json",
+      "field": "poles",
+      "archive": 6,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "farina",
+      "file": "nino-farina.json",
+      "field": "fastest_laps",
+      "archive": 6,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "de_vries",
+      "file": "nyck-de-vries.json",
+      "field": "starts",
+      "archive": 11,
+      "wikipedia_infobox": 70
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "de_vries",
+      "file": "nyck-de-vries.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 6
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "de_vries",
+      "file": "nyck-de-vries.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 16
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "de_vries",
+      "file": "nyck-de-vries.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "de_vries",
+      "file": "nyck-de-vries.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "beretta",
+      "file": "olivier-beretta.json",
+      "field": "starts",
+      "archive": 10,
+      "wikipedia_infobox": 9
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "larrauri",
+      "file": "oscar-larrauri.json",
+      "field": "starts",
+      "archive": 8,
+      "wikipedia_infobox": 7
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "driver",
+      "file": "paddy-driver.json",
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 33
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "wehrlein",
+      "file": "pascal-wehrlein.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 11
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "wehrlein",
+      "file": "pascal-wehrlein.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 24
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "wehrlein",
+      "file": "pascal-wehrlein.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 7
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "wehrlein",
+      "file": "pascal-wehrlein.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "maldonado",
+      "file": "pastor-maldonado.json",
+      "field": "poles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "flaherty",
+      "file": "pat-flaherty.json",
+      "field": "starts",
+      "archive": 6,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "flaherty",
+      "file": "pat-flaherty.json",
+      "field": "wins",
+      "archive": 1,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "connor",
+      "file": "pat-o-connor.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "tambay",
+      "file": "patrick-tambay.json",
+      "field": "starts",
+      "archive": 116,
+      "wikipedia_infobox": 114
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "resta",
+      "file": "paul-di-resta.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "resta",
+      "file": "paul-di-resta.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 9
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "resta",
+      "file": "paul-di-resta.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "paul_russo",
+      "file": "paul-russo.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "rosa",
+      "file": "pedro-de-la-rosa.json",
+      "field": "starts",
+      "archive": 103,
+      "wikipedia_infobox": 104
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "mccarthy",
+      "file": "perry-mccarthy.json",
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 0
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "phil_hill",
+      "file": "phil-hill.json",
+      "field": "starts",
+      "archive": 48,
+      "wikipedia_infobox": 49
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "phil_hill",
+      "file": "phil-hill.json",
+      "field": "fastest_laps",
+      "archive": 5,
+      "wikipedia_infobox": 6
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "alliot",
+      "file": "philippe-alliot.json",
+      "field": "starts",
+      "archive": 110,
+      "wikipedia_infobox": 109
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "streiff",
+      "file": "philippe-streiff.json",
+      "field": "starts",
+      "archive": 54,
+      "wikipedia_infobox": 53
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ghinzani",
+      "file": "piercarlo-ghinzani.json",
+      "field": "starts",
+      "archive": 76,
+      "wikipedia_infobox": 74
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "martini",
+      "file": "pierluigi-martini.json",
+      "field": "starts",
+      "archive": 119,
+      "wikipedia_infobox": 118
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "pietro_fittipaldi",
+      "file": "pietro-fittipaldi.json",
+      "field": "starts",
+      "archive": 2,
+      "wikipedia_infobox": 18
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "wisell",
+      "file": "reine-wisell.json",
+      "field": "starts",
+      "archive": 23,
+      "wikipedia_infobox": 22
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "paletti",
+      "file": "riccardo-paletti.json",
+      "field": "starts",
+      "archive": 3,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kubica",
+      "file": "robert-kubica.json",
+      "field": "wins",
+      "archive": 1,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kubica",
+      "file": "robert-kubica.json",
+      "field": "podiums",
+      "archive": 12,
+      "wikipedia_infobox": 10
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kubica",
+      "file": "robert-kubica.json",
+      "field": "fastest_laps",
+      "archive": 1,
+      "wikipedia_infobox": 0
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "kubica",
+      "file": "robert-kubica.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "moreno",
+      "file": "roberto-moreno.json",
+      "field": "starts",
+      "archive": 43,
+      "wikipedia_infobox": 41
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ward",
+      "file": "rodger-ward.json",
+      "field": "wins",
+      "archive": 1,
+      "wikipedia_infobox": 26
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "grosjean",
+      "file": "romain-grosjean.json",
+      "field": "podiums",
+      "archive": 10,
+      "wikipedia_infobox": 0
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "salvadori",
+      "file": "roy-salvadori.json",
+      "field": "starts",
+      "archive": 46,
+      "wikipedia_infobox": 47
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "barrichello",
+      "file": "rubens-barrichello.json",
+      "field": "starts",
+      "archive": 323,
+      "wikipedia_infobox": 322
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "barrichello",
+      "file": "rubens-barrichello.json",
+      "field": "wins",
+      "archive": 11,
+      "wikipedia_infobox": 20
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "barrichello",
+      "file": "rubens-barrichello.json",
+      "field": "podiums",
+      "archive": 68,
+      "wikipedia_infobox": 57
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "barrichello",
+      "file": "rubens-barrichello.json",
+      "field": "fastest_laps",
+      "archive": 17,
+      "wikipedia_infobox": 12
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "barrichello",
+      "file": "rubens-barrichello.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ryo_hirakawa",
+      "file": "ryo-hirakawa.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 9
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ryo_hirakawa",
+      "file": "ryo-hirakawa.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "hanks",
+      "file": "sam-hanks.json",
+      "field": "wins",
+      "archive": 1,
+      "wikipedia_infobox": 4
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "speed",
+      "file": "scott-speed.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "speed",
+      "file": "scott-speed.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 4
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "bourdais",
+      "file": "sebastien-bourdais.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 6
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "buemi",
+      "file": "sebastien-buemi.json",
+      "field": "starts",
+      "archive": 55,
+      "wikipedia_infobox": 101
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "buemi",
+      "file": "sebastien-buemi.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 29
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "buemi",
+      "file": "sebastien-buemi.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 58
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "buemi",
+      "file": "sebastien-buemi.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 11
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "buemi",
+      "file": "sebastien-buemi.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "sirotkin",
+      "file": "sergey-sirotkin.json",
+      "field": "starts",
+      "archive": 21,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "bellof",
+      "file": "stefan-bellof.json",
+      "field": "starts",
+      "archive": 21,
+      "wikipedia_infobox": 20
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "modena",
+      "file": "stefano-modena.json",
+      "field": "starts",
+      "archive": 73,
+      "wikipedia_infobox": 70
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "sarrazin",
+      "file": "stephane-sarrazin.json",
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 51
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "sarrazin",
+      "file": "stephane-sarrazin.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "moss",
+      "file": "stirling-moss.json",
+      "field": "starts",
+      "archive": 65,
+      "wikipedia_infobox": 66
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "moss",
+      "file": "stirling-moss.json",
+      "field": "poles",
+      "archive": 18,
+      "wikipedia_infobox": 16
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "moss",
+      "file": "stirling-moss.json",
+      "field": "fastest_laps",
+      "archive": 22,
+      "wikipedia_infobox": 19
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "vandoorne",
+      "file": "stoffel-vandoorne.json",
+      "field": "starts",
+      "archive": 42,
+      "wikipedia_infobox": 41
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "vandoorne",
+      "file": "stoffel-vandoorne.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 4
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "vandoorne",
+      "file": "stoffel-vandoorne.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 17
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "vandoorne",
+      "file": "stoffel-vandoorne.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "vandoorne",
+      "file": "stoffel-vandoorne.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "sato",
+      "file": "takuma-sato.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 6
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "marques",
+      "file": "tarso-marques.json",
+      "field": "starts",
+      "archive": 25,
+      "wikipedia_infobox": 24
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "monteiro",
+      "file": "tiago-monteiro.json",
+      "field": "starts",
+      "archive": 37,
+      "wikipedia_infobox": 253
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "monteiro",
+      "file": "tiago-monteiro.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 12
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "monteiro",
+      "file": "tiago-monteiro.json",
+      "field": "podiums",
+      "archive": 1,
+      "wikipedia_infobox": 45
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "monteiro",
+      "file": "tiago-monteiro.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 8
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "bettenhausen",
+      "file": "tony-bettenhausen.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 22
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ruttman",
+      "file": "troy-ruttman.json",
+      "field": "wins",
+      "archive": 1,
+      "wikipedia_infobox": 2
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "weidler",
+      "file": "volker-weidler.json",
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 0
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "ader",
+      "file": "walt-ader.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "walt_brown",
+      "file": "walt-brown.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "faulkner",
+      "file": "walt-faulkner.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "faulkner",
+      "file": "walt-faulkner.json",
+      "field": "poles",
+      "archive": 2,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "stevens",
+      "file": "will-stevens.json",
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 8
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "stevens",
+      "file": "will-stevens.json",
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 19
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "stevens",
+      "file": "will-stevens.json",
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 5
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "stevens",
+      "file": "will-stevens.json",
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "wilson_fittipaldi",
+      "file": "wilson-fittipaldi.json",
+      "field": "starts",
+      "archive": 34,
+      "wikipedia_infobox": 35
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "dalmas",
+      "file": "yannick-dalmas.json",
+      "field": "starts",
+      "archive": 24,
+      "wikipedia_infobox": 23
+    },
+    {
+      "type": "driver_external_count_difference",
+      "driver_id": "tsunoda",
+      "file": "yuki-tsunoda.json",
+      "field": "starts",
+      "archive": 115,
+      "wikipedia_infobox": 114
+    }
+  ]
+}

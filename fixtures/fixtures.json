@@ -1,0 +1,69 @@
+{
+  "fixtures": [
+    {
+      "file": "1950_british_gp.html",
+      "parser_type": "classic_1950s_qualifying_shared_drive",
+      "source_url": "https://en.wikipedia.org/wiki/1950_British_Grand_Prix",
+      "expected": {
+        "grid_basis": "qualifying",
+        "min_race_rows": 20,
+        "min_qualifying_rows": 20,
+        "expect_shared_drives": true
+      },
+      "retrieved_at": "2026-12-02T17:48:21Z",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1957_indianapolis_500.html",
+      "parser_type": "indy500_3wide_grid_box_score",
+      "source_url": "https://en.wikipedia.org/wiki/1957_Indianapolis_500",
+      "expected": {
+        "grid_basis": "qualifying",
+        "min_race_rows": 33,
+        "min_qualifying_rows": 33
+      },
+      "retrieved_at": "2026-12-02T17:43:49Z",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "file": "1989_brazilian_gp.html",
+      "parser_type": "pre_qualifying_era",
+      "source_url": "https://en.wikipedia.org/wiki/1989_Brazilian_Grand_Prix",
+      "expected": {
+        "grid_basis": "qualifying",
+        "min_race_rows": 26,
+        "min_qualifying_rows": 26,
+        "expect_pre_qualifying": true
+      },
+      "retrieved_at": "2026-12-02T17:48:19Z",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2021_british_gp.html",
+      "parser_type": "sprint_qualifying_2021_trial",
+      "source_url": "https://en.wikipedia.org/wiki/2021_British_Grand_Prix",
+      "expected": {
+        "grid_basis": "qualifying",
+        "min_race_rows": 20,
+        "min_qualifying_rows": 20,
+        "expect_sprint_results": true
+      },
+      "retrieved_at": "2026-12-02T17:48:24Z",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "file": "2023_qatar_gp.html",
+      "parser_type": "modern_sprint_shootout_and_penalties",
+      "source_url": "https://en.wikipedia.org/wiki/2023_Qatar_Grand_Prix",
+      "expected": {
+        "grid_basis": "qualifying",
+        "min_race_rows": 20,
+        "min_qualifying_rows": 20,
+        "expect_sprint_results": true,
+        "expect_sprint_qualifying": true
+      },
+      "retrieved_at": "2026-12-02T17:34:58Z",
+      "licence": "CC BY-SA 4.0"
+    }
+  ]
+}

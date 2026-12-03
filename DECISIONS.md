@@ -45,3 +45,8 @@ All autonomous technical and editorial decisions made where specifications left 
 - **Pole definition**: Strictly counted `qualifying` position 1 where `grid_basis == "qualifying"` (or 2021 Sprint Qualifying winner per 2021 rules), omitting non-qualifying sessions without guessing.
 - **Streaks dual metric**: `derived/streaks.json` reports both `consecutive_championship_rounds` (e.g., Verstappen 10 wins) and `consecutive_driver_starts` (which includes Ascari's 1952–1953 streak skipping the 1953 Indy 500).
 - **Title fight scope**: `scripts/derive/build_all.py` generates `derived/title_fight_2026.json`, while `scripts/derive/title_fight.py --season <YYYY>` (or `--all`) supports any season on demand.
+
+## T6: Verification Layer & Parser Fixtures (2026-12-03 15:20 IST)
+- **Representative `formula1.com` read-only sampling**: `scripts/verify.py` verifies winners, poles, standings, and external driver counts across all 77 seasons offline, and runs read-only `formula1.com` winner cross-checks across 10 representative eras (`1950`, `1961`, `1975`, `1988`, `1997`, `2007`, `2014`, `2021`, `2023`, `2026`; or `--full-f1` for all 77 seasons) with 3-second pacing.
+- **Frozen HTML fixtures**: Stored 5 representative frozen Wikipedia race pages (`1950_british_gp.html`, `1957_indianapolis_500.html`, `1989_brazilian_gp.html`, `2021_british_gp.html`, `2023_qatar_gp.html`) under `fixtures/` so `tests/test_wiki_parsers.py` fails immediately if parser behaviour or table extraction regresses.
+- **Documented open issues**: Unresolved historical/active external count differences (`314`), `2014/abu-dhabi-grand-prix` pit-lane order, and upcoming `2026/abu-dhabi-grand-prix` are emitted into `audit/open-issues.json` without silent overrides.

@@ -1,0 +1,102 @@
+{
+  "verified_at": "2026-12-03T09:49:10Z",
+  "seasons_verified": 77,
+  "races_verified": 1171,
+  "valid_qualifying_poles": 1171,
+  "non_qualifying_poles_omitted": 0,
+  "driver_jsons_checked": 821,
+  "driver_external_differences": 314,
+  "formula1_com_checks": [
+    {
+      "season": "1950",
+      "url": "https://www.formula1.com/en/results/1950/races",
+      "retrieved_at": "2026-12-03T09:48:42Z",
+      "ok": true,
+      "races_checked": 7,
+      "mismatches": []
+    },
+    {
+      "season": "1961",
+      "url": "https://www.formula1.com/en/results/1961/races",
+      "retrieved_at": "2026-12-03T09:48:45Z",
+      "ok": true,
+      "races_checked": 8,
+      "mismatches": []
+    },
+    {
+      "season": "1975",
+      "url": "https://www.formula1.com/en/results/1975/races",
+      "retrieved_at": "2026-12-03T09:48:48Z",
+      "ok": true,
+      "races_checked": 14,
+      "mismatches": []
+    },
+    {
+      "season": "1988",
+      "url": "https://www.formula1.com/en/results/1988/races",
+      "retrieved_at": "2026-12-03T09:48:51Z",
+      "ok": true,
+      "races_checked": 16,
+      "mismatches": []
+    },
+    {
+      "season": "1997",
+      "url": "https://www.formula1.com/en/results/1997/races",
+      "retrieved_at": "2026-12-03T09:48:54Z",
+      "ok": true,
+      "races_checked": 17,
+      "mismatches": []
+    },
+    {
+      "season": "2007",
+      "url": "https://www.formula1.com/en/results/2007/races",
+      "retrieved_at": "2026-12-03T09:48:57Z",
+      "ok": true,
+      "races_checked": 17,
+      "mismatches": []
+    },
+    {
+      "season": "2014",
+      "url": "https://www.formula1.com/en/results/2014/races",
+      "retrieved_at": "2026-12-03T09:49:00Z",
+      "ok": true,
+      "races_checked": 19,
+      "mismatches": []
+    },
+    {
+      "season": "2021",
+      "url": "https://www.formula1.com/en/results/2021/races",
+      "retrieved_at": "2026-12-03T09:49:03Z",
+      "ok": true,
+      "races_checked": 22,
+      "mismatches": []
+    },
+    {
+      "season": "2023",
+      "url": "https://www.formula1.com/en/results/2023/races",
+      "retrieved_at": "2026-12-03T09:49:06Z",
+      "ok": true,
+      "races_checked": 22,
+      "mismatches": []
+    },
+    {
+      "season": "2025",
+      "url": "https://www.formula1.com/en/results/2025/races",
+      "retrieved_at": "2026-12-03T09:49:10Z",
+      "ok": true,
+      "races_checked": 24,
+      "mismatches": []
+    },
+    {
+      "season": "2026",
+      "url": "https://www.formula1.com/en/results/2026/races",
+      "retrieved_at": "2026-12-02T17:44:32Z",
+      "ok": true,
+      "races_checked": 21,
+      "mismatches": []
+    }
+  ],
+  "unexplained_failures_count": 0,
+  "unexplained_failures": [],
+  "status": "PASS"
+}

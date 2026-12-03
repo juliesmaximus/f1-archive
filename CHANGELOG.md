@@ -28,3 +28,6 @@ All notable additions and modifications to existing repository files are recorde
 - **T5 (`15:18 IST`)**:
   - Added `scripts/derive/pole_to_win.py`, `grid_to_finish.py`, `teammate_duels.py`, `streaks.py`, `career_by_season.py`, `records.py`, `title_fight.py`, and `build_all.py`.
   - Generated all 7 deterministic tables in `derived/`, verified byte-identical rebuilds via SHA-256 comparison, and saved `audit/2026-12-03-after-T5.txt`.
+- **T6 (`15:20 IST`)**:
+  - Added `scripts/verify.py`, `docs/VERIFICATION.md`, `tests/test_wiki_parsers.py`, and frozen HTML fixtures in `fixtures/`.
+  - Generated `audit/verify-2026-12-03.json`, `audit/open-issues.json`, and `audit/2026-12-03-after-T6.txt`.
