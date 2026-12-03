@@ -25,3 +25,6 @@ All notable additions and modifications to existing repository files are recorde
   - Added `scripts/build_entities_t4.py` and `scripts/derive/on_this_day.py` (plus `scripts/derive/common.py`).
   - Generated JSON and Markdown profiles for all `821` drivers (`drivers/`), `205` constructors (`constructors/`), and `78` circuits (`circuits/`), appending/refreshing verified archive stats blocks on existing Markdown profiles.
   - Generated `on-this-day.json` (`301` calendar days) and `audit/2026-12-03-after-T4.txt`.
+- **T5 (`15:18 IST`)**:
+  - Added `scripts/derive/pole_to_win.py`, `grid_to_finish.py`, `teammate_duels.py`, `streaks.py`, `career_by_season.py`, `records.py`, `title_fight.py`, and `build_all.py`.
+  - Generated all 7 deterministic tables in `derived/`, verified byte-identical rebuilds via SHA-256 comparison, and saved `audit/2026-12-03-after-T5.txt`.

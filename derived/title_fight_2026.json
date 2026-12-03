@@ -1,0 +1,2017 @@
+{
+  "table": "title_fight_2026",
+  "season": "2026",
+  "rounds_covered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "top_driver_ids": [
+    "antonelli",
+    "max_verstappen",
+    "russell",
+    "hamilton",
+    "norris",
+    "leclerc",
+    "piastri",
+    "hadjar"
+  ],
+  "source_rows": [
+    "seasons/2026/races/australian-grand-prix/results.json",
+    "seasons/2026/races/chinese-grand-prix/results.json",
+    "seasons/2026/races/chinese-grand-prix/sprint.json",
+    "seasons/2026/races/japanese-grand-prix/results.json",
+    "seasons/2026/races/miami-grand-prix/results.json",
+    "seasons/2026/races/miami-grand-prix/sprint.json",
+    "seasons/2026/races/canadian-grand-prix/results.json",
+    "seasons/2026/races/canadian-grand-prix/sprint.json",
+    "seasons/2026/races/monaco-grand-prix/results.json",
+    "seasons/2026/races/barcelona-grand-prix/results.json",
+    "seasons/2026/races/austrian-grand-prix/results.json",
+    "seasons/2026/races/british-grand-prix/results.json",
+    "seasons/2026/races/british-grand-prix/sprint.json",
+    "seasons/2026/races/belgian-grand-prix/results.json",
+    "seasons/2026/races/hungarian-grand-prix/results.json",
+    "seasons/2026/races/dutch-grand-prix/results.json",
+    "seasons/2026/races/dutch-grand-prix/sprint.json",
+    "seasons/2026/races/italian-grand-prix/results.json",
+    "seasons/2026/races/spanish-grand-prix/results.json",
+    "seasons/2026/races/azerbaijan-grand-prix/results.json",
+    "seasons/2026/races/bahrain-grand-prix-in-malaysia/results.json",
+    "seasons/2026/races/singapore-grand-prix/results.json",
+    "seasons/2026/races/singapore-grand-prix/sprint.json",
+    "seasons/2026/races/united-states-grand-prix/results.json",
+    "seasons/2026/races/mexico-city-grand-prix/results.json",
+    "seasons/2026/races/brazilian-grand-prix/results.json",
+    "seasons/2026/races/las-vegas-grand-prix/results.json",
+    "seasons/2026/races/qatar-grand-prix/results.json"
+  ],
+  "rounds": [
+    {
+      "season": "2026",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2026-03-08",
+      "rounds_covered": [
+        1
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 2,
+          "points": 18.0,
+          "gross_points": 18.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 6,
+          "points": 8.0,
+          "gross_points": 8.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 1,
+          "points": 25.0,
+          "gross_points": 25.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 4,
+          "points": 12.0,
+          "gross_points": 12.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 5,
+          "points": 10.0,
+          "gross_points": 10.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 3,
+          "points": 15.0,
+          "gross_points": 15.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 21,
+          "points": 0.0,
+          "gross_points": 0.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 20,
+          "points": 0.0,
+          "gross_points": 0.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/australian-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 2,
+      "race_name": "Chinese Grand Prix",
+      "date": "2026-03-15",
+      "rounds_covered": [
+        1,
+        2
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 2,
+          "points": 47.0,
+          "gross_points": 47.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 8,
+          "points": 8.0,
+          "gross_points": 8.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 1,
+          "points": 51.0,
+          "gross_points": 51.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 4,
+          "points": 33.0,
+          "gross_points": 33.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 6,
+          "points": 15.0,
+          "gross_points": 15.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 3,
+          "points": 34.0,
+          "gross_points": 34.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 12,
+          "points": 3.0,
+          "gross_points": 3.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 11,
+          "points": 4.0,
+          "gross_points": 4.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/chinese-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 3,
+      "race_name": "Japanese Grand Prix",
+      "date": "2026-03-29",
+      "rounds_covered": [
+        1,
+        2,
+        3
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 72.0,
+          "gross_points": 72.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 9,
+          "points": 12.0,
+          "gross_points": 12.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 2,
+          "points": 63.0,
+          "gross_points": 63.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 4,
+          "points": 41.0,
+          "gross_points": 41.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 5,
+          "points": 25.0,
+          "gross_points": 25.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 3,
+          "points": 49.0,
+          "gross_points": 49.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 6,
+          "points": 21.0,
+          "gross_points": 21.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 12,
+          "points": 4.0,
+          "gross_points": 4.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/japanese-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 4,
+      "race_name": "Miami Grand Prix",
+      "date": "2026-05-03",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 100.0,
+          "gross_points": 100.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 7,
+          "points": 26.0,
+          "gross_points": 26.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 2,
+          "points": 80.0,
+          "gross_points": 80.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 5,
+          "points": 51.0,
+          "gross_points": 51.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 4,
+          "points": 51.0,
+          "gross_points": 51.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 3,
+          "points": 59.0,
+          "gross_points": 59.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 6,
+          "points": 43.0,
+          "gross_points": 43.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 13,
+          "points": 4.0,
+          "gross_points": 4.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/miami-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 5,
+      "race_name": "Canadian Grand Prix",
+      "date": "2026-05-24",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 131.0,
+          "gross_points": 131.0,
+          "wins": 4
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 7,
+          "points": 43.0,
+          "gross_points": 43.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 2,
+          "points": 88.0,
+          "gross_points": 88.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 4,
+          "points": 72.0,
+          "gross_points": 72.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 5,
+          "points": 58.0,
+          "gross_points": 58.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 3,
+          "points": 75.0,
+          "gross_points": 75.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 6,
+          "points": 48.0,
+          "gross_points": 48.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 12,
+          "points": 14.0,
+          "gross_points": 14.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/canadian-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2026-06-07",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 156.0,
+          "gross_points": 156.0,
+          "wins": 5
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 7,
+          "points": 43.0,
+          "gross_points": 43.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 3,
+          "points": 88.0,
+          "gross_points": 88.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 2,
+          "points": 90.0,
+          "gross_points": 90.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 6,
+          "points": 58.0,
+          "gross_points": 58.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 4,
+          "points": 75.0,
+          "gross_points": 75.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 5,
+          "points": 60.0,
+          "gross_points": 60.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 29.0,
+          "gross_points": 29.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/monaco-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 7,
+      "race_name": "Barcelona Grand Prix",
+      "date": "2026-06-14",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 156.0,
+          "gross_points": 156.0,
+          "wins": 5
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 7,
+          "points": 55.0,
+          "gross_points": 55.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 3,
+          "points": 106.0,
+          "gross_points": 106.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 2,
+          "points": 115.0,
+          "gross_points": 115.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 5,
+          "points": 73.0,
+          "gross_points": 73.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 4,
+          "points": 75.0,
+          "gross_points": 75.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 6,
+          "points": 70.0,
+          "gross_points": 70.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 37.0,
+          "gross_points": 37.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/barcelona-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 8,
+      "race_name": "Austrian Grand Prix",
+      "date": "2026-06-28",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 171.0,
+          "gross_points": 171.0,
+          "wins": 5
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 7,
+          "points": 73.0,
+          "gross_points": 73.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 2,
+          "points": 131.0,
+          "gross_points": 131.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "points": 125.0,
+          "gross_points": 125.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 5,
+          "points": 79.0,
+          "gross_points": 79.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 6,
+          "points": 79.0,
+          "gross_points": 79.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 4,
+          "points": 82.0,
+          "gross_points": 82.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 45.0,
+          "gross_points": 45.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/austrian-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 9,
+      "race_name": "British Grand Prix",
+      "date": "2026-07-05",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 179.0,
+          "gross_points": 179.0,
+          "wins": 5
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 7,
+          "points": 76.0,
+          "gross_points": 76.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 2,
+          "points": 154.0,
+          "gross_points": 154.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "points": 147.0,
+          "gross_points": 147.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 5,
+          "points": 97.0,
+          "gross_points": 97.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 4,
+          "points": 108.0,
+          "gross_points": 108.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 6,
+          "points": 84.0,
+          "gross_points": 84.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 55.0,
+          "gross_points": 55.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/british-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 10,
+      "race_name": "Belgian Grand Prix",
+      "date": "2026-07-19",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 204.0,
+          "gross_points": 204.0,
+          "wins": 6
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 7,
+          "points": 91.0,
+          "gross_points": 91.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 3,
+          "points": 154.0,
+          "gross_points": 154.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 2,
+          "points": 159.0,
+          "gross_points": 159.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 5,
+          "points": 103.0,
+          "gross_points": 103.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 4,
+          "points": 126.0,
+          "gross_points": 126.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 6,
+          "points": 94.0,
+          "gross_points": 94.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 63.0,
+          "gross_points": 63.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/belgian-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2026-07-26",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 219.0,
+          "gross_points": 219.0,
+          "wins": 6
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 6,
+          "points": 109.0,
+          "gross_points": 109.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 3,
+          "points": 160.0,
+          "gross_points": 160.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 2,
+          "points": 169.0,
+          "gross_points": 169.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 5,
+          "points": 128.0,
+          "gross_points": 128.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 4,
+          "points": 138.0,
+          "gross_points": 138.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "points": 94.0,
+          "gross_points": 94.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 71.0,
+          "gross_points": 71.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/hungarian-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 12,
+      "race_name": "Dutch Grand Prix",
+      "date": "2026-08-23",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 242.0,
+          "gross_points": 242.0,
+          "wins": 6
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 6,
+          "points": 112.0,
+          "gross_points": 112.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 2,
+          "points": 183.0,
+          "gross_points": 183.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "points": 183.0,
+          "gross_points": 183.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 4,
+          "points": 159.0,
+          "gross_points": 159.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "points": 155.0,
+          "gross_points": 155.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "points": 106.0,
+          "gross_points": 106.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 71.0,
+          "gross_points": 71.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/dutch-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "2026-09-06",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 267.0,
+          "gross_points": 267.0,
+          "wins": 7
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 6,
+          "points": 127.0,
+          "gross_points": 127.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 2,
+          "points": 201.0,
+          "gross_points": 201.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "points": 191.0,
+          "gross_points": 191.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 4,
+          "points": 171.0,
+          "gross_points": 171.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "points": 155.0,
+          "gross_points": 155.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "points": 116.0,
+          "gross_points": 116.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 71.0,
+          "gross_points": 71.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/italian-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 14,
+      "race_name": "Spanish Grand Prix",
+      "date": "2026-09-13",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 292.0,
+          "gross_points": 292.0,
+          "wins": 8
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 6,
+          "points": 145.0,
+          "gross_points": 145.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 2,
+          "points": 211.0,
+          "gross_points": 211.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "points": 191.0,
+          "gross_points": 191.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 4,
+          "points": 186.0,
+          "gross_points": 186.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "points": 167.0,
+          "gross_points": 167.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "points": 120.0,
+          "gross_points": 120.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 71.0,
+          "gross_points": 71.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/spanish-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 15,
+      "race_name": "Azerbaijan Grand Prix",
+      "date": "2026-09-26",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 302.0,
+          "gross_points": 302.0,
+          "wins": 8
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 6,
+          "points": 163.0,
+          "gross_points": 163.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 2,
+          "points": 236.0,
+          "gross_points": 236.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "points": 199.0,
+          "gross_points": 199.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 4,
+          "points": 186.0,
+          "gross_points": 186.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "points": 179.0,
+          "gross_points": 179.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "points": 120.0,
+          "gross_points": 120.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 86.0,
+          "gross_points": 86.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/azerbaijan-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 16,
+      "race_name": "Bahrain Grand Prix in Malaysia",
+      "date": "2026-10-04",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 320.0,
+          "gross_points": 320.0,
+          "wins": 8
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 6,
+          "points": 188.0,
+          "gross_points": 188.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 2,
+          "points": 236.0,
+          "gross_points": 236.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "points": 214.0,
+          "gross_points": 214.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 5,
+          "points": 188.0,
+          "gross_points": 188.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 4,
+          "points": 191.0,
+          "gross_points": 191.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "points": 128.0,
+          "gross_points": 128.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 96.0,
+          "gross_points": 96.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/bahrain-grand-prix-in-malaysia/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 17,
+      "race_name": "Singapore Grand Prix",
+      "date": "2026-10-11",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 340.0,
+          "gross_points": 340.0,
+          "wins": 8
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 4,
+          "points": 221.0,
+          "gross_points": 221.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 2,
+          "points": 238.0,
+          "gross_points": 238.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "points": 229.0,
+          "gross_points": 229.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 6,
+          "points": 201.0,
+          "gross_points": 201.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "points": 215.0,
+          "gross_points": 215.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "points": 138.0,
+          "gross_points": 138.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 97.0,
+          "gross_points": 97.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/singapore-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 18,
+      "race_name": "United States Grand Prix",
+      "date": "2026-10-25",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 365.0,
+          "gross_points": 365.0,
+          "wins": 9
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 4,
+          "points": 236.0,
+          "gross_points": 236.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 2,
+          "points": 242.0,
+          "gross_points": 242.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "points": 241.0,
+          "gross_points": 241.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 6,
+          "points": 211.0,
+          "gross_points": 211.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "points": 233.0,
+          "gross_points": 233.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "points": 144.0,
+          "gross_points": 144.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 105.0,
+          "gross_points": 105.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/united-states-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 19,
+      "race_name": "Mexico City Grand Prix",
+      "date": "2026-11-01",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 380.0,
+          "gross_points": 380.0,
+          "wins": 9
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 2,
+          "points": 261.0,
+          "gross_points": 261.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 4,
+          "points": 250.0,
+          "gross_points": 250.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "points": 259.0,
+          "gross_points": 259.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 6,
+          "points": 221.0,
+          "gross_points": 221.0,
+          "wins": 2
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "points": 245.0,
+          "gross_points": 245.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "points": 144.0,
+          "gross_points": 144.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 107.0,
+          "gross_points": 107.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/mexico-city-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 20,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2026-11-08",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 390.0,
+          "gross_points": 390.0,
+          "wins": 9
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 2,
+          "points": 279.0,
+          "gross_points": 279.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 3,
+          "points": 262.0,
+          "gross_points": 262.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 4,
+          "points": 261.0,
+          "gross_points": 261.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 6,
+          "points": 246.0,
+          "gross_points": 246.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "points": 249.0,
+          "gross_points": 249.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "points": 152.0,
+          "gross_points": 152.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 122.0,
+          "gross_points": 122.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/brazilian-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 21,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 402.0,
+          "gross_points": 402.0,
+          "wins": 9
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 2,
+          "points": 304.0,
+          "gross_points": 304.0,
+          "wins": 4
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 4,
+          "points": 264.0,
+          "gross_points": 264.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "points": 267.0,
+          "gross_points": 267.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 5,
+          "points": 264.0,
+          "gross_points": 264.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 6,
+          "points": 250.0,
+          "gross_points": 250.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "points": 167.0,
+          "gross_points": 167.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 122.0,
+          "gross_points": 122.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/las-vegas-grand-prix/results.json"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "rounds_covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "top_drivers": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "position": 1,
+          "points": 427.0,
+          "gross_points": 427.0,
+          "wins": 10
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "position": 2,
+          "points": 316.0,
+          "gross_points": 316.0,
+          "wins": 4
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "position": 3,
+          "points": 282.0,
+          "gross_points": 282.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 4,
+          "points": 275.0,
+          "gross_points": 275.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "position": 5,
+          "points": 274.0,
+          "gross_points": 274.0,
+          "wins": 3
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "position": 6,
+          "points": 256.0,
+          "gross_points": 256.0,
+          "wins": 1
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "points": 182.0,
+          "gross_points": 182.0,
+          "wins": 0
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "points": 126.0,
+          "gross_points": 126.0,
+          "wins": 0
+        }
+      ],
+      "source_rows": [
+        "seasons/2026/races/qatar-grand-prix/results.json"
+      ]
+    }
+  ]
+}
