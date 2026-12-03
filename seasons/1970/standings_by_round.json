@@ -1,0 +1,7793 @@
+{
+  "season": "1970",
+  "generated_at": "2026-12-03T08:34:10Z",
+  "points_system": {
+    "positions": [
+      9,
+      6,
+      4,
+      3,
+      2,
+      1
+    ],
+    "fastest_lap_point": 0,
+    "drivers_best": {
+      "mode": "split_halves",
+      "first_rounds": 7,
+      "first_best": 6,
+      "second_best": 5
+    },
+    "constructors": {
+      "positions": [
+        9,
+        6,
+        4,
+        3,
+        2,
+        1
+      ],
+      "highest_car_only": true,
+      "best": {
+        "mode": "split_halves",
+        "first_rounds": 7,
+        "first_best": 6,
+        "second_best": 5
+      }
+    },
+    "shortened_rule": "half_points_under_75pct"
+  },
+  "rounds_completed": 13,
+  "rounds": [
+    {
+      "round": 1,
+      "race_name": "South African Grand Prix",
+      "race_slug": "south-african-grand-prix",
+      "date": "1970-03-07",
+      "driver_standings": [
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "race_name": "Spanish Grand Prix",
+      "race_slug": "spanish-grand-prix",
+      "date": "1970-04-19",
+      "driver_standings": [
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "race_name": "Monaco Grand Prix",
+      "race_slug": "monaco-grand-prix",
+      "date": "1970-05-10",
+      "driver_standings": [
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "peterson",
+          "name": "Ronnie Peterson",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "race_name": "Belgian Grand Prix",
+      "race_slug": "belgian-grand-prix",
+      "date": "1970-06-07",
+      "driver_standings": [
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "giunti",
+          "name": "Ignazio Giunti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "peterson",
+          "name": "Ronnie Peterson",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "bell",
+          "name": "Derek Bell",
+          "constructors": [
+            "Brabham",
+            "Surtees"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 17.0,
+          "points": 17.0,
+          "net_points": 17.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 11.0,
+          "points": 11.0,
+          "net_points": 11.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "race_name": "Dutch Grand Prix",
+      "race_slug": "dutch-grand-prix",
+      "date": "1970-06-21",
+      "driver_standings": [
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 18.0,
+          "points": 18.0,
+          "net_points": 18.0,
+          "wins": 2,
+          "podiums": 2,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "giunti",
+          "name": "Ignazio Giunti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "regazzoni",
+          "name": "Clay Regazzoni",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "peterson",
+          "name": "Ronnie Peterson",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "bell",
+          "name": "Derek Bell",
+          "constructors": [
+            "Brabham",
+            "Surtees"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "cevert",
+          "name": "François Cevert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "gethin",
+          "name": "Peter Gethin",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 23.0,
+          "points": 23.0,
+          "net_points": 23.0,
+          "wins": 2,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 17.0,
+          "points": 17.0,
+          "net_points": 17.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "race_name": "French Grand Prix",
+      "race_slug": "french-grand-prix",
+      "date": "1970-07-05",
+      "driver_standings": [
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 27.0,
+          "points": 27.0,
+          "net_points": 27.0,
+          "wins": 3,
+          "podiums": 3,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "giunti",
+          "name": "Ignazio Giunti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "regazzoni",
+          "name": "Clay Regazzoni",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "peterson",
+          "name": "Ronnie Peterson",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "cevert",
+          "name": "François Cevert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "bell",
+          "name": "Derek Bell",
+          "constructors": [
+            "Brabham",
+            "Surtees"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "gethin",
+          "name": "Peter Gethin",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "adamich",
+          "name": "Andrea de Adamich",
+          "constructors": [
+            "McLaren-Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 32.0,
+          "points": 32.0,
+          "net_points": 32.0,
+          "wins": 3,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 31.0,
+          "points": 31.0,
+          "net_points": 31.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 21.0,
+          "points": 21.0,
+          "net_points": 21.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "mclaren-alfa_romeo",
+          "name": "McLaren-Alfa Romeo",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "race_name": "British Grand Prix",
+      "race_slug": "british-grand-prix",
+      "date": "1970-07-18",
+      "driver_standings": [
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 36.0,
+          "points": 36.0,
+          "net_points": 36.0,
+          "wins": 4,
+          "podiums": 4,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "regazzoni",
+          "name": "Clay Regazzoni",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "giunti",
+          "name": "Ignazio Giunti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "peterson",
+          "name": "Ronnie Peterson",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "cevert",
+          "name": "François Cevert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "emerson_fittipaldi",
+          "name": "Emerson Fittipaldi",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "bell",
+          "name": "Derek Bell",
+          "constructors": [
+            "Brabham",
+            "Surtees"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "gethin",
+          "name": "Peter Gethin",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "adamich",
+          "name": "Andrea de Adamich",
+          "constructors": [
+            "McLaren-Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "lovely",
+          "name": "Pete Lovely",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 41.0,
+          "points": 41.0,
+          "net_points": 41.0,
+          "wins": 4,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 27.0,
+          "points": 27.0,
+          "net_points": 27.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 23.0,
+          "points": 23.0,
+          "net_points": 23.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "mclaren-alfa_romeo",
+          "name": "McLaren-Alfa Romeo",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "surtees",
+          "name": "Surtees",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "race_name": "German Grand Prix",
+      "race_slug": "german-grand-prix",
+      "date": "1970-08-02",
+      "driver_standings": [
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 5,
+          "podiums": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 20.0,
+          "points": 20.0,
+          "net_points": 20.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "regazzoni",
+          "name": "Clay Regazzoni",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "emerson_fittipaldi",
+          "name": "Emerson Fittipaldi",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "giunti",
+          "name": "Ignazio Giunti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "cevert",
+          "name": "François Cevert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "peterson",
+          "name": "Ronnie Peterson",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "bell",
+          "name": "Derek Bell",
+          "constructors": [
+            "Brabham",
+            "Surtees"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "gethin",
+          "name": "Peter Gethin",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "adamich",
+          "name": "Andrea de Adamich",
+          "constructors": [
+            "McLaren-Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "lovely",
+          "name": "Pete Lovely",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 50.0,
+          "points": 50.0,
+          "net_points": 50.0,
+          "wins": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 29.0,
+          "points": 29.0,
+          "net_points": 29.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 27.0,
+          "points": 27.0,
+          "net_points": 27.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "surtees",
+          "name": "Surtees",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "mclaren-alfa_romeo",
+          "name": "McLaren-Alfa Romeo",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "race_name": "Austrian Grand Prix",
+      "race_slug": "austrian-grand-prix",
+      "date": "1970-08-16",
+      "driver_standings": [
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 5,
+          "podiums": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 20.0,
+          "points": 20.0,
+          "net_points": 20.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "regazzoni",
+          "name": "Clay Regazzoni",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "giunti",
+          "name": "Ignazio Giunti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "emerson_fittipaldi",
+          "name": "Emerson Fittipaldi",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "cevert",
+          "name": "François Cevert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "peterson",
+          "name": "Ronnie Peterson",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "gethin",
+          "name": "Peter Gethin",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "adamich",
+          "name": "Andrea de Adamich",
+          "constructors": [
+            "McLaren-Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "bell",
+          "name": "Derek Bell",
+          "constructors": [
+            "Brabham",
+            "Surtees"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "lovely",
+          "name": "Pete Lovely",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "schenken",
+          "name": "Tim Schenken",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "moser",
+          "name": "Silvio Moser",
+          "constructors": [
+            "Bellasi"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 50.0,
+          "points": 50.0,
+          "net_points": 50.0,
+          "wins": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 27.0,
+          "points": 27.0,
+          "net_points": 27.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 17.0,
+          "points": 17.0,
+          "net_points": 17.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "surtees",
+          "name": "Surtees",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "mclaren-alfa_romeo",
+          "name": "McLaren-Alfa Romeo",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "constructor_id": "bellasi",
+          "name": "Bellasi",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 11
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "race_name": "Italian Grand Prix",
+      "race_slug": "italian-grand-prix",
+      "date": "1970-09-06",
+      "driver_standings": [
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 5,
+          "podiums": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 23.0,
+          "points": 23.0,
+          "net_points": 23.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "regazzoni",
+          "name": "Clay Regazzoni",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 21.0,
+          "points": 21.0,
+          "net_points": 21.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "giunti",
+          "name": "Ignazio Giunti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "emerson_fittipaldi",
+          "name": "Emerson Fittipaldi",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "cevert",
+          "name": "François Cevert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "peterson",
+          "name": "Ronnie Peterson",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "adamich",
+          "name": "Andrea de Adamich",
+          "constructors": [
+            "McLaren-Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "gethin",
+          "name": "Peter Gethin",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "bell",
+          "name": "Derek Bell",
+          "constructors": [
+            "Brabham",
+            "Surtees"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "lovely",
+          "name": "Pete Lovely",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "schenken",
+          "name": "Tim Schenken",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "moser",
+          "name": "Silvio Moser",
+          "constructors": [
+            "Bellasi"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 50.0,
+          "points": 50.0,
+          "net_points": 50.0,
+          "wins": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 39.0,
+          "points": 39.0,
+          "net_points": 39.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 35.0,
+          "points": 35.0,
+          "net_points": 35.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 34.0,
+          "points": 34.0,
+          "net_points": 34.0,
+          "wins": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 30.0,
+          "points": 30.0,
+          "net_points": 30.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 21.0,
+          "points": 21.0,
+          "net_points": 21.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "mclaren-alfa_romeo",
+          "name": "McLaren-Alfa Romeo",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "surtees",
+          "name": "Surtees",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "constructor_id": "bellasi",
+          "name": "Bellasi",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 11
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "race_name": "Canadian Grand Prix",
+      "race_slug": "canadian-grand-prix",
+      "date": "1970-09-20",
+      "driver_standings": [
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 5,
+          "podiums": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 28.0,
+          "points": 28.0,
+          "net_points": 28.0,
+          "wins": 2,
+          "podiums": 4,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "regazzoni",
+          "name": "Clay Regazzoni",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 27.0,
+          "points": 27.0,
+          "net_points": 27.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 23.0,
+          "points": 23.0,
+          "net_points": 23.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 18.0,
+          "points": 18.0,
+          "net_points": 18.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "giunti",
+          "name": "Ignazio Giunti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "emerson_fittipaldi",
+          "name": "Emerson Fittipaldi",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "cevert",
+          "name": "François Cevert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "gethin",
+          "name": "Peter Gethin",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "peterson",
+          "name": "Ronnie Peterson",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "adamich",
+          "name": "Andrea de Adamich",
+          "constructors": [
+            "McLaren-Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "bell",
+          "name": "Derek Bell",
+          "constructors": [
+            "Brabham",
+            "Surtees"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "lovely",
+          "name": "Pete Lovely",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "schenken",
+          "name": "Tim Schenken",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "moser",
+          "name": "Silvio Moser",
+          "constructors": [
+            "Bellasi"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 50.0,
+          "points": 50.0,
+          "net_points": 50.0,
+          "wins": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 43.0,
+          "points": 43.0,
+          "net_points": 43.0,
+          "wins": 3,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 43.0,
+          "points": 43.0,
+          "net_points": 43.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 35.0,
+          "points": 35.0,
+          "net_points": 35.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 31.0,
+          "points": 31.0,
+          "net_points": 31.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 21.0,
+          "points": 21.0,
+          "net_points": 21.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "surtees",
+          "name": "Surtees",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "mclaren-alfa_romeo",
+          "name": "McLaren-Alfa Romeo",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "constructor_id": "bellasi",
+          "name": "Bellasi",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "constructor_id": "tyrrell",
+          "name": "Tyrrell",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 12
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "race_name": "United States Grand Prix",
+      "race_slug": "united-states-grand-prix",
+      "date": "1970-10-04",
+      "driver_standings": [
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 5,
+          "podiums": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 31.0,
+          "points": 31.0,
+          "net_points": 31.0,
+          "wins": 2,
+          "podiums": 4,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "regazzoni",
+          "name": "Clay Regazzoni",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 27.0,
+          "points": 27.0,
+          "net_points": 27.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 23.0,
+          "points": 23.0,
+          "net_points": 23.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 22.0,
+          "points": 22.0,
+          "net_points": 22.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 20.0,
+          "points": 20.0,
+          "net_points": 20.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "emerson_fittipaldi",
+          "name": "Emerson Fittipaldi",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "wisell",
+          "name": "Reine Wisell",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "giunti",
+          "name": "Ignazio Giunti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "cevert",
+          "name": "François Cevert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "gethin",
+          "name": "Peter Gethin",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "bell",
+          "name": "Derek Bell",
+          "constructors": [
+            "Brabham",
+            "Surtees"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "peterson",
+          "name": "Ronnie Peterson",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "adamich",
+          "name": "Andrea de Adamich",
+          "constructors": [
+            "McLaren-Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "lovely",
+          "name": "Pete Lovely",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "schenken",
+          "name": "Tim Schenken",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        },
+        {
+          "driver_id": "moser",
+          "name": "Silvio Moser",
+          "constructors": [
+            "Bellasi"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 36
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 37
+        },
+        {
+          "driver_id": "hutchison",
+          "name": "Gus Hutchison",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 38
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 59.0,
+          "points": 59.0,
+          "net_points": 59.0,
+          "wins": 6,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 46.0,
+          "points": 46.0,
+          "net_points": 46.0,
+          "wins": 3,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 35.0,
+          "points": 35.0,
+          "net_points": 35.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 31.0,
+          "points": 31.0,
+          "net_points": 31.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 22.0,
+          "points": 22.0,
+          "net_points": 22.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 21.0,
+          "points": 21.0,
+          "net_points": 21.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "surtees",
+          "name": "Surtees",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "mclaren-alfa_romeo",
+          "name": "McLaren-Alfa Romeo",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "constructor_id": "bellasi",
+          "name": "Bellasi",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "constructor_id": "tyrrell",
+          "name": "Tyrrell",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 12
+        }
+      ]
+    },
+    {
+      "round": 13,
+      "race_name": "Mexican Grand Prix",
+      "race_slug": "mexican-grand-prix",
+      "date": "1970-10-25",
+      "driver_standings": [
+        {
+          "driver_id": "rindt",
+          "name": "Jochen Rindt",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 5,
+          "podiums": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "ickx",
+          "name": "Jacky Ickx",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 40.0,
+          "points": 40.0,
+          "net_points": 40.0,
+          "wins": 3,
+          "podiums": 5,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "regazzoni",
+          "name": "Clay Regazzoni",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "hulme",
+          "name": "Denny Hulme",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 27.0,
+          "points": 27.0,
+          "net_points": 27.0,
+          "wins": 0,
+          "podiums": 4,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "stewart",
+          "name": "Jackie Stewart",
+          "constructors": [
+            "March",
+            "Tyrrell"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "rodriguez",
+          "name": "Pedro Rodríguez",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 23.0,
+          "points": 23.0,
+          "net_points": 23.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "amon",
+          "name": "Chris Amon",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 23.0,
+          "points": 23.0,
+          "net_points": 23.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "beltoise",
+          "name": "Jean-Pierre Beltoise",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "emerson_fittipaldi",
+          "name": "Emerson Fittipaldi",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "stommelen",
+          "name": "Rolf Stommelen",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "pescarolo",
+          "name": "Henri Pescarolo",
+          "constructors": [
+            "Matra"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "mario_andretti",
+          "name": "Mario Andretti",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "wisell",
+          "name": "Reine Wisell",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "giunti",
+          "name": "Ignazio Giunti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "McLaren-Ford",
+            "Surtees"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "miles",
+          "name": "John Miles",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "oliver",
+          "name": "Jackie Oliver",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "gavin",
+          "name": "Johnny Servoz-Gavin",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "cevert",
+          "name": "François Cevert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "gethin",
+          "name": "Peter Gethin",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "bell",
+          "name": "Derek Bell",
+          "constructors": [
+            "Brabham",
+            "Surtees"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "siffert",
+          "name": "Jo Siffert",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "peterson",
+          "name": "Ronnie Peterson",
+          "constructors": [
+            "March"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "adamich",
+          "name": "Andrea de Adamich",
+          "constructors": [
+            "McLaren-Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "love",
+          "name": "John Love",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "eaton",
+          "name": "George Eaton",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "klerk",
+          "name": "Peter de Klerk",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "charlton",
+          "name": "Dave Charlton",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "courage",
+          "name": "Piers Courage",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "lovely",
+          "name": "Pete Lovely",
+          "constructors": [
+            "Team Lotus"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "schenken",
+          "name": "Tim Schenken",
+          "constructors": [
+            "De Tomaso"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        },
+        {
+          "driver_id": "moser",
+          "name": "Silvio Moser",
+          "constructors": [
+            "Bellasi"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 36
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "McLaren-Ford"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 37
+        },
+        {
+          "driver_id": "hutchison",
+          "name": "Gus Hutchison",
+          "constructors": [
+            "Brabham"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 38
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "team_lotus",
+          "name": "Team Lotus",
+          "gross_points": 59.0,
+          "points": 59.0,
+          "net_points": 59.0,
+          "wins": 6,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 55.0,
+          "points": 52.0,
+          "net_points": 52.0,
+          "wins": 4,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "march",
+          "name": "March",
+          "gross_points": 48.0,
+          "points": 48.0,
+          "net_points": 48.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "brabham",
+          "name": "Brabham",
+          "gross_points": 35.0,
+          "points": 35.0,
+          "net_points": 35.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "mclaren-ford",
+          "name": "McLaren-Ford",
+          "gross_points": 35.0,
+          "points": 35.0,
+          "net_points": 35.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 23.0,
+          "points": 23.0,
+          "net_points": 23.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "matra",
+          "name": "Matra",
+          "gross_points": 23.0,
+          "points": 23.0,
+          "net_points": 23.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "surtees",
+          "name": "Surtees",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "mclaren-alfa_romeo",
+          "name": "McLaren-Alfa Romeo",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "tomaso",
+          "name": "De Tomaso",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "constructor_id": "bellasi",
+          "name": "Bellasi",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "constructor_id": "tyrrell",
+          "name": "Tyrrell",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 12
+        }
+      ]
+    }
+  ],
+  "final_driver_standings": [
+    {
+      "driver_id": "rindt",
+      "name": "Jochen Rindt",
+      "constructors": [
+        "Team Lotus"
+      ],
+      "gross_points": 45.0,
+      "points": 45.0,
+      "net_points": 45.0,
+      "wins": 5,
+      "podiums": 5,
+      "excluded": false,
+      "position": 1
+    },
+    {
+      "driver_id": "ickx",
+      "name": "Jacky Ickx",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 40.0,
+      "points": 40.0,
+      "net_points": 40.0,
+      "wins": 3,
+      "podiums": 5,
+      "excluded": false,
+      "position": 2
+    },
+    {
+      "driver_id": "regazzoni",
+      "name": "Clay Regazzoni",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 33.0,
+      "points": 33.0,
+      "net_points": 33.0,
+      "wins": 1,
+      "podiums": 4,
+      "excluded": false,
+      "position": 3
+    },
+    {
+      "driver_id": "hulme",
+      "name": "Denny Hulme",
+      "constructors": [
+        "McLaren-Ford"
+      ],
+      "gross_points": 27.0,
+      "points": 27.0,
+      "net_points": 27.0,
+      "wins": 0,
+      "podiums": 4,
+      "excluded": false,
+      "position": 4
+    },
+    {
+      "driver_id": "stewart",
+      "name": "Jackie Stewart",
+      "constructors": [
+        "March",
+        "Tyrrell"
+      ],
+      "gross_points": 25.0,
+      "points": 25.0,
+      "net_points": 25.0,
+      "wins": 1,
+      "podiums": 4,
+      "excluded": false,
+      "position": 5
+    },
+    {
+      "driver_id": "jack_brabham",
+      "name": "Jack Brabham",
+      "constructors": [
+        "Brabham"
+      ],
+      "gross_points": 25.0,
+      "points": 25.0,
+      "net_points": 25.0,
+      "wins": 1,
+      "podiums": 4,
+      "excluded": false,
+      "position": 6
+    },
+    {
+      "driver_id": "rodriguez",
+      "name": "Pedro Rodríguez",
+      "constructors": [
+        "BRM"
+      ],
+      "gross_points": 23.0,
+      "points": 23.0,
+      "net_points": 23.0,
+      "wins": 1,
+      "podiums": 2,
+      "excluded": false,
+      "position": 7
+    },
+    {
+      "driver_id": "amon",
+      "name": "Chris Amon",
+      "constructors": [
+        "March"
+      ],
+      "gross_points": 23.0,
+      "points": 23.0,
+      "net_points": 23.0,
+      "wins": 0,
+      "podiums": 3,
+      "excluded": false,
+      "position": 8
+    },
+    {
+      "driver_id": "beltoise",
+      "name": "Jean-Pierre Beltoise",
+      "constructors": [
+        "Matra"
+      ],
+      "gross_points": 16.0,
+      "points": 16.0,
+      "net_points": 16.0,
+      "wins": 0,
+      "podiums": 2,
+      "excluded": false,
+      "position": 9
+    },
+    {
+      "driver_id": "emerson_fittipaldi",
+      "name": "Emerson Fittipaldi",
+      "constructors": [
+        "Team Lotus"
+      ],
+      "gross_points": 12.0,
+      "points": 12.0,
+      "net_points": 12.0,
+      "wins": 1,
+      "podiums": 1,
+      "excluded": false,
+      "position": 10
+    },
+    {
+      "driver_id": "stommelen",
+      "name": "Rolf Stommelen",
+      "constructors": [
+        "Brabham"
+      ],
+      "gross_points": 10.0,
+      "points": 10.0,
+      "net_points": 10.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 11
+    },
+    {
+      "driver_id": "pescarolo",
+      "name": "Henri Pescarolo",
+      "constructors": [
+        "Matra"
+      ],
+      "gross_points": 8.0,
+      "points": 8.0,
+      "net_points": 8.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 12
+    },
+    {
+      "driver_id": "hill",
+      "name": "Graham Hill",
+      "constructors": [
+        "Team Lotus"
+      ],
+      "gross_points": 7.0,
+      "points": 7.0,
+      "net_points": 7.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 13
+    },
+    {
+      "driver_id": "mclaren",
+      "name": "Bruce McLaren",
+      "constructors": [
+        "McLaren-Ford"
+      ],
+      "gross_points": 6.0,
+      "points": 6.0,
+      "net_points": 6.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 14
+    },
+    {
+      "driver_id": "mario_andretti",
+      "name": "Mario Andretti",
+      "constructors": [
+        "March"
+      ],
+      "gross_points": 4.0,
+      "points": 4.0,
+      "net_points": 4.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 15
+    },
+    {
+      "driver_id": "wisell",
+      "name": "Reine Wisell",
+      "constructors": [
+        "Team Lotus"
+      ],
+      "gross_points": 4.0,
+      "points": 4.0,
+      "net_points": 4.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 16
+    },
+    {
+      "driver_id": "giunti",
+      "name": "Ignazio Giunti",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 3.0,
+      "points": 3.0,
+      "net_points": 3.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 17
+    },
+    {
+      "driver_id": "surtees",
+      "name": "John Surtees",
+      "constructors": [
+        "McLaren-Ford",
+        "Surtees"
+      ],
+      "gross_points": 3.0,
+      "points": 3.0,
+      "net_points": 3.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 18
+    },
+    {
+      "driver_id": "miles",
+      "name": "John Miles",
+      "constructors": [
+        "Team Lotus"
+      ],
+      "gross_points": 2.0,
+      "points": 2.0,
+      "net_points": 2.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 19
+    },
+    {
+      "driver_id": "oliver",
+      "name": "Jackie Oliver",
+      "constructors": [
+        "BRM"
+      ],
+      "gross_points": 2.0,
+      "points": 2.0,
+      "net_points": 2.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 20
+    },
+    {
+      "driver_id": "gavin",
+      "name": "Johnny Servoz-Gavin",
+      "constructors": [
+        "March"
+      ],
+      "gross_points": 2.0,
+      "points": 2.0,
+      "net_points": 2.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 21
+    },
+    {
+      "driver_id": "cevert",
+      "name": "François Cevert",
+      "constructors": [
+        "March"
+      ],
+      "gross_points": 1.0,
+      "points": 1.0,
+      "net_points": 1.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 22
+    },
+    {
+      "driver_id": "gethin",
+      "name": "Peter Gethin",
+      "constructors": [
+        "McLaren-Ford"
+      ],
+      "gross_points": 1.0,
+      "points": 1.0,
+      "net_points": 1.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 23
+    },
+    {
+      "driver_id": "bell",
+      "name": "Derek Bell",
+      "constructors": [
+        "Brabham",
+        "Surtees"
+      ],
+      "gross_points": 1.0,
+      "points": 1.0,
+      "net_points": 1.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 24
+    },
+    {
+      "driver_id": "gurney",
+      "name": "Dan Gurney",
+      "constructors": [
+        "McLaren-Ford"
+      ],
+      "gross_points": 1.0,
+      "points": 1.0,
+      "net_points": 1.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 25
+    },
+    {
+      "driver_id": "siffert",
+      "name": "Jo Siffert",
+      "constructors": [
+        "March"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 26
+    },
+    {
+      "driver_id": "peterson",
+      "name": "Ronnie Peterson",
+      "constructors": [
+        "March"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 27
+    },
+    {
+      "driver_id": "adamich",
+      "name": "Andrea de Adamich",
+      "constructors": [
+        "McLaren-Alfa Romeo"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 28
+    },
+    {
+      "driver_id": "love",
+      "name": "John Love",
+      "constructors": [
+        "Team Lotus"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 29
+    },
+    {
+      "driver_id": "eaton",
+      "name": "George Eaton",
+      "constructors": [
+        "BRM"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 30
+    },
+    {
+      "driver_id": "klerk",
+      "name": "Peter de Klerk",
+      "constructors": [
+        "Brabham"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 31
+    },
+    {
+      "driver_id": "charlton",
+      "name": "Dave Charlton",
+      "constructors": [
+        "Team Lotus"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 32
+    },
+    {
+      "driver_id": "courage",
+      "name": "Piers Courage",
+      "constructors": [
+        "De Tomaso"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 33
+    },
+    {
+      "driver_id": "lovely",
+      "name": "Pete Lovely",
+      "constructors": [
+        "Team Lotus"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 34
+    },
+    {
+      "driver_id": "schenken",
+      "name": "Tim Schenken",
+      "constructors": [
+        "De Tomaso"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 35
+    },
+    {
+      "driver_id": "moser",
+      "name": "Silvio Moser",
+      "constructors": [
+        "Bellasi"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 36
+    },
+    {
+      "driver_id": "bonnier",
+      "name": "Jo Bonnier",
+      "constructors": [
+        "McLaren-Ford"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 37
+    },
+    {
+      "driver_id": "hutchison",
+      "name": "Gus Hutchison",
+      "constructors": [
+        "Brabham"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 38
+    }
+  ],
+  "final_constructor_standings": [
+    {
+      "constructor_id": "team_lotus",
+      "name": "Team Lotus",
+      "gross_points": 59.0,
+      "points": 59.0,
+      "net_points": 59.0,
+      "wins": 6,
+      "excluded": false,
+      "position": 1
+    },
+    {
+      "constructor_id": "ferrari",
+      "name": "Ferrari",
+      "gross_points": 55.0,
+      "points": 52.0,
+      "net_points": 52.0,
+      "wins": 4,
+      "excluded": false,
+      "position": 2
+    },
+    {
+      "constructor_id": "march",
+      "name": "March",
+      "gross_points": 48.0,
+      "points": 48.0,
+      "net_points": 48.0,
+      "wins": 1,
+      "excluded": false,
+      "position": 3
+    },
+    {
+      "constructor_id": "brabham",
+      "name": "Brabham",
+      "gross_points": 35.0,
+      "points": 35.0,
+      "net_points": 35.0,
+      "wins": 1,
+      "excluded": false,
+      "position": 4
+    },
+    {
+      "constructor_id": "mclaren-ford",
+      "name": "McLaren-Ford",
+      "gross_points": 35.0,
+      "points": 35.0,
+      "net_points": 35.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 5
+    },
+    {
+      "constructor_id": "brm",
+      "name": "BRM",
+      "gross_points": 23.0,
+      "points": 23.0,
+      "net_points": 23.0,
+      "wins": 1,
+      "excluded": false,
+      "position": 6
+    },
+    {
+      "constructor_id": "matra",
+      "name": "Matra",
+      "gross_points": 23.0,
+      "points": 23.0,
+      "net_points": 23.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 7
+    },
+    {
+      "constructor_id": "surtees",
+      "name": "Surtees",
+      "gross_points": 3.0,
+      "points": 3.0,
+      "net_points": 3.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 8
+    },
+    {
+      "constructor_id": "mclaren-alfa_romeo",
+      "name": "McLaren-Alfa Romeo",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 9
+    },
+    {
+      "constructor_id": "tomaso",
+      "name": "De Tomaso",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 10
+    },
+    {
+      "constructor_id": "bellasi",
+      "name": "Bellasi",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 11
+    },
+    {
+      "constructor_id": "tyrrell",
+      "name": "Tyrrell",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 12
+    }
+  ]
+}

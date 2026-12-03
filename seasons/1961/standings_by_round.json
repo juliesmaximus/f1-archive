@@ -1,0 +1,6208 @@
+{
+  "season": "1961",
+  "generated_at": "2026-12-03T08:34:10Z",
+  "points_system": {
+    "positions": [
+      9,
+      6,
+      4,
+      3,
+      2,
+      1
+    ],
+    "fastest_lap_point": 0,
+    "shared_drive_split": false,
+    "drivers_best": {
+      "mode": "best_n",
+      "n": 5
+    },
+    "constructors": {
+      "positions": [
+        8,
+        6,
+        4,
+        3,
+        2,
+        1
+      ],
+      "highest_car_only": true,
+      "best": {
+        "mode": "best_n",
+        "n": 5
+      }
+    },
+    "shortened_rule": "half_points_under_75pct"
+  },
+  "rounds_completed": 8,
+  "rounds": [
+    {
+      "round": 1,
+      "race_name": "Monaco Grand Prix",
+      "race_slug": "monaco-grand-prix",
+      "date": "1961-05-14",
+      "driver_standings": [
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferguson"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "ginther",
+          "name": "Richie Ginther",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "phil_hill",
+          "name": "Phil Hill",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "allison",
+          "name": "Cliff Allison",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "herrmann",
+          "name": "Hans Herrmann",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "clark",
+          "name": "Jim Clark",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "may",
+          "name": "Michael May",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "ireland",
+          "name": "Innes Ireland",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "lotus-climax",
+          "name": "Lotus-Climax",
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "porsche",
+          "name": "Porsche",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "cooper-climax",
+          "name": "Cooper-Climax",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "cooper-maserati",
+          "name": "Cooper-Maserati",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "race_name": "Dutch Grand Prix",
+      "race_slug": "dutch-grand-prix",
+      "date": "1961-05-22",
+      "driver_standings": [
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferguson"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "phil_hill",
+          "name": "Phil Hill",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "ginther",
+          "name": "Richie Ginther",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "clark",
+          "name": "Jim Clark",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "allison",
+          "name": "Cliff Allison",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "herrmann",
+          "name": "Hans Herrmann",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "trevor_taylor",
+          "name": "Trevor Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "beaufort",
+          "name": "Carel Godin de Beaufort",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "may",
+          "name": "Michael May",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "ireland",
+          "name": "Innes Ireland",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Cooper-Climax",
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "burgess",
+          "name": "Ian Burgess",
+          "constructors": [
+            "Lotus-Climax",
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "lotus-climax",
+          "name": "Lotus-Climax",
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "porsche",
+          "name": "Porsche",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "cooper-climax",
+          "name": "Cooper-Climax",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "cooper-maserati",
+          "name": "Cooper-Maserati",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "race_name": "Belgian Grand Prix",
+      "race_slug": "belgian-grand-prix",
+      "date": "1961-06-18",
+      "driver_standings": [
+        {
+          "driver_id": "phil_hill",
+          "name": "Phil Hill",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 18.0,
+          "points": 18.0,
+          "net_points": 18.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferguson"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "ginther",
+          "name": "Richie Ginther",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "clark",
+          "name": "Jim Clark",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "gendebien",
+          "name": "Olivier Gendebien",
+          "constructors": [
+            "Ferrari",
+            "Emeryson",
+            "Lotus-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "allison",
+          "name": "Cliff Allison",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "herrmann",
+          "name": "Hans Herrmann",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "lewis",
+          "name": "Jackie Lewis",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Cooper-Climax",
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "beaufort",
+          "name": "Carel Godin de Beaufort",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "trevor_taylor",
+          "name": "Trevor Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "may",
+          "name": "Michael May",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "ireland",
+          "name": "Innes Ireland",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "burgess",
+          "name": "Ian Burgess",
+          "constructors": [
+            "Lotus-Climax",
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "bandini",
+          "name": "Lorenzo Bandini",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "bianchi",
+          "name": "Lucien Bianchi",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "mairesse",
+          "name": "Willy Mairesse",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "marsh",
+          "name": "Tony Marsh",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "seidel",
+          "name": "Wolfgang Seidel",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "henry_taylor",
+          "name": "Henry Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 22.0,
+          "points": 22.0,
+          "net_points": 22.0,
+          "wins": 2,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "lotus-climax",
+          "name": "Lotus-Climax",
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "cooper-climax",
+          "name": "Cooper-Climax",
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "porsche",
+          "name": "Porsche",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "cooper-maserati",
+          "name": "Cooper-Maserati",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "race_name": "French Grand Prix",
+      "race_slug": "french-grand-prix",
+      "date": "1961-07-02",
+      "driver_standings": [
+        {
+          "driver_id": "phil_hill",
+          "name": "Phil Hill",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 18.0,
+          "points": 18.0,
+          "net_points": 18.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferguson"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "ginther",
+          "name": "Richie Ginther",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "baghetti",
+          "name": "Giancarlo Baghetti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "clark",
+          "name": "Jim Clark",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "ireland",
+          "name": "Innes Ireland",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "gendebien",
+          "name": "Olivier Gendebien",
+          "constructors": [
+            "Ferrari",
+            "Emeryson",
+            "Lotus-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "allison",
+          "name": "Cliff Allison",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "salvadori",
+          "name": "Roy Salvadori",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "herrmann",
+          "name": "Hans Herrmann",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "lewis",
+          "name": "Jackie Lewis",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Cooper-Climax",
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "henry_taylor",
+          "name": "Henry Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "beaufort",
+          "name": "Carel Godin de Beaufort",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "may",
+          "name": "Michael May",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "trevor_taylor",
+          "name": "Trevor Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "burgess",
+          "name": "Ian Burgess",
+          "constructors": [
+            "Lotus-Climax",
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "bandini",
+          "name": "Lorenzo Bandini",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "bianchi",
+          "name": "Lucien Bianchi",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "mairesse",
+          "name": "Willy Mairesse",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "marsh",
+          "name": "Tony Marsh",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "seidel",
+          "name": "Wolfgang Seidel",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "scarlatti",
+          "name": "Giorgio Scarlatti",
+          "constructors": [
+            "De Tomaso-Osca"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "collomb",
+          "name": "Bernard Collomb",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "bordeu",
+          "name": "Juan Manuel Bordeu",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "naylor",
+          "name": "Brian Naylor",
+          "constructors": [
+            "JBW"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 30.0,
+          "points": 30.0,
+          "net_points": 30.0,
+          "wins": 3,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "lotus-climax",
+          "name": "Lotus-Climax",
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "porsche",
+          "name": "Porsche",
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "cooper-climax",
+          "name": "Cooper-Climax",
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "cooper-maserati",
+          "name": "Cooper-Maserati",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "de_tomaso-osca",
+          "name": "De Tomaso-Osca",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "emeryson",
+          "name": "Emeryson",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "jbw",
+          "name": "JBW",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "race_name": "British Grand Prix",
+      "race_slug": "british-grand-prix",
+      "date": "1961-07-15",
+      "driver_standings": [
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 27.0,
+          "points": 27.0,
+          "net_points": 27.0,
+          "wins": 2,
+          "podiums": 3,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "phil_hill",
+          "name": "Phil Hill",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "ginther",
+          "name": "Richie Ginther",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferguson"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "baghetti",
+          "name": "Giancarlo Baghetti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "clark",
+          "name": "Jim Clark",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "ireland",
+          "name": "Innes Ireland",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "gendebien",
+          "name": "Olivier Gendebien",
+          "constructors": [
+            "Ferrari",
+            "Emeryson",
+            "Lotus-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "salvadori",
+          "name": "Roy Salvadori",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "allison",
+          "name": "Cliff Allison",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "herrmann",
+          "name": "Hans Herrmann",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "lewis",
+          "name": "Jackie Lewis",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Cooper-Climax",
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "henry_taylor",
+          "name": "Henry Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "beaufort",
+          "name": "Carel Godin de Beaufort",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "may",
+          "name": "Michael May",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "bandini",
+          "name": "Lorenzo Bandini",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "trevor_taylor",
+          "name": "Trevor Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "maggs",
+          "name": "Tony Maggs",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "burgess",
+          "name": "Ian Burgess",
+          "constructors": [
+            "Lotus-Climax",
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "greene",
+          "name": "Keith Greene",
+          "constructors": [
+            "Gilby"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "seidel",
+          "name": "Wolfgang Seidel",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "bianchi",
+          "name": "Lucien Bianchi",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "mairesse",
+          "name": "Willy Mairesse",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "marsh",
+          "name": "Tony Marsh",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "scarlatti",
+          "name": "Giorgio Scarlatti",
+          "constructors": [
+            "De Tomaso-Osca"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "collomb",
+          "name": "Bernard Collomb",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        },
+        {
+          "driver_id": "bordeu",
+          "name": "Juan Manuel Bordeu",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 36
+        },
+        {
+          "driver_id": "naylor",
+          "name": "Brian Naylor",
+          "constructors": [
+            "JBW"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 37
+        },
+        {
+          "driver_id": "fairman",
+          "name": "Jack Fairman",
+          "constructors": [
+            "Ferguson",
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 38
+        },
+        {
+          "driver_id": "parnell",
+          "name": "Tim Parnell",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 39
+        },
+        {
+          "driver_id": "ashmore",
+          "name": "Gerry Ashmore",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 40
+        },
+        {
+          "driver_id": "natili",
+          "name": "Massimo Natili",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 41
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 38.0,
+          "points": 38.0,
+          "net_points": 38.0,
+          "wins": 4,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "lotus-climax",
+          "name": "Lotus-Climax",
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "porsche",
+          "name": "Porsche",
+          "gross_points": 11.0,
+          "points": 11.0,
+          "net_points": 11.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "cooper-climax",
+          "name": "Cooper-Climax",
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "cooper-maserati",
+          "name": "Cooper-Maserati",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "gilby",
+          "name": "Gilby",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "de_tomaso-osca",
+          "name": "De Tomaso-Osca",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "emeryson",
+          "name": "Emeryson",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "jbw",
+          "name": "JBW",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "constructor_id": "ferguson",
+          "name": "Ferguson",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 11
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "race_name": "German Grand Prix",
+      "race_slug": "german-grand-prix",
+      "date": "1961-08-06",
+      "driver_standings": [
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 2,
+          "podiums": 4,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "phil_hill",
+          "name": "Phil Hill",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 29.0,
+          "points": 29.0,
+          "net_points": 29.0,
+          "wins": 1,
+          "podiums": 5,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferguson"
+          ],
+          "gross_points": 21.0,
+          "points": 21.0,
+          "net_points": 21.0,
+          "wins": 2,
+          "podiums": 2,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "ginther",
+          "name": "Richie Ginther",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "clark",
+          "name": "Jim Clark",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 11.0,
+          "points": 11.0,
+          "net_points": 11.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "baghetti",
+          "name": "Giancarlo Baghetti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "ireland",
+          "name": "Innes Ireland",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "gendebien",
+          "name": "Olivier Gendebien",
+          "constructors": [
+            "Ferrari",
+            "Emeryson",
+            "Lotus-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "salvadori",
+          "name": "Roy Salvadori",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "allison",
+          "name": "Cliff Allison",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "lewis",
+          "name": "Jackie Lewis",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "herrmann",
+          "name": "Hans Herrmann",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Cooper-Climax",
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "henry_taylor",
+          "name": "Henry Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "maggs",
+          "name": "Tony Maggs",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "beaufort",
+          "name": "Carel Godin de Beaufort",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "may",
+          "name": "Michael May",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "burgess",
+          "name": "Ian Burgess",
+          "constructors": [
+            "Lotus-Climax",
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "bandini",
+          "name": "Lorenzo Bandini",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "trevor_taylor",
+          "name": "Trevor Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "marsh",
+          "name": "Tony Marsh",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "greene",
+          "name": "Keith Greene",
+          "constructors": [
+            "Gilby"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "ashmore",
+          "name": "Gerry Ashmore",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "seidel",
+          "name": "Wolfgang Seidel",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "bianchi",
+          "name": "Lucien Bianchi",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "mairesse",
+          "name": "Willy Mairesse",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "scarlatti",
+          "name": "Giorgio Scarlatti",
+          "constructors": [
+            "De Tomaso-Osca"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        },
+        {
+          "driver_id": "collomb",
+          "name": "Bernard Collomb",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 36
+        },
+        {
+          "driver_id": "bordeu",
+          "name": "Juan Manuel Bordeu",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 37
+        },
+        {
+          "driver_id": "naylor",
+          "name": "Brian Naylor",
+          "constructors": [
+            "JBW"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 38
+        },
+        {
+          "driver_id": "fairman",
+          "name": "Jack Fairman",
+          "constructors": [
+            "Ferguson",
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 39
+        },
+        {
+          "driver_id": "parnell",
+          "name": "Tim Parnell",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 40
+        },
+        {
+          "driver_id": "natili",
+          "name": "Massimo Natili",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 41
+        },
+        {
+          "driver_id": "barth",
+          "name": "Edgar Barth",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 42
+        },
+        {
+          "driver_id": "monteverdi",
+          "name": "Peter Monteverdi",
+          "constructors": [
+            "MBM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 43
+        },
+        {
+          "driver_id": "pirocchi",
+          "name": "Renato Pirocchi",
+          "constructors": [
+            "Cooper-Climax",
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 44
+        },
+        {
+          "driver_id": "duke",
+          "name": "Geoff Duke",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 45
+        },
+        {
+          "driver_id": "campbell-jones",
+          "name": "John Campbell-Jones",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 46
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 44.0,
+          "points": 38.0,
+          "net_points": 38.0,
+          "wins": 4,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "lotus-climax",
+          "name": "Lotus-Climax",
+          "gross_points": 24.0,
+          "points": 24.0,
+          "net_points": 24.0,
+          "wins": 2,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "porsche",
+          "name": "Porsche",
+          "gross_points": 11.0,
+          "points": 11.0,
+          "net_points": 11.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "cooper-climax",
+          "name": "Cooper-Climax",
+          "gross_points": 11.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "cooper-maserati",
+          "name": "Cooper-Maserati",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "gilby",
+          "name": "Gilby",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "de_tomaso-osca",
+          "name": "De Tomaso-Osca",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "emeryson",
+          "name": "Emeryson",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "jbw",
+          "name": "JBW",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "constructor_id": "ferguson",
+          "name": "Ferguson",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "constructor_id": "mbm",
+          "name": "MBM",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 12
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "race_name": "Italian Grand Prix",
+      "race_slug": "italian-grand-prix",
+      "date": "1961-09-10",
+      "driver_standings": [
+        {
+          "driver_id": "phil_hill",
+          "name": "Phil Hill",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 38.0,
+          "points": 34.0,
+          "net_points": 34.0,
+          "wins": 2,
+          "podiums": 6,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 2,
+          "podiums": 4,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferguson"
+          ],
+          "gross_points": 21.0,
+          "points": 21.0,
+          "net_points": 21.0,
+          "wins": 2,
+          "podiums": 2,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "ginther",
+          "name": "Richie Ginther",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "clark",
+          "name": "Jim Clark",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 11.0,
+          "points": 11.0,
+          "net_points": 11.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "baghetti",
+          "name": "Giancarlo Baghetti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "lewis",
+          "name": "Jackie Lewis",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ireland",
+          "name": "Innes Ireland",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "gendebien",
+          "name": "Olivier Gendebien",
+          "constructors": [
+            "Ferrari",
+            "Emeryson",
+            "Lotus-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "salvadori",
+          "name": "Roy Salvadori",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "beaufort",
+          "name": "Carel Godin de Beaufort",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "bandini",
+          "name": "Lorenzo Bandini",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "allison",
+          "name": "Cliff Allison",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "herrmann",
+          "name": "Hans Herrmann",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Cooper-Climax",
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "henry_taylor",
+          "name": "Henry Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "parnell",
+          "name": "Tim Parnell",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "maggs",
+          "name": "Tony Maggs",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "may",
+          "name": "Michael May",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "burgess",
+          "name": "Ian Burgess",
+          "constructors": [
+            "Lotus-Climax",
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "pirocchi",
+          "name": "Renato Pirocchi",
+          "constructors": [
+            "Cooper-Climax",
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "trevor_taylor",
+          "name": "Trevor Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "marsh",
+          "name": "Tony Marsh",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "greene",
+          "name": "Keith Greene",
+          "constructors": [
+            "Gilby"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "ashmore",
+          "name": "Gerry Ashmore",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "seidel",
+          "name": "Wolfgang Seidel",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "bianchi",
+          "name": "Lucien Bianchi",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        },
+        {
+          "driver_id": "mairesse",
+          "name": "Willy Mairesse",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 36
+        },
+        {
+          "driver_id": "scarlatti",
+          "name": "Giorgio Scarlatti",
+          "constructors": [
+            "De Tomaso-Osca"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 37
+        },
+        {
+          "driver_id": "collomb",
+          "name": "Bernard Collomb",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 38
+        },
+        {
+          "driver_id": "bordeu",
+          "name": "Juan Manuel Bordeu",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 39
+        },
+        {
+          "driver_id": "naylor",
+          "name": "Brian Naylor",
+          "constructors": [
+            "JBW"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 40
+        },
+        {
+          "driver_id": "fairman",
+          "name": "Jack Fairman",
+          "constructors": [
+            "Ferguson",
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 41
+        },
+        {
+          "driver_id": "natili",
+          "name": "Massimo Natili",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 42
+        },
+        {
+          "driver_id": "barth",
+          "name": "Edgar Barth",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 43
+        },
+        {
+          "driver_id": "monteverdi",
+          "name": "Peter Monteverdi",
+          "constructors": [
+            "MBM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 44
+        },
+        {
+          "driver_id": "duke",
+          "name": "Geoff Duke",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 45
+        },
+        {
+          "driver_id": "campbell-jones",
+          "name": "John Campbell-Jones",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 46
+        },
+        {
+          "driver_id": "starrabba",
+          "name": "Gaetano Starrabba",
+          "constructors": [
+            "Lotus-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 47
+        },
+        {
+          "driver_id": "ricardo_rodriguez",
+          "name": "Ricardo Rodríguez",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 48
+        },
+        {
+          "driver_id": "vaccarella",
+          "name": "Nino Vaccarella",
+          "constructors": [
+            "De Tomaso-Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 49
+        },
+        {
+          "driver_id": "bussinello",
+          "name": "Roberto Bussinello",
+          "constructors": [
+            "De Tomaso-Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 50
+        },
+        {
+          "driver_id": "lippi",
+          "name": "Roberto Lippi",
+          "constructors": [
+            "De Tomaso-Osca"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 51
+        },
+        {
+          "driver_id": "thiele",
+          "name": "Alfonso Thiele",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 52
+        },
+        {
+          "driver_id": "prinoth",
+          "name": "Ernesto Prinoth",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 53
+        },
+        {
+          "driver_id": "boffa",
+          "name": "Menato Boffa",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 54
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 52.0,
+          "points": 40.0,
+          "net_points": 40.0,
+          "wins": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "lotus-climax",
+          "name": "Lotus-Climax",
+          "gross_points": 24.0,
+          "points": 24.0,
+          "net_points": 24.0,
+          "wins": 2,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "porsche",
+          "name": "Porsche",
+          "gross_points": 17.0,
+          "points": 17.0,
+          "net_points": 17.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "cooper-climax",
+          "name": "Cooper-Climax",
+          "gross_points": 15.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "cooper-maserati",
+          "name": "Cooper-Maserati",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "gilby",
+          "name": "Gilby",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "de_tomaso-osca",
+          "name": "De Tomaso-Osca",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "emeryson",
+          "name": "Emeryson",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "jbw",
+          "name": "JBW",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "constructor_id": "ferguson",
+          "name": "Ferguson",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "constructor_id": "mbm",
+          "name": "MBM",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "constructor_id": "lotus-maserati",
+          "name": "Lotus-Maserati",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "constructor_id": "de_tomaso-alfa_romeo",
+          "name": "De Tomaso-Alfa Romeo",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 14
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "race_name": "United States Grand Prix",
+      "race_slug": "united-states-grand-prix",
+      "date": "1961-10-08",
+      "driver_standings": [
+        {
+          "driver_id": "phil_hill",
+          "name": "Phil Hill",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 38.0,
+          "points": 34.0,
+          "net_points": 34.0,
+          "wins": 2,
+          "podiums": 6,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 2,
+          "podiums": 4,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferguson"
+          ],
+          "gross_points": 21.0,
+          "points": 21.0,
+          "net_points": 21.0,
+          "wins": 2,
+          "podiums": 2,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "gurney",
+          "name": "Dan Gurney",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 21.0,
+          "points": 21.0,
+          "net_points": 21.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "ginther",
+          "name": "Richie Ginther",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "ireland",
+          "name": "Innes Ireland",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "clark",
+          "name": "Jim Clark",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 11.0,
+          "points": 11.0,
+          "net_points": 11.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "mclaren",
+          "name": "Bruce McLaren",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 11.0,
+          "points": 11.0,
+          "net_points": 11.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "baghetti",
+          "name": "Giancarlo Baghetti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "surtees",
+          "name": "John Surtees",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "lewis",
+          "name": "Jackie Lewis",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "gendebien",
+          "name": "Olivier Gendebien",
+          "constructors": [
+            "Ferrari",
+            "Emeryson",
+            "Lotus-Climax"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "hill",
+          "name": "Graham Hill",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "salvadori",
+          "name": "Roy Salvadori",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "beaufort",
+          "name": "Carel Godin de Beaufort",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "bandini",
+          "name": "Lorenzo Bandini",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "allison",
+          "name": "Cliff Allison",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "penske",
+          "name": "Roger Penske",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "herrmann",
+          "name": "Hans Herrmann",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "ryan",
+          "name": "Peter Ryan",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Cooper-Climax",
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "henry_taylor",
+          "name": "Henry Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "parnell",
+          "name": "Tim Parnell",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "sharp",
+          "name": "Hap Sharp",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "maggs",
+          "name": "Tony Maggs",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "may",
+          "name": "Michael May",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "burgess",
+          "name": "Ian Burgess",
+          "constructors": [
+            "Lotus-Climax",
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "pirocchi",
+          "name": "Renato Pirocchi",
+          "constructors": [
+            "Cooper-Climax",
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "trevor_taylor",
+          "name": "Trevor Taylor",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "marsh",
+          "name": "Tony Marsh",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "greene",
+          "name": "Keith Greene",
+          "constructors": [
+            "Gilby"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        },
+        {
+          "driver_id": "ashmore",
+          "name": "Gerry Ashmore",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 36
+        },
+        {
+          "driver_id": "seidel",
+          "name": "Wolfgang Seidel",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 37
+        },
+        {
+          "driver_id": "bianchi",
+          "name": "Lucien Bianchi",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 38
+        },
+        {
+          "driver_id": "mairesse",
+          "name": "Willy Mairesse",
+          "constructors": [
+            "Lotus-Climax",
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 39
+        },
+        {
+          "driver_id": "scarlatti",
+          "name": "Giorgio Scarlatti",
+          "constructors": [
+            "De Tomaso-Osca"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 40
+        },
+        {
+          "driver_id": "collomb",
+          "name": "Bernard Collomb",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 41
+        },
+        {
+          "driver_id": "bordeu",
+          "name": "Juan Manuel Bordeu",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 42
+        },
+        {
+          "driver_id": "naylor",
+          "name": "Brian Naylor",
+          "constructors": [
+            "JBW"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 43
+        },
+        {
+          "driver_id": "fairman",
+          "name": "Jack Fairman",
+          "constructors": [
+            "Ferguson",
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 44
+        },
+        {
+          "driver_id": "natili",
+          "name": "Massimo Natili",
+          "constructors": [
+            "Cooper-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 45
+        },
+        {
+          "driver_id": "barth",
+          "name": "Edgar Barth",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 46
+        },
+        {
+          "driver_id": "monteverdi",
+          "name": "Peter Monteverdi",
+          "constructors": [
+            "MBM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 47
+        },
+        {
+          "driver_id": "duke",
+          "name": "Geoff Duke",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 48
+        },
+        {
+          "driver_id": "campbell-jones",
+          "name": "John Campbell-Jones",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 49
+        },
+        {
+          "driver_id": "starrabba",
+          "name": "Gaetano Starrabba",
+          "constructors": [
+            "Lotus-Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 50
+        },
+        {
+          "driver_id": "ricardo_rodriguez",
+          "name": "Ricardo Rodríguez",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 51
+        },
+        {
+          "driver_id": "vaccarella",
+          "name": "Nino Vaccarella",
+          "constructors": [
+            "De Tomaso-Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 52
+        },
+        {
+          "driver_id": "bussinello",
+          "name": "Roberto Bussinello",
+          "constructors": [
+            "De Tomaso-Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 53
+        },
+        {
+          "driver_id": "lippi",
+          "name": "Roberto Lippi",
+          "constructors": [
+            "De Tomaso-Osca"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 54
+        },
+        {
+          "driver_id": "thiele",
+          "name": "Alfonso Thiele",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 55
+        },
+        {
+          "driver_id": "prinoth",
+          "name": "Ernesto Prinoth",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 56
+        },
+        {
+          "driver_id": "boffa",
+          "name": "Menato Boffa",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 57
+        },
+        {
+          "driver_id": "hall",
+          "name": "Jim Hall",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 58
+        },
+        {
+          "driver_id": "ruby",
+          "name": "Lloyd Ruby",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 59
+        },
+        {
+          "driver_id": "hansgen",
+          "name": "Walt Hansgen",
+          "constructors": [
+            "Cooper-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 60
+        },
+        {
+          "driver_id": "ken_miles",
+          "name": "Ken Miles",
+          "constructors": [
+            "Lotus-Climax"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 61
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 52.0,
+          "points": 40.0,
+          "net_points": 40.0,
+          "wins": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "lotus-climax",
+          "name": "Lotus-Climax",
+          "gross_points": 32.0,
+          "points": 32.0,
+          "net_points": 32.0,
+          "wins": 3,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "porsche",
+          "name": "Porsche",
+          "gross_points": 23.0,
+          "points": 22.0,
+          "net_points": 22.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "cooper-climax",
+          "name": "Cooper-Climax",
+          "gross_points": 18.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "brm",
+          "name": "BRM",
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "cooper-maserati",
+          "name": "Cooper-Maserati",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "gilby",
+          "name": "Gilby",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "de_tomaso-osca",
+          "name": "De Tomaso-Osca",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "emeryson",
+          "name": "Emeryson",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "jbw",
+          "name": "JBW",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "constructor_id": "ferguson",
+          "name": "Ferguson",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "constructor_id": "mbm",
+          "name": "MBM",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "constructor_id": "lotus-maserati",
+          "name": "Lotus-Maserati",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "constructor_id": "de_tomaso-alfa_romeo",
+          "name": "De Tomaso-Alfa Romeo",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 14
+        }
+      ]
+    }
+  ],
+  "final_driver_standings": [
+    {
+      "driver_id": "phil_hill",
+      "name": "Phil Hill",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 38.0,
+      "points": 34.0,
+      "net_points": 34.0,
+      "wins": 2,
+      "podiums": 6,
+      "excluded": false,
+      "position": 1
+    },
+    {
+      "driver_id": "trips",
+      "name": "Wolfgang von Trips",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 33.0,
+      "points": 33.0,
+      "net_points": 33.0,
+      "wins": 2,
+      "podiums": 4,
+      "excluded": false,
+      "position": 2
+    },
+    {
+      "driver_id": "moss",
+      "name": "Stirling Moss",
+      "constructors": [
+        "Lotus-Climax",
+        "Ferguson"
+      ],
+      "gross_points": 21.0,
+      "points": 21.0,
+      "net_points": 21.0,
+      "wins": 2,
+      "podiums": 2,
+      "excluded": false,
+      "position": 3
+    },
+    {
+      "driver_id": "gurney",
+      "name": "Dan Gurney",
+      "constructors": [
+        "Porsche"
+      ],
+      "gross_points": 21.0,
+      "points": 21.0,
+      "net_points": 21.0,
+      "wins": 0,
+      "podiums": 3,
+      "excluded": false,
+      "position": 4
+    },
+    {
+      "driver_id": "ginther",
+      "name": "Richie Ginther",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 16.0,
+      "points": 16.0,
+      "net_points": 16.0,
+      "wins": 0,
+      "podiums": 3,
+      "excluded": false,
+      "position": 5
+    },
+    {
+      "driver_id": "ireland",
+      "name": "Innes Ireland",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 12.0,
+      "points": 12.0,
+      "net_points": 12.0,
+      "wins": 1,
+      "podiums": 1,
+      "excluded": false,
+      "position": 6
+    },
+    {
+      "driver_id": "clark",
+      "name": "Jim Clark",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 11.0,
+      "points": 11.0,
+      "net_points": 11.0,
+      "wins": 0,
+      "podiums": 2,
+      "excluded": false,
+      "position": 7
+    },
+    {
+      "driver_id": "mclaren",
+      "name": "Bruce McLaren",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 11.0,
+      "points": 11.0,
+      "net_points": 11.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 8
+    },
+    {
+      "driver_id": "baghetti",
+      "name": "Giancarlo Baghetti",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 9.0,
+      "points": 9.0,
+      "net_points": 9.0,
+      "wins": 1,
+      "podiums": 1,
+      "excluded": false,
+      "position": 9
+    },
+    {
+      "driver_id": "brooks",
+      "name": "Tony Brooks",
+      "constructors": [
+        "BRM"
+      ],
+      "gross_points": 6.0,
+      "points": 6.0,
+      "net_points": 6.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 10
+    },
+    {
+      "driver_id": "jack_brabham",
+      "name": "Jack Brabham",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 4.0,
+      "points": 4.0,
+      "net_points": 4.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 11
+    },
+    {
+      "driver_id": "surtees",
+      "name": "John Surtees",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 4.0,
+      "points": 4.0,
+      "net_points": 4.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 12
+    },
+    {
+      "driver_id": "lewis",
+      "name": "Jackie Lewis",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 3.0,
+      "points": 3.0,
+      "net_points": 3.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 13
+    },
+    {
+      "driver_id": "gendebien",
+      "name": "Olivier Gendebien",
+      "constructors": [
+        "Ferrari",
+        "Emeryson",
+        "Lotus-Climax"
+      ],
+      "gross_points": 3.0,
+      "points": 3.0,
+      "net_points": 3.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 14
+    },
+    {
+      "driver_id": "bonnier",
+      "name": "Jo Bonnier",
+      "constructors": [
+        "Porsche"
+      ],
+      "gross_points": 3.0,
+      "points": 3.0,
+      "net_points": 3.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 15
+    },
+    {
+      "driver_id": "hill",
+      "name": "Graham Hill",
+      "constructors": [
+        "BRM"
+      ],
+      "gross_points": 3.0,
+      "points": 3.0,
+      "net_points": 3.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 16
+    },
+    {
+      "driver_id": "salvadori",
+      "name": "Roy Salvadori",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 2.0,
+      "points": 2.0,
+      "net_points": 2.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 17
+    },
+    {
+      "driver_id": "trintignant",
+      "name": "Maurice Trintignant",
+      "constructors": [
+        "Cooper-Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 18
+    },
+    {
+      "driver_id": "beaufort",
+      "name": "Carel Godin de Beaufort",
+      "constructors": [
+        "Porsche"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 19
+    },
+    {
+      "driver_id": "bandini",
+      "name": "Lorenzo Bandini",
+      "constructors": [
+        "Cooper-Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 20
+    },
+    {
+      "driver_id": "allison",
+      "name": "Cliff Allison",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 21
+    },
+    {
+      "driver_id": "penske",
+      "name": "Roger Penske",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 22
+    },
+    {
+      "driver_id": "herrmann",
+      "name": "Hans Herrmann",
+      "constructors": [
+        "Porsche"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 23
+    },
+    {
+      "driver_id": "ryan",
+      "name": "Peter Ryan",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 24
+    },
+    {
+      "driver_id": "gregory",
+      "name": "Masten Gregory",
+      "constructors": [
+        "Cooper-Climax",
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 25
+    },
+    {
+      "driver_id": "henry_taylor",
+      "name": "Henry Taylor",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 26
+    },
+    {
+      "driver_id": "parnell",
+      "name": "Tim Parnell",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 27
+    },
+    {
+      "driver_id": "sharp",
+      "name": "Hap Sharp",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 28
+    },
+    {
+      "driver_id": "maggs",
+      "name": "Tony Maggs",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 29
+    },
+    {
+      "driver_id": "may",
+      "name": "Michael May",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 30
+    },
+    {
+      "driver_id": "burgess",
+      "name": "Ian Burgess",
+      "constructors": [
+        "Lotus-Climax",
+        "Cooper-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 31
+    },
+    {
+      "driver_id": "pirocchi",
+      "name": "Renato Pirocchi",
+      "constructors": [
+        "Cooper-Climax",
+        "Cooper-Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 32
+    },
+    {
+      "driver_id": "trevor_taylor",
+      "name": "Trevor Taylor",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 33
+    },
+    {
+      "driver_id": "marsh",
+      "name": "Tony Marsh",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 34
+    },
+    {
+      "driver_id": "greene",
+      "name": "Keith Greene",
+      "constructors": [
+        "Gilby"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 35
+    },
+    {
+      "driver_id": "ashmore",
+      "name": "Gerry Ashmore",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 36
+    },
+    {
+      "driver_id": "seidel",
+      "name": "Wolfgang Seidel",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 37
+    },
+    {
+      "driver_id": "bianchi",
+      "name": "Lucien Bianchi",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 38
+    },
+    {
+      "driver_id": "mairesse",
+      "name": "Willy Mairesse",
+      "constructors": [
+        "Lotus-Climax",
+        "Ferrari"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 39
+    },
+    {
+      "driver_id": "scarlatti",
+      "name": "Giorgio Scarlatti",
+      "constructors": [
+        "De Tomaso-Osca"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 40
+    },
+    {
+      "driver_id": "collomb",
+      "name": "Bernard Collomb",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 41
+    },
+    {
+      "driver_id": "bordeu",
+      "name": "Juan Manuel Bordeu",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 42
+    },
+    {
+      "driver_id": "naylor",
+      "name": "Brian Naylor",
+      "constructors": [
+        "JBW"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 43
+    },
+    {
+      "driver_id": "fairman",
+      "name": "Jack Fairman",
+      "constructors": [
+        "Ferguson",
+        "Cooper-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 44
+    },
+    {
+      "driver_id": "natili",
+      "name": "Massimo Natili",
+      "constructors": [
+        "Cooper-Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 45
+    },
+    {
+      "driver_id": "barth",
+      "name": "Edgar Barth",
+      "constructors": [
+        "Porsche"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 46
+    },
+    {
+      "driver_id": "monteverdi",
+      "name": "Peter Monteverdi",
+      "constructors": [
+        "MBM"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 47
+    },
+    {
+      "driver_id": "duke",
+      "name": "Geoff Duke",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 48
+    },
+    {
+      "driver_id": "campbell-jones",
+      "name": "John Campbell-Jones",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 49
+    },
+    {
+      "driver_id": "starrabba",
+      "name": "Gaetano Starrabba",
+      "constructors": [
+        "Lotus-Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 50
+    },
+    {
+      "driver_id": "ricardo_rodriguez",
+      "name": "Ricardo Rodríguez",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 51
+    },
+    {
+      "driver_id": "vaccarella",
+      "name": "Nino Vaccarella",
+      "constructors": [
+        "De Tomaso-Alfa Romeo"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 52
+    },
+    {
+      "driver_id": "bussinello",
+      "name": "Roberto Bussinello",
+      "constructors": [
+        "De Tomaso-Alfa Romeo"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 53
+    },
+    {
+      "driver_id": "lippi",
+      "name": "Roberto Lippi",
+      "constructors": [
+        "De Tomaso-Osca"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 54
+    },
+    {
+      "driver_id": "thiele",
+      "name": "Alfonso Thiele",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 55
+    },
+    {
+      "driver_id": "prinoth",
+      "name": "Ernesto Prinoth",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 56
+    },
+    {
+      "driver_id": "boffa",
+      "name": "Menato Boffa",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 57
+    },
+    {
+      "driver_id": "hall",
+      "name": "Jim Hall",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 58
+    },
+    {
+      "driver_id": "ruby",
+      "name": "Lloyd Ruby",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 59
+    },
+    {
+      "driver_id": "hansgen",
+      "name": "Walt Hansgen",
+      "constructors": [
+        "Cooper-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 60
+    },
+    {
+      "driver_id": "ken_miles",
+      "name": "Ken Miles",
+      "constructors": [
+        "Lotus-Climax"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 61
+    }
+  ],
+  "final_constructor_standings": [
+    {
+      "constructor_id": "ferrari",
+      "name": "Ferrari",
+      "gross_points": 52.0,
+      "points": 40.0,
+      "net_points": 40.0,
+      "wins": 5,
+      "excluded": false,
+      "position": 1
+    },
+    {
+      "constructor_id": "lotus-climax",
+      "name": "Lotus-Climax",
+      "gross_points": 32.0,
+      "points": 32.0,
+      "net_points": 32.0,
+      "wins": 3,
+      "excluded": false,
+      "position": 2
+    },
+    {
+      "constructor_id": "porsche",
+      "name": "Porsche",
+      "gross_points": 23.0,
+      "points": 22.0,
+      "net_points": 22.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 3
+    },
+    {
+      "constructor_id": "cooper-climax",
+      "name": "Cooper-Climax",
+      "gross_points": 18.0,
+      "points": 14.0,
+      "net_points": 14.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 4
+    },
+    {
+      "constructor_id": "brm",
+      "name": "BRM",
+      "gross_points": 7.0,
+      "points": 7.0,
+      "net_points": 7.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 5
+    },
+    {
+      "constructor_id": "cooper-maserati",
+      "name": "Cooper-Maserati",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 6
+    },
+    {
+      "constructor_id": "gilby",
+      "name": "Gilby",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 7
+    },
+    {
+      "constructor_id": "de_tomaso-osca",
+      "name": "De Tomaso-Osca",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 8
+    },
+    {
+      "constructor_id": "emeryson",
+      "name": "Emeryson",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 9
+    },
+    {
+      "constructor_id": "jbw",
+      "name": "JBW",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 10
+    },
+    {
+      "constructor_id": "ferguson",
+      "name": "Ferguson",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 11
+    },
+    {
+      "constructor_id": "mbm",
+      "name": "MBM",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 12
+    },
+    {
+      "constructor_id": "lotus-maserati",
+      "name": "Lotus-Maserati",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 13
+    },
+    {
+      "constructor_id": "de_tomaso-alfa_romeo",
+      "name": "De Tomaso-Alfa Romeo",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 14
+    }
+  ]
+}

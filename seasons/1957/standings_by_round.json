@@ -1,0 +1,7467 @@
+{
+  "season": "1957",
+  "generated_at": "2026-12-03T08:34:09Z",
+  "points_system": {
+    "positions": [
+      8,
+      6,
+      4,
+      3,
+      2
+    ],
+    "fastest_lap_point": 1,
+    "fastest_lap_shared": true,
+    "shared_drive_split": true,
+    "drivers_best": {
+      "mode": "best_n",
+      "n": 5
+    },
+    "constructors": null,
+    "shortened_rule": "half_points_under_75pct"
+  },
+  "rounds_completed": 8,
+  "rounds": [
+    {
+      "round": 1,
+      "race_name": "Argentine Grand Prix",
+      "race_slug": "argentine-grand-prix",
+      "date": "1957-01-13",
+      "driver_standings": [
+        {
+          "driver_id": "fangio",
+          "name": "Juan Fangio",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "behra",
+          "name": "Jean Behra",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "menditeguy",
+          "name": "Carlos Menditeguy",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "schell",
+          "name": "Harry Schell",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "portago",
+          "name": "Alfonso de Portago",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "gonzalez",
+          "name": "José Froilán González",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Maserati",
+            "Vanwall"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "collins",
+          "name": "Peter Collins",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "perdisa",
+          "name": "Cesare Perdisa",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "tomaso",
+          "name": "Alessandro de Tomaso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "piotti",
+          "name": "Luigi Piotti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "castellotti",
+          "name": "Eugenio Castellotti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "hawthorn",
+          "name": "Mike Hawthorn",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "musso",
+          "name": "Luigi Musso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        }
+      ],
+      "constructor_standings": []
+    },
+    {
+      "round": 2,
+      "race_name": "Monaco Grand Prix",
+      "race_slug": "monaco-grand-prix",
+      "date": "1957-05-19",
+      "driver_standings": [
+        {
+          "driver_id": "fangio",
+          "name": "Juan Fangio",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 17.0,
+          "points": 17.0,
+          "net_points": 17.0,
+          "wins": 2,
+          "podiums": 2,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "behra",
+          "name": "Jean Behra",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "Vanwall"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "menditeguy",
+          "name": "Carlos Menditeguy",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "schell",
+          "name": "Harry Schell",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "lewis-evans",
+          "name": "Stuart Lewis-Evans",
+          "constructors": [
+            "Connaught",
+            "Vanwall"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "portago",
+          "name": "Alfonso de Portago",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "gonzalez",
+          "name": "José Froilán González",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Maserati",
+            "Vanwall"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "collins",
+          "name": "Peter Collins",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "perdisa",
+          "name": "Cesare Perdisa",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "tomaso",
+          "name": "Alessandro de Tomaso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "piotti",
+          "name": "Luigi Piotti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "castellotti",
+          "name": "Eugenio Castellotti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "hawthorn",
+          "name": "Mike Hawthorn",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "musso",
+          "name": "Luigi Musso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "scarlatti",
+          "name": "Giorgio Scarlatti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "flockhart",
+          "name": "Ron Flockhart",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "bueb",
+          "name": "Ivor Bueb",
+          "constructors": [
+            "Connaught",
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "gould",
+          "name": "Horace Gould",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        }
+      ],
+      "constructor_standings": []
+    },
+    {
+      "round": 3,
+      "race_name": "Indianapolis 500",
+      "race_slug": "indianapolis-500",
+      "date": "1957-05-30",
+      "driver_standings": [
+        {
+          "driver_id": "fangio",
+          "name": "Juan Fangio",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 17.0,
+          "points": 17.0,
+          "net_points": 17.0,
+          "wins": 2,
+          "podiums": 2,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "hanks",
+          "name": "Sam Hanks",
+          "constructors": [
+            "Epperly"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "rathmann",
+          "name": "Jim Rathmann",
+          "constructors": [
+            "Epperly"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "behra",
+          "name": "Jean Behra",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "Vanwall"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "menditeguy",
+          "name": "Carlos Menditeguy",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "bryan",
+          "name": "Jimmy Bryan",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "schell",
+          "name": "Harry Schell",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "lewis-evans",
+          "name": "Stuart Lewis-Evans",
+          "constructors": [
+            "Connaught",
+            "Vanwall"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "paul_russo",
+          "name": "Paul Russo",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "linden",
+          "name": "Andy Linden",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "portago",
+          "name": "Alfonso de Portago",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "gonzalez",
+          "name": "José Froilán González",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Maserati",
+            "Vanwall"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "collins",
+          "name": "Peter Collins",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "perdisa",
+          "name": "Cesare Perdisa",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "boyd",
+          "name": "Johnny Boyd",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "teague",
+          "name": "Marshall Teague",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "connor",
+          "name": "Pat O'Connor",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "tomaso",
+          "name": "Alessandro de Tomaso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "veith",
+          "name": "Bob Veith",
+          "constructors": [
+            "Phillips"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "piotti",
+          "name": "Luigi Piotti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "hartley",
+          "name": "Gene Hartley",
+          "constructors": [
+            "Lesovsky"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "turner",
+          "name": "Jack Turner",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "thomson",
+          "name": "Johnny Thomson",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "christie",
+          "name": "Bob Christie",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "weyant",
+          "name": "Chuck Weyant",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "bettenhausen",
+          "name": "Tony Bettenhausen",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "parsons",
+          "name": "Johnnie Parsons",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "freeland",
+          "name": "Don Freeland",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        },
+        {
+          "driver_id": "castellotti",
+          "name": "Eugenio Castellotti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 36
+        },
+        {
+          "driver_id": "hawthorn",
+          "name": "Mike Hawthorn",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 37
+        },
+        {
+          "driver_id": "musso",
+          "name": "Luigi Musso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 38
+        },
+        {
+          "driver_id": "scarlatti",
+          "name": "Giorgio Scarlatti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 39
+        },
+        {
+          "driver_id": "flockhart",
+          "name": "Ron Flockhart",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 40
+        },
+        {
+          "driver_id": "bueb",
+          "name": "Ivor Bueb",
+          "constructors": [
+            "Connaught",
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 41
+        },
+        {
+          "driver_id": "gould",
+          "name": "Horace Gould",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 42
+        },
+        {
+          "driver_id": "reece",
+          "name": "Jimmy Reece",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 43
+        },
+        {
+          "driver_id": "edmunds",
+          "name": "Don Edmunds",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 44
+        },
+        {
+          "driver_id": "tolan",
+          "name": "Johnnie Tolan",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 45
+        },
+        {
+          "driver_id": "herman",
+          "name": "Al Herman",
+          "constructors": [
+            "Dunn"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 46
+        },
+        {
+          "driver_id": "agabashian",
+          "name": "Fred Agabashian",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 47
+        },
+        {
+          "driver_id": "sachs",
+          "name": "Eddie Sachs",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 48
+        },
+        {
+          "driver_id": "magill",
+          "name": "Mike Magill",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 49
+        },
+        {
+          "driver_id": "johnson",
+          "name": "Eddie Johnson",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 50
+        },
+        {
+          "driver_id": "cheesbourg",
+          "name": "Bill Cheesbourg",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 51
+        },
+        {
+          "driver_id": "keller",
+          "name": "Al Keller",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 52
+        },
+        {
+          "driver_id": "daywalt",
+          "name": "Jimmy Daywalt",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 53
+        },
+        {
+          "driver_id": "elisian",
+          "name": "Ed Elisian",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 54
+        },
+        {
+          "driver_id": "ward",
+          "name": "Rodger Ward",
+          "constructors": [
+            "Lesovsky"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 55
+        },
+        {
+          "driver_id": "ruttman",
+          "name": "Troy Ruttman",
+          "constructors": [
+            "Watson"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 56
+        },
+        {
+          "driver_id": "russo",
+          "name": "Eddie Russo",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 57
+        },
+        {
+          "driver_id": "george",
+          "name": "Elmer George",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 58
+        }
+      ],
+      "constructor_standings": []
+    },
+    {
+      "round": 4,
+      "race_name": "French Grand Prix",
+      "race_slug": "french-grand-prix",
+      "date": "1957-07-07",
+      "driver_standings": [
+        {
+          "driver_id": "fangio",
+          "name": "Juan Fangio",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 3,
+          "podiums": 3,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "hanks",
+          "name": "Sam Hanks",
+          "constructors": [
+            "Epperly"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "musso",
+          "name": "Luigi Musso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "rathmann",
+          "name": "Jim Rathmann",
+          "constructors": [
+            "Epperly"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "behra",
+          "name": "Jean Behra",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "Vanwall"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "schell",
+          "name": "Harry Schell",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "collins",
+          "name": "Peter Collins",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "menditeguy",
+          "name": "Carlos Menditeguy",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "bryan",
+          "name": "Jimmy Bryan",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "hawthorn",
+          "name": "Mike Hawthorn",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "lewis-evans",
+          "name": "Stuart Lewis-Evans",
+          "constructors": [
+            "Connaught",
+            "Vanwall"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "paul_russo",
+          "name": "Paul Russo",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "linden",
+          "name": "Andy Linden",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "portago",
+          "name": "Alfonso de Portago",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "gonzalez",
+          "name": "José Froilán González",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Maserati",
+            "Vanwall"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "perdisa",
+          "name": "Cesare Perdisa",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "boyd",
+          "name": "Johnny Boyd",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "teague",
+          "name": "Marshall Teague",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "macdowel",
+          "name": "Mike MacDowel",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "connor",
+          "name": "Pat O'Connor",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "tomaso",
+          "name": "Alessandro de Tomaso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "veith",
+          "name": "Bob Veith",
+          "constructors": [
+            "Phillips"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "piotti",
+          "name": "Luigi Piotti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "hartley",
+          "name": "Gene Hartley",
+          "constructors": [
+            "Lesovsky"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "turner",
+          "name": "Jack Turner",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "thomson",
+          "name": "Johnny Thomson",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "christie",
+          "name": "Bob Christie",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "weyant",
+          "name": "Chuck Weyant",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        },
+        {
+          "driver_id": "bettenhausen",
+          "name": "Tony Bettenhausen",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 36
+        },
+        {
+          "driver_id": "parsons",
+          "name": "Johnnie Parsons",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 37
+        },
+        {
+          "driver_id": "freeland",
+          "name": "Don Freeland",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 38
+        },
+        {
+          "driver_id": "castellotti",
+          "name": "Eugenio Castellotti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 39
+        },
+        {
+          "driver_id": "scarlatti",
+          "name": "Giorgio Scarlatti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 40
+        },
+        {
+          "driver_id": "flockhart",
+          "name": "Ron Flockhart",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 41
+        },
+        {
+          "driver_id": "bueb",
+          "name": "Ivor Bueb",
+          "constructors": [
+            "Connaught",
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 42
+        },
+        {
+          "driver_id": "gould",
+          "name": "Horace Gould",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 43
+        },
+        {
+          "driver_id": "reece",
+          "name": "Jimmy Reece",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 44
+        },
+        {
+          "driver_id": "edmunds",
+          "name": "Don Edmunds",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 45
+        },
+        {
+          "driver_id": "tolan",
+          "name": "Johnnie Tolan",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 46
+        },
+        {
+          "driver_id": "herman",
+          "name": "Al Herman",
+          "constructors": [
+            "Dunn"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 47
+        },
+        {
+          "driver_id": "agabashian",
+          "name": "Fred Agabashian",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 48
+        },
+        {
+          "driver_id": "sachs",
+          "name": "Eddie Sachs",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 49
+        },
+        {
+          "driver_id": "magill",
+          "name": "Mike Magill",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 50
+        },
+        {
+          "driver_id": "johnson",
+          "name": "Eddie Johnson",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 51
+        },
+        {
+          "driver_id": "cheesbourg",
+          "name": "Bill Cheesbourg",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 52
+        },
+        {
+          "driver_id": "keller",
+          "name": "Al Keller",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 53
+        },
+        {
+          "driver_id": "daywalt",
+          "name": "Jimmy Daywalt",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 54
+        },
+        {
+          "driver_id": "elisian",
+          "name": "Ed Elisian",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 55
+        },
+        {
+          "driver_id": "ward",
+          "name": "Rodger Ward",
+          "constructors": [
+            "Lesovsky"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 56
+        },
+        {
+          "driver_id": "ruttman",
+          "name": "Troy Ruttman",
+          "constructors": [
+            "Watson"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 57
+        },
+        {
+          "driver_id": "russo",
+          "name": "Eddie Russo",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 58
+        },
+        {
+          "driver_id": "george",
+          "name": "Elmer George",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 59
+        },
+        {
+          "driver_id": "salvadori",
+          "name": "Roy Salvadori",
+          "constructors": [
+            "Vanwall",
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 60
+        },
+        {
+          "driver_id": "mackay-fraser",
+          "name": "Herbert MacKay-Fraser",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 61
+        }
+      ],
+      "constructor_standings": []
+    },
+    {
+      "round": 5,
+      "race_name": "British Grand Prix",
+      "race_slug": "british-grand-prix",
+      "date": "1957-07-20",
+      "driver_standings": [
+        {
+          "driver_id": "fangio",
+          "name": "Juan Fangio",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 3,
+          "podiums": 3,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "musso",
+          "name": "Luigi Musso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "Vanwall"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "hanks",
+          "name": "Sam Hanks",
+          "constructors": [
+            "Epperly"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "rathmann",
+          "name": "Jim Rathmann",
+          "constructors": [
+            "Epperly"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "hawthorn",
+          "name": "Mike Hawthorn",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Maserati",
+            "Vanwall"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "behra",
+          "name": "Jean Behra",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "schell",
+          "name": "Harry Schell",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "collins",
+          "name": "Peter Collins",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "menditeguy",
+          "name": "Carlos Menditeguy",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "bryan",
+          "name": "Jimmy Bryan",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "lewis-evans",
+          "name": "Stuart Lewis-Evans",
+          "constructors": [
+            "Connaught",
+            "Vanwall"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "paul_russo",
+          "name": "Paul Russo",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "linden",
+          "name": "Andy Linden",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "salvadori",
+          "name": "Roy Salvadori",
+          "constructors": [
+            "Vanwall",
+            "Cooper"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "portago",
+          "name": "Alfonso de Portago",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "gonzalez",
+          "name": "José Froilán González",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "perdisa",
+          "name": "Cesare Perdisa",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "boyd",
+          "name": "Johnny Boyd",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "gerard",
+          "name": "Bob Gerard",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "teague",
+          "name": "Marshall Teague",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "macdowel",
+          "name": "Mike MacDowel",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "bueb",
+          "name": "Ivor Bueb",
+          "constructors": [
+            "Connaught",
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "connor",
+          "name": "Pat O'Connor",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "tomaso",
+          "name": "Alessandro de Tomaso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "veith",
+          "name": "Bob Veith",
+          "constructors": [
+            "Phillips"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "piotti",
+          "name": "Luigi Piotti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "hartley",
+          "name": "Gene Hartley",
+          "constructors": [
+            "Lesovsky"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "turner",
+          "name": "Jack Turner",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        },
+        {
+          "driver_id": "thomson",
+          "name": "Johnny Thomson",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 36
+        },
+        {
+          "driver_id": "christie",
+          "name": "Bob Christie",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 37
+        },
+        {
+          "driver_id": "weyant",
+          "name": "Chuck Weyant",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 38
+        },
+        {
+          "driver_id": "bettenhausen",
+          "name": "Tony Bettenhausen",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 39
+        },
+        {
+          "driver_id": "parsons",
+          "name": "Johnnie Parsons",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 40
+        },
+        {
+          "driver_id": "freeland",
+          "name": "Don Freeland",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 41
+        },
+        {
+          "driver_id": "castellotti",
+          "name": "Eugenio Castellotti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 42
+        },
+        {
+          "driver_id": "scarlatti",
+          "name": "Giorgio Scarlatti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 43
+        },
+        {
+          "driver_id": "flockhart",
+          "name": "Ron Flockhart",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 44
+        },
+        {
+          "driver_id": "gould",
+          "name": "Horace Gould",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 45
+        },
+        {
+          "driver_id": "reece",
+          "name": "Jimmy Reece",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 46
+        },
+        {
+          "driver_id": "edmunds",
+          "name": "Don Edmunds",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 47
+        },
+        {
+          "driver_id": "tolan",
+          "name": "Johnnie Tolan",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 48
+        },
+        {
+          "driver_id": "herman",
+          "name": "Al Herman",
+          "constructors": [
+            "Dunn"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 49
+        },
+        {
+          "driver_id": "agabashian",
+          "name": "Fred Agabashian",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 50
+        },
+        {
+          "driver_id": "sachs",
+          "name": "Eddie Sachs",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 51
+        },
+        {
+          "driver_id": "magill",
+          "name": "Mike Magill",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 52
+        },
+        {
+          "driver_id": "johnson",
+          "name": "Eddie Johnson",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 53
+        },
+        {
+          "driver_id": "cheesbourg",
+          "name": "Bill Cheesbourg",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 54
+        },
+        {
+          "driver_id": "keller",
+          "name": "Al Keller",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 55
+        },
+        {
+          "driver_id": "daywalt",
+          "name": "Jimmy Daywalt",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 56
+        },
+        {
+          "driver_id": "elisian",
+          "name": "Ed Elisian",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 57
+        },
+        {
+          "driver_id": "ward",
+          "name": "Rodger Ward",
+          "constructors": [
+            "Lesovsky"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 58
+        },
+        {
+          "driver_id": "ruttman",
+          "name": "Troy Ruttman",
+          "constructors": [
+            "Watson"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 59
+        },
+        {
+          "driver_id": "russo",
+          "name": "Eddie Russo",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 60
+        },
+        {
+          "driver_id": "george",
+          "name": "Elmer George",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 61
+        },
+        {
+          "driver_id": "mackay-fraser",
+          "name": "Herbert MacKay-Fraser",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 62
+        },
+        {
+          "driver_id": "fairman",
+          "name": "Jack Fairman",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 63
+        },
+        {
+          "driver_id": "leston",
+          "name": "Les Leston",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 64
+        }
+      ],
+      "constructor_standings": []
+    },
+    {
+      "round": 6,
+      "race_name": "German Grand Prix",
+      "race_slug": "german-grand-prix",
+      "date": "1957-08-04",
+      "driver_standings": [
+        {
+          "driver_id": "fangio",
+          "name": "Juan Fangio",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 34.0,
+          "points": 34.0,
+          "net_points": 34.0,
+          "wins": 4,
+          "podiums": 4,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "musso",
+          "name": "Luigi Musso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "hawthorn",
+          "name": "Mike Hawthorn",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "Vanwall"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Maserati",
+            "Vanwall"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "hanks",
+          "name": "Sam Hanks",
+          "constructors": [
+            "Epperly"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "collins",
+          "name": "Peter Collins",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "rathmann",
+          "name": "Jim Rathmann",
+          "constructors": [
+            "Epperly"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "behra",
+          "name": "Jean Behra",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "schell",
+          "name": "Harry Schell",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "menditeguy",
+          "name": "Carlos Menditeguy",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "bryan",
+          "name": "Jimmy Bryan",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "lewis-evans",
+          "name": "Stuart Lewis-Evans",
+          "constructors": [
+            "Connaught",
+            "Vanwall"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "paul_russo",
+          "name": "Paul Russo",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "linden",
+          "name": "Andy Linden",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "salvadori",
+          "name": "Roy Salvadori",
+          "constructors": [
+            "Vanwall",
+            "Cooper"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "portago",
+          "name": "Alfonso de Portago",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "gonzalez",
+          "name": "José Froilán González",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "perdisa",
+          "name": "Cesare Perdisa",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "boyd",
+          "name": "Johnny Boyd",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "gerard",
+          "name": "Bob Gerard",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "teague",
+          "name": "Marshall Teague",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "macdowel",
+          "name": "Mike MacDowel",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "bueb",
+          "name": "Ivor Bueb",
+          "constructors": [
+            "Connaught",
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "connor",
+          "name": "Pat O'Connor",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "tomaso",
+          "name": "Alessandro de Tomaso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "veith",
+          "name": "Bob Veith",
+          "constructors": [
+            "Phillips"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "piotti",
+          "name": "Luigi Piotti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "scarlatti",
+          "name": "Giorgio Scarlatti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "hartley",
+          "name": "Gene Hartley",
+          "constructors": [
+            "Lesovsky"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        },
+        {
+          "driver_id": "turner",
+          "name": "Jack Turner",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 36
+        },
+        {
+          "driver_id": "halford",
+          "name": "Bruce Halford",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 37
+        },
+        {
+          "driver_id": "thomson",
+          "name": "Johnny Thomson",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 38
+        },
+        {
+          "driver_id": "barth",
+          "name": "Edgar Barth",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 39
+        },
+        {
+          "driver_id": "christie",
+          "name": "Bob Christie",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 40
+        },
+        {
+          "driver_id": "naylor",
+          "name": "Brian Naylor",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 41
+        },
+        {
+          "driver_id": "weyant",
+          "name": "Chuck Weyant",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 42
+        },
+        {
+          "driver_id": "beaufort",
+          "name": "Carel Godin de Beaufort",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 43
+        },
+        {
+          "driver_id": "bettenhausen",
+          "name": "Tony Bettenhausen",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 44
+        },
+        {
+          "driver_id": "marsh",
+          "name": "Tony Marsh",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 45
+        },
+        {
+          "driver_id": "parsons",
+          "name": "Johnnie Parsons",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 46
+        },
+        {
+          "driver_id": "freeland",
+          "name": "Don Freeland",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 47
+        },
+        {
+          "driver_id": "castellotti",
+          "name": "Eugenio Castellotti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 48
+        },
+        {
+          "driver_id": "flockhart",
+          "name": "Ron Flockhart",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 49
+        },
+        {
+          "driver_id": "gould",
+          "name": "Horace Gould",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 50
+        },
+        {
+          "driver_id": "reece",
+          "name": "Jimmy Reece",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 51
+        },
+        {
+          "driver_id": "edmunds",
+          "name": "Don Edmunds",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 52
+        },
+        {
+          "driver_id": "tolan",
+          "name": "Johnnie Tolan",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 53
+        },
+        {
+          "driver_id": "herman",
+          "name": "Al Herman",
+          "constructors": [
+            "Dunn"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 54
+        },
+        {
+          "driver_id": "agabashian",
+          "name": "Fred Agabashian",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 55
+        },
+        {
+          "driver_id": "sachs",
+          "name": "Eddie Sachs",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 56
+        },
+        {
+          "driver_id": "magill",
+          "name": "Mike Magill",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 57
+        },
+        {
+          "driver_id": "johnson",
+          "name": "Eddie Johnson",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 58
+        },
+        {
+          "driver_id": "cheesbourg",
+          "name": "Bill Cheesbourg",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 59
+        },
+        {
+          "driver_id": "keller",
+          "name": "Al Keller",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 60
+        },
+        {
+          "driver_id": "daywalt",
+          "name": "Jimmy Daywalt",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 61
+        },
+        {
+          "driver_id": "elisian",
+          "name": "Ed Elisian",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 62
+        },
+        {
+          "driver_id": "ward",
+          "name": "Rodger Ward",
+          "constructors": [
+            "Lesovsky"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 63
+        },
+        {
+          "driver_id": "ruttman",
+          "name": "Troy Ruttman",
+          "constructors": [
+            "Watson"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 64
+        },
+        {
+          "driver_id": "russo",
+          "name": "Eddie Russo",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 65
+        },
+        {
+          "driver_id": "george",
+          "name": "Elmer George",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 66
+        },
+        {
+          "driver_id": "mackay-fraser",
+          "name": "Herbert MacKay-Fraser",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 67
+        },
+        {
+          "driver_id": "fairman",
+          "name": "Jack Fairman",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 68
+        },
+        {
+          "driver_id": "leston",
+          "name": "Les Leston",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 69
+        },
+        {
+          "driver_id": "herrmann",
+          "name": "Hans Herrmann",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 70
+        },
+        {
+          "driver_id": "maglioli",
+          "name": "Umberto Maglioli",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 71
+        },
+        {
+          "driver_id": "godia",
+          "name": "Paco Godia",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 72
+        },
+        {
+          "driver_id": "england",
+          "name": "Paul England",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 73
+        },
+        {
+          "driver_id": "gibson",
+          "name": "Dick Gibson",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 74
+        }
+      ],
+      "constructor_standings": []
+    },
+    {
+      "round": 7,
+      "race_name": "Pescara Grand Prix",
+      "race_slug": "pescara-grand-prix",
+      "date": "1957-08-18",
+      "driver_standings": [
+        {
+          "driver_id": "fangio",
+          "name": "Juan Fangio",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 40.0,
+          "points": 40.0,
+          "net_points": 40.0,
+          "wins": 4,
+          "podiums": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Maserati",
+            "Vanwall"
+          ],
+          "gross_points": 17.0,
+          "points": 17.0,
+          "net_points": 17.0,
+          "wins": 2,
+          "podiums": 2,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "musso",
+          "name": "Luigi Musso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "hawthorn",
+          "name": "Mike Hawthorn",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "Vanwall"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "schell",
+          "name": "Harry Schell",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "hanks",
+          "name": "Sam Hanks",
+          "constructors": [
+            "Epperly"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "collins",
+          "name": "Peter Collins",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "rathmann",
+          "name": "Jim Rathmann",
+          "constructors": [
+            "Epperly"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "behra",
+          "name": "Jean Behra",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "lewis-evans",
+          "name": "Stuart Lewis-Evans",
+          "constructors": [
+            "Connaught",
+            "Vanwall"
+          ],
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "menditeguy",
+          "name": "Carlos Menditeguy",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "bryan",
+          "name": "Jimmy Bryan",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "paul_russo",
+          "name": "Paul Russo",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "linden",
+          "name": "Andy Linden",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "salvadori",
+          "name": "Roy Salvadori",
+          "constructors": [
+            "Vanwall",
+            "Cooper"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "portago",
+          "name": "Alfonso de Portago",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "gonzalez",
+          "name": "José Froilán González",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "scarlatti",
+          "name": "Giorgio Scarlatti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "perdisa",
+          "name": "Cesare Perdisa",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "boyd",
+          "name": "Johnny Boyd",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "gerard",
+          "name": "Bob Gerard",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "teague",
+          "name": "Marshall Teague",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "macdowel",
+          "name": "Mike MacDowel",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "bueb",
+          "name": "Ivor Bueb",
+          "constructors": [
+            "Connaught",
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "connor",
+          "name": "Pat O'Connor",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "tomaso",
+          "name": "Alessandro de Tomaso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "veith",
+          "name": "Bob Veith",
+          "constructors": [
+            "Phillips"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "piotti",
+          "name": "Luigi Piotti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "hartley",
+          "name": "Gene Hartley",
+          "constructors": [
+            "Lesovsky"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        },
+        {
+          "driver_id": "turner",
+          "name": "Jack Turner",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 36
+        },
+        {
+          "driver_id": "halford",
+          "name": "Bruce Halford",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 37
+        },
+        {
+          "driver_id": "thomson",
+          "name": "Johnny Thomson",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 38
+        },
+        {
+          "driver_id": "barth",
+          "name": "Edgar Barth",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 39
+        },
+        {
+          "driver_id": "christie",
+          "name": "Bob Christie",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 40
+        },
+        {
+          "driver_id": "naylor",
+          "name": "Brian Naylor",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 41
+        },
+        {
+          "driver_id": "weyant",
+          "name": "Chuck Weyant",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 42
+        },
+        {
+          "driver_id": "beaufort",
+          "name": "Carel Godin de Beaufort",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 43
+        },
+        {
+          "driver_id": "bettenhausen",
+          "name": "Tony Bettenhausen",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 44
+        },
+        {
+          "driver_id": "marsh",
+          "name": "Tony Marsh",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 45
+        },
+        {
+          "driver_id": "parsons",
+          "name": "Johnnie Parsons",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 46
+        },
+        {
+          "driver_id": "freeland",
+          "name": "Don Freeland",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 47
+        },
+        {
+          "driver_id": "castellotti",
+          "name": "Eugenio Castellotti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 48
+        },
+        {
+          "driver_id": "flockhart",
+          "name": "Ron Flockhart",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 49
+        },
+        {
+          "driver_id": "gould",
+          "name": "Horace Gould",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 50
+        },
+        {
+          "driver_id": "reece",
+          "name": "Jimmy Reece",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 51
+        },
+        {
+          "driver_id": "edmunds",
+          "name": "Don Edmunds",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 52
+        },
+        {
+          "driver_id": "tolan",
+          "name": "Johnnie Tolan",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 53
+        },
+        {
+          "driver_id": "herman",
+          "name": "Al Herman",
+          "constructors": [
+            "Dunn"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 54
+        },
+        {
+          "driver_id": "agabashian",
+          "name": "Fred Agabashian",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 55
+        },
+        {
+          "driver_id": "sachs",
+          "name": "Eddie Sachs",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 56
+        },
+        {
+          "driver_id": "magill",
+          "name": "Mike Magill",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 57
+        },
+        {
+          "driver_id": "johnson",
+          "name": "Eddie Johnson",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 58
+        },
+        {
+          "driver_id": "cheesbourg",
+          "name": "Bill Cheesbourg",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 59
+        },
+        {
+          "driver_id": "keller",
+          "name": "Al Keller",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 60
+        },
+        {
+          "driver_id": "daywalt",
+          "name": "Jimmy Daywalt",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 61
+        },
+        {
+          "driver_id": "elisian",
+          "name": "Ed Elisian",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 62
+        },
+        {
+          "driver_id": "ward",
+          "name": "Rodger Ward",
+          "constructors": [
+            "Lesovsky"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 63
+        },
+        {
+          "driver_id": "ruttman",
+          "name": "Troy Ruttman",
+          "constructors": [
+            "Watson"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 64
+        },
+        {
+          "driver_id": "russo",
+          "name": "Eddie Russo",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 65
+        },
+        {
+          "driver_id": "george",
+          "name": "Elmer George",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 66
+        },
+        {
+          "driver_id": "mackay-fraser",
+          "name": "Herbert MacKay-Fraser",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 67
+        },
+        {
+          "driver_id": "fairman",
+          "name": "Jack Fairman",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 68
+        },
+        {
+          "driver_id": "leston",
+          "name": "Les Leston",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 69
+        },
+        {
+          "driver_id": "herrmann",
+          "name": "Hans Herrmann",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 70
+        },
+        {
+          "driver_id": "maglioli",
+          "name": "Umberto Maglioli",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 71
+        },
+        {
+          "driver_id": "godia",
+          "name": "Paco Godia",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 72
+        },
+        {
+          "driver_id": "england",
+          "name": "Paul England",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 73
+        },
+        {
+          "driver_id": "gibson",
+          "name": "Dick Gibson",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 74
+        }
+      ],
+      "constructor_standings": []
+    },
+    {
+      "round": 8,
+      "race_name": "Italian Grand Prix",
+      "race_slug": "italian-grand-prix",
+      "date": "1957-09-08",
+      "driver_standings": [
+        {
+          "driver_id": "fangio",
+          "name": "Juan Fangio",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 46.0,
+          "points": 40.0,
+          "net_points": 40.0,
+          "wins": 4,
+          "podiums": 6,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "moss",
+          "name": "Stirling Moss",
+          "constructors": [
+            "Maserati",
+            "Vanwall"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 3,
+          "podiums": 3,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "musso",
+          "name": "Luigi Musso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "hawthorn",
+          "name": "Mike Hawthorn",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "brooks",
+          "name": "Tony Brooks",
+          "constructors": [
+            "Vanwall"
+          ],
+          "gross_points": 11.0,
+          "points": 11.0,
+          "net_points": 11.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "gregory",
+          "name": "Masten Gregory",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "schell",
+          "name": "Harry Schell",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "hanks",
+          "name": "Sam Hanks",
+          "constructors": [
+            "Epperly"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "collins",
+          "name": "Peter Collins",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "rathmann",
+          "name": "Jim Rathmann",
+          "constructors": [
+            "Epperly"
+          ],
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "behra",
+          "name": "Jean Behra",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "lewis-evans",
+          "name": "Stuart Lewis-Evans",
+          "constructors": [
+            "Connaught",
+            "Vanwall"
+          ],
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "trintignant",
+          "name": "Maurice Trintignant",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "trips",
+          "name": "Wolfgang von Trips",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "menditeguy",
+          "name": "Carlos Menditeguy",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "bryan",
+          "name": "Jimmy Bryan",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "paul_russo",
+          "name": "Paul Russo",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "linden",
+          "name": "Andy Linden",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "salvadori",
+          "name": "Roy Salvadori",
+          "constructors": [
+            "Vanwall",
+            "Cooper"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "scarlatti",
+          "name": "Giorgio Scarlatti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "portago",
+          "name": "Alfonso de Portago",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "gonzalez",
+          "name": "José Froilán González",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "jack_brabham",
+          "name": "Jack Brabham",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        },
+        {
+          "driver_id": "perdisa",
+          "name": "Cesare Perdisa",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 24
+        },
+        {
+          "driver_id": "boyd",
+          "name": "Johnny Boyd",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 25
+        },
+        {
+          "driver_id": "gerard",
+          "name": "Bob Gerard",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 26
+        },
+        {
+          "driver_id": "bonnier",
+          "name": "Jo Bonnier",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 27
+        },
+        {
+          "driver_id": "teague",
+          "name": "Marshall Teague",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 28
+        },
+        {
+          "driver_id": "macdowel",
+          "name": "Mike MacDowel",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 29
+        },
+        {
+          "driver_id": "bueb",
+          "name": "Ivor Bueb",
+          "constructors": [
+            "Connaught",
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 30
+        },
+        {
+          "driver_id": "connor",
+          "name": "Pat O'Connor",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 31
+        },
+        {
+          "driver_id": "tomaso",
+          "name": "Alessandro de Tomaso",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 32
+        },
+        {
+          "driver_id": "veith",
+          "name": "Bob Veith",
+          "constructors": [
+            "Phillips"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 33
+        },
+        {
+          "driver_id": "godia",
+          "name": "Paco Godia",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 34
+        },
+        {
+          "driver_id": "piotti",
+          "name": "Luigi Piotti",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 35
+        },
+        {
+          "driver_id": "gould",
+          "name": "Horace Gould",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 36
+        },
+        {
+          "driver_id": "hartley",
+          "name": "Gene Hartley",
+          "constructors": [
+            "Lesovsky"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 37
+        },
+        {
+          "driver_id": "turner",
+          "name": "Jack Turner",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 38
+        },
+        {
+          "driver_id": "halford",
+          "name": "Bruce Halford",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 39
+        },
+        {
+          "driver_id": "volonterio",
+          "name": "Ottorino Volonterio",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 40
+        },
+        {
+          "driver_id": "simon",
+          "name": "André Simon",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 41
+        },
+        {
+          "driver_id": "thomson",
+          "name": "Johnny Thomson",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 42
+        },
+        {
+          "driver_id": "barth",
+          "name": "Edgar Barth",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 43
+        },
+        {
+          "driver_id": "christie",
+          "name": "Bob Christie",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 44
+        },
+        {
+          "driver_id": "naylor",
+          "name": "Brian Naylor",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 45
+        },
+        {
+          "driver_id": "weyant",
+          "name": "Chuck Weyant",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 46
+        },
+        {
+          "driver_id": "beaufort",
+          "name": "Carel Godin de Beaufort",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 47
+        },
+        {
+          "driver_id": "bettenhausen",
+          "name": "Tony Bettenhausen",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 48
+        },
+        {
+          "driver_id": "marsh",
+          "name": "Tony Marsh",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 49
+        },
+        {
+          "driver_id": "parsons",
+          "name": "Johnnie Parsons",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 50
+        },
+        {
+          "driver_id": "freeland",
+          "name": "Don Freeland",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 51
+        },
+        {
+          "driver_id": "castellotti",
+          "name": "Eugenio Castellotti",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 52
+        },
+        {
+          "driver_id": "flockhart",
+          "name": "Ron Flockhart",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 53
+        },
+        {
+          "driver_id": "reece",
+          "name": "Jimmy Reece",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 54
+        },
+        {
+          "driver_id": "edmunds",
+          "name": "Don Edmunds",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 55
+        },
+        {
+          "driver_id": "tolan",
+          "name": "Johnnie Tolan",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 56
+        },
+        {
+          "driver_id": "herman",
+          "name": "Al Herman",
+          "constructors": [
+            "Dunn"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 57
+        },
+        {
+          "driver_id": "agabashian",
+          "name": "Fred Agabashian",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 58
+        },
+        {
+          "driver_id": "sachs",
+          "name": "Eddie Sachs",
+          "constructors": [
+            "Kuzma"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 59
+        },
+        {
+          "driver_id": "magill",
+          "name": "Mike Magill",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 60
+        },
+        {
+          "driver_id": "johnson",
+          "name": "Eddie Johnson",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 61
+        },
+        {
+          "driver_id": "cheesbourg",
+          "name": "Bill Cheesbourg",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 62
+        },
+        {
+          "driver_id": "keller",
+          "name": "Al Keller",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 63
+        },
+        {
+          "driver_id": "daywalt",
+          "name": "Jimmy Daywalt",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 64
+        },
+        {
+          "driver_id": "elisian",
+          "name": "Ed Elisian",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 65
+        },
+        {
+          "driver_id": "ward",
+          "name": "Rodger Ward",
+          "constructors": [
+            "Lesovsky"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 66
+        },
+        {
+          "driver_id": "ruttman",
+          "name": "Troy Ruttman",
+          "constructors": [
+            "Watson"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 67
+        },
+        {
+          "driver_id": "russo",
+          "name": "Eddie Russo",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 68
+        },
+        {
+          "driver_id": "george",
+          "name": "Elmer George",
+          "constructors": [
+            "Kurtis Kraft"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 69
+        },
+        {
+          "driver_id": "mackay-fraser",
+          "name": "Herbert MacKay-Fraser",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 70
+        },
+        {
+          "driver_id": "fairman",
+          "name": "Jack Fairman",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 71
+        },
+        {
+          "driver_id": "leston",
+          "name": "Les Leston",
+          "constructors": [
+            "BRM"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 72
+        },
+        {
+          "driver_id": "herrmann",
+          "name": "Hans Herrmann",
+          "constructors": [
+            "Maserati"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 73
+        },
+        {
+          "driver_id": "maglioli",
+          "name": "Umberto Maglioli",
+          "constructors": [
+            "Porsche"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 74
+        },
+        {
+          "driver_id": "england",
+          "name": "Paul England",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 75
+        },
+        {
+          "driver_id": "gibson",
+          "name": "Dick Gibson",
+          "constructors": [
+            "Cooper"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 76
+        }
+      ],
+      "constructor_standings": []
+    }
+  ],
+  "final_driver_standings": [
+    {
+      "driver_id": "fangio",
+      "name": "Juan Fangio",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 46.0,
+      "points": 40.0,
+      "net_points": 40.0,
+      "wins": 4,
+      "podiums": 6,
+      "excluded": false,
+      "position": 1
+    },
+    {
+      "driver_id": "moss",
+      "name": "Stirling Moss",
+      "constructors": [
+        "Maserati",
+        "Vanwall"
+      ],
+      "gross_points": 25.0,
+      "points": 25.0,
+      "net_points": 25.0,
+      "wins": 3,
+      "podiums": 3,
+      "excluded": false,
+      "position": 2
+    },
+    {
+      "driver_id": "musso",
+      "name": "Luigi Musso",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 16.0,
+      "points": 16.0,
+      "net_points": 16.0,
+      "wins": 0,
+      "podiums": 2,
+      "excluded": false,
+      "position": 3
+    },
+    {
+      "driver_id": "hawthorn",
+      "name": "Mike Hawthorn",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 13.0,
+      "points": 13.0,
+      "net_points": 13.0,
+      "wins": 0,
+      "podiums": 2,
+      "excluded": false,
+      "position": 4
+    },
+    {
+      "driver_id": "brooks",
+      "name": "Tony Brooks",
+      "constructors": [
+        "Vanwall"
+      ],
+      "gross_points": 11.0,
+      "points": 11.0,
+      "net_points": 11.0,
+      "wins": 1,
+      "podiums": 2,
+      "excluded": false,
+      "position": 5
+    },
+    {
+      "driver_id": "gregory",
+      "name": "Masten Gregory",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 10.0,
+      "points": 10.0,
+      "net_points": 10.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 6
+    },
+    {
+      "driver_id": "schell",
+      "name": "Harry Schell",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 10.0,
+      "points": 10.0,
+      "net_points": 10.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 7
+    },
+    {
+      "driver_id": "hanks",
+      "name": "Sam Hanks",
+      "constructors": [
+        "Epperly"
+      ],
+      "gross_points": 8.0,
+      "points": 8.0,
+      "net_points": 8.0,
+      "wins": 1,
+      "podiums": 1,
+      "excluded": false,
+      "position": 8
+    },
+    {
+      "driver_id": "collins",
+      "name": "Peter Collins",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 8.0,
+      "points": 8.0,
+      "net_points": 8.0,
+      "wins": 0,
+      "podiums": 2,
+      "excluded": false,
+      "position": 9
+    },
+    {
+      "driver_id": "rathmann",
+      "name": "Jim Rathmann",
+      "constructors": [
+        "Epperly"
+      ],
+      "gross_points": 7.0,
+      "points": 7.0,
+      "net_points": 7.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 10
+    },
+    {
+      "driver_id": "behra",
+      "name": "Jean Behra",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 6.0,
+      "points": 6.0,
+      "net_points": 6.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 11
+    },
+    {
+      "driver_id": "lewis-evans",
+      "name": "Stuart Lewis-Evans",
+      "constructors": [
+        "Connaught",
+        "Vanwall"
+      ],
+      "gross_points": 5.0,
+      "points": 5.0,
+      "net_points": 5.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 12
+    },
+    {
+      "driver_id": "trintignant",
+      "name": "Maurice Trintignant",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 5.0,
+      "points": 5.0,
+      "net_points": 5.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 13
+    },
+    {
+      "driver_id": "trips",
+      "name": "Wolfgang von Trips",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 4.0,
+      "points": 4.0,
+      "net_points": 4.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 14
+    },
+    {
+      "driver_id": "menditeguy",
+      "name": "Carlos Menditeguy",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 4.0,
+      "points": 4.0,
+      "net_points": 4.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 15
+    },
+    {
+      "driver_id": "bryan",
+      "name": "Jimmy Bryan",
+      "constructors": [
+        "Kuzma"
+      ],
+      "gross_points": 4.0,
+      "points": 4.0,
+      "net_points": 4.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 16
+    },
+    {
+      "driver_id": "paul_russo",
+      "name": "Paul Russo",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 3.0,
+      "points": 3.0,
+      "net_points": 3.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 17
+    },
+    {
+      "driver_id": "linden",
+      "name": "Andy Linden",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 2.0,
+      "points": 2.0,
+      "net_points": 2.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 18
+    },
+    {
+      "driver_id": "salvadori",
+      "name": "Roy Salvadori",
+      "constructors": [
+        "Vanwall",
+        "Cooper"
+      ],
+      "gross_points": 2.0,
+      "points": 2.0,
+      "net_points": 2.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 19
+    },
+    {
+      "driver_id": "scarlatti",
+      "name": "Giorgio Scarlatti",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 1.0,
+      "points": 1.0,
+      "net_points": 1.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 20
+    },
+    {
+      "driver_id": "portago",
+      "name": "Alfonso de Portago",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 1.0,
+      "points": 1.0,
+      "net_points": 1.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 21
+    },
+    {
+      "driver_id": "gonzalez",
+      "name": "José Froilán González",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 1.0,
+      "points": 1.0,
+      "net_points": 1.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 22
+    },
+    {
+      "driver_id": "jack_brabham",
+      "name": "Jack Brabham",
+      "constructors": [
+        "Cooper"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 23
+    },
+    {
+      "driver_id": "perdisa",
+      "name": "Cesare Perdisa",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 24
+    },
+    {
+      "driver_id": "boyd",
+      "name": "Johnny Boyd",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 25
+    },
+    {
+      "driver_id": "gerard",
+      "name": "Bob Gerard",
+      "constructors": [
+        "Cooper"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 26
+    },
+    {
+      "driver_id": "bonnier",
+      "name": "Jo Bonnier",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 27
+    },
+    {
+      "driver_id": "teague",
+      "name": "Marshall Teague",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 28
+    },
+    {
+      "driver_id": "macdowel",
+      "name": "Mike MacDowel",
+      "constructors": [
+        "Cooper"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 29
+    },
+    {
+      "driver_id": "bueb",
+      "name": "Ivor Bueb",
+      "constructors": [
+        "Connaught",
+        "Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 30
+    },
+    {
+      "driver_id": "connor",
+      "name": "Pat O'Connor",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 31
+    },
+    {
+      "driver_id": "tomaso",
+      "name": "Alessandro de Tomaso",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 32
+    },
+    {
+      "driver_id": "veith",
+      "name": "Bob Veith",
+      "constructors": [
+        "Phillips"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 33
+    },
+    {
+      "driver_id": "godia",
+      "name": "Paco Godia",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 34
+    },
+    {
+      "driver_id": "piotti",
+      "name": "Luigi Piotti",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 35
+    },
+    {
+      "driver_id": "gould",
+      "name": "Horace Gould",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 36
+    },
+    {
+      "driver_id": "hartley",
+      "name": "Gene Hartley",
+      "constructors": [
+        "Lesovsky"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 37
+    },
+    {
+      "driver_id": "turner",
+      "name": "Jack Turner",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 38
+    },
+    {
+      "driver_id": "halford",
+      "name": "Bruce Halford",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 39
+    },
+    {
+      "driver_id": "volonterio",
+      "name": "Ottorino Volonterio",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 40
+    },
+    {
+      "driver_id": "simon",
+      "name": "André Simon",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 41
+    },
+    {
+      "driver_id": "thomson",
+      "name": "Johnny Thomson",
+      "constructors": [
+        "Kuzma"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 42
+    },
+    {
+      "driver_id": "barth",
+      "name": "Edgar Barth",
+      "constructors": [
+        "Porsche"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 43
+    },
+    {
+      "driver_id": "christie",
+      "name": "Bob Christie",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 44
+    },
+    {
+      "driver_id": "naylor",
+      "name": "Brian Naylor",
+      "constructors": [
+        "Cooper"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 45
+    },
+    {
+      "driver_id": "weyant",
+      "name": "Chuck Weyant",
+      "constructors": [
+        "Kuzma"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 46
+    },
+    {
+      "driver_id": "beaufort",
+      "name": "Carel Godin de Beaufort",
+      "constructors": [
+        "Porsche"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 47
+    },
+    {
+      "driver_id": "bettenhausen",
+      "name": "Tony Bettenhausen",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 48
+    },
+    {
+      "driver_id": "marsh",
+      "name": "Tony Marsh",
+      "constructors": [
+        "Cooper"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 49
+    },
+    {
+      "driver_id": "parsons",
+      "name": "Johnnie Parsons",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 50
+    },
+    {
+      "driver_id": "freeland",
+      "name": "Don Freeland",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 51
+    },
+    {
+      "driver_id": "castellotti",
+      "name": "Eugenio Castellotti",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 52
+    },
+    {
+      "driver_id": "flockhart",
+      "name": "Ron Flockhart",
+      "constructors": [
+        "BRM"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 53
+    },
+    {
+      "driver_id": "reece",
+      "name": "Jimmy Reece",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 54
+    },
+    {
+      "driver_id": "edmunds",
+      "name": "Don Edmunds",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 55
+    },
+    {
+      "driver_id": "tolan",
+      "name": "Johnnie Tolan",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 56
+    },
+    {
+      "driver_id": "herman",
+      "name": "Al Herman",
+      "constructors": [
+        "Dunn"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 57
+    },
+    {
+      "driver_id": "agabashian",
+      "name": "Fred Agabashian",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 58
+    },
+    {
+      "driver_id": "sachs",
+      "name": "Eddie Sachs",
+      "constructors": [
+        "Kuzma"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 59
+    },
+    {
+      "driver_id": "magill",
+      "name": "Mike Magill",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 60
+    },
+    {
+      "driver_id": "johnson",
+      "name": "Eddie Johnson",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 61
+    },
+    {
+      "driver_id": "cheesbourg",
+      "name": "Bill Cheesbourg",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 62
+    },
+    {
+      "driver_id": "keller",
+      "name": "Al Keller",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 63
+    },
+    {
+      "driver_id": "daywalt",
+      "name": "Jimmy Daywalt",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 64
+    },
+    {
+      "driver_id": "elisian",
+      "name": "Ed Elisian",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 65
+    },
+    {
+      "driver_id": "ward",
+      "name": "Rodger Ward",
+      "constructors": [
+        "Lesovsky"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 66
+    },
+    {
+      "driver_id": "ruttman",
+      "name": "Troy Ruttman",
+      "constructors": [
+        "Watson"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 67
+    },
+    {
+      "driver_id": "russo",
+      "name": "Eddie Russo",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 68
+    },
+    {
+      "driver_id": "george",
+      "name": "Elmer George",
+      "constructors": [
+        "Kurtis Kraft"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 69
+    },
+    {
+      "driver_id": "mackay-fraser",
+      "name": "Herbert MacKay-Fraser",
+      "constructors": [
+        "BRM"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 70
+    },
+    {
+      "driver_id": "fairman",
+      "name": "Jack Fairman",
+      "constructors": [
+        "BRM"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 71
+    },
+    {
+      "driver_id": "leston",
+      "name": "Les Leston",
+      "constructors": [
+        "BRM"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 72
+    },
+    {
+      "driver_id": "herrmann",
+      "name": "Hans Herrmann",
+      "constructors": [
+        "Maserati"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 73
+    },
+    {
+      "driver_id": "maglioli",
+      "name": "Umberto Maglioli",
+      "constructors": [
+        "Porsche"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 74
+    },
+    {
+      "driver_id": "england",
+      "name": "Paul England",
+      "constructors": [
+        "Cooper"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 75
+    },
+    {
+      "driver_id": "gibson",
+      "name": "Dick Gibson",
+      "constructors": [
+        "Cooper"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 76
+    }
+  ],
+  "final_constructor_standings": []
+}

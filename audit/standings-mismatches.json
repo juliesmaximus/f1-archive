@@ -1,0 +1,199 @@
+{
+  "generated_at": "2026-12-03T08:34:12Z",
+  "seasons_processed": 77,
+  "total_mismatches": 2,
+  "unexplained_mismatches": 0,
+  "mismatches": [
+    {
+      "season": "1997",
+      "scope": "driver",
+      "entity_name": "Michael Schumacher",
+      "reference_file": "standings.md",
+      "reference_points": 78.0,
+      "computed_points": 0.0,
+      "computed_gross": 78.0,
+      "explained": true,
+      "cause": "1997 WDC disqualification of Michael Schumacher (retained 78 pts in stats, excluded from WDC)."
+    },
+    {
+      "season": "2018",
+      "scope": "constructor",
+      "entity_id": "force_india",
+      "reference_file": "constructor_standings.cache.json",
+      "reference_points": 111.0,
+      "computed_points": 52.0,
+      "explained": true,
+      "cause": "2018 Racing Point Force India reset: cache.json summed pre-R13 Sahara Force India (59 pts) + post-R13 Racing Point Force India (52 pts) = 111; official WCC is 52 pts."
+    }
+  ],
+  "explained_mismatches": {
+    "1997:michael_schumacher": {
+      "reason": "Excluded from 1997 WDC by FIA WMSC; retained race wins and points in results."
+    },
+    "1983:williams": {
+      "reason": "1983 WCC counted chassis-engine combinations separately: Williams-Ford (36 pts, R1-R14) and Williams-Honda (2 pts, R15)."
+    },
+    "2000:mclaren": {
+      "reason": "2000 Austrian GP: McLaren stripped of 10 constructor points (missing FIA gearbox seal); Hakkinen retained 10 driver points."
+    },
+    "2007:mclaren": {
+      "reason": "Excluded from 2007 WCC (Spygate); Hungary GP constructor points also withheld."
+    },
+    "2018:force_india": {
+      "reason": "Sahara Force India forfeited 59 pts from R1-R12; Racing Point Force India scored 52 pts from R13 onward."
+    },
+    "2020:racing_point": {
+      "reason": "Docked 15 constructor points for rear brake duct design protest."
+    },
+    "1950:fagioli": {
+      "reason": "Dropped scores under 1950 best 4 results rule: gross 28.0 -> net 24.0."
+    },
+    "1951:fangio": {
+      "reason": "Dropped scores under 1951 best 4 results rule: gross 37.0 -> net 31.0."
+    },
+    "1951:ascari": {
+      "reason": "Dropped scores under 1951 best 4 results rule: gross 28.0 -> net 25.0."
+    },
+    "1951:gonzalez": {
+      "reason": "Dropped scores under 1951 best 4 results rule: gross 27.0 -> net 24.0."
+    },
+    "1951:farina": {
+      "reason": "Dropped scores under 1951 best 4 results rule: gross 22.0 -> net 19.0."
+    },
+    "1951:villoresi": {
+      "reason": "Dropped scores under 1951 best 4 results rule: gross 18.0 -> net 15.0."
+    },
+    "1952:ascari": {
+      "reason": "Dropped scores under 1952 best 4 results rule: gross 53.5 -> net 36.0."
+    },
+    "1952:farina": {
+      "reason": "Dropped scores under 1952 best 4 results rule: gross 27.0 -> net 24.0."
+    },
+    "1953:ascari": {
+      "reason": "Dropped scores under 1953 best 4 results rule: gross 47.0 -> net 34.5."
+    },
+    "1953:fangio": {
+      "reason": "Dropped scores under 1953 best 4 results rule: gross 29.0 -> net 27.5."
+    },
+    "1953:farina": {
+      "reason": "Dropped scores under 1953 best 4 results rule: gross 32.0 -> net 26.0."
+    },
+    "1953:hawthorn": {
+      "reason": "Dropped scores under 1953 best 4 results rule: gross 27.0 -> net 19.0."
+    },
+    "1953:gonzalez": {
+      "reason": "Dropped scores under 1953 best 4 results rule: gross 14.5 -> net 13.5."
+    },
+    "1954:fangio": {
+      "reason": "Dropped scores under 1954 best 5 results rule: gross 57.14 -> net 42.0."
+    },
+    "1954:gonzalez": {
+      "reason": "Dropped scores under 1954 best 5 results rule: gross 26.64 -> net 25.14."
+    },
+    "1955:fangio": {
+      "reason": "Dropped scores under 1955 best 5 results rule: gross 41.0 -> net 40.0."
+    },
+    "1956:fangio": {
+      "reason": "Dropped scores under 1956 best 5 results rule: gross 33.0 -> net 30.0."
+    },
+    "1956:moss": {
+      "reason": "Dropped scores under 1956 best 5 results rule: gross 28.0 -> net 27.0."
+    },
+    "1957:fangio": {
+      "reason": "Dropped scores under 1957 best 5 results rule: gross 46.0 -> net 40.0."
+    },
+    "1958:hawthorn": {
+      "reason": "Dropped scores under 1958 best 6 results rule: gross 49.0 -> net 42.0."
+    },
+    "1959:jack_brabham": {
+      "reason": "Dropped scores under 1959 best 5 results rule: gross 34.0 -> net 31.0."
+    },
+    "1960:mclaren": {
+      "reason": "Dropped scores under 1960 best 6 results rule: gross 37.0 -> net 34.0."
+    },
+    "1961:phil_hill": {
+      "reason": "Dropped scores under 1961 best 5 results rule: gross 38.0 -> net 34.0."
+    },
+    "1962:hill": {
+      "reason": "Dropped scores under 1962 best 5 results rule: gross 52.0 -> net 42.0."
+    },
+    "1962:mclaren": {
+      "reason": "Dropped scores under 1962 best 5 results rule: gross 32.0 -> net 27.0."
+    },
+    "1963:clark": {
+      "reason": "Dropped scores under 1963 best 6 results rule: gross 73.0 -> net 54.0."
+    },
+    "1963:ginther": {
+      "reason": "Dropped scores under 1963 best 6 results rule: gross 34.0 -> net 29.0."
+    },
+    "1964:hill": {
+      "reason": "Dropped scores under 1964 best 6 results rule: gross 41.0 -> net 39.0."
+    },
+    "1965:hill": {
+      "reason": "Dropped scores under 1965 best 6 results rule: gross 47.0 -> net 40.0."
+    },
+    "1965:stewart": {
+      "reason": "Dropped scores under 1965 best 6 results rule: gross 34.0 -> net 33.0."
+    },
+    "1966:jack_brabham": {
+      "reason": "Dropped scores under 1966 best 5 results rule: gross 45.0 -> net 42.0."
+    },
+    "1966:rindt": {
+      "reason": "Dropped scores under 1966 best 5 results rule: gross 24.0 -> net 22.0."
+    },
+    "1967:jack_brabham": {
+      "reason": "Dropped scores under 1967 split-halves rule (best 5 of R1-R6, best 4 of remainder): gross 48.0 -> net 46.0."
+    },
+    "1979:scheckter": {
+      "reason": "Dropped scores under 1979 split-halves rule (best 4 of R1-R7, best 4 of remainder): gross 60.0 -> net 51.0."
+    },
+    "1979:gilles_villeneuve": {
+      "reason": "Dropped scores under 1979 split-halves rule (best 4 of R1-R7, best 4 of remainder): gross 53.0 -> net 47.0."
+    },
+    "1979:jones": {
+      "reason": "Dropped scores under 1979 split-halves rule (best 4 of R1-R7, best 4 of remainder): gross 43.0 -> net 40.0."
+    },
+    "1979:regazzoni": {
+      "reason": "Dropped scores under 1979 split-halves rule (best 4 of R1-R7, best 4 of remainder): gross 32.0 -> net 29.0."
+    },
+    "1979:depailler": {
+      "reason": "Dropped scores under 1979 split-halves rule (best 4 of R1-R7, best 4 of remainder): gross 22.0 -> net 20.0."
+    },
+    "1979:reutemann": {
+      "reason": "Dropped scores under 1979 split-halves rule (best 4 of R1-R7, best 4 of remainder): gross 25.0 -> net 20.0."
+    },
+    "1980:jones": {
+      "reason": "Dropped scores under 1980 split-halves rule (best 5 of R1-R7, best 5 of remainder): gross 71.0 -> net 67.0."
+    },
+    "1980:reutemann": {
+      "reason": "Dropped scores under 1980 split-halves rule (best 5 of R1-R7, best 5 of remainder): gross 49.0 -> net 42.0."
+    },
+    "1985:prost": {
+      "reason": "Dropped scores under 1985 best 11 results rule: gross 76.0 -> net 73.0."
+    },
+    "1986:prost": {
+      "reason": "Dropped scores under 1986 best 11 results rule: gross 74.0 -> net 72.0."
+    },
+    "1986:mansell": {
+      "reason": "Dropped scores under 1986 best 11 results rule: gross 72.0 -> net 70.0."
+    },
+    "1987:piquet": {
+      "reason": "Dropped scores under 1987 best 11 results rule: gross 76.0 -> net 73.0."
+    },
+    "1988:senna": {
+      "reason": "Dropped scores under 1988 best 11 results rule: gross 94.0 -> net 90.0."
+    },
+    "1988:prost": {
+      "reason": "Dropped scores under 1988 best 11 results rule: gross 105.0 -> net 87.0."
+    },
+    "1989:prost": {
+      "reason": "Dropped scores under 1989 best 11 results rule: gross 81.0 -> net 76.0."
+    },
+    "1990:prost": {
+      "reason": "Dropped scores under 1990 best 11 results rule: gross 73.0 -> net 71.0."
+    },
+    "1990:piquet": {
+      "reason": "Dropped scores under 1990 best 11 results rule: gross 44.0 -> net 43.0."
+    }
+  }
+}

@@ -1,0 +1,7374 @@
+{
+  "season": "2020",
+  "generated_at": "2026-12-03T08:34:12Z",
+  "points_system": {
+    "positions": [
+      25,
+      18,
+      15,
+      12,
+      10,
+      8,
+      6,
+      4,
+      2,
+      1
+    ],
+    "fastest_lap_point": 1,
+    "fastest_lap_top_10": true,
+    "drivers_best": {
+      "mode": "all"
+    },
+    "constructors": {
+      "positions": [
+        25,
+        18,
+        15,
+        12,
+        10,
+        8,
+        6,
+        4,
+        2,
+        1
+      ],
+      "best": {
+        "mode": "all"
+      },
+      "deductions": {
+        "racing_point": 15
+      },
+      "notes": "Racing Point docked 15 constructor points for rear brake duct design protest."
+    },
+    "shortened_rule": "half_points_under_75pct"
+  },
+  "rounds_completed": 17,
+  "rounds": [
+    {
+      "round": 1,
+      "race_name": "Austrian Grand Prix",
+      "race_slug": "austrian-grand-prix",
+      "date": "2020-07-05",
+      "driver_standings": [
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 25.0,
+          "points": 25.0,
+          "net_points": 25.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 18.0,
+          "points": 18.0,
+          "net_points": 18.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 37.0,
+          "points": 37.0,
+          "net_points": 37.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 26.0,
+          "points": 26.0,
+          "net_points": 26.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "race_name": "Styrian Grand Prix",
+      "race_slug": "styrian-grand-prix",
+      "date": "2020-07-12",
+      "driver_standings": [
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 43.0,
+          "points": 43.0,
+          "net_points": 43.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 37.0,
+          "points": 37.0,
+          "net_points": 37.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 26.0,
+          "points": 26.0,
+          "net_points": 26.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 18.0,
+          "points": 18.0,
+          "net_points": 18.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 80.0,
+          "points": 80.0,
+          "net_points": 80.0,
+          "wins": 2,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 39.0,
+          "points": 39.0,
+          "net_points": 39.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 27.0,
+          "points": 27.0,
+          "net_points": 27.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 22.0,
+          "points": 22.0,
+          "net_points": 22.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 19.0,
+          "points": 19.0,
+          "net_points": 19.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "race_name": "Hungarian Grand Prix",
+      "race_slug": "hungarian-grand-prix",
+      "date": "2020-07-19",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 63.0,
+          "points": 63.0,
+          "net_points": 63.0,
+          "wins": 2,
+          "podiums": 2,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 58.0,
+          "points": 58.0,
+          "net_points": 58.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 26.0,
+          "points": 26.0,
+          "net_points": 26.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 22.0,
+          "points": 22.0,
+          "net_points": 22.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 22.0,
+          "points": 22.0,
+          "net_points": 22.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 18.0,
+          "points": 18.0,
+          "net_points": 18.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 18.0,
+          "points": 18.0,
+          "net_points": 18.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 9.0,
+          "points": 9.0,
+          "net_points": 9.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 121.0,
+          "points": 121.0,
+          "net_points": 121.0,
+          "wins": 3,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 55.0,
+          "points": 55.0,
+          "net_points": 55.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 41.0,
+          "points": 41.0,
+          "net_points": 41.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 40.0,
+          "points": 40.0,
+          "net_points": 40.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 27.0,
+          "points": 27.0,
+          "net_points": 27.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 7.0,
+          "points": 7.0,
+          "net_points": 7.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "race_name": "British Grand Prix",
+      "race_slug": "british-grand-prix",
+      "date": "2020-08-02",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 88.0,
+          "points": 88.0,
+          "net_points": 88.0,
+          "wins": 3,
+          "podiums": 3,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 58.0,
+          "points": 58.0,
+          "net_points": 58.0,
+          "wins": 1,
+          "podiums": 3,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 52.0,
+          "points": 52.0,
+          "net_points": 52.0,
+          "wins": 0,
+          "podiums": 3,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 36.0,
+          "points": 36.0,
+          "net_points": 36.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 26.0,
+          "points": 26.0,
+          "net_points": 26.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 22.0,
+          "points": 22.0,
+          "net_points": 22.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 20.0,
+          "points": 20.0,
+          "net_points": 20.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 20.0,
+          "points": 20.0,
+          "net_points": 20.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 146.0,
+          "points": 146.0,
+          "net_points": 146.0,
+          "wins": 4,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 78.0,
+          "points": 78.0,
+          "net_points": 78.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 51.0,
+          "points": 51.0,
+          "net_points": 51.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 43.0,
+          "points": 43.0,
+          "net_points": 43.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 42.0,
+          "points": 42.0,
+          "net_points": 42.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 32.0,
+          "points": 32.0,
+          "net_points": 32.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 13.0,
+          "points": 13.0,
+          "net_points": 13.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "race_name": "70th Anniversary Grand Prix",
+      "race_slug": "70th-anniversary-grand-prix",
+      "date": "2020-08-09",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 107.0,
+          "points": 107.0,
+          "net_points": 107.0,
+          "wins": 3,
+          "podiums": 4,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 77.0,
+          "points": 77.0,
+          "net_points": 77.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 73.0,
+          "points": 73.0,
+          "net_points": 73.0,
+          "wins": 1,
+          "podiums": 4,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 38.0,
+          "points": 38.0,
+          "net_points": 38.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 36.0,
+          "points": 36.0,
+          "net_points": 36.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 28.0,
+          "points": 28.0,
+          "net_points": 28.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 22.0,
+          "points": 22.0,
+          "net_points": 22.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 20.0,
+          "points": 20.0,
+          "net_points": 20.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 15.0,
+          "points": 15.0,
+          "net_points": 15.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 12.0,
+          "points": 12.0,
+          "net_points": 12.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 180.0,
+          "points": 180.0,
+          "net_points": 180.0,
+          "wins": 4,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 113.0,
+          "points": 113.0,
+          "net_points": 113.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 56.0,
+          "points": 56.0,
+          "net_points": 56.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 55.0,
+          "points": 55.0,
+          "net_points": 55.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 53.0,
+          "points": 53.0,
+          "net_points": 53.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 36.0,
+          "points": 36.0,
+          "net_points": 36.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "race_name": "Spanish Grand Prix",
+      "race_slug": "spanish-grand-prix",
+      "date": "2020-08-16",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 132.0,
+          "points": 132.0,
+          "net_points": 132.0,
+          "wins": 4,
+          "podiums": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 95.0,
+          "points": 95.0,
+          "net_points": 95.0,
+          "wins": 1,
+          "podiums": 5,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 89.0,
+          "points": 89.0,
+          "net_points": 89.0,
+          "wins": 1,
+          "podiums": 5,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 40.0,
+          "points": 40.0,
+          "net_points": 40.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 40.0,
+          "points": 40.0,
+          "net_points": 40.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 39.0,
+          "points": 39.0,
+          "net_points": 39.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 32.0,
+          "points": 32.0,
+          "net_points": 32.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 23.0,
+          "points": 23.0,
+          "net_points": 23.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 20.0,
+          "points": 20.0,
+          "net_points": 20.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 221.0,
+          "points": 221.0,
+          "net_points": 221.0,
+          "wins": 5,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 135.0,
+          "points": 135.0,
+          "net_points": 135.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 78.0,
+          "points": 78.0,
+          "net_points": 78.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 62.0,
+          "points": 62.0,
+          "net_points": 62.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 61.0,
+          "points": 61.0,
+          "net_points": 61.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 36.0,
+          "points": 36.0,
+          "net_points": 36.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "race_name": "Belgian Grand Prix",
+      "race_slug": "belgian-grand-prix",
+      "date": "2020-08-30",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 157.0,
+          "points": 157.0,
+          "net_points": 157.0,
+          "wins": 5,
+          "podiums": 6,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 110.0,
+          "points": 110.0,
+          "net_points": 110.0,
+          "wins": 1,
+          "podiums": 6,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 107.0,
+          "points": 107.0,
+          "net_points": 107.0,
+          "wins": 1,
+          "podiums": 6,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 48.0,
+          "points": 48.0,
+          "net_points": 48.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 42.0,
+          "points": 42.0,
+          "net_points": 42.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 26.0,
+          "points": 26.0,
+          "net_points": 26.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 23.0,
+          "points": 23.0,
+          "net_points": 23.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 18.0,
+          "points": 18.0,
+          "net_points": 18.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 264.0,
+          "points": 264.0,
+          "net_points": 264.0,
+          "wins": 6,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 158.0,
+          "points": 158.0,
+          "net_points": 158.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 81.0,
+          "points": 81.0,
+          "net_points": 81.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 68.0,
+          "points": 68.0,
+          "net_points": 68.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 61.0,
+          "points": 61.0,
+          "net_points": 61.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 59.0,
+          "points": 59.0,
+          "net_points": 59.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 20.0,
+          "points": 20.0,
+          "net_points": 20.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "race_name": "Italian Grand Prix",
+      "race_slug": "italian-grand-prix",
+      "date": "2020-09-06",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 164.0,
+          "points": 164.0,
+          "net_points": 164.0,
+          "wins": 5,
+          "podiums": 6,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 117.0,
+          "points": 117.0,
+          "net_points": 117.0,
+          "wins": 1,
+          "podiums": 6,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 110.0,
+          "points": 110.0,
+          "net_points": 110.0,
+          "wins": 1,
+          "podiums": 6,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 57.0,
+          "points": 57.0,
+          "net_points": 57.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 57.0,
+          "points": 57.0,
+          "net_points": 57.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 48.0,
+          "points": 48.0,
+          "net_points": 48.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 43.0,
+          "points": 43.0,
+          "net_points": 43.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 41.0,
+          "points": 41.0,
+          "net_points": 41.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 41.0,
+          "points": 41.0,
+          "net_points": 41.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 34.0,
+          "points": 34.0,
+          "net_points": 34.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 30.0,
+          "points": 30.0,
+          "net_points": 30.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 16.0,
+          "points": 16.0,
+          "net_points": 16.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 281.0,
+          "points": 281.0,
+          "net_points": 281.0,
+          "wins": 6,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 158.0,
+          "points": 158.0,
+          "net_points": 158.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 98.0,
+          "points": 98.0,
+          "net_points": 98.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 97.0,
+          "points": 97.0,
+          "net_points": 97.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 71.0,
+          "points": 71.0,
+          "net_points": 71.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 61.0,
+          "points": 61.0,
+          "net_points": 61.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 47.0,
+          "points": 47.0,
+          "net_points": 47.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "race_name": "Tuscan Grand Prix",
+      "race_slug": "tuscan-grand-prix",
+      "date": "2020-09-13",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 190.0,
+          "points": 190.0,
+          "net_points": 190.0,
+          "wins": 6,
+          "podiums": 7,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 135.0,
+          "points": 135.0,
+          "net_points": 135.0,
+          "wins": 1,
+          "podiums": 7,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 110.0,
+          "points": 110.0,
+          "net_points": 110.0,
+          "wins": 1,
+          "podiums": 6,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 65.0,
+          "points": 65.0,
+          "net_points": 65.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 63.0,
+          "points": 63.0,
+          "net_points": 63.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 57.0,
+          "points": 57.0,
+          "net_points": 57.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 53.0,
+          "points": 53.0,
+          "net_points": 53.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 49.0,
+          "points": 49.0,
+          "net_points": 49.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 44.0,
+          "points": 44.0,
+          "net_points": 44.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 43.0,
+          "points": 43.0,
+          "net_points": 43.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 41.0,
+          "points": 41.0,
+          "net_points": 41.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 30.0,
+          "points": 30.0,
+          "net_points": 30.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 17.0,
+          "points": 17.0,
+          "net_points": 17.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 325.0,
+          "points": 325.0,
+          "net_points": 325.0,
+          "wins": 7,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 173.0,
+          "points": 173.0,
+          "net_points": 173.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 107.0,
+          "points": 107.0,
+          "net_points": 107.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 106.0,
+          "points": 106.0,
+          "net_points": 106.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 83.0,
+          "points": 83.0,
+          "net_points": 83.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 66.0,
+          "points": 66.0,
+          "net_points": 66.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 53.0,
+          "points": 53.0,
+          "net_points": 53.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "race_name": "Russian Grand Prix",
+      "race_slug": "russian-grand-prix",
+      "date": "2020-09-27",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 205.0,
+          "points": 205.0,
+          "net_points": 205.0,
+          "wins": 6,
+          "podiums": 8,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 161.0,
+          "points": 161.0,
+          "net_points": 161.0,
+          "wins": 2,
+          "podiums": 8,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 128.0,
+          "points": 128.0,
+          "net_points": 128.0,
+          "wins": 1,
+          "podiums": 7,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 65.0,
+          "points": 65.0,
+          "net_points": 65.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 64.0,
+          "points": 64.0,
+          "net_points": 64.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 63.0,
+          "points": 63.0,
+          "net_points": 63.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 57.0,
+          "points": 57.0,
+          "net_points": 57.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 57.0,
+          "points": 57.0,
+          "net_points": 57.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 56.0,
+          "points": 56.0,
+          "net_points": 56.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 45.0,
+          "points": 45.0,
+          "net_points": 45.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 41.0,
+          "points": 41.0,
+          "net_points": 41.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 36.0,
+          "points": 36.0,
+          "net_points": 36.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 17.0,
+          "points": 17.0,
+          "net_points": 17.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 6.0,
+          "points": 6.0,
+          "net_points": 6.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 366.0,
+          "points": 366.0,
+          "net_points": 366.0,
+          "wins": 8,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 192.0,
+          "points": 192.0,
+          "net_points": 192.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 119.0,
+          "points": 119.0,
+          "net_points": 119.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 106.0,
+          "points": 106.0,
+          "net_points": 106.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 99.0,
+          "points": 99.0,
+          "net_points": 99.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 74.0,
+          "points": 74.0,
+          "net_points": 74.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 59.0,
+          "points": 59.0,
+          "net_points": 59.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "race_name": "Eifel Grand Prix",
+      "race_slug": "eifel-grand-prix",
+      "date": "2020-10-11",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 230.0,
+          "points": 230.0,
+          "net_points": 230.0,
+          "wins": 7,
+          "podiums": 9,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 161.0,
+          "points": 161.0,
+          "net_points": 161.0,
+          "wins": 2,
+          "podiums": 8,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 147.0,
+          "points": 147.0,
+          "net_points": 147.0,
+          "wins": 1,
+          "podiums": 8,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 78.0,
+          "points": 78.0,
+          "net_points": 78.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 68.0,
+          "points": 68.0,
+          "net_points": 68.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 65.0,
+          "points": 65.0,
+          "net_points": 65.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 64.0,
+          "points": 64.0,
+          "net_points": 64.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 63.0,
+          "points": 63.0,
+          "net_points": 63.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 57.0,
+          "points": 57.0,
+          "net_points": 57.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 53.0,
+          "points": 53.0,
+          "net_points": 53.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 51.0,
+          "points": 51.0,
+          "net_points": 51.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 36.0,
+          "points": 36.0,
+          "net_points": 36.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 17.0,
+          "points": 17.0,
+          "net_points": 17.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 391.0,
+          "points": 391.0,
+          "net_points": 391.0,
+          "wins": 9,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 211.0,
+          "points": 211.0,
+          "net_points": 211.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 135.0,
+          "points": 135.0,
+          "net_points": 135.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 116.0,
+          "points": 116.0,
+          "net_points": 116.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 114.0,
+          "points": 114.0,
+          "net_points": 114.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 80.0,
+          "points": 80.0,
+          "net_points": 80.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 67.0,
+          "points": 67.0,
+          "net_points": 67.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "race_name": "Portuguese Grand Prix",
+      "race_slug": "portuguese-grand-prix",
+      "date": "2020-10-25",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 256.0,
+          "points": 256.0,
+          "net_points": 256.0,
+          "wins": 8,
+          "podiums": 10,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 179.0,
+          "points": 179.0,
+          "net_points": 179.0,
+          "wins": 2,
+          "podiums": 9,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 162.0,
+          "points": 162.0,
+          "net_points": 162.0,
+          "wins": 1,
+          "podiums": 9,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 80.0,
+          "points": 80.0,
+          "net_points": 80.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 75.0,
+          "points": 75.0,
+          "net_points": 75.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 74.0,
+          "points": 74.0,
+          "net_points": 74.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 65.0,
+          "points": 65.0,
+          "net_points": 65.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 64.0,
+          "points": 64.0,
+          "net_points": 64.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 63.0,
+          "points": 63.0,
+          "net_points": 63.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 59.0,
+          "points": 59.0,
+          "net_points": 59.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 57.0,
+          "points": 57.0,
+          "net_points": 57.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 40.0,
+          "points": 40.0,
+          "net_points": 40.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 18.0,
+          "points": 18.0,
+          "net_points": 18.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 14.0,
+          "points": 14.0,
+          "net_points": 14.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 435.0,
+          "points": 435.0,
+          "net_points": 435.0,
+          "wins": 10,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 226.0,
+          "points": 226.0,
+          "net_points": 226.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 141.0,
+          "points": 141.0,
+          "net_points": 141.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 124.0,
+          "points": 124.0,
+          "net_points": 124.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 120.0,
+          "points": 120.0,
+          "net_points": 120.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 93.0,
+          "points": 93.0,
+          "net_points": 93.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 77.0,
+          "points": 77.0,
+          "net_points": 77.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 5.0,
+          "points": 5.0,
+          "net_points": 5.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 13,
+      "race_name": "Emilia Romagna Grand Prix",
+      "race_slug": "emilia-romagna-grand-prix",
+      "date": "2020-11-01",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 282.0,
+          "points": 282.0,
+          "net_points": 282.0,
+          "wins": 9,
+          "podiums": 11,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 197.0,
+          "points": 197.0,
+          "net_points": 197.0,
+          "wins": 2,
+          "podiums": 10,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 162.0,
+          "points": 162.0,
+          "net_points": 162.0,
+          "wins": 1,
+          "podiums": 9,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 95.0,
+          "points": 95.0,
+          "net_points": 95.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 85.0,
+          "points": 85.0,
+          "net_points": 85.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 82.0,
+          "points": 82.0,
+          "net_points": 82.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 69.0,
+          "points": 69.0,
+          "net_points": 69.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 65.0,
+          "points": 65.0,
+          "net_points": 65.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 64.0,
+          "points": 64.0,
+          "net_points": 64.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 63.0,
+          "points": 63.0,
+          "net_points": 63.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 57.0,
+          "points": 57.0,
+          "net_points": 57.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 40.0,
+          "points": 40.0,
+          "net_points": 40.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 26.0,
+          "points": 26.0,
+          "net_points": 26.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 18.0,
+          "points": 18.0,
+          "net_points": 18.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 479.0,
+          "points": 479.0,
+          "net_points": 479.0,
+          "wins": 11,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 226.0,
+          "points": 226.0,
+          "net_points": 226.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 149.0,
+          "points": 149.0,
+          "net_points": 149.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 135.0,
+          "points": 135.0,
+          "net_points": 135.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 134.0,
+          "points": 134.0,
+          "net_points": 134.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 103.0,
+          "points": 103.0,
+          "net_points": 103.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 89.0,
+          "points": 89.0,
+          "net_points": 89.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 14,
+      "race_name": "Turkish Grand Prix",
+      "race_slug": "turkish-grand-prix",
+      "date": "2020-11-15",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 307.0,
+          "points": 307.0,
+          "net_points": 307.0,
+          "wins": 10,
+          "podiums": 12,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 197.0,
+          "points": 197.0,
+          "net_points": 197.0,
+          "wins": 2,
+          "podiums": 10,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 170.0,
+          "points": 170.0,
+          "net_points": 170.0,
+          "wins": 1,
+          "podiums": 9,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 100.0,
+          "points": 100.0,
+          "net_points": 100.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 97.0,
+          "points": 97.0,
+          "net_points": 97.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 96.0,
+          "points": 96.0,
+          "net_points": 96.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 75.0,
+          "points": 75.0,
+          "net_points": 75.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 74.0,
+          "points": 74.0,
+          "net_points": 74.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 70.0,
+          "points": 70.0,
+          "net_points": 70.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 63.0,
+          "points": 63.0,
+          "net_points": 63.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 59.0,
+          "points": 59.0,
+          "net_points": 59.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 40.0,
+          "points": 40.0,
+          "net_points": 40.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 26.0,
+          "points": 26.0,
+          "net_points": 26.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 504.0,
+          "points": 504.0,
+          "net_points": 504.0,
+          "wins": 12,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 240.0,
+          "points": 240.0,
+          "net_points": 240.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 169.0,
+          "points": 169.0,
+          "net_points": 169.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 149.0,
+          "points": 149.0,
+          "net_points": 149.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 136.0,
+          "points": 136.0,
+          "net_points": 136.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 130.0,
+          "points": 130.0,
+          "net_points": 130.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 89.0,
+          "points": 89.0,
+          "net_points": 89.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 15,
+      "race_name": "Bahrain Grand Prix",
+      "race_slug": "bahrain-grand-prix",
+      "date": "2020-11-29",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 332.0,
+          "points": 332.0,
+          "net_points": 332.0,
+          "wins": 11,
+          "podiums": 13,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 201.0,
+          "points": 201.0,
+          "net_points": 201.0,
+          "wins": 2,
+          "podiums": 10,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 189.0,
+          "points": 189.0,
+          "net_points": 189.0,
+          "wins": 1,
+          "podiums": 10,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 102.0,
+          "points": 102.0,
+          "net_points": 102.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 100.0,
+          "points": 100.0,
+          "net_points": 100.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 98.0,
+          "points": 98.0,
+          "net_points": 98.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 86.0,
+          "points": 86.0,
+          "net_points": 86.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 85.0,
+          "points": 85.0,
+          "net_points": 85.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 85.0,
+          "points": 85.0,
+          "net_points": 85.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 71.0,
+          "points": 71.0,
+          "net_points": 71.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 59.0,
+          "points": 59.0,
+          "net_points": 59.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 42.0,
+          "points": 42.0,
+          "net_points": 42.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 26.0,
+          "points": 26.0,
+          "net_points": 26.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 533.0,
+          "points": 533.0,
+          "net_points": 533.0,
+          "wins": 13,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 274.0,
+          "points": 274.0,
+          "net_points": 274.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 171.0,
+          "points": 171.0,
+          "net_points": 171.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 169.0,
+          "points": 169.0,
+          "net_points": 169.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 144.0,
+          "points": 144.0,
+          "net_points": 144.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 131.0,
+          "points": 131.0,
+          "net_points": 131.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 97.0,
+          "points": 97.0,
+          "net_points": 97.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 16,
+      "race_name": "Sakhir Grand Prix",
+      "race_slug": "sakhir-grand-prix",
+      "date": "2020-12-06",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 332.0,
+          "points": 332.0,
+          "net_points": 332.0,
+          "wins": 11,
+          "podiums": 13,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 205.0,
+          "points": 205.0,
+          "net_points": 205.0,
+          "wins": 2,
+          "podiums": 10,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 189.0,
+          "points": 189.0,
+          "net_points": 189.0,
+          "wins": 1,
+          "podiums": 10,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 125.0,
+          "points": 125.0,
+          "net_points": 125.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 112.0,
+          "points": 112.0,
+          "net_points": 112.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 98.0,
+          "points": 98.0,
+          "net_points": 98.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 97.0,
+          "points": 97.0,
+          "net_points": 97.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 93.0,
+          "points": 93.0,
+          "net_points": 93.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 87.0,
+          "points": 87.0,
+          "net_points": 87.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 74.0,
+          "points": 74.0,
+          "net_points": 74.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 71.0,
+          "points": 71.0,
+          "net_points": 71.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 60.0,
+          "points": 60.0,
+          "net_points": 60.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 32.0,
+          "points": 32.0,
+          "net_points": 32.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "aitken",
+          "name": "Jack Aitken",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "pietro_fittipaldi",
+          "name": "Pietro Fittipaldi",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 540.0,
+          "points": 540.0,
+          "net_points": 540.0,
+          "wins": 13,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 282.0,
+          "points": 282.0,
+          "net_points": 282.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 209.0,
+          "points": 209.0,
+          "net_points": 209.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 184.0,
+          "points": 184.0,
+          "net_points": 184.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 172.0,
+          "points": 172.0,
+          "net_points": 172.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 131.0,
+          "points": 131.0,
+          "net_points": 131.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 103.0,
+          "points": 103.0,
+          "net_points": 103.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    },
+    {
+      "round": 17,
+      "race_name": "Abu Dhabi Grand Prix",
+      "race_slug": "abu-dhabi-grand-prix",
+      "date": "2020-12-13",
+      "driver_standings": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 347.0,
+          "points": 347.0,
+          "net_points": 347.0,
+          "wins": 11,
+          "podiums": 14,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "driver_id": "bottas",
+          "name": "Valtteri Bottas",
+          "constructors": [
+            "Mercedes"
+          ],
+          "gross_points": 223.0,
+          "points": 223.0,
+          "net_points": 223.0,
+          "wins": 2,
+          "podiums": 11,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "driver_id": "max_verstappen",
+          "name": "Max Verstappen",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 214.0,
+          "points": 214.0,
+          "net_points": 214.0,
+          "wins": 2,
+          "podiums": 11,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "driver_id": "perez",
+          "name": "Sergio Pérez",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 125.0,
+          "points": 125.0,
+          "net_points": 125.0,
+          "wins": 1,
+          "podiums": 2,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "driver_id": "ricciardo",
+          "name": "Daniel Ricciardo",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 119.0,
+          "points": 119.0,
+          "net_points": 119.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "driver_id": "sainz",
+          "name": "Carlos Sainz",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 105.0,
+          "points": 105.0,
+          "net_points": 105.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "driver_id": "albon",
+          "name": "Alexander Albon",
+          "constructors": [
+            "Red Bull"
+          ],
+          "gross_points": 105.0,
+          "points": 105.0,
+          "net_points": 105.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "driver_id": "leclerc",
+          "name": "Charles Leclerc",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 98.0,
+          "points": 98.0,
+          "net_points": 98.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "driver_id": "norris",
+          "name": "Lando Norris",
+          "constructors": [
+            "McLaren"
+          ],
+          "gross_points": 97.0,
+          "points": 97.0,
+          "net_points": 97.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "driver_id": "gasly",
+          "name": "Pierre Gasly",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 75.0,
+          "points": 75.0,
+          "net_points": 75.0,
+          "wins": 1,
+          "podiums": 1,
+          "excluded": false,
+          "position": 10
+        },
+        {
+          "driver_id": "stroll",
+          "name": "Lance Stroll",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 75.0,
+          "points": 75.0,
+          "net_points": 75.0,
+          "wins": 0,
+          "podiums": 2,
+          "excluded": false,
+          "position": 11
+        },
+        {
+          "driver_id": "ocon",
+          "name": "Esteban Ocon",
+          "constructors": [
+            "Renault"
+          ],
+          "gross_points": 62.0,
+          "points": 62.0,
+          "net_points": 62.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 12
+        },
+        {
+          "driver_id": "vettel",
+          "name": "Sebastian Vettel",
+          "constructors": [
+            "Ferrari"
+          ],
+          "gross_points": 33.0,
+          "points": 33.0,
+          "net_points": 33.0,
+          "wins": 0,
+          "podiums": 1,
+          "excluded": false,
+          "position": 13
+        },
+        {
+          "driver_id": "kvyat",
+          "name": "Daniil Kvyat",
+          "constructors": [
+            "AlphaTauri"
+          ],
+          "gross_points": 32.0,
+          "points": 32.0,
+          "net_points": 32.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 14
+        },
+        {
+          "driver_id": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "constructors": [
+            "Racing Point"
+          ],
+          "gross_points": 10.0,
+          "points": 10.0,
+          "net_points": 10.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 15
+        },
+        {
+          "driver_id": "raikkonen",
+          "name": "Kimi Räikkönen",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 16
+        },
+        {
+          "driver_id": "giovinazzi",
+          "name": "Antonio Giovinazzi",
+          "constructors": [
+            "Alfa Romeo"
+          ],
+          "gross_points": 4.0,
+          "points": 4.0,
+          "net_points": 4.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 17
+        },
+        {
+          "driver_id": "russell",
+          "name": "George Russell",
+          "constructors": [
+            "Williams",
+            "Mercedes"
+          ],
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 18
+        },
+        {
+          "driver_id": "grosjean",
+          "name": "Romain Grosjean",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 2.0,
+          "points": 2.0,
+          "net_points": 2.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 19
+        },
+        {
+          "driver_id": "kevin_magnussen",
+          "name": "Kevin Magnussen",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 1.0,
+          "points": 1.0,
+          "net_points": 1.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 20
+        },
+        {
+          "driver_id": "latifi",
+          "name": "Nicholas Latifi",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 21
+        },
+        {
+          "driver_id": "aitken",
+          "name": "Jack Aitken",
+          "constructors": [
+            "Williams"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 22
+        },
+        {
+          "driver_id": "pietro_fittipaldi",
+          "name": "Pietro Fittipaldi",
+          "constructors": [
+            "Haas F1 Team"
+          ],
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "podiums": 0,
+          "excluded": false,
+          "position": 23
+        }
+      ],
+      "constructor_standings": [
+        {
+          "constructor_id": "mercedes",
+          "name": "Mercedes",
+          "gross_points": 573.0,
+          "points": 573.0,
+          "net_points": 573.0,
+          "wins": 13,
+          "excluded": false,
+          "position": 1
+        },
+        {
+          "constructor_id": "red_bull",
+          "name": "Red Bull",
+          "gross_points": 319.0,
+          "points": 319.0,
+          "net_points": 319.0,
+          "wins": 2,
+          "excluded": false,
+          "position": 2
+        },
+        {
+          "constructor_id": "mclaren",
+          "name": "McLaren",
+          "gross_points": 202.0,
+          "points": 202.0,
+          "net_points": 202.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 3
+        },
+        {
+          "constructor_id": "racing_point",
+          "name": "Racing Point",
+          "gross_points": 210.0,
+          "points": 195.0,
+          "net_points": 195.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 4
+        },
+        {
+          "constructor_id": "renault",
+          "name": "Renault",
+          "gross_points": 181.0,
+          "points": 181.0,
+          "net_points": 181.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 5
+        },
+        {
+          "constructor_id": "ferrari",
+          "name": "Ferrari",
+          "gross_points": 131.0,
+          "points": 131.0,
+          "net_points": 131.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 6
+        },
+        {
+          "constructor_id": "alphatauri",
+          "name": "AlphaTauri",
+          "gross_points": 107.0,
+          "points": 107.0,
+          "net_points": 107.0,
+          "wins": 1,
+          "excluded": false,
+          "position": 7
+        },
+        {
+          "constructor_id": "alfa",
+          "name": "Alfa Romeo",
+          "gross_points": 8.0,
+          "points": 8.0,
+          "net_points": 8.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 8
+        },
+        {
+          "constructor_id": "haas",
+          "name": "Haas F1 Team",
+          "gross_points": 3.0,
+          "points": 3.0,
+          "net_points": 3.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 9
+        },
+        {
+          "constructor_id": "williams",
+          "name": "Williams",
+          "gross_points": 0.0,
+          "points": 0.0,
+          "net_points": 0.0,
+          "wins": 0,
+          "excluded": false,
+          "position": 10
+        }
+      ]
+    }
+  ],
+  "final_driver_standings": [
+    {
+      "driver_id": "hamilton",
+      "name": "Lewis Hamilton",
+      "constructors": [
+        "Mercedes"
+      ],
+      "gross_points": 347.0,
+      "points": 347.0,
+      "net_points": 347.0,
+      "wins": 11,
+      "podiums": 14,
+      "excluded": false,
+      "position": 1
+    },
+    {
+      "driver_id": "bottas",
+      "name": "Valtteri Bottas",
+      "constructors": [
+        "Mercedes"
+      ],
+      "gross_points": 223.0,
+      "points": 223.0,
+      "net_points": 223.0,
+      "wins": 2,
+      "podiums": 11,
+      "excluded": false,
+      "position": 2
+    },
+    {
+      "driver_id": "max_verstappen",
+      "name": "Max Verstappen",
+      "constructors": [
+        "Red Bull"
+      ],
+      "gross_points": 214.0,
+      "points": 214.0,
+      "net_points": 214.0,
+      "wins": 2,
+      "podiums": 11,
+      "excluded": false,
+      "position": 3
+    },
+    {
+      "driver_id": "perez",
+      "name": "Sergio Pérez",
+      "constructors": [
+        "Racing Point"
+      ],
+      "gross_points": 125.0,
+      "points": 125.0,
+      "net_points": 125.0,
+      "wins": 1,
+      "podiums": 2,
+      "excluded": false,
+      "position": 4
+    },
+    {
+      "driver_id": "ricciardo",
+      "name": "Daniel Ricciardo",
+      "constructors": [
+        "Renault"
+      ],
+      "gross_points": 119.0,
+      "points": 119.0,
+      "net_points": 119.0,
+      "wins": 0,
+      "podiums": 2,
+      "excluded": false,
+      "position": 5
+    },
+    {
+      "driver_id": "sainz",
+      "name": "Carlos Sainz",
+      "constructors": [
+        "McLaren"
+      ],
+      "gross_points": 105.0,
+      "points": 105.0,
+      "net_points": 105.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 6
+    },
+    {
+      "driver_id": "albon",
+      "name": "Alexander Albon",
+      "constructors": [
+        "Red Bull"
+      ],
+      "gross_points": 105.0,
+      "points": 105.0,
+      "net_points": 105.0,
+      "wins": 0,
+      "podiums": 2,
+      "excluded": false,
+      "position": 7
+    },
+    {
+      "driver_id": "leclerc",
+      "name": "Charles Leclerc",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 98.0,
+      "points": 98.0,
+      "net_points": 98.0,
+      "wins": 0,
+      "podiums": 2,
+      "excluded": false,
+      "position": 8
+    },
+    {
+      "driver_id": "norris",
+      "name": "Lando Norris",
+      "constructors": [
+        "McLaren"
+      ],
+      "gross_points": 97.0,
+      "points": 97.0,
+      "net_points": 97.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 9
+    },
+    {
+      "driver_id": "gasly",
+      "name": "Pierre Gasly",
+      "constructors": [
+        "AlphaTauri"
+      ],
+      "gross_points": 75.0,
+      "points": 75.0,
+      "net_points": 75.0,
+      "wins": 1,
+      "podiums": 1,
+      "excluded": false,
+      "position": 10
+    },
+    {
+      "driver_id": "stroll",
+      "name": "Lance Stroll",
+      "constructors": [
+        "Racing Point"
+      ],
+      "gross_points": 75.0,
+      "points": 75.0,
+      "net_points": 75.0,
+      "wins": 0,
+      "podiums": 2,
+      "excluded": false,
+      "position": 11
+    },
+    {
+      "driver_id": "ocon",
+      "name": "Esteban Ocon",
+      "constructors": [
+        "Renault"
+      ],
+      "gross_points": 62.0,
+      "points": 62.0,
+      "net_points": 62.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 12
+    },
+    {
+      "driver_id": "vettel",
+      "name": "Sebastian Vettel",
+      "constructors": [
+        "Ferrari"
+      ],
+      "gross_points": 33.0,
+      "points": 33.0,
+      "net_points": 33.0,
+      "wins": 0,
+      "podiums": 1,
+      "excluded": false,
+      "position": 13
+    },
+    {
+      "driver_id": "kvyat",
+      "name": "Daniil Kvyat",
+      "constructors": [
+        "AlphaTauri"
+      ],
+      "gross_points": 32.0,
+      "points": 32.0,
+      "net_points": 32.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 14
+    },
+    {
+      "driver_id": "hulkenberg",
+      "name": "Nico Hülkenberg",
+      "constructors": [
+        "Racing Point"
+      ],
+      "gross_points": 10.0,
+      "points": 10.0,
+      "net_points": 10.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 15
+    },
+    {
+      "driver_id": "raikkonen",
+      "name": "Kimi Räikkönen",
+      "constructors": [
+        "Alfa Romeo"
+      ],
+      "gross_points": 4.0,
+      "points": 4.0,
+      "net_points": 4.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 16
+    },
+    {
+      "driver_id": "giovinazzi",
+      "name": "Antonio Giovinazzi",
+      "constructors": [
+        "Alfa Romeo"
+      ],
+      "gross_points": 4.0,
+      "points": 4.0,
+      "net_points": 4.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 17
+    },
+    {
+      "driver_id": "russell",
+      "name": "George Russell",
+      "constructors": [
+        "Williams",
+        "Mercedes"
+      ],
+      "gross_points": 3.0,
+      "points": 3.0,
+      "net_points": 3.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 18
+    },
+    {
+      "driver_id": "grosjean",
+      "name": "Romain Grosjean",
+      "constructors": [
+        "Haas F1 Team"
+      ],
+      "gross_points": 2.0,
+      "points": 2.0,
+      "net_points": 2.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 19
+    },
+    {
+      "driver_id": "kevin_magnussen",
+      "name": "Kevin Magnussen",
+      "constructors": [
+        "Haas F1 Team"
+      ],
+      "gross_points": 1.0,
+      "points": 1.0,
+      "net_points": 1.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 20
+    },
+    {
+      "driver_id": "latifi",
+      "name": "Nicholas Latifi",
+      "constructors": [
+        "Williams"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 21
+    },
+    {
+      "driver_id": "aitken",
+      "name": "Jack Aitken",
+      "constructors": [
+        "Williams"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 22
+    },
+    {
+      "driver_id": "pietro_fittipaldi",
+      "name": "Pietro Fittipaldi",
+      "constructors": [
+        "Haas F1 Team"
+      ],
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "podiums": 0,
+      "excluded": false,
+      "position": 23
+    }
+  ],
+  "final_constructor_standings": [
+    {
+      "constructor_id": "mercedes",
+      "name": "Mercedes",
+      "gross_points": 573.0,
+      "points": 573.0,
+      "net_points": 573.0,
+      "wins": 13,
+      "excluded": false,
+      "position": 1
+    },
+    {
+      "constructor_id": "red_bull",
+      "name": "Red Bull",
+      "gross_points": 319.0,
+      "points": 319.0,
+      "net_points": 319.0,
+      "wins": 2,
+      "excluded": false,
+      "position": 2
+    },
+    {
+      "constructor_id": "mclaren",
+      "name": "McLaren",
+      "gross_points": 202.0,
+      "points": 202.0,
+      "net_points": 202.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 3
+    },
+    {
+      "constructor_id": "racing_point",
+      "name": "Racing Point",
+      "gross_points": 210.0,
+      "points": 195.0,
+      "net_points": 195.0,
+      "wins": 1,
+      "excluded": false,
+      "position": 4
+    },
+    {
+      "constructor_id": "renault",
+      "name": "Renault",
+      "gross_points": 181.0,
+      "points": 181.0,
+      "net_points": 181.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 5
+    },
+    {
+      "constructor_id": "ferrari",
+      "name": "Ferrari",
+      "gross_points": 131.0,
+      "points": 131.0,
+      "net_points": 131.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 6
+    },
+    {
+      "constructor_id": "alphatauri",
+      "name": "AlphaTauri",
+      "gross_points": 107.0,
+      "points": 107.0,
+      "net_points": 107.0,
+      "wins": 1,
+      "excluded": false,
+      "position": 7
+    },
+    {
+      "constructor_id": "alfa",
+      "name": "Alfa Romeo",
+      "gross_points": 8.0,
+      "points": 8.0,
+      "net_points": 8.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 8
+    },
+    {
+      "constructor_id": "haas",
+      "name": "Haas F1 Team",
+      "gross_points": 3.0,
+      "points": 3.0,
+      "net_points": 3.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 9
+    },
+    {
+      "constructor_id": "williams",
+      "name": "Williams",
+      "gross_points": 0.0,
+      "points": 0.0,
+      "net_points": 0.0,
+      "wins": 0,
+      "excluded": false,
+      "position": 10
+    }
+  ]
+}

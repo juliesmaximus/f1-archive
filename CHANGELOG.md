@@ -17,3 +17,7 @@ All notable additions and modifications to existing repository files are recorde
   - Generated `seasons/<year>/wikipedia_season.json` for all 77 seasons (`1950–2026`).
   - Populated missing `qualifying.json` (`631` races) and `sprint.json` (`24` races in `2021–2025`), plus `sprint_qualifying.json`, `grid.json`, `fastest_lap.json`, `penalties_and_status.json`, `wikipedia_supplement.json`, and `wikidata_race.json` across all `1,171` completed races.
   - Populated `audit/gaps.json` with read-only Jolpica pit-stop counts for all `311` missing 2011–2026 races, and generated `audit/2026-12-03-after-T2.txt`.
+- **T3 (`14:05 IST`)**:
+  - Added `regulations/points-systems.json` and `scripts/build_standings_t3.py`.
+  - Generated `seasons/<year>/standings_by_round.json` for all 77 seasons (`1950–2026`).
+  - Reconciled all final standings in `audit/standings-mismatches.json` (0 unexplained) and saved `audit/2026-12-03-after-T3.txt`.
