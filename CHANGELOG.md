@@ -35,3 +35,6 @@ All notable additions and modifications to existing repository files are recorde
   - Added `scripts/update-latest.mjs`, `docs/UPDATE.md`, and `tests/test_update_latest.mjs`.
   - Marked GitHub Actions references obsolete in `UPDATE_GUIDE.md`, `f1_archive_antigravity_prompt.md`, and `.github/workflows/update-current-season.yml`.
   - Generated `audit/update-2026-12-03.json` and `audit/2026-12-03-after-T7.txt`.
+- **T8 (`15:26 IST`)**:
+  - Added `scripts/build_housekeeping_t8.py` and generated `MANIFEST.json` (`9,617` JSON files) and script-computed `README.md`.
+  - Saved `audit/2026-12-03-after-T8.txt` and `audit/final-report.md`.
