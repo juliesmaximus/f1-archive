@@ -68,7 +68,7 @@ Mansell claimed 31 Grand Prix victories, held the all-time British Formula One w
 - **World Titles**: 1 (1992)
 - **Wins**: 31 | **Poles**: 32 | **Podiums**: 59 | **Fastest Laps**: 30
 - **Archive Summed Points**: 482.0
-- **Birth**: 1953-08-08 (Nigel Ernest James Mansell  8 August 1953  Upton-upon-Severn , Worcestershire, England) | **Death**: Living / N/A
+- **Birth**: 1953-08-08 (Upton-upon-Severn , Worcestershire, England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Nigel_Mansell
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q10501.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

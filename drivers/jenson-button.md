@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 305 / 309
+- **Starts / Entries**: 306 / 309
 - **World Titles**: 1 (2009)
 - **Wins**: 15 | **Poles**: 8 | **Podiums**: 50 | **Fastest Laps**: 8
 - **Archive Summed Points**: 1235.0
-- **Birth**: 1980-01-19 (Jenson Alexander Lyons Button  19 January 1980  Frome , Somerset, England) | **Death**: Living / N/A
+- **Birth**: 1980-01-19 (Frome , Somerset, England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jenson_Button
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q10510.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -12,7 +12,7 @@
 - **Birth**: 1968-12-20 (Kufstein , Austria) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Karl_Wendlinger
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q84161.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

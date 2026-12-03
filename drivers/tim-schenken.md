@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 7.0
-- **Birth**: 1943-09-26 (Timothy Theodore Schenken  26 September 1943  Gordon, New South Wales , Australia) | **Death**: Living / N/A
+- **Birth**: 1943-09-26 (Gordon, New South Wales , Australia) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Tim_Schenken
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171499.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 164 / 165
+- **Starts / Entries**: 163 / 165
 - **World Titles**: 1 (1997)
 - **Wins**: 11 | **Poles**: 13 | **Podiums**: 23 | **Fastest Laps**: 9
 - **Archive Summed Points**: 235.0
-- **Birth**: 1971-04-09 (Jacques Joseph Charles Villeneuve  9 April 1971  Saint-Jean-sur-Richelieu, Quebec , Canada) | **Death**: Living / N/A
+- **Birth**: 1971-04-09 (Saint-Jean-sur-Richelieu, Quebec , Canada) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jacques_Villeneuve
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172843.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 24 / 24
+- **Starts / Entries**: 23 / 24
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1961-07-28 (Yannick Paul Marie Dalmas  28 July 1961  Le Beausset , Var , France) | **Death**: Living / N/A
+- **Birth**: 1961-07-28 (Le Beausset , Var , France) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Yannick_Dalmas
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173291.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

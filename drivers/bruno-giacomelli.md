@@ -12,7 +12,7 @@
 - **Birth**: 1952-09-10 (Poncarale , Brescia , Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Bruno_Giacomelli
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173112.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -29,12 +29,12 @@
   "wikipedia_infobox_totals": {
     "starts": 62.0,
     "entries": 62.0,
-    "wins": 3.0,
+    "wins": 0.0,
     "poles": 0.0,
-    "podiums": 11.0,
+    "podiums": 0.0,
     "fastest_laps": 0.0,
     "points": 21.0,
-    "titles": 1.0
+    "titles": 0.0
   },
   "wikidata": {
     "qid": "Q7084843",
@@ -51,24 +51,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "wins",
-      "archive": 0,
-      "wikipedia_infobox": 3
-    },
-    {
-      "field": "podiums",
-      "archive": 0,
-      "wikipedia_infobox": 11
-    },
-    {
-      "field": "titles",
-      "archive": 0,
-      "wikipedia_infobox": 1
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "2017",

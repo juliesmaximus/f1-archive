@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 3 | **Fastest Laps**: 0
 - **Archive Summed Points**: 26.0
-- **Birth**: 1937-02-09 (Anthony Francis O'Connell Maggs  9 February 1937 Pretoria , Transvaal , Union of South Africa) | **Death**: 2009-06-02
+- **Birth**: 1937-02-09 (Pretoria , Transvaal , Union of South Africa) | **Death**: 2009-06-02
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Tony_Maggs
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171830.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

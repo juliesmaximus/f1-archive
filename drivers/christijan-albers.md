@@ -12,7 +12,7 @@
 - **Birth**: 1979-04-16 (Eindhoven , North Brabant , Netherlands) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Christijan_Albers
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171414.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

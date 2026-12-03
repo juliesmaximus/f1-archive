@@ -29,9 +29,9 @@ Despite never having driven a Formula 1 car around Spa, Schumacher stunned the p
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 307 / 308
+- **Starts / Entries**: 306 / 308
 - **World Titles**: 7 (1994, 1995, 2000, 2001, 2002, 2003, 2004)
-- **Wins**: 91 | **Poles**: 69 | **Podiums**: 155 | **Fastest Laps**: 77
+- **Wins**: 91 | **Poles**: 68 | **Podiums**: 155 | **Fastest Laps**: 77
 - **Archive Summed Points**: 1566.0
 - **Birth**: 1969-01-03 (Unknown) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Michael_Schumacher

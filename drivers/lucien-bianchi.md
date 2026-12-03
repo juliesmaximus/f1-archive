@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 6.0
-- **Birth**: 1934-11-10 (Luciano Bianchi  10 November 1934 Milan , Italy) | **Death**: 1969-03-30
+- **Birth**: 1934-11-10 (Milan , Italy) | **Death**: 1969-03-30
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Lucien_Bianchi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171893.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 1
 - **Archive Summed Points**: 8.14
-- **Birth**: 1923-12-23 (Onofre Agustín Marimón  19 December 1923 Zárate, Buenos Aires , Argentina) | **Death**: 1954-07-31
+- **Birth**: 1923-12-23 (Zárate, Buenos Aires , Argentina) | **Death**: 1954-07-31
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Onofre_Marim%C3%B3n
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171624.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

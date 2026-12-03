@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 8 | **Fastest Laps**: 4
 - **Archive Summed Points**: 77.0
-- **Birth**: 1937-04-26 (Jean-Pierre Maurice Georges Beltoise  26 April 1937 Paris , France) | **Death**: 2015-01-05
+- **Birth**: 1937-04-26 (Paris , France) | **Death**: 2015-01-05
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jean-Pierre_Beltoise
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171526.json
 - **Cross-check status**: Conflict flagged in JSON

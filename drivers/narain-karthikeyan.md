@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 5.0
-- **Birth**: 1977-01-14 (Kumar Ram Narain Karthikeyan  14 January 1977  Coimbatore, Tamil Nadu , India) | **Death**: Living / N/A
+- **Birth**: 1977-01-14 (Coimbatore, Tamil Nadu , India) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Narain_Karthikeyan
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q82936.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

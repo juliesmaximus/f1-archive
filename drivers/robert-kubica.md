@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 1 | **Podiums**: 12 | **Fastest Laps**: 1
 - **Archive Summed Points**: 274.0
-- **Birth**: 1984-12-07 (Robert Józef Kubica  7 December 1984  Kraków , Poland) | **Death**: Living / N/A
+- **Birth**: 1984-12-07 (Kraków , Poland) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Robert_Kubica
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q160359.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

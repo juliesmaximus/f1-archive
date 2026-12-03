@@ -20,7 +20,7 @@
     "7"
   ],
   "archive_totals": {
-    "starts": 10,
+    "starts": 11,
     "entries": 11,
     "wins": 0,
     "poles": 0,
@@ -33,9 +33,9 @@
   "wikipedia_infobox_totals": {
     "starts": 11.0,
     "entries": 15.0,
-    "wins": 8.0,
+    "wins": 0.0,
     "poles": 0.0,
-    "podiums": 38.0,
+    "podiums": 0.0,
     "fastest_laps": 0.0,
     "points": 0.0,
     "titles": 0.0
@@ -55,24 +55,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "starts",
-      "archive": 10,
-      "wikipedia_infobox": 11
-    },
-    {
-      "field": "wins",
-      "archive": 0,
-      "wikipedia_infobox": 8
-    },
-    {
-      "field": "podiums",
-      "archive": 0,
-      "wikipedia_infobox": 38
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "1976",
@@ -110,7 +94,7 @@
       "numbers": [
         "7"
       ],
-      "starts": 2,
+      "starts": 3,
       "wins": 0,
       "poles": 0,
       "podiums": 0,

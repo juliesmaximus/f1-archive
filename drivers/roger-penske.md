@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1937-02-20 (Roger Searle Penske  February 20, 1937  Shaker Heights, Ohio , U.S.) | **Death**: Living / N/A
+- **Birth**: 1937-02-20 (Shaker Heights, Ohio , U.S.) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Roger_Penske
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172155.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

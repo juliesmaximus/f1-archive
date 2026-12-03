@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 6 | **Poles**: 3 | **Podiums**: 39 | **Fastest Laps**: 12
 - **Archive Summed Points**: 1638.0
-- **Birth**: 1990-01-26 (Sergio Michel Pérez Mendoza  26 January 1990  Guadalajara , Jalisco, Mexico) | **Death**: Living / N/A
+- **Birth**: 1990-01-26 (Guadalajara , Jalisco, Mexico) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Sergio_P%C3%A9rez
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q82805.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

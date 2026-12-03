@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 2.0
-- **Birth**: 1995-02-06 (Hendrik Johannes Nicasius de Vries  6 February 1995  Uitwellingerga , Friesland, Netherlands) | **Death**: Living / N/A
+- **Birth**: 1995-02-06 (Uitwellingerga , Friesland, Netherlands) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Nyck_de_Vries
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q771382.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

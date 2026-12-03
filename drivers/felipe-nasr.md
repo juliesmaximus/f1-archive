@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 29.0
-- **Birth**: 1992-08-21 (Luiz Felipe de Oliveira Nasr  21 August 1992  Brasília , Federal District , Brazil) | **Death**: Living / N/A
+- **Birth**: 1992-08-21 (Brasília , Federal District , Brazil) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Felipe_Nasr
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q777319.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

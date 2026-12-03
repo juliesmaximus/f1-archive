@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 26 / 26
+- **Starts / Entries**: 25 / 26
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1954-10-08 (Hubertus Rothengatter  8 October 1954  Bussum , Netherlands) | **Death**: Living / N/A
+- **Birth**: 1954-10-08 (Bussum , Netherlands) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Huub_Rothengatter
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171716.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

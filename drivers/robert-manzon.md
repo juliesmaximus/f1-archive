@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 16.0
-- **Birth**: 1917-04-12 (Robert Jean Joseph Manzon  12 April 1917 Marseille , Bouches-du-Rhône, France) | **Death**: 2015-01-19
+- **Birth**: 1917-04-12 (Marseille , Bouches-du-Rhône, France) | **Death**: 2015-01-19
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Robert_Manzon
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171512.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

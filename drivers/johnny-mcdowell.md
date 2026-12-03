@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1915-01-29 (John Maxwell McDowell  January 29, 1915 Delavan, Illinois , U.S.) | **Death**: 1952-06-08
+- **Birth**: 1915-01-29 (Delavan, Illinois , U.S.) | **Death**: 1952-06-08
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Johnny_McDowell
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173647.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

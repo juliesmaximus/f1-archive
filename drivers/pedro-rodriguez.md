@@ -5,11 +5,11 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 53 / 54
+- **Starts / Entries**: 54 / 54
 - **World Titles**: 0 (None)
 - **Wins**: 2 | **Poles**: 0 | **Podiums**: 7 | **Fastest Laps**: 1
 - **Archive Summed Points**: 71.0
-- **Birth**: 1940-01-18 (Pedro Rodríguez de la Vega  18 January 1940 Mexico City , Mexico) | **Death**: 1971-07-11
+- **Birth**: 1940-01-18 (Mexico City , Mexico) | **Death**: 1971-07-11
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Pedro_Rodr%C3%ADguez_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171452.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

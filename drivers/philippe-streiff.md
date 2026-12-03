@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 54 / 54
+- **Starts / Entries**: 53 / 54
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 11.0
-- **Birth**: 1955-06-26 (Philippe Pierre Streiff  26 June 1955 La Tronche , Isère , France) | **Death**: 2022-12-23
+- **Birth**: 1955-06-26 (La Tronche , Isère , France) | **Death**: 2022-12-23
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Philippe_Streiff
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173084.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

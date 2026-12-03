@@ -46,12 +46,12 @@ Emerson "Emmo" Fittipaldi is one of the most decorated and celebrated drivers in
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 143 / 146
+- **Starts / Entries**: 144 / 146
 - **World Titles**: 2 (1972, 1974)
 - **Wins**: 14 | **Poles**: 6 | **Podiums**: 35 | **Fastest Laps**: 6
 - **Archive Summed Points**: 281.0
 - **Birth**: 1946-12-12 (São Paulo , Brazil) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Emerson_Fittipaldi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172849.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->

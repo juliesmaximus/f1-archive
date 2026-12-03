@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 1 | **Podiums**: 3 | **Fastest Laps**: 0
 - **Archive Summed Points**: 325.0
-- **Birth**: 1998-10-29 (Lance Jacob Strulovitch  29 October 1998  Montreal , Quebec, Canada) | **Death**: Living / N/A
+- **Birth**: 1998-10-29 (Montreal , Quebec, Canada) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Lance_Stroll
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q16238921.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

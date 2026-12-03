@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 9.0
-- **Birth**: 1995-06-29 (Nicholas Daniel Latifi  29 June 1995  Montreal , Quebec, Canada) | **Death**: Living / N/A
+- **Birth**: 1995-06-29 (Montreal , Quebec, Canada) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Nicholas_Latifi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q8898994.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

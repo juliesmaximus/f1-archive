@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 1
 - **Archive Summed Points**: 29.0
-- **Birth**: 1940-04-02 (Stanley Michael Bailey Hailwood  2 April 1940 Great Milton , Oxfordshire, England) | **Death**: 1981-03-23
+- **Birth**: 1940-04-02 (Great Milton , Oxfordshire, England) | **Death**: 1981-03-23
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mike_Hailwood
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173147.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

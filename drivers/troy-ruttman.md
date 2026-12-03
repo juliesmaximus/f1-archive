@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 9.5
-- **Birth**: 1930-03-11 (Troy Lynn Ruttman  March 11, 1930 Mooreland, Oklahoma , U.S.) | **Death**: 1997-05-19
+- **Birth**: 1930-03-11 (Mooreland, Oklahoma , U.S.) | **Death**: 1997-05-19
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Troy_Ruttman
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172165.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

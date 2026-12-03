@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 9 | **Fastest Laps**: 0
 - **Archive Summed Points**: 70.0
-- **Birth**: 1958-01-10 (Edward McKay Cheever Jr.  January 10, 1958  Phoenix, Arizona , U.S.) | **Death**: Living / N/A
+- **Birth**: 1958-01-10 (Phoenix, Arizona , U.S.) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Eddie_Cheever
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173205.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

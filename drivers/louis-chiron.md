@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 4.0
-- **Birth**: 1899-08-03 (Louis Alexandre Chiron  3 August 1899 Monte Carlo , Monaco) | **Death**: 1979-06-22
+- **Birth**: 1899-08-03 (Monte Carlo , Monaco) | **Death**: 1979-06-22
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Louis_Chiron
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173226.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

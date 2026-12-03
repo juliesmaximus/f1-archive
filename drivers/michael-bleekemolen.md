@@ -12,7 +12,7 @@
 - **Birth**: 1949-10-02 (Amsterdam , Netherlands) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Michael_Bleekemolen
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172024.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

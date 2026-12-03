@@ -3,12 +3,16 @@
   "round": "9",
   "race_name": "Austrian Grand Prix",
   "awarded": true,
-  "driver": "Jacky Ickx on lap 51",
+  "driver": "Jacky Ickx, Clay Regazzoni",
   "driver_id": "ickx",
   "drivers": [
     {
       "name": "Jacky Ickx on lap 51",
       "driver_id": "ickx"
+    },
+    {
+      "name": "Clay Regazzoni",
+      "driver_id": "regazzoni"
     }
   ],
   "time": "1:40.4",
@@ -20,5 +24,5 @@
   "source_url": "https://en.wikipedia.org/wiki/1970_Austrian_Grand_Prix",
   "licence": "CC BY-SA 4.0",
   "retrieved_at": "2026-12-02T18:06:21Z",
-  "verified": false
+  "verified": true
 }

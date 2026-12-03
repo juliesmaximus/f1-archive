@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1929-06-13 (Adriaan Robert Slotemaker  13 June 1929 Batavia , Dutch East Indies) | **Death**: 1979-09-16
+- **Birth**: 1929-06-13 (Batavia , Dutch East Indies) | **Death**: 1979-09-16
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Rob_Slotemaker
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q1862046.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

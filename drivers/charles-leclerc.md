@@ -30,10 +30,10 @@
 ## Verified Archive Statistics
 - **Starts / Entries**: 193 / 195
 - **World Titles**: 0 (None)
-- **Wins**: 9 | **Poles**: 24 | **Podiums**: 56 | **Fastest Laps**: 15
+- **Wins**: 9 | **Poles**: 27 | **Podiums**: 56 | **Fastest Laps**: 15
 - **Archive Summed Points**: 1928.0
-- **Birth**: 1997-10-16 (Charles Marc Hervé Perceval Leclerc  16 October 1997  Monte Carlo , Monaco) | **Death**: Living / N/A
+- **Birth**: 1997-10-16 (Monte Carlo , Monaco) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Charles_Leclerc
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q17541912.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->

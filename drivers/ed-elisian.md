@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1926-12-09 (Edward Gulbeng Eliseian  December 9, 1926 Oakland, California , U.S.) | **Death**: 1959-08-30
+- **Birth**: 1926-12-09 (Oakland, California , U.S.) | **Death**: 1959-08-30
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Ed_Elisian
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172598.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

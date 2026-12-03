@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 105 / 106
+- **Starts / Entries**: 104 / 106
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 1 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 39.0
-- **Birth**: 1930-01-31 (Joakim Bonnier  31 January 1930 Stockholm , Sweden) | **Death**: 1972-06-11
+- **Birth**: 1930-01-31 (Stockholm , Sweden) | **Death**: 1972-06-11
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Joakim_Bonnier
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172239.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

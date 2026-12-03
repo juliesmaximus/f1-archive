@@ -12,7 +12,7 @@
 - **Birth**: 1978-01-05 (Feurs , Loire , France) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Franck_Montagny
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173162.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

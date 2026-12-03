@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1933-03-04 (Antonino Vaccarella  4 March 1933 Palermo , Sicily , Italy) | **Death**: 2021-09-23
+- **Birth**: 1933-03-04 (Palermo , Sicily , Italy) | **Death**: 2021-09-23
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Nino_Vaccarella
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173443.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

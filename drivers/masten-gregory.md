@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 37 / 43
+- **Starts / Entries**: 38 / 43
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 3 | **Fastest Laps**: 0
 - **Archive Summed Points**: 21.0
 - **Birth**: 1932-02-29 (Kansas City, Missouri , U.S.) | **Death**: 1985-11-08
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Masten_Gregory
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173421.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

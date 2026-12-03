@@ -7,12 +7,12 @@
 ## Verified Archive Statistics
 - **Starts / Entries**: 174 / 174
 - **World Titles**: 0 (None)
-- **Wins**: 8 | **Poles**: 12 | **Podiums**: 33 | **Fastest Laps**: 13
+- **Wins**: 8 | **Poles**: 13 | **Podiums**: 33 | **Fastest Laps**: 13
 - **Archive Summed Points**: 1315.0
-- **Birth**: 1998-02-15 (George William Russell  15 February 1998  King's Lynn , Norfolk, England) | **Death**: Living / N/A
+- **Birth**: 1998-02-15 (King's Lynn , Norfolk, England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/George_Russell_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q17319645.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

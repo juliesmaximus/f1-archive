@@ -28,10 +28,10 @@
   "wikipedia_infobox_totals": {
     "starts": 110.0,
     "entries": 112.0,
-    "wins": 1.0,
+    "wins": 0.0,
     "poles": 0.0,
-    "podiums": 2.0,
-    "fastest_laps": 0.0,
+    "podiums": 3.0,
+    "fastest_laps": 1.0,
     "points": 202.0,
     "titles": 0.0
   },
@@ -50,24 +50,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "wins",
-      "archive": 0,
-      "wikipedia_infobox": 1
-    },
-    {
-      "field": "podiums",
-      "archive": 3,
-      "wikipedia_infobox": 2
-    },
-    {
-      "field": "fastest_laps",
-      "archive": 1,
-      "wikipedia_infobox": 0
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "2014",

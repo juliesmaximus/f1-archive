@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 1 | **Podiums**: 1 | **Fastest Laps**: 1
 - **Archive Summed Points**: 10.0
-- **Birth**: 1922-04-09 (John Ashley Thomson  April 9, 1922 Lowell, Massachusetts , U.S.) | **Death**: 1960-09-24
+- **Birth**: 1922-04-09 (Lowell, Massachusetts , U.S.) | **Death**: 1960-09-24
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Johnny_Thomson
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172454.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

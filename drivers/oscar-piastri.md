@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 9 | **Poles**: 6 | **Podiums**: 30 | **Fastest Laps**: 9
 - **Archive Summed Points**: 981.0
-- **Birth**: 2001-04-06 (Oscar Jack Piastri  6 April 2001  Melbourne , Australia) | **Death**: Living / N/A
+- **Birth**: 2001-04-06 (Melbourne , Australia) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Oscar_Piastri
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q28741262.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

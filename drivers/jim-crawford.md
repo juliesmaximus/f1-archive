@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1948-02-13 (James Alan Crawford  13 February 1948 Dunfermline , Fife, Scotland) | **Death**: 2002-08-06
+- **Birth**: 1948-02-13 (Dunfermline , Fife, Scotland) | **Death**: 2002-08-06
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jim_Crawford_(driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172348.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

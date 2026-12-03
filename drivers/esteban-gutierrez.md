@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 1
 - **Archive Summed Points**: 6.0
-- **Birth**: 1991-08-05 (Esteban Manuel Gutiérrez Gutiérrez  5 August 1991  Monterrey, Nuevo León , Mexico) | **Death**: Living / N/A
+- **Birth**: 1991-08-05 (Monterrey, Nuevo León , Mexico) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Esteban_Guti%C3%A9rrez
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q18915.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

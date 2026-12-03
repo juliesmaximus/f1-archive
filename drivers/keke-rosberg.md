@@ -53,7 +53,7 @@ Rosberg won the 1982 World Championship with Frank Williams's team despite winni
 - **World Titles**: 1 (1982)
 - **Wins**: 5 | **Poles**: 5 | **Podiums**: 17 | **Fastest Laps**: 3
 - **Archive Summed Points**: 159.5
-- **Birth**: 1948-12-06 (Keijo Erik Rosberg  6 December 1948  Solna , Sweden) | **Death**: Living / N/A
+- **Birth**: 1948-12-06 (Solna , Sweden) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Keke_Rosberg
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171381.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

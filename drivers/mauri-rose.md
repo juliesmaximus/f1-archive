@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 4.0
-- **Birth**: 1906-05-26 (Maurice Rose  May 26, 1906 Columbus, Ohio , U.S.) | **Death**: 1981-01-01
+- **Birth**: 1906-05-26 (Columbus, Ohio , U.S.) | **Death**: 1981-01-01
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mauri_Rose
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172305.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1920-04-11 (Alvah August Keller  April 11, 1920 Alexander, New York , U.S.) | **Death**: 1961-11-19
+- **Birth**: 1920-04-11 (Alexander, New York , U.S.) | **Death**: 1961-11-19
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Al_Keller
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q670418.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

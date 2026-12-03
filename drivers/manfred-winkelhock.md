@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 48 / 49
+- **Starts / Entries**: 47 / 49
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 2.0
 - **Birth**: 1951-10-06 (Waiblingen , Württemberg-Baden , West Germany) | **Death**: 1985-08-12
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Manfred_Winkelhock
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q57733.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -50,7 +50,7 @@ Peter Jeffrey Revson was one of the finest, most naturally gifted American road 
 - **World Titles**: 0 (None)
 - **Wins**: 2 | **Poles**: 1 | **Podiums**: 8 | **Fastest Laps**: 0
 - **Archive Summed Points**: 61.0
-- **Birth**: 1939-02-27 (Peter Jeffrey Revlon Revson  February 27, 1939 New York City, U.S.) | **Death**: 1974-03-22
+- **Birth**: 1939-02-27 (New York City, U.S.) | **Death**: 1974-03-22
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Peter_Revson
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171535.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 10 | **Poles**: 20 | **Podiums**: 67 | **Fastest Laps**: 19
 - **Archive Summed Points**: 1797.0
-- **Birth**: 1989-08-28 (Valtteri Viktor Bottas  28 August 1989  Nastola , Päijät-Häme, Finland) | **Death**: Living / N/A
+- **Birth**: 1989-08-28 (Nastola , Päijät-Häme, Finland) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Valtteri_Bottas
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q138745.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

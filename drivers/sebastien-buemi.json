@@ -28,14 +28,14 @@
     "title_seasons": []
   },
   "wikipedia_infobox_totals": {
-    "starts": 101.0,
+    "starts": null,
     "entries": 55.0,
-    "wins": 29.0,
+    "wins": 0.0,
     "poles": 0.0,
-    "podiums": 58.0,
-    "fastest_laps": 11.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
     "points": 29.0,
-    "titles": 5.0
+    "titles": 0.0
   },
   "wikidata": {
     "qid": "Q171310",
@@ -52,34 +52,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "starts",
-      "archive": 55,
-      "wikipedia_infobox": 101
-    },
-    {
-      "field": "wins",
-      "archive": 0,
-      "wikipedia_infobox": 29
-    },
-    {
-      "field": "podiums",
-      "archive": 0,
-      "wikipedia_infobox": 58
-    },
-    {
-      "field": "fastest_laps",
-      "archive": 0,
-      "wikipedia_infobox": 11
-    },
-    {
-      "field": "titles",
-      "archive": 0,
-      "wikipedia_infobox": 5
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "2009",

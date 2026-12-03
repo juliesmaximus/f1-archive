@@ -12,7 +12,7 @@
 - **Birth**: 1911-10-11 (Milan , Italy) | **Death**: 2003-10-19
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Nello_Pagani
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172460.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

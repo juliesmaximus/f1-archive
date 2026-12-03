@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1910-10-08 (Travis Leon Webb  October 8, 1910 Joplin, Missouri , U.S.) | **Death**: 1990-01-27
+- **Birth**: 1910-10-08 (Joplin, Missouri , U.S.) | **Death**: 1990-01-27
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Travis_Webb
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172636.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

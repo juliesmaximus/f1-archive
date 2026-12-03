@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 2 | **Poles**: 2 | **Podiums**: 6 | **Fastest Laps**: 4
 - **Archive Summed Points**: 68.0
-- **Birth**: 1936-07-07 (Joseph Siffert  7 July 1936 Fribourg , Switzerland) | **Death**: 1971-10-24
+- **Birth**: 1936-07-07 (Fribourg , Switzerland) | **Death**: 1971-10-24
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jo_Siffert
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171531.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

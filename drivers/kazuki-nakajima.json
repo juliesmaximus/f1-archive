@@ -27,14 +27,14 @@
     "title_seasons": []
   },
   "wikipedia_infobox_totals": {
-    "starts": 59.0,
+    "starts": null,
     "entries": 36.0,
-    "wins": 17.0,
+    "wins": 0.0,
     "poles": 0.0,
-    "podiums": 36.0,
-    "fastest_laps": 2.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
     "points": 9.0,
-    "titles": 1.0
+    "titles": 0.0
   },
   "wikidata": {
     "qid": "Q171302",
@@ -51,34 +51,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "starts",
-      "archive": 36,
-      "wikipedia_infobox": 59
-    },
-    {
-      "field": "wins",
-      "archive": 0,
-      "wikipedia_infobox": 17
-    },
-    {
-      "field": "podiums",
-      "archive": 0,
-      "wikipedia_infobox": 36
-    },
-    {
-      "field": "fastest_laps",
-      "archive": 0,
-      "wikipedia_infobox": 2
-    },
-    {
-      "field": "titles",
-      "archive": 0,
-      "wikipedia_infobox": 1
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "2007",

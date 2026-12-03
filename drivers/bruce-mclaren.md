@@ -62,12 +62,12 @@ Bruce McLaren's famous words written in memory of teammate Timmy Mayer serve as 
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 101 / 103
+- **Starts / Entries**: 100 / 103
 - **World Titles**: 0 (None)
 - **Wins**: 4 | **Poles**: 0 | **Podiums**: 27 | **Fastest Laps**: 3
 - **Archive Summed Points**: 196.5
-- **Birth**: 1937-08-30 (Bruce Leslie McLaren  30 August 1937 Auckland , New Zealand) | **Death**: 1970-06-02
+- **Birth**: 1937-08-30 (Auckland , New Zealand) | **Death**: 1970-06-02
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Bruce_McLaren
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173081.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->

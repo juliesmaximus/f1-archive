@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 8.0
-- **Birth**: 1937-03-09 (Brian Herman Thomas Redman  9 March 1937  Burnley , Lancashire, England) | **Death**: Living / N/A
+- **Birth**: 1937-03-09 (Burnley , Lancashire, England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Brian_Redman
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171746.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

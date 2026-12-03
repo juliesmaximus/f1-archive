@@ -43,7 +43,7 @@ Last verified: 2026-10-29
 - **World Titles**: 1 (1958)
 - **Wins**: 3 | **Poles**: 4 | **Podiums**: 18 | **Fastest Laps**: 6
 - **Archive Summed Points**: 127.64
-- **Birth**: 1929-04-10 (John Michael Hawthorn  10 April 1929 Mexborough , West Riding of Yorkshire, England) | **Death**: 1959-01-22
+- **Birth**: 1929-04-10 (Mexborough , West Riding of Yorkshire, England) | **Death**: 1959-01-22
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mike_Hawthorn
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q2104.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

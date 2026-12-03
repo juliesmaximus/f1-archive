@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 4 | **Fastest Laps**: 1
 - **Archive Summed Points**: 31.0
-- **Birth**: 1948-11-20 (Gunnar Axel Arvid Nilsson  20 November 1948 Helsingborg , Sweden) | **Death**: 1978-10-20
+- **Birth**: 1948-11-20 (Helsingborg , Sweden) | **Death**: 1978-10-20
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Gunnar_Nilsson
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171445.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1926-11-01 (Robert James Veith  November 1, 1924 Tulare, California , U.S.) | **Death**: 2006-03-29
+- **Birth**: 1926-11-01 (Tulare, California , U.S.) | **Death**: 2006-03-29
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Bob_Veith
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172562.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

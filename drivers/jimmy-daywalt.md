@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1924-08-28 (James Edward Daywalt  August 28, 1924 Wabash, Indiana , U.S.) | **Death**: 1966-04-04
+- **Birth**: 1924-08-28 (Wabash, Indiana , U.S.) | **Death**: 1966-04-04
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jimmy_Daywalt
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172651.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

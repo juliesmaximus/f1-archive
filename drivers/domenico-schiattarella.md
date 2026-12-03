@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1967-11-17 (Domenico Luca Schiattarella  17 November 1967  Milan , Italy) | **Death**: Living / N/A
+- **Birth**: 1967-11-17 (Milan , Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Domenico_Schiattarella
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172990.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

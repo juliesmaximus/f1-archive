@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 4.0
-- **Birth**: 1914-11-12 (Peter Nield Whitehead  12 November 1914 Menston , Yorkshire, England) | **Death**: 1958-09-21
+- **Birth**: 1914-11-12 (Menston , Yorkshire, England) | **Death**: 1958-09-21
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Peter_Whitehead_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173049.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

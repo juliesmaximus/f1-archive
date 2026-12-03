@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 1
 - **Archive Summed Points**: 11.0
-- **Birth**: 1940-04-04 (Richard James David Attwood  4 April 1940  Wolverhampton , Staffordshire, England) | **Death**: Living / N/A
+- **Birth**: 1940-04-04 (Wolverhampton , Staffordshire, England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Richard_Attwood
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172194.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

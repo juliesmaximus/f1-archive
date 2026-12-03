@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 2 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 16.0
-- **Birth**: 1930-04-20 (Stuart Nigel Lewis-Evans  20 April 1930 Luton , Bedfordshire, England) | **Death**: 1958-10-25
+- **Birth**: 1930-04-20 (Luton , Bedfordshire, England) | **Death**: 1958-10-25
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Stuart_Lewis-Evans
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171961.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

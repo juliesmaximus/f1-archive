@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1981-09-23 (Robert Michael Doornbos  23 September 1981  Rotterdam , Netherlands) | **Death**: Living / N/A
+- **Birth**: 1981-09-23 (Rotterdam , Netherlands) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Robert_Doornbos
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173102.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

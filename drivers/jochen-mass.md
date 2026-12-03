@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 8 | **Fastest Laps**: 2
 - **Archive Summed Points**: 71.0
-- **Birth**: 1946-09-30 (Jochen Richard Mass  30 September 1946 Dorfen , Bavaria , Germany) | **Death**: 2025-05-04
+- **Birth**: 1946-09-30 (Dorfen , Bavaria , Germany) | **Death**: 2025-05-04
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jochen_Mass
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q57459.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 14 | **Fastest Laps**: 3
 - **Archive Summed Points**: 107.0
-- **Birth**: 1930-08-05 (Paul Richard Ginther  5 August 1930 Los Angeles, California , U.S.) | **Death**: 1989-09-20
+- **Birth**: 1930-08-05 (Los Angeles, California , U.S.) | **Death**: 1989-09-20
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Richie_Ginther
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171460.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

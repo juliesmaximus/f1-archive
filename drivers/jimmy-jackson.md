@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1910-07-25 (James Merriman Jackson  July 25, 1910 Indianapolis, Indiana , U.S.) | **Death**: 1984-11-24
+- **Birth**: 1910-07-25 (Indianapolis, Indiana , U.S.) | **Death**: 1984-11-24
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jimmy_Jackson_(driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173640.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -22,7 +22,14 @@ from bs4 import BeautifulSoup
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_standings_t3 import build_season_standings
-from derive.common import get_official_pole_driver_id, iter_season_races, iter_seasons, load_json
+from derive.common import (
+    compute_driver_is_start,
+    compute_wiki_pos_by_driver,
+    get_official_pole_driver_id,
+    iter_season_races,
+    iter_seasons,
+    load_json,
+)
 from lib.http_client import fetch_text
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -101,6 +108,7 @@ def main() -> int:
     exceptions = load_json(REPO_ROOT / "data/known-exceptions.json") if (REPO_ROOT / "data/known-exceptions.json").exists() else {}
     winner_exc = exceptions.get("winner_exceptions", {})
     upcoming_exc = exceptions.get("upcoming_races", {})
+    driver_count_exc = exceptions.get("driver_count_exceptions", {})
     ps_doc = load_json(REPO_ROOT / "regulations/points-systems.json")
     standings_mm_doc = load_json(REPO_ROOT / "audit/standings-mismatches.json") if (REPO_ROOT / "audit/standings-mismatches.json").exists() else {}
 
@@ -138,23 +146,33 @@ def main() -> int:
                 non_quali_poles_omitted += 1
 
             fl_doc = race.get("_fastest_lap") or {}
-            for d in fl_doc.get("drivers", []):
-                if d.get("driver_id"):
-                    recomputed_career_fl[d["driver_id"]] += 1
+            fl_ids = {d.get("driver_id") for d in fl_doc.get("drivers", []) if d.get("driver_id")}
+            if not fl_ids:
+                for r in res:
+                    if r.get("FastestLap", {}).get("rank") == "1":
+                        fl_ids.add(r["Driver"]["driverId"])
 
+            wmap = compute_wiki_pos_by_driver(race)
             seen_start = set()
+            seen_win = set()
+            seen_pod = set()
+            seen_fl = set()
             for r in res:
                 did = r["Driver"]["driverId"]
                 pos_txt = str(r.get("positionText", ""))
                 pos_int = int(r["position"]) if str(r.get("position", "")).isdigit() else 999
-                st_low = str(r.get("status", "")).lower()
-                if did not in seen_start and pos_txt not in ("F", "W", "N") and st_low not in ("did not qualify", "did not prequalify", "did not start", "withdrew"):
+                if did not in seen_start and compute_driver_is_start(r, wmap):
                     seen_start.add(did)
                     recomputed_career_starts[did] += 1
-                if pos_int == 1:
+                if pos_int == 1 and did not in seen_win:
+                    seen_win.add(did)
                     recomputed_career_wins[did] += 1
-                if pos_txt.isdigit() and pos_int <= 3:
+                if pos_txt.isdigit() and pos_int <= 3 and did not in seen_pod:
+                    seen_pod.add(did)
                     recomputed_career_podiums[did] += 1
+                if did in fl_ids and did not in seen_fl:
+                    seen_fl.add(did)
+                    recomputed_career_fl[did] += 1
 
         # Recompute standings and compare with stored standings_by_round.json
         if yr in ps_doc["seasons"]:
@@ -179,20 +197,49 @@ def main() -> int:
     drivers_dir = REPO_ROOT / "drivers"
     driver_json_files = sorted(drivers_dir.glob("*.json")) if drivers_dir.exists() else []
     driver_conflicts = []
+    unexplained_driver_conflicts = 0
     for df in driver_json_files:
         dd = load_json(df)
         did = dd["driver_id"]
         arch = dd.get("archive_totals", {})
-        if arch.get("wins") != recomputed_career_wins[did] or arch.get("starts") != recomputed_career_starts[did]:
+        if (
+            arch.get("wins") != recomputed_career_wins[did]
+            or arch.get("starts") != recomputed_career_starts[did]
+            or arch.get("poles") != recomputed_career_poles[did]
+            or arch.get("podiums") != recomputed_career_podiums[did]
+            or arch.get("fastest_laps") != recomputed_career_fl[did]
+        ):
             unexplained_failures.append({
                 "type": "driver_total_mismatch",
                 "driver_id": did,
                 "file": df.name,
                 "stored": arch,
-                "recomputed": {"wins": recomputed_career_wins[did], "starts": recomputed_career_starts[did]},
+                "recomputed": {
+                    "wins": recomputed_career_wins[did],
+                    "starts": recomputed_career_starts[did],
+                    "poles": recomputed_career_poles[did],
+                    "podiums": recomputed_career_podiums[did],
+                    "fastest_laps": recomputed_career_fl[did],
+                },
             })
         for diff in dd.get("source_discrepancies", []):
-            driver_conflicts.append({"driver_id": did, "file": df.name, **diff})
+            exc_key = f"{did}:{diff['field']}"
+            exc = driver_count_exc.get(exc_key)
+            if not exc:
+                unexplained_driver_conflicts += 1
+                unexplained_failures.append({
+                    "type": "unexplained_driver_external_difference",
+                    "driver_id": did,
+                    "file": df.name,
+                    **diff,
+                })
+            driver_conflicts.append({
+                "driver_id": did,
+                "file": df.name,
+                "explained": bool(exc),
+                "cause": exc.get("cause") if isinstance(exc, dict) else None,
+                **diff,
+            })
 
     # 3. Formula1.com read-only spot/era cross-check
     f1_checks = []
@@ -221,6 +268,7 @@ def main() -> int:
         "non_qualifying_poles_omitted": non_quali_poles_omitted,
         "driver_jsons_checked": len(driver_json_files),
         "driver_external_differences": len(driver_conflicts),
+        "driver_external_differences_unexplained": unexplained_driver_conflicts,
         "formula1_com_checks": f1_checks,
         "unexplained_failures_count": len(unexplained_failures),
         "unexplained_failures": unexplained_failures,

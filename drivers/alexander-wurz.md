@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 3 | **Fastest Laps**: 1
 - **Archive Summed Points**: 45.0
-- **Birth**: 1974-02-15 (Alexander Georg Wurz  15 February 1974  Waidhofen an der Thaya , Lower Austria, Austria) | **Death**: Living / N/A
+- **Birth**: 1974-02-15 (Waidhofen an der Thaya , Lower Austria, Austria) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Alexander_Wurz
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q78499.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

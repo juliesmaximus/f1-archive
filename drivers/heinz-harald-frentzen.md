@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 155 / 158
+- **Starts / Entries**: 156 / 158
 - **World Titles**: 0 (None)
 - **Wins**: 3 | **Poles**: 2 | **Podiums**: 18 | **Fastest Laps**: 6
 - **Archive Summed Points**: 174.0
 - **Birth**: 1967-05-18 (Mönchengladbach , West Germany) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Heinz-Harald_Frentzen
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q76720.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

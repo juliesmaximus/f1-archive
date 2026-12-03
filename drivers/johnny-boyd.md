@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 4.0
-- **Birth**: 1926-08-19 (John Gibson Boyd  August 19, 1926 Fresno, California , U.S.) | **Death**: 2003-10-26
+- **Birth**: 1926-08-19 (Fresno, California , U.S.) | **Death**: 2003-10-26
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Johnny_Boyd
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172481.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

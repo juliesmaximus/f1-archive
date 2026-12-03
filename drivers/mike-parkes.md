@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 1 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 14.0
-- **Birth**: 1931-09-24 (Michael Johnson Parkes  24 September 1931 Richmond, Surrey , England) | **Death**: 1977-08-28
+- **Birth**: 1931-09-24 (Richmond, Surrey , England) | **Death**: 1977-08-28
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mike_Parkes
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172141.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 135 / 138
+- **Starts / Entries**: 134 / 138
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 3 | **Podiums**: 3 | **Fastest Laps**: 3
 - **Archive Summed Points**: 31.5
-- **Birth**: 1946-07-10 (Jean-Pierre Jacques Jarier  10 July 1946  Charenton-le-Pont , Paris, France) | **Death**: Living / N/A
+- **Birth**: 1946-07-10 (Charenton-le-Pont , Paris, France) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jean-Pierre_Jarier
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171683.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

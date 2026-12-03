@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 6.0
-- **Birth**: 1979-02-28 (Sébastien Olivier Bourdais  28 February 1979  Le Mans, France) | **Death**: Living / N/A
+- **Birth**: 1979-02-28 (Le Mans, France) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/S%C3%A9bastien_Bourdais
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171307.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -58,7 +58,7 @@ Over a six-season Grand Prix career spent almost entirely with Scuderia Ferrari,
 - **World Titles**: 0 (None)
 - **Wins**: 6 | **Poles**: 2 | **Podiums**: 13 | **Fastest Laps**: 8
 - **Archive Summed Points**: 107.0
-- **Birth**: 1950-01-18 (Joseph Gilles Henri Villeneuve  18 January 1950 Saint-Jean-sur-Richelieu , Quebec, Canada) | **Death**: 1982-05-08
+- **Birth**: 1950-01-18 (Saint-Jean-sur-Richelieu , Quebec, Canada) | **Death**: 1982-05-08
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Gilles_Villeneuve
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172845.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

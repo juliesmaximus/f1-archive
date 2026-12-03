@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 18.0
-- **Birth**: 1924-01-12 (Olivier Jean Marie Fernand Gendebien  12 January 1924 Brussels , Belgium) | **Death**: 1998-10-02
+- **Birth**: 1924-01-12 (Brussels , Belgium) | **Death**: 1998-10-02
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Olivier_Gendebien
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172142.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

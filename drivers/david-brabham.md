@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1965-09-05 (David Philip Brabham  5 September 1965  Wimbledon, London , England) | **Death**: Living / N/A
+- **Birth**: 1965-09-05 (Wimbledon, London , England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/David_Brabham
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173001.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

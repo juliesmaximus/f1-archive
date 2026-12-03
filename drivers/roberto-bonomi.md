@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1919-09-30 (Roberto Wenceslao Bonomi Oliva  30 September 1919 Buenos Aires , Argentina) | **Death**: 1992-01-10
+- **Birth**: 1919-09-30 (Buenos Aires , Argentina) | **Death**: 1992-01-10
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Roberto_Bonomi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172206.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

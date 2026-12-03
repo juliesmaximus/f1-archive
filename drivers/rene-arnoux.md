@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 7 | **Poles**: 18 | **Podiums**: 22 | **Fastest Laps**: 12
 - **Archive Summed Points**: 181.0
-- **Birth**: 1948-07-04 (René Alexandre Arnoux  4 July 1948  Pontcharra , Isère, France) | **Death**: Living / N/A
+- **Birth**: 1948-07-04 (Pontcharra , Isère, France) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Ren%C3%A9_Arnoux
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173279.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1917-01-26 (Wilfried Edgar Barth  26 January 1917 Herold , Saxony , German Empire) | **Death**: 1965-05-20
+- **Birth**: 1917-01-26 (Herold , Saxony , German Empire) | **Death**: 1965-05-20
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Edgar_Barth
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q61286.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

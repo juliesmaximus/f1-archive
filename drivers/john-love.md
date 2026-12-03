@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 6.0
-- **Birth**: 1924-12-07 (John Maxwell Lineham Love  7 December 1924 Bulawayo , Southern Rhodesia) | **Death**: 2005-04-25
+- **Birth**: 1924-12-07 (Bulawayo , Southern Rhodesia) | **Death**: 2005-04-25
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/John_Love_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172192.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

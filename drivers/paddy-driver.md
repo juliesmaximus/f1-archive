@@ -12,7 +12,7 @@
 - **Birth**: 1934-05-13 (Johannesburg , South Africa) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Paddy_Driver
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172501.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

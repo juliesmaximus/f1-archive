@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 33.0
-- **Birth**: 1966-11-30 (Mika Juhani Salo  30 November 1966  Helsinki, Uusimaa , Finland) | **Death**: Living / N/A
+- **Birth**: 1966-11-30 (Helsinki, Uusimaa , Finland) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mika_Salo
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173094.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

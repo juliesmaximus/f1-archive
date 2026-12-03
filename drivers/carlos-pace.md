@@ -47,12 +47,12 @@ José Carlos Pace, affectionately known as *"Moco"*, was one of Brazil's finest 
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 71 / 72
+- **Starts / Entries**: 72 / 72
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 1 | **Podiums**: 6 | **Fastest Laps**: 5
 - **Archive Summed Points**: 58.0
-- **Birth**: 1944-10-06 (José Carlos Pace  6 October 1944 São Paulo , Brazil) | **Death**: 1977-03-18
+- **Birth**: 1944-10-06 (São Paulo , Brazil) | **Death**: 1977-03-18
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Carlos_Pace
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171443.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->

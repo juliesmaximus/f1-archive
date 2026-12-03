@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 10.0
-- **Birth**: 1970-05-22 (Pedro Paulo Falleiros dos Santos Diniz  22 May 1970  São Paulo , Brazil) | **Death**: Living / N/A
+- **Birth**: 1970-05-22 (São Paulo , Brazil) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Pedro_Diniz
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172999.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

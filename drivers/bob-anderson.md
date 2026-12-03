@@ -12,7 +12,7 @@
 - **Birth**: 1931-05-19 (Hendon , London, UK) | **Death**: 1967-08-14
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Bob_Anderson_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173430.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

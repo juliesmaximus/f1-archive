@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 6.0
-- **Birth**: 1994-10-18 (Pascal Konrad Wehrlein  18 October 1994  Sigmaringen , Baden-Württemberg, Germany) | **Death**: Living / N/A
+- **Birth**: 1994-10-18 (Sigmaringen , Baden-Württemberg, Germany) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Pascal_Wehrlein
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q85762.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

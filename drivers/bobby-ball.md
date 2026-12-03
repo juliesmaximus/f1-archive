@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 2.0
-- **Birth**: 1925-08-26 (Robert Kay Ball  August 26, 1925 Phoenix, Arizona , U.S.) | **Death**: 1954-02-27
+- **Birth**: 1925-08-26 (Phoenix, Arizona , U.S.) | **Death**: 1954-02-27
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Bobby_Ball_(auto_racer)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172121.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 4 | **Fastest Laps**: 1
 - **Archive Summed Points**: 490.0
-- **Birth**: 1996-09-17 (Esteban José Jean-Pierre Ocon-Khelfane  17 September 1996  Évreux , Eure, France) | **Death**: Living / N/A
+- **Birth**: 1996-09-17 (Évreux , Eure, France) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Esteban_Ocon
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q15074165.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

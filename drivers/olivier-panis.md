@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 5 | **Fastest Laps**: 0
 - **Archive Summed Points**: 76.0
-- **Birth**: 1966-09-02 (Olivier Jean Denis Marie Panis  2 September 1966  Oullins , Lyon , France) | **Death**: Living / N/A
+- **Birth**: 1966-09-02 (Oullins , Lyon , France) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Olivier_Panis
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172018.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

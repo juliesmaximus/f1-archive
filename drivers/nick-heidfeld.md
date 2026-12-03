@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 1 | **Podiums**: 13 | **Fastest Laps**: 2
 - **Archive Summed Points**: 259.0
-- **Birth**: 1977-05-10 (Nick Lars Heidfeld  10 May 1977  Mönchengladbach , North Rhine-Westphalia, West Germany) | **Death**: Living / N/A
+- **Birth**: 1977-05-10 (Mönchengladbach , North Rhine-Westphalia, West Germany) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Nick_Heidfeld
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q75810.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

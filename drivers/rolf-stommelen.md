@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 54 / 54
+- **Starts / Entries**: 53 / 54
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 14.0
-- **Birth**: 1943-07-11 (Rolf Johann Stommelen  11 July 1943 Siegen , North Rhine-Westphalia , German Reich) | **Death**: 1983-04-24
+- **Birth**: 1943-07-11 (Siegen , North Rhine-Westphalia , German Reich) | **Death**: 1983-04-24
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Rolf_Stommelen
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q57925.json
-- **Cross-check status**: Verified (matches Wikipedia infobox)
+- **Cross-check status**: Conflict flagged in JSON
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

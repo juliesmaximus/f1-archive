@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 1.0
-- **Birth**: 1959-05-15 (Luis Pérez-Sala Valls-Taberner  15 May 1959  Barcelona , Spain) | **Death**: Living / N/A
+- **Birth**: 1959-05-15 (Barcelona , Spain) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Luis_Perez-Sala
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173379.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

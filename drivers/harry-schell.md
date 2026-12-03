@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 32.0
-- **Birth**: 1921-06-29 (Harry Lawrence O'Reilly Schell  June 29, 1921 Paris , France) | **Death**: 1960-05-13
+- **Birth**: 1921-06-29 (Paris , France) | **Death**: 1960-05-13
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Harry_Schell
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171561.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

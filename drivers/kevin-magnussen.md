@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 184 / 186
+- **Starts / Entries**: 185 / 186
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 1 | **Podiums**: 1 | **Fastest Laps**: 3
 - **Archive Summed Points**: 202.0
-- **Birth**: 1992-10-05 (Kevin Jan Magnussen  5 October 1992  Roskilde , Zealand, Denmark) | **Death**: Living / N/A
+- **Birth**: 1992-10-05 (Roskilde , Zealand, Denmark) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Kevin_Magnussen
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q1740212.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

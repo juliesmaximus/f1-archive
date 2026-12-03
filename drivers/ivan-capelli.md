@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 3 | **Fastest Laps**: 0
 - **Archive Summed Points**: 31.0
-- **Birth**: 1963-05-24 (Ivan Franco Capelli  24 May 1963  Milan , Italy) | **Death**: Living / N/A
+- **Birth**: 1963-05-24 (Milan , Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Ivan_Capelli
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171455.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

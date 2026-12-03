@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 17.0
-- **Birth**: 1972-03-04 (Johannes Franciscus Verstappen  4 March 1972  Montfort , Limburg, Netherlands) | **Death**: Living / N/A
+- **Birth**: 1972-03-04 (Montfort , Limburg, Netherlands) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jos_Verstappen
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173145.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

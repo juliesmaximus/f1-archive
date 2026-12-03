@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1934-12-09 (Wayne Alois Weiler  December 9, 1934 Phoenix, Arizona , U.S.) | **Death**: 2005-10-13
+- **Birth**: 1934-12-09 (Phoenix, Arizona , U.S.) | **Death**: 2005-10-13
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Wayne_Weiler
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173669.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

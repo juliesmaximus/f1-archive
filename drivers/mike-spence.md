@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 27.0
-- **Birth**: 1936-12-30 (Michael Henderson Spence  30 December 1936 Purley , Surrey, England) | **Death**: 1968-05-07
+- **Birth**: 1936-12-30 (Purley , Surrey, England) | **Death**: 1968-05-07
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mike_Spence
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171729.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1923-06-05 (Jorge Alberto Daponte  5 June 1923 Buenos Aires , Argentina) | **Death**: 1963-03-09
+- **Birth**: 1923-06-05 (Buenos Aires , Argentina) | **Death**: 1963-03-09
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jorge_Daponte
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173593.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

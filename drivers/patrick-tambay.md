@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 116 / 117
+- **Starts / Entries**: 114 / 117
 - **World Titles**: 0 (None)
 - **Wins**: 2 | **Poles**: 5 | **Podiums**: 11 | **Fastest Laps**: 2
 - **Archive Summed Points**: 103.0
-- **Birth**: 1949-06-25 (Patrick Daniel Tambay  25 June 1949 Paris , France) | **Death**: 2022-12-04
+- **Birth**: 1949-06-25 (Paris , France) | **Death**: 2022-12-04
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Patrick_Tambay
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173020.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

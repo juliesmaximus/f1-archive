@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 7.0
-- **Birth**: 1928-10-01 (Willem Edouard Numa Ghislain Mairesse  1 October 1928 Momignies , Hainaut, Belgium) | **Death**: 1969-09-02
+- **Birth**: 1928-10-01 (Momignies , Hainaut, Belgium) | **Death**: 1969-09-02
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Willy_Mairesse
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171881.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

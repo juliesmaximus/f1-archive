@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 55 / 56
+- **Starts / Entries**: 56 / 56
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 6.0
-- **Birth**: 1964-03-18 (Alessandro Giuseppe Caffi  18 March 1964  Rovato , Brescia , Italy) | **Death**: Living / N/A
+- **Birth**: 1964-03-18 (Rovato , Brescia , Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Alex_Caffi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172972.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

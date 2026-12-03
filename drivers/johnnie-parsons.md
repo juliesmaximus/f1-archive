@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 1
 - **Archive Summed Points**: 12.0
-- **Birth**: 1918-07-04 (John Woodrow Parsons  July 4, 1918 Los Angeles, California , U.S.) | **Death**: 1984-09-08
+- **Birth**: 1918-07-04 (Los Angeles, California , U.S.) | **Death**: 1984-09-08
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Johnnie_Parsons
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q366770.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

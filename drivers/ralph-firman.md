@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 1.0
-- **Birth**: 1975-05-20 (Ralph David Firman Jr.  20 May 1975  Norwich , Norfolk , England, United Kingdom) | **Death**: Living / N/A
+- **Birth**: 1975-05-20 (Norwich , Norfolk , England, United Kingdom) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Ralph_Firman
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171581.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

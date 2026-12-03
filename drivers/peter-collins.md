@@ -48,7 +48,7 @@ Tragically, Collins was killed just two years later at the 1958 German Grand Pri
 - **World Titles**: 0 (None)
 - **Wins**: 3 | **Poles**: 0 | **Podiums**: 9 | **Fastest Laps**: 0
 - **Archive Summed Points**: 47.0
-- **Birth**: 1931-11-06 (Peter John Collins  6 November 1931 Kidderminster , Worcestershire, England) | **Death**: 1958-08-03
+- **Birth**: 1931-11-06 (Kidderminster , Worcestershire, England) | **Death**: 1958-08-03
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Peter_Collins_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171483.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

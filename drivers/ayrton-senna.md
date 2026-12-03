@@ -53,7 +53,7 @@ Last verified: 2026-10-28
 - **World Titles**: 3 (1988, 1990, 1991)
 - **Wins**: 41 | **Poles**: 65 | **Podiums**: 80 | **Fastest Laps**: 19
 - **Archive Summed Points**: 614.0
-- **Birth**: 1960-03-21 (Ayrton Senna da Silva  21 March 1960 São Paulo , Brazil) | **Death**: 1994-05-01
+- **Birth**: 1960-03-21 (São Paulo , Brazil) | **Death**: 1994-05-01
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Ayrton_Senna
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q10490.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

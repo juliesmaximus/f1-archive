@@ -7,12 +7,12 @@
 ## Verified Archive Statistics
 - **Starts / Entries**: 8 / 8
 - **World Titles**: 0 (None)
-- **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
+- **Wins**: 0 | **Poles**: 1 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 1.5
-- **Birth**: 1913-08-21 (Fred Levon Agabashian  August 21, 1913 Modesto, California , U.S.) | **Death**: 1989-10-13
+- **Birth**: 1913-08-21 (Modesto, California , U.S.) | **Death**: 1989-10-13
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Fred_Agabashian
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171959.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

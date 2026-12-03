@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 115 / 117
+- **Starts / Entries**: 114 / 117
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 1
 - **Archive Summed Points**: 125.0
 - **Birth**: 2000-05-11 (Sagamihara , Kanagawa, Japan) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Yuki_Tsunoda
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q59209579.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

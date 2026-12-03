@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 2.0
-- **Birth**: 1918-10-06 (André Théodore Pilette  6 October 1918 Paris, France) | **Death**: 1993-12-27
+- **Birth**: 1918-10-06 (Paris, France) | **Death**: 1993-12-27
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Andr%C3%A9_Pilette
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172119.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

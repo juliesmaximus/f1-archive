@@ -55,9 +55,9 @@ Last verified: 2026-10-29
 ## Verified Archive Statistics
 - **Starts / Entries**: 33 / 37
 - **World Titles**: 1 (1950)
-- **Wins**: 5 | **Poles**: 6 | **Podiums**: 20 | **Fastest Laps**: 6
+- **Wins**: 5 | **Poles**: 5 | **Podiums**: 19 | **Fastest Laps**: 5
 - **Archive Summed Points**: 127.33
-- **Birth**: 1906-10-30 (Emilio Giuseppe Farina  30 October 1906 Turin , Piedmont, Kingdom of Italy) | **Death**: 1966-06-30
+- **Birth**: 1906-10-30 (Turin , Piedmont, Kingdom of Italy) | **Death**: 1966-06-30
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Nino_Farina
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q2040.json
 - **Cross-check status**: Conflict flagged in JSON

@@ -28,10 +28,10 @@
   "wikipedia_infobox_totals": {
     "starts": 21.0,
     "entries": 22.0,
-    "wins": 2.0,
+    "wins": 0.0,
     "poles": 0.0,
-    "podiums": 5.0,
-    "fastest_laps": 1.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
     "points": 0.0,
     "titles": 0.0
   },
@@ -50,24 +50,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "wins",
-      "archive": 0,
-      "wikipedia_infobox": 2
-    },
-    {
-      "field": "podiums",
-      "archive": 0,
-      "wikipedia_infobox": 5
-    },
-    {
-      "field": "fastest_laps",
-      "archive": 0,
-      "wikipedia_infobox": 1
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "2021",

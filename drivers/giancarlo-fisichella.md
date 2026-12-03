@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 230 / 231
+- **Starts / Entries**: 229 / 231
 - **World Titles**: 0 (None)
 - **Wins**: 3 | **Poles**: 4 | **Podiums**: 19 | **Fastest Laps**: 2
 - **Archive Summed Points**: 275.0
 - **Birth**: 1973-01-14 (Rome , Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Giancarlo_Fisichella
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172712.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 4 | **Fastest Laps**: 2
 - **Archive Summed Points**: 71.0
-- **Birth**: 1954-08-27 (Derek Stanley Arthur Warwick  27 August 1954  New Alresford , Hampshire, England) | **Death**: Living / N/A
+- **Birth**: 1954-08-27 (New Alresford , Hampshire, England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Derek_Warwick
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171442.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

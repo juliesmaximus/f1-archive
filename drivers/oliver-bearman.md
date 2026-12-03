@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 71.0
-- **Birth**: 2005-05-08 (Oliver James Bearman  8 May 2005  Chelmsford , Essex, England) | **Death**: Living / N/A
+- **Birth**: 2005-05-08 (Chelmsford , Essex, England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Oliver_Bearman
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q107023292.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

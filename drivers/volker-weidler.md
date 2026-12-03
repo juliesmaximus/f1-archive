@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 1 / 1
+- **Starts / Entries**: 0 / 1
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1962-03-18 (Volker Hermann Weidler  18 March 1962  Heidelberg , Baden-Württemberg , West Germany) | **Death**: Living / N/A
+- **Birth**: 1962-03-18 (Heidelberg , Baden-Württemberg , West Germany) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Volker_Weidler
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q60462.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -30,10 +30,10 @@ Renowned for raw qualifying speed, uncompromising racecraft, and ferocious brave
 ## Verified Archive Statistics
 - **Starts / Entries**: 215 / 217
 - **World Titles**: 0 (None)
-- **Wins**: 9 | **Poles**: 12 | **Podiums**: 42 | **Fastest Laps**: 19
+- **Wins**: 9 | **Poles**: 13 | **Podiums**: 42 | **Fastest Laps**: 19
 - **Archive Summed Points**: 1047.5
-- **Birth**: 1976-08-27 (Mark Alan Webber  27 August 1976  Queanbeyan , New South Wales, Australia) | **Death**: Living / N/A
+- **Birth**: 1976-08-27 (Queanbeyan , New South Wales, Australia) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mark_Webber_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q82667.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->

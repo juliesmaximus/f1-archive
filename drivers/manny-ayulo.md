@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 2.0
-- **Birth**: 1921-10-20 (Manuel Leaonedas Ayulo  October 20, 1921 Burbank, California , U.S.) | **Death**: 1955-05-16
+- **Birth**: 1921-10-20 (Burbank, California , U.S.) | **Death**: 1955-05-16
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Manny_Ayulo
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173076.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 6 | **Poles**: 8 | **Podiums**: 37 | **Fastest Laps**: 13
 - **Archive Summed Points**: 281.0
-- **Birth**: 1954-04-17 (Riccardo Gabriele Patrese  17 April 1954  Padua , Veneto , Italy) | **Death**: Living / N/A
+- **Birth**: 1954-04-17 (Padua , Veneto , Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Riccardo_Patrese
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172759.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

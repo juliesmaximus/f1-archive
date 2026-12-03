@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1921-10-15 (Alan Victor Pease  15 October 1921 Darlington , County Durham, England) | **Death**: 2014-05-04
+- **Birth**: 1921-10-15 (Darlington , County Durham, England) | **Death**: 2014-05-04
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Al_Pease
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172469.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

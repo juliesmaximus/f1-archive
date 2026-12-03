@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 1
 - **Archive Summed Points**: 64.0
-- **Birth**: 1984-09-08 (Vitaly Aleksandrovich Petrov  8 September 1984  Vyborg , Russian SFSR , Soviet Union) | **Death**: Living / N/A
+- **Birth**: 1984-09-08 (Vyborg , Russian SFSR , Soviet Union) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Vitaly_Petrov
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q82901.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

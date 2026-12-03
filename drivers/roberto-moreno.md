@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 43 / 43
+- **Starts / Entries**: 41 / 43
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 1
 - **Archive Summed Points**: 15.0
-- **Birth**: 1959-02-11 (Roberto Pupo Moreno  11 February 1959  Rio de Janeiro , Brazil) | **Death**: Living / N/A
+- **Birth**: 1959-02-11 (Rio de Janeiro , Brazil) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Roberto_Moreno
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171427.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

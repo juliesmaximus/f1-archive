@@ -4419,3 +4419,15 @@ With the conclusion of the 2020s decade checkpoint:
   - FIA Documents Portal (read-only): `https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2014-2058` and `https://www.fia.com/events/fia-formula-one-world-championship/season-2014/2014-fia-formula-one-world-championship` returned HTTP `500` / `404` (`fia.com/documents` starts in 2015).
   - Jolpica-F1 (read-only): `https://api.jolpi.ca/ergast/f1/2014/19/laps/1.json` (Ricciardo P17, Vettel P18 at end of Lap 1) and stored `results.json` (Vettel `grid: 19`, Ricciardo `grid: 20`).
 - **Resolution:** Populated `starting_grid` (all `20` starters) and `pit_lane_start_order` (`PL-1` Vettel `19`, `PL-2` Ricciardo `20`) in `grid.json`; recorded `verified: false` with full conflict note and URLs in `data/known-exceptions.json`.
+
+---
+
+## Task D Audit — 1950–2026 Seasons: 314 External Driver-Count Differences Remediation
+- **Audit Date:** 2026-12-03
+- **Scope:** All `77` seasons (`1950–2026`, `1,171` completed rounds) and `821` driver dossiers (`drivers/*.json`).
+- **Baseline Export:** Exported all `314` baseline discrepancies to `audit/2026-12-03-external-driver-diffs-314.json`, classified by cause (`genuine error in our data: 297`, `source counts entries instead of starters: 9`, `driver did not start: 3`, `withdrawn entry: 2`, `shared drive: 2`, `disqualified after the race: 1`).
+- **Fixes Applied:**
+  1. Added tied co-holders to `seasons/1960/races/belgian-grand-prix/fastest_lap.json` (`Innes Ireland`, `Phil Hill`) and `seasons/1970/races/austrian-grand-prix/fastest_lap.json` (`Clay Regazzoni`).
+  2. Unified `compute_driver_is_start` and official pole attribution in `scripts/derive/common.py` (`1950–2026`).
+  3. Scoped `parse_wiki_page_details` in `scripts/build_entities_t4.py` to `"Formula One"` infobox sections and deduplicated per-race shared-drive stats (`108` changed career totals logged in `audit/changed-numbers.json`).
+- **Result:** `20` explained external differences remain across all `821` drivers (`0` unexplained in `scripts/audit.py` and `scripts/verify.py`), all documented in `data/known-exceptions.json`.

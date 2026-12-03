@@ -12,7 +12,7 @@
 - **Birth**: 1963-04-02 (Monza , Lombardy , Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Fabrizio_Barbazza
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172968.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

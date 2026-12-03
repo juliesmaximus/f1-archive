@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1923-06-06 (James William Rigsby  June 6, 1923 Spadra, Arkansas , U.S.) | **Death**: 1952-08-31
+- **Birth**: 1923-06-06 (Spadra, Arkansas , U.S.) | **Death**: 1952-08-31
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jim_Rigsby
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173709.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

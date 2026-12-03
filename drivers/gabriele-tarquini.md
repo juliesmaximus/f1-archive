@@ -12,7 +12,7 @@
 - **Birth**: 1962-03-02 (Giulianova , Abruzzo, Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Gabriele_Tarquini
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173299.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

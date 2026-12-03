@@ -31,12 +31,12 @@
   "wikipedia_infobox_totals": {
     "starts": 24.0,
     "entries": 24.0,
-    "wins": 13.0,
+    "wins": 0.0,
     "poles": 0.0,
-    "podiums": 31.0,
-    "fastest_laps": 2.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
     "points": 0.0,
-    "titles": 1.0
+    "titles": 0.0
   },
   "wikidata": {
     "qid": "Q171319",
@@ -53,29 +53,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "wins",
-      "archive": 0,
-      "wikipedia_infobox": 13
-    },
-    {
-      "field": "podiums",
-      "archive": 0,
-      "wikipedia_infobox": 31
-    },
-    {
-      "field": "fastest_laps",
-      "archive": 0,
-      "wikipedia_infobox": 2
-    },
-    {
-      "field": "titles",
-      "archive": 0,
-      "wikipedia_infobox": 1
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "2002",

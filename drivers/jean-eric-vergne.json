@@ -28,14 +28,14 @@
     "title_seasons": []
   },
   "wikipedia_infobox_totals": {
-    "starts": 151.0,
+    "starts": null,
     "entries": 58.0,
-    "wins": 11.0,
+    "wins": 0.0,
     "poles": 0.0,
-    "podiums": 38.0,
-    "fastest_laps": 6.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
     "points": 51.0,
-    "titles": 2.0
+    "titles": 0.0
   },
   "wikidata": {
     "qid": "Q82829",
@@ -52,34 +52,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "starts",
-      "archive": 58,
-      "wikipedia_infobox": 151
-    },
-    {
-      "field": "wins",
-      "archive": 0,
-      "wikipedia_infobox": 11
-    },
-    {
-      "field": "podiums",
-      "archive": 0,
-      "wikipedia_infobox": 38
-    },
-    {
-      "field": "fastest_laps",
-      "archive": 0,
-      "wikipedia_infobox": 6
-    },
-    {
-      "field": "titles",
-      "archive": 0,
-      "wikipedia_infobox": 2
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "2012",

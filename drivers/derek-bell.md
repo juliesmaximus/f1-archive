@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 1.0
-- **Birth**: 1941-10-31 (Derek Reginald Bell  31 October 1941  Pinner , Middlesex, England, UK) | **Death**: Living / N/A
+- **Birth**: 1941-10-31 (Pinner , Middlesex, England, UK) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Derek_Bell_(auto_racer)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q165814.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

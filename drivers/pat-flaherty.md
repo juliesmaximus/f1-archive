@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 1 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 8.0
-- **Birth**: 1926-01-06 (George Francis Flaherty  January 6, 1926 Glendale, California , U.S.) | **Death**: 2002-04-09
+- **Birth**: 1926-01-06 (Glendale, California , U.S.) | **Death**: 2002-04-09
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Pat_Flaherty_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172630.json
 - **Cross-check status**: Conflict flagged in JSON

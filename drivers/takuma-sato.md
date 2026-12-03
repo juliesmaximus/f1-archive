@@ -12,7 +12,7 @@
 - **Birth**: 1977-01-28 (Shinjuku, Tokyo , Japan) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Takuma_Sato
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171297.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

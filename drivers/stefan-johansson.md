@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 12 | **Fastest Laps**: 0
 - **Archive Summed Points**: 88.0
-- **Birth**: 1956-09-08 (Stefan Nils Edwin Johansson  8 September 1956  Växjö , Sweden) | **Death**: Living / N/A
+- **Birth**: 1956-09-08 (Växjö , Sweden) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Stefan_Johansson
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171474.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

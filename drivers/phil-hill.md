@@ -51,9 +51,9 @@ Hill retired from Grand Prix racing in 1966, concluding his professional career 
 ## Verified Archive Statistics
 - **Starts / Entries**: 48 / 51
 - **World Titles**: 1 (1961)
-- **Wins**: 3 | **Poles**: 6 | **Podiums**: 16 | **Fastest Laps**: 5
+- **Wins**: 3 | **Poles**: 6 | **Podiums**: 16 | **Fastest Laps**: 6
 - **Archive Summed Points**: 98.0
-- **Birth**: 1927-04-20 (Philip Toll Hill Jr.  April 20, 1927 Miami , Florida , U.S.) | **Death**: 2008-08-28
+- **Birth**: 1927-04-20 (Miami , Florida , U.S.) | **Death**: 2008-08-28
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Phil_Hill
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q3112.json
 - **Cross-check status**: Conflict flagged in JSON

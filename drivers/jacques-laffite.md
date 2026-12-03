@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 6 | **Poles**: 7 | **Podiums**: 33 | **Fastest Laps**: 7
 - **Archive Summed Points**: 228.0
-- **Birth**: 1943-11-21 (Jacques-Henri Marie Sabin Laffite  21 November 1943  Paris , Nazi-occupied France) | **Death**: Living / N/A
+- **Birth**: 1943-11-21 (Paris , Nazi-occupied France) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jacques_Laffite
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171434.json
 - **Cross-check status**: Conflict flagged in JSON

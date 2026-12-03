@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 1.0
-- **Birth**: 1957-02-03 (Francisco Adolpho Serra  3 February 1957  São Paulo , Brazil) | **Death**: Living / N/A
+- **Birth**: 1957-02-03 (São Paulo , Brazil) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Chico_Serra
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171507.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

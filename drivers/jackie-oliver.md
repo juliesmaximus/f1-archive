@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 1
 - **Archive Summed Points**: 13.0
-- **Birth**: 1942-08-14 (Keith Jack Oliver  14 August 1942  Chadwell Heath , Essex, England) | **Death**: Living / N/A
+- **Birth**: 1942-08-14 (Chadwell Heath , Essex, England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jackie_Oliver
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171720.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

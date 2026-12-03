@@ -7,12 +7,12 @@
 ## Verified Archive Statistics
 - **Starts / Entries**: 4 / 4
 - **World Titles**: 0 (None)
-- **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
+- **Wins**: 0 | **Poles**: 1 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1927-05-28 (Edward Julius Sachs Jr.  May 28, 1927 Allentown, Pennsylvania , U.S.) | **Death**: 1964-05-30
+- **Birth**: 1927-05-28 (Allentown, Pennsylvania , U.S.) | **Death**: 1964-05-30
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Eddie_Sachs
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172472.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 5.0
-- **Birth**: 1922-04-05 (Andrew Logan Linden  April 5, 1922 Brownsville, Pennsylvania , U.S.) | **Death**: 1987-02-10
+- **Birth**: 1922-04-05 (Brownsville, Pennsylvania , U.S.) | **Death**: 1987-02-10
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Andy_Linden_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172574.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

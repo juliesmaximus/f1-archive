@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 3.0
-- **Birth**: 1976-03-23 (Ricardo Luiz Zonta  23 March 1976  Curitiba , Paraná , Brazil) | **Death**: Living / N/A
+- **Birth**: 1976-03-23 (Curitiba , Paraná , Brazil) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Ricardo_Zonta
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172004.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -1,13 +1,1100 @@
 {
-  "updated_at": "2026-12-03T14:55:00Z",
+  "updated_at": "2026-12-03T15:20:00Z",
   "date": "2026-12-03",
-  "changes": [],
+  "changes": [
+    {
+      "driver_id": "suzuki",
+      "driver_name": "Aguri Suzuki",
+      "season": "1988-1995",
+      "field": "starts",
+      "old_value": 65,
+      "new_value": 64,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "prost",
+      "driver_name": "Alain Prost",
+      "season": "1980-1993",
+      "field": "poles",
+      "old_value": 32,
+      "new_value": 33,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "ascari",
+      "driver_name": "Alberto Ascari",
+      "season": "1950-1955",
+      "field": "poles",
+      "old_value": 15,
+      "new_value": 14,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "ascari",
+      "driver_name": "Alberto Ascari",
+      "season": "1950-1955",
+      "field": "fastest_laps",
+      "old_value": 14,
+      "new_value": 12,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "nannini",
+      "driver_name": "Alessandro Nannini",
+      "season": "1986-1990",
+      "field": "starts",
+      "old_value": 77,
+      "new_value": 76,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "caffi",
+      "driver_name": "Alex Caffi",
+      "season": "1986-1991",
+      "field": "starts",
+      "old_value": 55,
+      "new_value": 56,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "adamich",
+      "driver_name": "Andrea de Adamich",
+      "season": "1968-1973",
+      "field": "starts",
+      "old_value": 31,
+      "new_value": 30,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "antonelli",
+      "driver_name": "Andrea Kimi Antonelli",
+      "season": "2025-2026",
+      "field": "poles",
+      "old_value": 8,
+      "new_value": 7,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "montermini",
+      "driver_name": "Andrea Montermini",
+      "season": "1994-1996",
+      "field": "starts",
+      "old_value": 21,
+      "new_value": 19,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "merzario",
+      "driver_name": "Arturo Merzario",
+      "season": "1972-1979",
+      "field": "starts",
+      "old_value": 56,
+      "new_value": 57,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "mclaren",
+      "driver_name": "Bruce McLaren",
+      "season": "1958-1970",
+      "field": "starts",
+      "old_value": 101,
+      "new_value": 100,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "pace",
+      "driver_name": "Carlos Pace",
+      "season": "1972-1977",
+      "field": "starts",
+      "old_value": 71,
+      "new_value": 72,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "season": "2015-2026",
+      "field": "poles",
+      "old_value": 5,
+      "new_value": 6,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "season": "2018-2026",
+      "field": "poles",
+      "old_value": 24,
+      "new_value": 27,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "miller",
+      "driver_name": "Chet Miller",
+      "season": "1951-1952",
+      "field": "poles",
+      "old_value": 1,
+      "new_value": 0,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "danner",
+      "driver_name": "Christian Danner",
+      "season": "1985-1989",
+      "field": "starts",
+      "old_value": 37,
+      "new_value": 36,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "regazzoni",
+      "driver_name": "Clay Regazzoni",
+      "season": "1970-1980",
+      "field": "fastest_laps",
+      "old_value": 14,
+      "new_value": 15,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "nalon",
+      "driver_name": "Duke Nalon",
+      "season": "1951-1953",
+      "field": "poles",
+      "old_value": 0,
+      "new_value": 1,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "irvine",
+      "driver_name": "Eddie Irvine",
+      "season": "1993-2002",
+      "field": "starts",
+      "old_value": 147,
+      "new_value": 145,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "sachs",
+      "driver_name": "Eddie Sachs",
+      "season": "1957-1960",
+      "field": "poles",
+      "old_value": 0,
+      "new_value": 1,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "emerson_fittipaldi",
+      "driver_name": "Emerson Fittipaldi",
+      "season": "1970-1980",
+      "field": "starts",
+      "old_value": 143,
+      "new_value": 144,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "comas",
+      "driver_name": "Érik Comas",
+      "season": "1991-1994",
+      "field": "starts",
+      "old_value": 58,
+      "new_value": 59,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "season": "2001-2026",
+      "field": "poles",
+      "old_value": 23,
+      "new_value": 22,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "agabashian",
+      "driver_name": "Fred Agabashian",
+      "season": "1950-1957",
+      "field": "poles",
+      "old_value": 0,
+      "new_value": 1,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "season": "2019-2026",
+      "field": "poles",
+      "old_value": 12,
+      "new_value": 13,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "fisichella",
+      "driver_name": "Giancarlo Fisichella",
+      "season": "1996-2009",
+      "field": "starts",
+      "old_value": 230,
+      "new_value": 229,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "frentzen",
+      "driver_name": "Heinz-Harald Frentzen",
+      "season": "1994-2003",
+      "field": "starts",
+      "old_value": 155,
+      "new_value": 156,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "ganley",
+      "driver_name": "Howden Ganley",
+      "season": "1971-1974",
+      "field": "starts",
+      "old_value": 36,
+      "new_value": 35,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "rothengatter",
+      "driver_name": "Huub Rothengatter",
+      "season": "1984-1986",
+      "field": "starts",
+      "old_value": 26,
+      "new_value": 25,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "ashley",
+      "driver_name": "Ian Ashley",
+      "season": "1974-1977",
+      "field": "starts",
+      "old_value": 5,
+      "new_value": 4,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "ireland",
+      "driver_name": "Innes Ireland",
+      "season": "1959-1966",
+      "field": "fastest_laps",
+      "old_value": 0,
+      "new_value": 1,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "hadjar",
+      "driver_name": "Isack Hadjar",
+      "season": "2025-2026",
+      "field": "starts",
+      "old_value": 43,
+      "new_value": 42,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "mcgrath",
+      "driver_name": "Jack McGrath",
+      "season": "1950-1955",
+      "field": "poles",
+      "old_value": 2,
+      "new_value": 1,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "villeneuve",
+      "driver_name": "Jacques Villeneuve",
+      "season": "1996-2006",
+      "field": "starts",
+      "old_value": 164,
+      "new_value": 163,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "lammers",
+      "driver_name": "Jan Lammers",
+      "season": "1979-1992",
+      "field": "starts",
+      "old_value": 24,
+      "new_value": 23,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "magnussen",
+      "driver_name": "Jan Magnussen",
+      "season": "1995-1998",
+      "field": "starts",
+      "old_value": 25,
+      "new_value": 24,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "gounon",
+      "driver_name": "Jean-Marc Gounon",
+      "season": "1993-1994",
+      "field": "starts",
+      "old_value": 8,
+      "new_value": 9,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "jarier",
+      "driver_name": "Jean-Pierre Jarier",
+      "season": "1971-1983",
+      "field": "starts",
+      "old_value": 135,
+      "new_value": 134,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "season": "2000-2017",
+      "field": "starts",
+      "old_value": 305,
+      "new_value": 306,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "hoyt",
+      "driver_name": "Jerry Hoyt",
+      "season": "1950-1955",
+      "field": "poles",
+      "old_value": 0,
+      "new_value": 1,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "clark",
+      "driver_name": "Jim Clark",
+      "season": "1960-1968",
+      "field": "poles",
+      "old_value": 34,
+      "new_value": 33,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "clark",
+      "driver_name": "Jim Clark",
+      "season": "1960-1968",
+      "field": "fastest_laps",
+      "old_value": 29,
+      "new_value": 28,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "hurtubise",
+      "driver_name": "Jim Hurtubise",
+      "season": "1960",
+      "field": "poles",
+      "old_value": 1,
+      "new_value": 0,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "bonnier",
+      "driver_name": "Jo Bonnier",
+      "season": "1956-1971",
+      "field": "starts",
+      "old_value": 105,
+      "new_value": 104,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "herbert",
+      "driver_name": "Johnny Herbert",
+      "season": "1989-2000",
+      "field": "starts",
+      "old_value": 161,
+      "new_value": 160,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "jolyon_palmer",
+      "driver_name": "Jolyon Palmer",
+      "season": "2016-2017",
+      "field": "starts",
+      "old_value": 36,
+      "new_value": 35,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "palmer",
+      "driver_name": "Jonathan Palmer",
+      "season": "1983-1989",
+      "field": "starts",
+      "old_value": 84,
+      "new_value": 83,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "dolhem",
+      "driver_name": "José Dolhem",
+      "season": "1974",
+      "field": "starts",
+      "old_value": 0,
+      "new_value": 1,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "gonzalez",
+      "driver_name": "José Froilán González",
+      "season": "1950-1960",
+      "field": "fastest_laps",
+      "old_value": 7,
+      "new_value": 6,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "fangio",
+      "driver_name": "Juan Fangio",
+      "season": "1950-1958",
+      "field": "poles",
+      "old_value": 36,
+      "new_value": 29,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "fangio",
+      "driver_name": "Juan Fangio",
+      "season": "1950-1958",
+      "field": "fastest_laps",
+      "old_value": 27,
+      "new_value": 23,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "montoya",
+      "driver_name": "Juan Pablo Montoya",
+      "season": "2001-2006",
+      "field": "poles",
+      "old_value": 12,
+      "new_value": 13,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "season": "2014-2024",
+      "field": "starts",
+      "old_value": 184,
+      "new_value": 185,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "season": "2001-2021",
+      "field": "starts",
+      "old_value": 351,
+      "new_value": 349,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "season": "2001-2021",
+      "field": "poles",
+      "old_value": 19,
+      "new_value": 18,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "leoni",
+      "driver_name": "Lamberto Leoni",
+      "season": "1978",
+      "field": "starts",
+      "old_value": 2,
+      "new_value": 1,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "macklin",
+      "driver_name": "Lance Macklin",
+      "season": "1952-1955",
+      "field": "starts",
+      "old_value": 12,
+      "new_value": 13,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "season": "2019-2026",
+      "field": "starts",
+      "old_value": 172,
+      "new_value": 173,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "perkins",
+      "driver_name": "Larry Perkins",
+      "season": "1976-1977",
+      "field": "starts",
+      "old_value": 10,
+      "new_value": 11,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "season": "2007-2026",
+      "field": "poles",
+      "old_value": 106,
+      "new_value": 105,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "badoer",
+      "driver_name": "Luca Badoer",
+      "season": "1993-2009",
+      "field": "starts",
+      "old_value": 51,
+      "new_value": 50,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "grassi",
+      "driver_name": "Lucas di Grassi",
+      "season": "2010",
+      "field": "starts",
+      "old_value": 19,
+      "new_value": 18,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "burti",
+      "driver_name": "Luciano Burti",
+      "season": "2000-2001",
+      "field": "starts",
+      "old_value": 15,
+      "new_value": 14,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "manfred_winkelhock",
+      "driver_name": "Manfred Winkelhock",
+      "season": "1982-1985",
+      "field": "starts",
+      "old_value": 48,
+      "new_value": 47,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "season": "2002-2013",
+      "field": "poles",
+      "old_value": 12,
+      "new_value": 13,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "donnelly",
+      "driver_name": "Martin Donnelly",
+      "season": "1989-1990",
+      "field": "starts",
+      "old_value": 14,
+      "new_value": 13,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "gregory",
+      "driver_name": "Masten Gregory",
+      "season": "1957-1965",
+      "field": "starts",
+      "old_value": 37,
+      "new_value": 38,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "trintignant",
+      "driver_name": "Maurice Trintignant",
+      "season": "1950-1964",
+      "field": "podiums",
+      "old_value": 10,
+      "new_value": 9,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "season": "2015-2026",
+      "field": "poles",
+      "old_value": 54,
+      "new_value": 51,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "michael_schumacher",
+      "driver_name": "Michael Schumacher",
+      "season": "1991-2012",
+      "field": "starts",
+      "old_value": 307,
+      "new_value": 306,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "michael_schumacher",
+      "driver_name": "Michael Schumacher",
+      "season": "1991-2012",
+      "field": "poles",
+      "old_value": 69,
+      "new_value": 68,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "alboreto",
+      "driver_name": "Michele Alboreto",
+      "season": "1981-1994",
+      "field": "poles",
+      "old_value": 3,
+      "new_value": 2,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "fisher",
+      "driver_name": "Mike Fisher",
+      "season": "1967",
+      "field": "starts",
+      "old_value": 2,
+      "new_value": 1,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "larini",
+      "driver_name": "Nicola Larini",
+      "season": "1987-1997",
+      "field": "starts",
+      "old_value": 50,
+      "new_value": 49,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "lauda",
+      "driver_name": "Niki Lauda",
+      "season": "1971-1985",
+      "field": "starts",
+      "old_value": 170,
+      "new_value": 171,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "farina",
+      "driver_name": "Nino Farina",
+      "season": "1950-1955",
+      "field": "poles",
+      "old_value": 6,
+      "new_value": 5,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "farina",
+      "driver_name": "Nino Farina",
+      "season": "1950-1955",
+      "field": "podiums",
+      "old_value": 20,
+      "new_value": 19,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "farina",
+      "driver_name": "Nino Farina",
+      "season": "1950-1955",
+      "field": "fastest_laps",
+      "old_value": 6,
+      "new_value": 5,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "beretta",
+      "driver_name": "Olivier Beretta",
+      "season": "1994",
+      "field": "starts",
+      "old_value": 10,
+      "new_value": 9,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "larrauri",
+      "driver_name": "Oscar Larrauri",
+      "season": "1988",
+      "field": "starts",
+      "old_value": 8,
+      "new_value": 7,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "season": "2011-2015",
+      "field": "poles",
+      "old_value": 0,
+      "new_value": 1,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "tambay",
+      "driver_name": "Patrick Tambay",
+      "season": "1977-1986",
+      "field": "starts",
+      "old_value": 116,
+      "new_value": 114,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "rosa",
+      "driver_name": "Pedro de la Rosa",
+      "season": "1999-2012",
+      "field": "starts",
+      "old_value": 103,
+      "new_value": 104,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "rodriguez",
+      "driver_name": "Pedro Rodríguez",
+      "season": "1963-1971",
+      "field": "starts",
+      "old_value": 53,
+      "new_value": 54,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "mccarthy",
+      "driver_name": "Perry McCarthy",
+      "season": "1992",
+      "field": "starts",
+      "old_value": 1,
+      "new_value": 0,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "phil_hill",
+      "driver_name": "Phil Hill",
+      "season": "1958-1964",
+      "field": "fastest_laps",
+      "old_value": 5,
+      "new_value": 6,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "alliot",
+      "driver_name": "Philippe Alliot",
+      "season": "1984-1994",
+      "field": "starts",
+      "old_value": 110,
+      "new_value": 109,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "streiff",
+      "driver_name": "Philippe Streiff",
+      "season": "1984-1988",
+      "field": "starts",
+      "old_value": 54,
+      "new_value": 53,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "ghinzani",
+      "driver_name": "Piercarlo Ghinzani",
+      "season": "1981-1989",
+      "field": "starts",
+      "old_value": 76,
+      "new_value": 74,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "martini",
+      "driver_name": "Pierluigi Martini",
+      "season": "1985-1995",
+      "field": "starts",
+      "old_value": 119,
+      "new_value": 118,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "wisell",
+      "driver_name": "Reine Wisell",
+      "season": "1970-1974",
+      "field": "starts",
+      "old_value": 23,
+      "new_value": 22,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "paletti",
+      "driver_name": "Riccardo Paletti",
+      "season": "1982",
+      "field": "starts",
+      "old_value": 3,
+      "new_value": 2,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "moreno",
+      "driver_name": "Roberto Moreno",
+      "season": "1987-1995",
+      "field": "starts",
+      "old_value": 43,
+      "new_value": 41,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "stommelen",
+      "driver_name": "Rolf Stommelen",
+      "season": "1970-1978",
+      "field": "starts",
+      "old_value": 54,
+      "new_value": 53,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "salvadori",
+      "driver_name": "Roy Salvadori",
+      "season": "1952-1962",
+      "field": "starts",
+      "old_value": 46,
+      "new_value": 47,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "season": "1993-2011",
+      "field": "starts",
+      "old_value": 323,
+      "new_value": 322,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "bellof",
+      "driver_name": "Stefan Bellof",
+      "season": "1984-1985",
+      "field": "starts",
+      "old_value": 21,
+      "new_value": 20,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "modena",
+      "driver_name": "Stefano Modena",
+      "season": "1987-1992",
+      "field": "starts",
+      "old_value": 73,
+      "new_value": 70,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "moss",
+      "driver_name": "Stirling Moss",
+      "season": "1951-1961",
+      "field": "starts",
+      "old_value": 65,
+      "new_value": 66,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "moss",
+      "driver_name": "Stirling Moss",
+      "season": "1951-1961",
+      "field": "poles",
+      "old_value": 18,
+      "new_value": 16,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "moss",
+      "driver_name": "Stirling Moss",
+      "season": "1951-1961",
+      "field": "fastest_laps",
+      "old_value": 22,
+      "new_value": 19,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "vandoorne",
+      "driver_name": "Stoffel Vandoorne",
+      "season": "2016-2018",
+      "field": "starts",
+      "old_value": 42,
+      "new_value": 41,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "marques",
+      "driver_name": "Tarso Marques",
+      "season": "1996-2001",
+      "field": "starts",
+      "old_value": 25,
+      "new_value": 24,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "weidler",
+      "driver_name": "Volker Weidler",
+      "season": "1989",
+      "field": "starts",
+      "old_value": 1,
+      "new_value": 0,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "faulkner",
+      "driver_name": "Walt Faulkner",
+      "season": "1950-1955",
+      "field": "poles",
+      "old_value": 2,
+      "new_value": 1,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "wilson_fittipaldi",
+      "driver_name": "Wilson Fittipaldi",
+      "season": "1972-1975",
+      "field": "starts",
+      "old_value": 34,
+      "new_value": 35,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "dalmas",
+      "driver_name": "Yannick Dalmas",
+      "season": "1987-1994",
+      "field": "starts",
+      "old_value": 24,
+      "new_value": 23,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    },
+    {
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "season": "2021-2026",
+      "field": "starts",
+      "old_value": 115,
+      "new_value": 114,
+      "task": "Task D",
+      "commit": "pending-Task-D-commit"
+    }
+  ],
   "task_history": [
     {
       "task": "Task C (2014 season, round 19 — Abu Dhabi Grand Prix pit-lane start order)",
       "date": "2026-12-03",
       "stat_changes": [],
       "note": "Populated starting_grid (20 entries including PL-1 Vettel #1 / grid 19 and PL-2 Ricciardo #3 / grid 20) in seasons/2014/races/abu-dhabi-grand-prix/grid.json and updated data/known-exceptions.json. Existing results.json values (19/20) and all driver/season statistical totals remained unchanged."
+    },
+    {
+      "task": "Task D (314 external driver-count differences remediation)",
+      "date": "2026-12-03",
+      "stat_changes_count": 108,
+      "note": "Fixed shared-drive double counting on poles/fastest_laps/podiums, is_start DNS/Withdrew classification, official pole attribution (Indy 500 Day-1, 1985 Belgium, penalty-transferred P1 grid), and tied fastest laps (1960 Belgium, 1970 Austria)."
     }
   ]
 }

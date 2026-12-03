@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1939-06-09 (David Wishart Hobbs  9 June 1939  Royal Leamington Spa , Warwickshire, England) | **Death**: Living / N/A
+- **Birth**: 1939-06-09 (Royal Leamington Spa , Warwickshire, England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/David_Hobbs_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173466.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

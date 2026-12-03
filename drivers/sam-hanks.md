@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 4 | **Fastest Laps**: 0
 - **Archive Summed Points**: 20.0
-- **Birth**: 1914-07-13 (Samuel Dwight Hanks  July 13, 1914 Columbus, Ohio , U.S.) | **Death**: 1994-06-27
+- **Birth**: 1914-07-13 (Columbus, Ohio , U.S.) | **Death**: 1994-06-27
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Sam_Hanks
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172291.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

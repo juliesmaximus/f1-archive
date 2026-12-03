@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 31 / 31
+- **Starts / Entries**: 30 / 31
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 6.0
-- **Birth**: 1941-10-03 (Andrea Lodovico de Adamich  3 October 1941 Trieste , Italy) | **Death**: 2025-11-05
+- **Birth**: 1941-10-03 (Trieste , Italy) | **Death**: 2025-11-05
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Andrea_de_Adamich
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173250.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

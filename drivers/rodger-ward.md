@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 14.0
-- **Birth**: 1921-01-10 (Rodger Morris Ward  January 10, 1921 Beloit, Kansas , U.S.) | **Death**: 2004-07-05
+- **Birth**: 1921-01-10 (Beloit, Kansas , U.S.) | **Death**: 2004-07-05
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Rodger_Ward
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172475.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

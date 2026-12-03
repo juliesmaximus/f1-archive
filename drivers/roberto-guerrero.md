@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1958-11-16 (Roberto José Guerrero Isaza  16 November 1958  Medellín , Colombia) | **Death**: Living / N/A
+- **Birth**: 1958-11-16 (Medellín , Colombia) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Roberto_Guerrero
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q126940.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

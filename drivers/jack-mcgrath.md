@@ -7,12 +7,12 @@
 ## Verified Archive Statistics
 - **Starts / Entries**: 6 / 6
 - **World Titles**: 0 (None)
-- **Wins**: 0 | **Poles**: 2 | **Podiums**: 2 | **Fastest Laps**: 1
+- **Wins**: 0 | **Poles**: 1 | **Podiums**: 2 | **Fastest Laps**: 1
 - **Archive Summed Points**: 9.0
-- **Birth**: 1919-10-08 (John James McGrath  October 8, 1919 Los Angeles , California, U.S.) | **Death**: 1955-11-06
+- **Birth**: 1919-10-08 (Los Angeles , California, U.S.) | **Death**: 1955-11-06
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jack_McGrath_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172215.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

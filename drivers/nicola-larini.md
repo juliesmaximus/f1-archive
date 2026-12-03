@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 50 / 50
+- **Starts / Entries**: 49 / 50
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 7.0
-- **Birth**: 1964-03-19 (Nicola Giuseppe Larini  19 March 1964  Lido di Camaiore , Tuscany, Italy) | **Death**: Living / N/A
+- **Birth**: 1964-03-19 (Lido di Camaiore , Tuscany, Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Nicola_Larini
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172970.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

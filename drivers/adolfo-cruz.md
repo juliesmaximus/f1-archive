@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1923-06-28 (Adolfo Carlos Julio Schwelm  28 June 1923 Buenos Aires , Argentina) | **Death**: 2012-02-10
+- **Birth**: 1923-06-28 (Buenos Aires , Argentina) | **Death**: 2012-02-10
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Adolfo_Schewelm_Cruz
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q144508.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 3.0
-- **Birth**: 1906-08-31 (Pierre Raymond Sommer  31 August 1906 Mouzon , Ardennes , France) | **Death**: 1950-09-10
+- **Birth**: 1906-08-31 (Mouzon , Ardennes , France) | **Death**: 1950-09-10
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Raymond_Sommer
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171878.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

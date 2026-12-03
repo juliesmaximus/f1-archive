@@ -12,7 +12,7 @@
 - **Birth**: 1937-09-30 (Caerleon , Wales, United Kingdom) | **Death**: 1962-12-21
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Gary_Hocking
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q614845.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

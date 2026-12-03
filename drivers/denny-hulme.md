@@ -51,7 +51,7 @@ Denis Clive "Denny" Hulme became the first New Zealander to win the Formula One 
 - **World Titles**: 1 (1967)
 - **Wins**: 8 | **Poles**: 1 | **Podiums**: 33 | **Fastest Laps**: 9
 - **Archive Summed Points**: 248.0
-- **Birth**: 1936-06-18 (Denis Clive Hulme  18 June 1936 Motueka , New Zealand) | **Death**: 1992-10-04
+- **Birth**: 1936-06-18 (Motueka , New Zealand) | **Death**: 1992-10-04
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Denny_Hulme
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q3166.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

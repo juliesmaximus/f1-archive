@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 7.0
-- **Birth**: 1976-07-24 (Tiago Vagaroso da Costa Monteiro  24 July 1976  Porto , Portugal) | **Death**: Living / N/A
+- **Birth**: 1976-07-24 (Porto , Portugal) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Tiago_Monteiro
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172001.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -56,7 +56,7 @@ Karl Jochen Rindt holds a poignant, unique place in motorsport history as Formul
 - **World Titles**: 1 (1970)
 - **Wins**: 6 | **Poles**: 10 | **Podiums**: 13 | **Fastest Laps**: 3
 - **Archive Summed Points**: 109.0
-- **Birth**: 1942-04-18 (Karl Jochen Rindt  18 April 1942 Mainz , People's State of Hesse, German Reich) | **Death**: 1970-09-05
+- **Birth**: 1942-04-18 (Mainz , People's State of Hesse, German Reich) | **Death**: 1970-09-05
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jochen_Rindt
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q3234.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

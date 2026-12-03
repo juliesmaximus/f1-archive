@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 20.0
-- **Birth**: 1942-05-27 (Piers Raymond Courage  27 May 1942 Colchester , Essex, England) | **Death**: 1970-06-21
+- **Birth**: 1942-05-27 (Colchester , Essex, England) | **Death**: 1970-06-21
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Piers_Courage
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171621.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

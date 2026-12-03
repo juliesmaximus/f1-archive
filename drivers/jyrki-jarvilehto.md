@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 10.0
-- **Birth**: 1966-01-31 (Jyrki Juhani Järvilehto  31 January 1966  Espoo , Uusimaa, Finland) | **Death**: Living / N/A
+- **Birth**: 1966-01-31 (Espoo , Uusimaa, Finland) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jyrki_J%C3%A4rvilehto
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172979.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

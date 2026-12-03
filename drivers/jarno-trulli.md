@@ -12,7 +12,7 @@
 - **Birth**: 1974-07-13 (Pescara , Abruzzo, Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jarno_Trulli
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171350.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

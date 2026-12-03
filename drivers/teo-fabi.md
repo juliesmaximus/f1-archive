@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 3 | **Podiums**: 2 | **Fastest Laps**: 2
 - **Archive Summed Points**: 23.0
-- **Birth**: 1955-03-09 (Teodorico Fabi  9 March 1955  Milan, Lombardy , Italy) | **Death**: Living / N/A
+- **Birth**: 1955-03-09 (Milan, Lombardy , Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Teo_Fabi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171610.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

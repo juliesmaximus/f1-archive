@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 1
 - **Archive Summed Points**: 135.0
-- **Birth**: 2002-02-11 (Liam Jared Lawson  11 February 2002  Hastings , New Zealand) | **Death**: Living / N/A
+- **Birth**: 2002-02-11 (Hastings , New Zealand) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Liam_Lawson
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q59180330.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

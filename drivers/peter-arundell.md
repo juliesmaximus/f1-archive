@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 12.0
-- **Birth**: 1933-11-08 (Peter John Arundell  8 November 1933 Ilford , Essex, England) | **Death**: 2009-06-16
+- **Birth**: 1933-11-08 (Ilford , Essex, England) | **Death**: 2009-06-16
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Peter_Arundell
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173456.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

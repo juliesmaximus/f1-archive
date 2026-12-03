@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 2.0
-- **Birth**: 1942-03-16 (Gijsbert van Lennep  16 March 1942  Aerdenhout , Netherlands) | **Death**: Living / N/A
+- **Birth**: 1942-03-16 (Aerdenhout , Netherlands) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Gijs_Van_Lennep
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q120308.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

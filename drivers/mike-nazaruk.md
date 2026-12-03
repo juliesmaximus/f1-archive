@@ -12,7 +12,7 @@
 - **Birth**: 1921-10-02 (Newark, New Jersey , U.S.) | **Death**: 1955-05-01
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mike_Nazaruk
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172300.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

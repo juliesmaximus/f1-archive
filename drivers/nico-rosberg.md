@@ -32,7 +32,7 @@
 - **World Titles**: 1 (2016)
 - **Wins**: 23 | **Poles**: 30 | **Podiums**: 57 | **Fastest Laps**: 20
 - **Archive Summed Points**: 1594.5
-- **Birth**: 1985-06-27 (Nico Erik Rosberg  27 June 1985  Wiesbaden , West Germany) | **Death**: Living / N/A
+- **Birth**: 1985-06-27 (Wiesbaden , West Germany) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Nico_Rosberg
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q75820.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

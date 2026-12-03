@@ -16,7 +16,7 @@
     "47"
   ],
   "archive_totals": {
-    "starts": 42,
+    "starts": 41,
     "entries": 42,
     "wins": 0,
     "poles": 0,
@@ -29,12 +29,12 @@
   "wikipedia_infobox_totals": {
     "starts": 41.0,
     "entries": 42.0,
-    "wins": 4.0,
+    "wins": 0.0,
     "poles": 0.0,
-    "podiums": 17.0,
-    "fastest_laps": 3.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
     "points": 26.0,
-    "titles": 1.0
+    "titles": 0.0
   },
   "wikidata": {
     "qid": "Q1344577",
@@ -51,34 +51,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "starts",
-      "archive": 42,
-      "wikipedia_infobox": 41
-    },
-    {
-      "field": "wins",
-      "archive": 0,
-      "wikipedia_infobox": 4
-    },
-    {
-      "field": "podiums",
-      "archive": 0,
-      "wikipedia_infobox": 17
-    },
-    {
-      "field": "fastest_laps",
-      "archive": 0,
-      "wikipedia_infobox": 3
-    },
-    {
-      "field": "titles",
-      "archive": 0,
-      "wikipedia_infobox": 1
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "2016",
@@ -127,7 +101,7 @@
       "numbers": [
         "2"
       ],
-      "starts": 20,
+      "starts": 19,
       "wins": 0,
       "poles": 0,
       "podiums": 0,

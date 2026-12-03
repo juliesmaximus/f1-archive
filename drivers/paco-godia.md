@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 6.0
-- **Birth**: 1921-03-21 (Francisco Godia Sales  21 March 1921 Barcelona , Spain) | **Death**: 1990-11-28
+- **Birth**: 1921-03-21 (Barcelona , Spain) | **Death**: 1990-11-28
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Paco_Godia
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171922.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1944-12-04 (François Marie Edouard Migault  4 December 1944 Le Mans , France) | **Death**: 2012-01-29
+- **Birth**: 1944-12-04 (Le Mans , France) | **Death**: 2012-01-29
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Fran%C3%A7ois_Migault
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172235.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

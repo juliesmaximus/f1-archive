@@ -50,12 +50,12 @@ Andreas Nikolaus "Niki" Lauda is an immortal titan of Formula One. A triple Worl
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 170 / 173
+- **Starts / Entries**: 171 / 173
 - **World Titles**: 3 (1975, 1977, 1984)
 - **Wins**: 25 | **Poles**: 24 | **Podiums**: 54 | **Fastest Laps**: 24
 - **Archive Summed Points**: 420.5
-- **Birth**: 1949-02-22 (Andreas Nikolaus Lauda  22 February 1949 Vienna , Allied-occupied Austria) | **Death**: 2019-05-20
+- **Birth**: 1949-02-22 (Vienna , Allied-occupied Austria) | **Death**: 2019-05-20
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Niki_Lauda
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q78489.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->

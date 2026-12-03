@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 2 | **Poles**: 1 | **Podiums**: 6 | **Fastest Laps**: 0
 - **Archive Summed Points**: 56.0
-- **Birth**: 1928-05-04 (Wolfgang Alexander Albert Eduard Maximilian Reichsgraf Berghe von Trips  4 May 1928 Cologne , Rhineland , Prussia , Germany) | **Death**: 1961-09-10
+- **Birth**: 1928-05-04 (Cologne , Rhineland , Prussia , Germany) | **Death**: 1961-09-10
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Wolfgang_Graf_Berghe_von_Trips
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q57451.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

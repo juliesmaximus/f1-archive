@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 1 / 1
+- **Starts / Entries**: 0 / 1
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1961-03-03 (Perry Edward McCarthy  3 March 1961  Stepney , East London , England) | **Death**: Living / N/A
+- **Birth**: 1961-03-03 (Stepney , East London , England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Perry_McCarthy
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q369348.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

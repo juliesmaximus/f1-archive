@@ -36,9 +36,9 @@
     "starts": 33,
     "entries": 37,
     "wins": 5,
-    "poles": 6,
-    "podiums": 20,
-    "fastest_laps": 6,
+    "poles": 5,
+    "podiums": 19,
+    "fastest_laps": 5,
     "points": 127.33,
     "titles": 1,
     "title_seasons": [
@@ -72,14 +72,9 @@
   },
   "source_discrepancies": [
     {
-      "field": "poles",
-      "archive": 6,
-      "wikipedia_infobox": 5
-    },
-    {
-      "field": "fastest_laps",
-      "archive": 6,
-      "wikipedia_infobox": 5
+      "field": "podiums",
+      "archive": 19,
+      "wikipedia_infobox": 20
     }
   ],
   "verified": false,
@@ -165,7 +160,7 @@
       ],
       "starts": 7,
       "wins": 0,
-      "poles": 3,
+      "poles": 2,
       "podiums": 4,
       "points": 27.0
     },
@@ -235,7 +230,7 @@
       "starts": 3,
       "wins": 0,
       "poles": 0,
-      "podiums": 3,
+      "podiums": 2,
       "points": 10.33
     }
   ],

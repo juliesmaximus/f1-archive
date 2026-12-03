@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 5 / 6
+- **Starts / Entries**: 4 / 6
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1947-10-26 (Ian Hugh Gordon Ashley  26 October 1947  Wuppertal , Germany) | **Death**: Living / N/A
+- **Birth**: 1947-10-26 (Wuppertal , Germany) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Ian_Ashley
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173469.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1942-12-30 (Guy Richard Goronwy Edwards  30 December 1942 Macclesfield , Cheshire, England) | **Death**: 2026-06-19
+- **Birth**: 1942-12-30 (Macclesfield , Cheshire, England) | **Death**: 2026-06-19
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Guy_Edwards
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171975.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

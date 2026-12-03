@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 161 / 162
+- **Starts / Entries**: 160 / 162
 - **World Titles**: 0 (None)
 - **Wins**: 3 | **Poles**: 0 | **Podiums**: 7 | **Fastest Laps**: 0
 - **Archive Summed Points**: 98.0
-- **Birth**: 1964-06-25 (John Paul Herbert  25 June 1964  Brentwood, Essex , England) | **Death**: Living / N/A
+- **Birth**: 1964-06-25 (Brentwood, Essex , England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Johnny_Herbert
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172751.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

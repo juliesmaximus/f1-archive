@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.5
-- **Birth**: 1941-03-26 (Maria Grazia Lombardi  26 March 1941 Frugarolo , Piedmont , Italy) | **Death**: 1992-03-03
+- **Birth**: 1941-03-26 (Frugarolo , Piedmont , Italy) | **Death**: 1992-03-03
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Lella_Lombardi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171569.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

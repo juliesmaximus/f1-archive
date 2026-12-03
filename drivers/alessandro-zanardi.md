@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 1.0
-- **Birth**: 1966-10-23 (Alessandro Leone Zanardi  23 October 1966 Bologna , Emilia-Romagna, Italy) | **Death**: 2026-05-01
+- **Birth**: 1966-10-23 (Bologna , Emilia-Romagna, Italy) | **Death**: 2026-05-01
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Alex_Zanardi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173188.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

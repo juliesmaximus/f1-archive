@@ -51,7 +51,7 @@ Jody David Scheckter is the **first and only driver from the continent of Africa
 - **World Titles**: 1 (1979)
 - **Wins**: 10 | **Poles**: 3 | **Podiums**: 33 | **Fastest Laps**: 5
 - **Archive Summed Points**: 255.0
-- **Birth**: 1950-01-29 (Jody David Scheckter  29 January 1950  East London , Eastern Cape, Union of South Africa) | **Death**: Living / N/A
+- **Birth**: 1950-01-29 (East London , Eastern Cape, Union of South Africa) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jody_Scheckter
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172775.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -12,7 +12,7 @@
 - **Birth**: 1999-03-22 (Genolier , Vaud, Switzerland) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mick_Schumacher
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q18119599.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

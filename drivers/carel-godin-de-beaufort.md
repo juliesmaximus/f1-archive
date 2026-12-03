@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 4.0
-- **Birth**: 1934-04-10 (Karel Pieter Antoni Jan Hubertus Godin de Beaufort  10 April 1934 Maarsbergen , Utrecht, Netherlands) | **Death**: 1964-08-02
+- **Birth**: 1934-04-10 (Maarsbergen , Utrecht, Netherlands) | **Death**: 1964-08-02
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Carel_Godin_de_Beaufort
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171963.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -12,7 +12,7 @@
 - **Birth**: 1956-01-25 (Caracas , Venezuela) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Johnny_Cecotto
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173107.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

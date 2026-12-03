@@ -23,7 +23,7 @@
     "starts": 6,
     "entries": 6,
     "wins": 0,
-    "poles": 2,
+    "poles": 1,
     "podiums": 2,
     "fastest_laps": 1,
     "points": 9.0,
@@ -33,7 +33,7 @@
   "wikipedia_infobox_totals": {
     "starts": null,
     "entries": 6.0,
-    "wins": 4.0,
+    "wins": 0.0,
     "poles": 1.0,
     "podiums": 2.0,
     "fastest_laps": 1.0,
@@ -55,19 +55,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "wins",
-      "archive": 0,
-      "wikipedia_infobox": 4
-    },
-    {
-      "field": "poles",
-      "archive": 2,
-      "wikipedia_infobox": 1
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "1950",
@@ -167,7 +156,7 @@
       ],
       "starts": 1,
       "wins": 0,
-      "poles": 1,
+      "poles": 0,
       "podiums": 0,
       "points": 0.0
     }

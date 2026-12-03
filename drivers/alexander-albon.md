@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 1
 - **Archive Summed Points**: 318.0
-- **Birth**: 1996-03-23 (Alexander Philippe Albon Ansusinha  23 March 1996  London , England) | **Death**: Living / N/A
+- **Birth**: 1996-03-23 (London , England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Alexander_Albon
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q16149172.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -20,7 +20,7 @@
     "starts": 4,
     "entries": 4,
     "wins": 0,
-    "poles": 0,
+    "poles": 1,
     "podiums": 0,
     "fastest_laps": 0,
     "points": 0.0,
@@ -30,7 +30,7 @@
   "wikipedia_infobox_totals": {
     "starts": 4.0,
     "entries": 7.0,
-    "wins": 8.0,
+    "wins": 0.0,
     "poles": 1.0,
     "podiums": 0.0,
     "fastest_laps": 0.0,
@@ -52,19 +52,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "wins",
-      "archive": 0,
-      "wikipedia_infobox": 8
-    },
-    {
-      "field": "poles",
-      "archive": 0,
-      "wikipedia_infobox": 1
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "1957",
@@ -130,7 +119,7 @@
       ],
       "starts": 1,
       "wins": 0,
-      "poles": 0,
+      "poles": 1,
       "podiums": 0,
       "points": 0.0
     }

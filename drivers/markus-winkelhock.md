@@ -12,7 +12,7 @@
 - **Birth**: 1980-06-13 (Stuttgart , West Germany) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Markus_Winkelhock
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q75841.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 3 | **Poles**: 1 | **Podiums**: 15 | **Fastest Laps**: 1
 - **Archive Summed Points**: 132.0
-- **Birth**: 1957-07-13 (Thierry Marc Alain Boutsen  13 July 1957  Brussels , Belgium) | **Death**: Living / N/A
+- **Birth**: 1957-07-13 (Brussels , Belgium) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Thierry_Boutsen
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172761.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -9,7 +9,7 @@
 - **World Titles**: 1 (1996)
 - **Wins**: 22 | **Poles**: 20 | **Podiums**: 42 | **Fastest Laps**: 19
 - **Archive Summed Points**: 360.0
-- **Birth**: 1960-09-17 (Damon Graham Devereux Hill  17 September 1960  Hampstead , London, England) | **Death**: Living / N/A
+- **Birth**: 1960-09-17 (Hampstead , London, England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Damon_Hill
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q10505.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

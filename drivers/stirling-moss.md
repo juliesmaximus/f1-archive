@@ -39,12 +39,12 @@ Last verified: 2026-10-29
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 65 / 73
+- **Starts / Entries**: 66 / 73
 - **World Titles**: 0 (None)
-- **Wins**: 16 | **Poles**: 18 | **Podiums**: 24 | **Fastest Laps**: 22
+- **Wins**: 16 | **Poles**: 16 | **Podiums**: 24 | **Fastest Laps**: 19
 - **Archive Summed Points**: 186.64
-- **Birth**: 1929-09-17 (Stirling Craufurd Moss  17 September 1929 West Kensington , London, England) | **Death**: 2020-04-12
+- **Birth**: 1929-09-17 (West Kensington , London, England) | **Death**: 2020-04-12
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Stirling_Moss
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172728.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->

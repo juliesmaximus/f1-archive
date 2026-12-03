@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 4.0
-- **Birth**: 1928-10-11 (Alfonso Antonio Vicente Eduardo Ángel Blas Francisco de Borja Cabeza de Vaca y Leighton  11 October 1928 London, England) | **Death**: 1957-05-12
+- **Birth**: 1928-10-11 (London, England) | **Death**: 1957-05-12
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Alfonso_de_Portago
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172101.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

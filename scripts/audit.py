@@ -150,6 +150,7 @@ def main() -> int:
     row_count_exceptions = exceptions.get("row_count_exceptions", {})
     winner_exceptions = exceptions.get("winner_exceptions", {})
     upcoming_exceptions = exceptions.get("upcoming_races", {})
+    driver_count_exceptions = exceptions.get("driver_count_exceptions", {})
     standings_explanations = load_standings_mismatches()
     explained_driver_mismatches = standings_explanations.get("explained_mismatches", {})
 
@@ -329,9 +330,30 @@ def main() -> int:
         elif st_kind == "by_round":
             totals["seasons_with_standings_by_round"] += 1
 
-    # Entity counts
-    drivers_md = len(list((REPO_ROOT / "drivers").glob("*.md"))) if (REPO_ROOT / "drivers").exists() else 0
-    drivers_json = len(list((REPO_ROOT / "drivers").glob("*.json"))) if (REPO_ROOT / "drivers").exists() else 0
+    # Entity counts & external driver-count differences
+    drivers_dir = REPO_ROOT / "drivers"
+    drivers_md = len(list(drivers_dir.glob("*.md"))) if drivers_dir.exists() else 0
+    driver_json_files = sorted(drivers_dir.glob("*.json")) if drivers_dir.exists() else []
+    drivers_json = len(driver_json_files)
+    driver_ext_diffs = []
+    for df in driver_json_files:
+        dd = load_json(df)
+        if not isinstance(dd, dict):
+            continue
+        did = dd.get("driver_id", df.stem)
+        for diff in dd.get("source_discrepancies", []):
+            key = f"{did}:{diff.get('field')}"
+            exc = driver_count_exceptions.get(key)
+            driver_ext_diffs.append({
+                "key": key,
+                "driver": did,
+                "field": diff.get("field"),
+                "archive": diff.get("archive"),
+                "external": diff.get("wikipedia_infobox"),
+                "explained": bool(exc),
+                "cause": exc.get("cause") if isinstance(exc, dict) else None,
+                "reason": exc.get("reason") if isinstance(exc, dict) else None,
+            })
     constructors_md = len(list((REPO_ROOT / "constructors").glob("*.md"))) if (REPO_ROOT / "constructors").exists() else 0
     constructors_json = len(list((REPO_ROOT / "constructors").glob("*.json"))) if (REPO_ROOT / "constructors").exists() else 0
     circuits_md = len(list((REPO_ROOT / "circuits").glob("*.md"))) if (REPO_ROOT / "circuits").exists() else 0
@@ -391,8 +413,15 @@ def main() -> int:
     for item in wins_mismatches:
         tag = f"EXPLAINED ({item['reason']})" if item["explained"] else "UNEXPLAINED"
         print(f"  - {item['season']} {item['driver']}: standings={item['standings_wins']} summed={item['summed_wins']} [{tag}]")
+    print()
 
-    return 0
+    unexplained_ext = [x for x in driver_ext_diffs if not x["explained"]]
+    print(f"Driver external count differences: {len(driver_ext_diffs)} total ({len(unexplained_ext)} unexplained)")
+    for item in driver_ext_diffs:
+        tag = f"EXPLAINED ({item['cause']}: {item['reason']})" if item["explained"] else "UNEXPLAINED"
+        print(f"  - {item['key']}: archive={item['archive']} external={item['external']} [{tag}]")
+
+    return 1 if unexplained_ext else 0
 
 
 if __name__ == "__main__":

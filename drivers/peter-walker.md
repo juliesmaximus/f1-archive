@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1912-10-07 (Peter Douglas Conyers Walker  7 October 1912 Huby , Yorkshire, England) | **Death**: 1984-03-01
+- **Birth**: 1912-10-07 (Huby , Yorkshire, England) | **Death**: 1984-03-01
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Peter_Walker_(driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171891.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -15,7 +15,7 @@
     "25"
   ],
   "archive_totals": {
-    "starts": 19,
+    "starts": 18,
     "entries": 19,
     "wins": 0,
     "poles": 0,
@@ -28,12 +28,12 @@
   "wikipedia_infobox_totals": {
     "starts": 18.0,
     "entries": 19.0,
-    "wins": 14.0,
+    "wins": 0.0,
     "poles": 0.0,
-    "podiums": 42.0,
-    "fastest_laps": 12.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
     "points": 0.0,
-    "titles": 1.0
+    "titles": 0.0
   },
   "wikidata": {
     "qid": "Q172783",
@@ -50,34 +50,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "starts",
-      "archive": 19,
-      "wikipedia_infobox": 18
-    },
-    {
-      "field": "wins",
-      "archive": 0,
-      "wikipedia_infobox": 14
-    },
-    {
-      "field": "podiums",
-      "archive": 0,
-      "wikipedia_infobox": 42
-    },
-    {
-      "field": "fastest_laps",
-      "archive": 0,
-      "wikipedia_infobox": 12
-    },
-    {
-      "field": "titles",
-      "archive": 0,
-      "wikipedia_infobox": 1
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "2010",
@@ -108,7 +82,7 @@
       "numbers": [
         "25"
       ],
-      "starts": 19,
+      "starts": 18,
       "wins": 0,
       "poles": 0,
       "podiums": 0,

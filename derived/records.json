@@ -1611,24 +1611,24 @@
     },
     "most_poles": {
       "metric": "Career Pole Positions",
-      "record_value": 106,
+      "record_value": 105,
       "current_holders": [
         {
           "entity_id": "hamilton",
           "entity_name": "Lewis Hamilton",
-          "value": 106
+          "value": 105
         }
       ],
       "top_10": [
         {
           "entity_id": "hamilton",
           "entity_name": "Lewis Hamilton",
-          "value": 106
+          "value": 105
         },
         {
           "entity_id": "michael_schumacher",
           "entity_name": "Michael Schumacher",
-          "value": 69
+          "value": 68
         },
         {
           "entity_id": "senna",
@@ -1643,7 +1643,7 @@
         {
           "entity_id": "max_verstappen",
           "entity_name": "Max Verstappen",
-          "value": 54
+          "value": 51
         },
         {
           "entity_id": "clark",
@@ -1653,7 +1653,7 @@
         {
           "entity_id": "prost",
           "entity_name": "Alain Prost",
-          "value": 32
+          "value": 33
         },
         {
           "entity_id": "mansell",
@@ -1672,6 +1672,16 @@
         }
       ],
       "record_progression_tail": [
+        {
+          "action": "set",
+          "value": 96,
+          "entity_id": "hamilton",
+          "entity_name": "Lewis Hamilton",
+          "season": "2020",
+          "round": 10,
+          "race": "Russian Grand Prix",
+          "date": "2020-09-27"
+        },
         {
           "action": "set",
           "value": 97,
@@ -1728,23 +1738,13 @@
           "entity_id": "hamilton",
           "entity_name": "Lewis Hamilton",
           "season": "2021",
-          "round": 16,
-          "race": "Turkish Grand Prix",
-          "date": "2021-10-10"
-        },
-        {
-          "action": "set",
-          "value": 103,
-          "entity_id": "hamilton",
-          "entity_name": "Lewis Hamilton",
-          "season": "2021",
           "round": 20,
           "race": "Qatar Grand Prix",
           "date": "2021-11-21"
         },
         {
           "action": "set",
-          "value": 104,
+          "value": 103,
           "entity_id": "hamilton",
           "entity_name": "Lewis Hamilton",
           "season": "2021",
@@ -1754,7 +1754,7 @@
         },
         {
           "action": "set",
-          "value": 105,
+          "value": 104,
           "entity_id": "hamilton",
           "entity_name": "Lewis Hamilton",
           "season": "2023",
@@ -1764,7 +1764,7 @@
         },
         {
           "action": "set",
-          "value": 106,
+          "value": 105,
           "entity_id": "hamilton",
           "entity_name": "Lewis Hamilton",
           "season": "2026",
@@ -2462,18 +2462,18 @@
         "races": 16
       },
       {
-        "driver_id": "max_verstappen",
-        "driver": "Max Verstappen",
-        "season": "2023",
-        "poles": 13,
-        "races": 22
-      },
-      {
         "driver_id": "hamilton",
         "driver": "Lewis Hamilton",
         "season": "2016",
         "poles": 12,
         "races": 21
+      },
+      {
+        "driver_id": "max_verstappen",
+        "driver": "Max Verstappen",
+        "season": "2023",
+        "poles": 12,
+        "races": 22
       },
       {
         "driver_id": "hakkinen",

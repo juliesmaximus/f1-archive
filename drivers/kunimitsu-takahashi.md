@@ -12,7 +12,7 @@
 - **Birth**: 1940-01-29 (Tokyo , Japan) | **Death**: 2022-03-16
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Kunimitsu_Takahashi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172252.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

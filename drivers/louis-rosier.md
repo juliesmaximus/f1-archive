@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 18.0
-- **Birth**: 1905-11-05 (Louis Claude Rosier  5 November 1905 Chapdes-Beaufort , Puy-de-Dôme , France) | **Death**: 1956-10-29
+- **Birth**: 1905-11-05 (Chapdes-Beaufort , Puy-de-Dôme , France) | **Death**: 1956-10-29
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Louis_Rosier
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173078.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

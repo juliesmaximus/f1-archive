@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 3 | **Fastest Laps**: 0
 - **Archive Summed Points**: 18.0
-- **Birth**: 1926-01-28 (James Ernest Bryan  January 28, 1926 Phoenix, Arizona , U.S.) | **Death**: 1960-06-19
+- **Birth**: 1926-01-28 (Phoenix, Arizona , U.S.) | **Death**: 1960-06-19
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jimmy_Bryan
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172278.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

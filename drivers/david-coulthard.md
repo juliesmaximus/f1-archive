@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 13 | **Poles**: 12 | **Podiums**: 62 | **Fastest Laps**: 18
 - **Archive Summed Points**: 535.0
-- **Birth**: 1971-03-27 (David Marshall Coulthard  27 March 1971  Twynholm , Scotland) | **Death**: Living / N/A
+- **Birth**: 1971-03-27 (Twynholm , Scotland) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/David_Coulthard
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172832.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

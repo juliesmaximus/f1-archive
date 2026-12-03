@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 1 | **Podiums**: 5 | **Fastest Laps**: 3
 - **Archive Summed Points**: 510.0
-- **Birth**: 1996-02-07 (Pierre Jean-Jacques Gasly  7 February 1996  Rouen , Seine-Maritime, France) | **Death**: Living / N/A
+- **Birth**: 1996-02-07 (Rouen , Seine-Maritime, France) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Pierre_Gasly
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q11816647.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

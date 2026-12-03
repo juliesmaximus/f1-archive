@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 5 | **Poles**: 2 | **Podiums**: 20 | **Fastest Laps**: 5
 - **Archive Summed Points**: 169.0
-- **Birth**: 1946-05-04 (John Marshall Watson  4 May 1946  Belfast , Northern Ireland) | **Death**: Living / N/A
+- **Birth**: 1946-05-04 (Belfast , Northern Ireland) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/John_Watson_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171422.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

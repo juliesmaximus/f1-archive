@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 1 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 2.0
-- **Birth**: 1924-01-06 (James Merwin Rathmann  January 6, 1926 Los Angeles, California , U.S.) | **Death**: 2000-02-01
+- **Birth**: 1924-01-06 (Los Angeles, California , U.S.) | **Death**: 2000-02-01
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Dick_Rathmann
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172596.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

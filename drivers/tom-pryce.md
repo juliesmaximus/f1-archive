@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 1 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 19.0
-- **Birth**: 1949-06-11 (Thomas Maldwyn Pryce  11 June 1949 Ruthin , Denbighshire, Wales) | **Death**: 1977-03-05
+- **Birth**: 1949-06-11 (Ruthin , Denbighshire, Wales) | **Death**: 1977-03-05
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Tom_Pryce
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172835.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

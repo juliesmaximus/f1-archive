@@ -56,7 +56,7 @@ Over 70 Grand Prix starts, Pironi claimed 3 victories, 13 podiums, and 4 pole po
 - **World Titles**: 0 (None)
 - **Wins**: 3 | **Poles**: 4 | **Podiums**: 13 | **Fastest Laps**: 5
 - **Archive Summed Points**: 101.0
-- **Birth**: 1952-03-26 (Didier Joseph Louis Pironi  26 March 1952 Villecresnes , Val-de-Marne , France) | **Death**: 1987-08-23
+- **Birth**: 1952-03-26 (Villecresnes , Val-de-Marne , France) | **Death**: 1987-08-23
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Didier_Pironi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171432.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 2 | **Podiums**: 32 | **Fastest Laps**: 4
 - **Archive Summed Points**: 241.0
-- **Birth**: 1964-06-11 (Giovanni Roberto Alesi  11 June 1964  Avignon , Vaucluse , France) | **Death**: Living / N/A
+- **Birth**: 1964-06-11 (Avignon , Vaucluse , France) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jean_Alesi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172777.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

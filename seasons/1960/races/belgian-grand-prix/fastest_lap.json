@@ -3,12 +3,20 @@
   "round": "5",
   "race_name": "Belgian Grand Prix",
   "awarded": true,
-  "driver": "Jack Brabham",
+  "driver": "Jack Brabham, Innes Ireland, Phil Hill",
   "driver_id": "jack_brabham",
   "drivers": [
     {
       "name": "Jack Brabham",
       "driver_id": "jack_brabham"
+    },
+    {
+      "name": "Innes Ireland",
+      "driver_id": "ireland"
+    },
+    {
+      "name": "Phil Hill",
+      "driver_id": "phil_hill"
     }
   ],
   "time": "3:51.9",
@@ -20,5 +28,5 @@
   "source_url": "https://en.wikipedia.org/wiki/1960_Belgian_Grand_Prix",
   "licence": "CC BY-SA 4.0",
   "retrieved_at": "2026-12-02T18:01:32Z",
-  "verified": false
+  "verified": true
 }

@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 37 / 37
+- **Starts / Entries**: 36 / 37
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 4.0
-- **Birth**: 1958-04-04 (Christian Josef Danner  4 April 1958  Munich , West Germany) | **Death**: Living / N/A
+- **Birth**: 1958-04-04 (Munich , West Germany) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Christian_Danner
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q57551.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

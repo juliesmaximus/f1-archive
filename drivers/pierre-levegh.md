@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1905-12-22 (Pierre Eugène Alfred Bouillin  22 December 1905 Paris , France) | **Death**: 1955-06-11
+- **Birth**: 1905-12-22 (Paris , France) | **Death**: 1955-06-11
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Pierre_Levegh
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171742.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

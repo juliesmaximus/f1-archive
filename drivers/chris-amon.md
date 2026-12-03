@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 5 | **Podiums**: 11 | **Fastest Laps**: 3
 - **Archive Summed Points**: 83.0
-- **Birth**: 1943-07-20 (Christopher Arthur Amon  20 July 1943 Bulls , Rangitikei, New Zealand) | **Death**: 2016-08-03
+- **Birth**: 1943-07-20 (Bulls , Rangitikei, New Zealand) | **Death**: 2016-08-03
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Chris_Amon
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171469.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

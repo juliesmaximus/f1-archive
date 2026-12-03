@@ -38,12 +38,12 @@
     "8"
   ],
   "archive_totals": {
-    "starts": 65,
+    "starts": 66,
     "entries": 73,
     "wins": 16,
-    "poles": 18,
+    "poles": 16,
     "podiums": 24,
-    "fastest_laps": 22,
+    "fastest_laps": 19,
     "points": 186.64,
     "titles": 0,
     "title_seasons": []
@@ -73,24 +73,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "starts",
-      "archive": 65,
-      "wikipedia_infobox": 66
-    },
-    {
-      "field": "poles",
-      "archive": 18,
-      "wikipedia_infobox": 16
-    },
-    {
-      "field": "fastest_laps",
-      "archive": 22,
-      "wikipedia_infobox": 19
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "1951",
@@ -120,7 +104,7 @@
       "numbers": [
         "46"
       ],
-      "starts": 0,
+      "starts": 1,
       "wins": 0,
       "poles": 0,
       "podiums": 0,
@@ -322,7 +306,7 @@
       ],
       "starts": 5,
       "wins": 3,
-      "poles": 2,
+      "poles": 1,
       "podiums": 3,
       "points": 24.0
     },
@@ -432,7 +416,7 @@
       ],
       "starts": 1,
       "wins": 0,
-      "poles": 2,
+      "poles": 1,
       "podiums": 1,
       "points": 0.0
     },

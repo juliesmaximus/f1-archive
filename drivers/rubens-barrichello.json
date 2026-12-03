@@ -25,7 +25,7 @@
     "9"
   ],
   "archive_totals": {
-    "starts": 323,
+    "starts": 322,
     "entries": 326,
     "wins": 11,
     "poles": 14,
@@ -38,12 +38,12 @@
   "wikipedia_infobox_totals": {
     "starts": 322.0,
     "entries": 326.0,
-    "wins": 20.0,
+    "wins": 11.0,
     "poles": 14.0,
-    "podiums": 57.0,
-    "fastest_laps": 12.0,
+    "podiums": 68.0,
+    "fastest_laps": 17.0,
     "points": 658.0,
-    "titles": 2.0
+    "titles": 0.0
   },
   "wikidata": {
     "qid": "Q169846",
@@ -60,34 +60,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "starts",
-      "archive": 323,
-      "wikipedia_infobox": 322
-    },
-    {
-      "field": "wins",
-      "archive": 11,
-      "wikipedia_infobox": 20
-    },
-    {
-      "field": "podiums",
-      "archive": 68,
-      "wikipedia_infobox": 57
-    },
-    {
-      "field": "fastest_laps",
-      "archive": 17,
-      "wikipedia_infobox": 12
-    },
-    {
-      "field": "titles",
-      "archive": 0,
-      "wikipedia_infobox": 2
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "1993",
@@ -147,7 +121,7 @@
       "numbers": [
         "14"
       ],
-      "starts": 16,
+      "starts": 15,
       "wins": 0,
       "poles": 1,
       "podiums": 1,

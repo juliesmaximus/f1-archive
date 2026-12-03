@@ -7,12 +7,12 @@
 ## Verified Archive Statistics
 - **Starts / Entries**: 251 / 254
 - **World Titles**: 0 (None)
-- **Wins**: 4 | **Poles**: 5 | **Podiums**: 29 | **Fastest Laps**: 4
+- **Wins**: 4 | **Poles**: 6 | **Podiums**: 29 | **Fastest Laps**: 4
 - **Archive Summed Points**: 1347.5
-- **Birth**: 1994-09-01 (Carlos Sainz Vázquez de Castro  1 September 1994  Madrid , Spain) | **Death**: Living / N/A
+- **Birth**: 1994-09-01 (Madrid , Spain) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Carlos_Sainz_Jr.
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q544856.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

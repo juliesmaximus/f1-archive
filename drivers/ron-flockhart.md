@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 5.0
-- **Birth**: 1923-06-16 (William Ronald Flockhart  16 June 1923 Edinburgh , Scotland, UK) | **Death**: 1962-04-12
+- **Birth**: 1923-06-16 (Edinburgh , Scotland, UK) | **Death**: 1962-04-12
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Ron_Flockhart_(auto_racing)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172479.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

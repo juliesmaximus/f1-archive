@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 77 / 77
+- **Starts / Entries**: 76 / 77
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 9 | **Fastest Laps**: 2
 - **Archive Summed Points**: 65.0
 - **Birth**: 1959-07-07 (Siena , Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Alessandro_Nannini
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173087.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

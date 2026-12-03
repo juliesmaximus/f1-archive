@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 12 / 13
+- **Starts / Entries**: 13 / 13
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
 - **Birth**: 1919-09-02 (Kensington , London , England) | **Death**: 2002-08-29
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Lance_Macklin
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172199.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

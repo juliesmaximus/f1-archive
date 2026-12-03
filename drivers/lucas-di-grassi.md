@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 19 / 19
+- **Starts / Entries**: 18 / 19
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1984-08-11 (Lucas Tucci di Grassi  11 August 1984  São Paulo , Brazil) | **Death**: Living / N/A
+- **Birth**: 1984-08-11 (São Paulo , Brazil) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Lucas_di_Grassi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172783.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

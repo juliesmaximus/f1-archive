@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1909-03-06 (William Lawrence Schindler  March 6, 1909 Middletown, New York , U.S.) | **Death**: 1952-09-20
+- **Birth**: 1909-03-06 (Middletown, New York , U.S.) | **Death**: 1952-09-20
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Bill_Schindler
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173679.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

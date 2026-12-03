@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1916-08-11 (Octave John Claes  11 August 1916 Fulham , London, England) | **Death**: 1956-02-03
+- **Birth**: 1916-08-11 (Fulham , London, England) | **Death**: 1956-02-03
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Johnny_Claes
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171889.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1961-09-30 (Eric Francis Edouard Ghislain Thérèse van de Poele  30 September 1961  Verviers , Liège, Belgium) | **Death**: Living / N/A
+- **Birth**: 1961-09-30 (Verviers , Liège, Belgium) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Eric_van_de_Poele
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171737.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -52,10 +52,10 @@ Last verified: 2026-10-29
 ## Verified Archive Statistics
 - **Starts / Entries**: 51 / 58
 - **World Titles**: 5 (1951, 1954, 1955, 1956, 1957)
-- **Wins**: 24 | **Poles**: 36 | **Podiums**: 35 | **Fastest Laps**: 27
+- **Wins**: 24 | **Poles**: 29 | **Podiums**: 35 | **Fastest Laps**: 23
 - **Archive Summed Points**: 277.14
 - **Birth**: 1911-06-24 (Balcarce, Buenos Aires , Argentina) | **Death**: 1995-07-17
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Juan_Manuel_Fangio
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q2069.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->

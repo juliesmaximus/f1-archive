@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 8 / 8
+- **Starts / Entries**: 7 / 8
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1954-08-19 (Oscar Rubén Larrauri  19 August 1954  Rosario , Santa Fe , Argentina) | **Death**: Living / N/A
+- **Birth**: 1954-08-19 (Rosario , Santa Fe , Argentina) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Oscar_Larrauri
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171620.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

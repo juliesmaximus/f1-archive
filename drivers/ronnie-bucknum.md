@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 2.0
-- **Birth**: 1936-04-05 (Ronald James Bucknum  April 5, 1936 Alhambra, California , U.S.) | **Death**: 1992-04-23
+- **Birth**: 1936-04-05 (Alhambra, California , U.S.) | **Death**: 1992-04-23
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Ronnie_Bucknum
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172034.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

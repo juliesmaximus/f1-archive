@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 84 / 84
+- **Starts / Entries**: 83 / 84
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 1
 - **Archive Summed Points**: 14.0
-- **Birth**: 1956-11-07 (Jonathan Charles Palmer  7 November 1956  Lewisham , London, England) | **Death**: Living / N/A
+- **Birth**: 1956-11-07 (Lewisham , London, England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jonathan_Palmer
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171515.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

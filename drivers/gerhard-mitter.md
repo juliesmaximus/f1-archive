@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 3.0
-- **Birth**: 1935-08-30 (Gerhard Karl Mitter  30 August 1935 Krásná Lípa , Czechoslovakia) | **Death**: 1969-08-01
+- **Birth**: 1935-08-30 (Krásná Lípa , Czechoslovakia) | **Death**: 1969-08-01
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Gerhard_Mitter
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q60883.json
 - **Cross-check status**: Conflict flagged in JSON

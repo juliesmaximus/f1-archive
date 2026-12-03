@@ -69,7 +69,7 @@ Brabham retired from racing at the end of the 1970 season at age 44, winning his
 - **World Titles**: 3 (1959, 1960, 1966)
 - **Wins**: 14 | **Poles**: 13 | **Podiums**: 31 | **Fastest Laps**: 12
 - **Archive Summed Points**: 261.0
-- **Birth**: 1926-04-02 (John Arthur Brabham  2 April 1926 Hurstville, New South Wales , Australia) | **Death**: 2014-05-19
+- **Birth**: 1926-04-02 (Hurstville, New South Wales , Australia) | **Death**: 2014-05-19
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jack_Brabham
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q2125.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

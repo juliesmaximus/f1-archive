@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 11.0
-- **Birth**: 1940-02-21 (Peter Kenneth Gethin  21 February 1940 Ewell , Surrey, England) | **Death**: 2011-12-05
+- **Birth**: 1940-02-21 (Ewell , Surrey, England) | **Death**: 2011-12-05
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Peter_Gethin
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171511.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

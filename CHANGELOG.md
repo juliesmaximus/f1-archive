@@ -41,3 +41,8 @@ All notable additions and modifications to existing repository files are recorde
 - **Task C (`2026-12-03 20:25 IST`)**:
   - Updated `seasons/2014/races/abu-dhabi-grand-prix/grid.json` (`starting_grid` populated to 20 cars with `pit_lane_start_order` and all cross-check URLs) and `data/known-exceptions.json` for 2014 season, round 19.
   - Added `audit/changed-numbers.json` (`Task E`), appended Task C verification entry in `VERIFICATION_LOG.md`, refreshed `MANIFEST.json`, and saved `audit/2026-12-03-after-task-C.txt`.
+- **Task D (`2026-12-03 20:49 IST`)**:
+  - Exported and classified all `314` baseline external driver differences (`1950–2026`) into `audit/2026-12-03-external-driver-diffs-314.json`.
+  - Fixed shared-drive pole/FL/podium double counting, `is_start` DNS/Withdrew classification, official pole attribution in `scripts/derive/common.py`, tied fastest laps in `1960 R5` (`belgian-grand-prix/fastest_lap.json`) and `1970 R9` (`austrian-grand-prix/fastest_lap.json`), and Formula One section parsing in `scripts/build_entities_t4.py`.
+  - Rebuilt all `821` driver profiles, `derived/*.json`, and `on-this-day.json`; documented the remaining `20` explained external count differences in `data/known-exceptions.json` (`driver_count_exceptions`); updated `scripts/audit.py` and `scripts/verify.py` to enforce zero unexplained differences.
+  - Updated `audit/changed-numbers.json` (`108` stat changes recorded for `Task E`), refreshed `MANIFEST.json` / `README.md`, and saved `audit/2026-12-03-after-task-D.txt`.

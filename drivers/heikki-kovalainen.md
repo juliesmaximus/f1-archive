@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 1 | **Podiums**: 4 | **Fastest Laps**: 2
 - **Archive Summed Points**: 105.0
-- **Birth**: 1981-10-19 (Heikki Johannes Kovalainen  19 October 1981  Suomussalmi , Kainuu , Finland) | **Death**: Living / N/A
+- **Birth**: 1981-10-19 (Suomussalmi , Kainuu , Finland) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Heikki_Kovalainen
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q82891.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

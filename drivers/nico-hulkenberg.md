@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 1 | **Podiums**: 1 | **Fastest Laps**: 2
 - **Archive Summed Points**: 636.0
-- **Birth**: 1987-08-19 (Nicolas Hülkenberg  19 August 1987  Emmerich am Rhein , North Rhine-Westphalia, West Germany) | **Death**: Living / N/A
+- **Birth**: 1987-08-19 (Emmerich am Rhein , North Rhine-Westphalia, West Germany) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Nico_H%C3%BClkenberg
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q76547.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

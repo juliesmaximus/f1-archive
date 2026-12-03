@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 46 / 50
+- **Starts / Entries**: 47 / 50
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 19.0
-- **Birth**: 1922-05-12 (Roy Francesco Salvadori  12 May 1922 Dovercourt , Essex, England) | **Death**: 2012-06-03
+- **Birth**: 1922-05-12 (Dovercourt , Essex, England) | **Death**: 2012-06-03
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Roy_Salvadori
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171717.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 1
 - **Archive Summed Points**: 33.0
-- **Birth**: 1983-10-15 (Bruno Senna Lalli  15 October 1983  São Paulo , Brazil) | **Death**: Living / N/A
+- **Birth**: 1983-10-15 (São Paulo , Brazil) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Bruno_Senna
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q82864.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

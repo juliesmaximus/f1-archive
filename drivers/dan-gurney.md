@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 4 | **Poles**: 3 | **Podiums**: 19 | **Fastest Laps**: 6
 - **Archive Summed Points**: 133.0
-- **Birth**: 1931-04-13 (Daniel Sexton Gurney  April 13, 1931 Port Jefferson, New York , U.S.) | **Death**: 2018-01-14
+- **Birth**: 1931-04-13 (Port Jefferson, New York , U.S.) | **Death**: 2018-01-14
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Dan_Gurney
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171466.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

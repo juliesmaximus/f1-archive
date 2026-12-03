@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1922-02-22 (Marshall Pleasant Teague  February 22, 1921 Daytona Beach, Florida , U.S.) | **Death**: 1959-02-11
+- **Birth**: 1922-02-22 (Daytona Beach, Florida , U.S.) | **Death**: 1959-02-11
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Marshall_Teague_(racing_driver)
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173569.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

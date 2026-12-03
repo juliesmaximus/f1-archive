@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 5 | **Fastest Laps**: 1
 - **Archive Summed Points**: 41.0
-- **Birth**: 1906-10-12 (Pierino Antonio Alberto Taruffi  12 October 1906 Albano Laziale , Rome , Kingdom of Italy) | **Death**: 1988-01-12
+- **Birth**: 1906-10-12 (Albano Laziale , Rome , Kingdom of Italy) | **Death**: 1988-01-12
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Piero_Taruffi
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171578.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

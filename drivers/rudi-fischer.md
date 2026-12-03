@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 10.0
-- **Birth**: 1912-04-19 (Rudolf Fischer  19 April 1912 Stuttgart , Württemberg , German Empire) | **Death**: 1976-12-30
+- **Birth**: 1912-04-19 (Stuttgart , Württemberg , German Empire) | **Death**: 1976-12-30
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Rudi_Fischer
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171968.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

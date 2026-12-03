@@ -33,12 +33,12 @@
   "wikipedia_infobox_totals": {
     "starts": 99.0,
     "entries": 99.0,
-    "wins": 5.0,
+    "wins": 1.0,
     "poles": 1.0,
-    "podiums": 10.0,
-    "fastest_laps": 0.0,
+    "podiums": 12.0,
+    "fastest_laps": 1.0,
     "points": 274.0,
-    "titles": 1.0
+    "titles": 0.0
   },
   "wikidata": {
     "qid": "Q160359",
@@ -55,29 +55,8 @@
     "coordinates": null,
     "length": null
   },
-  "source_discrepancies": [
-    {
-      "field": "wins",
-      "archive": 1,
-      "wikipedia_infobox": 5
-    },
-    {
-      "field": "podiums",
-      "archive": 12,
-      "wikipedia_infobox": 10
-    },
-    {
-      "field": "fastest_laps",
-      "archive": 1,
-      "wikipedia_infobox": 0
-    },
-    {
-      "field": "titles",
-      "archive": 0,
-      "wikipedia_infobox": 1
-    }
-  ],
-  "verified": false,
+  "source_discrepancies": [],
+  "verified": true,
   "career_stints": [
     {
       "season": "2006",

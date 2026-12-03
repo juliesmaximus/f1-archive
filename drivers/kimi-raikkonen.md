@@ -28,12 +28,12 @@ Famous for unshakeable composure, blistering raw speed, and laconic radio commun
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 351 / 352
+- **Starts / Entries**: 349 / 352
 - **World Titles**: 1 (2007)
-- **Wins**: 21 | **Poles**: 19 | **Podiums**: 103 | **Fastest Laps**: 46
+- **Wins**: 21 | **Poles**: 18 | **Podiums**: 103 | **Fastest Laps**: 46
 - **Archive Summed Points**: 1873.0
-- **Birth**: 1979-10-17 (Kimi-Matias Räikkönen  17 October 1979  Espoo , Uusimaa, Finland) | **Death**: Living / N/A
+- **Birth**: 1979-10-17 (Espoo , Uusimaa, Finland) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Kimi_R%C3%A4ikk%C3%B6nen
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q11192.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->

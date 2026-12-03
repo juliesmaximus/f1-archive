@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1919-10-02 (Johannes Leonardus Flinterman  2 October 1919 The Hague , Netherlands) | **Death**: 1992-12-26
+- **Birth**: 1919-10-02 (The Hague , Netherlands) | **Death**: 1992-12-26
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jan_Flinterman
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172796.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

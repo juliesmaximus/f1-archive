@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 1
 - **Archive Summed Points**: 11.0
-- **Birth**: 1916-09-12 (Melvin Eugene Bettenhausen  September 12, 1916 Tinley Park, Illinois , U.S.) | **Death**: 1961-05-12
+- **Birth**: 1916-09-12 (Tinley Park, Illinois , U.S.) | **Death**: 1961-05-12
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Tony_Bettenhausen
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172098.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

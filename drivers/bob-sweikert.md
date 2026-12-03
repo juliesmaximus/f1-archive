@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 8.0
-- **Birth**: 1926-05-20 (Robert Charles Schweikart  May 20, 1926 Los Angeles, California , U.S.) | **Death**: 1956-06-17
+- **Birth**: 1926-05-20 (Los Angeles, California , U.S.) | **Death**: 1956-06-17
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Bob_Sweikert
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172134.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

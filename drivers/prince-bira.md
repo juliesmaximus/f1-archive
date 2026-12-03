@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 8.0
-- **Birth**: 1914-07-15 (Mom Chao Birabongse Bhanudej Bhanubandh  15 July 1914 Grand Palace , Bangkok , Siam) | **Death**: 1985-12-23
+- **Birth**: 1914-07-15 (Grand Palace , Bangkok , Siam) | **Death**: 1985-12-23
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Prince_Bira
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173204.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

@@ -54,7 +54,7 @@ Over a 14-season career spanning 204 starts, Piquet claimed 23 victories, 60 pod
 - **World Titles**: 3 (1981, 1983, 1987)
 - **Wins**: 23 | **Poles**: 24 | **Podiums**: 60 | **Fastest Laps**: 23
 - **Archive Summed Points**: 485.5
-- **Birth**: 1952-08-17 (Nelson Piquet Souto Maior  17 August 1952  Rio de Janeiro , Brazil) | **Death**: Living / N/A
+- **Birth**: 1952-08-17 (Rio de Janeiro , Brazil) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Nelson_Piquet
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171346.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

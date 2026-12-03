@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 8.0
-- **Birth**: 1918-01-24 (Arthur Francis Cross  January 24, 1918 Jersey City, New Jersey , U.S.) | **Death**: 2005-04-15
+- **Birth**: 1918-01-24 (Jersey City, New Jersey , U.S.) | **Death**: 2005-04-15
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Art_Cross
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172437.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

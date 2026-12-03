@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 8 | **Poles**: 13 | **Podiums**: 25 | **Fastest Laps**: 14
 - **Archive Summed Points**: 181.0
-- **Birth**: 1945-01-01 (Jacques Bernard Edmon Martin Henri Ickx  1 January 1945  Brussels , Belgium) | **Death**: Living / N/A
+- **Birth**: 1945-01-01 (Brussels , Belgium) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jacky_Ickx
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173123.json
 - **Cross-check status**: Conflict flagged in JSON

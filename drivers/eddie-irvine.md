@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 147 / 147
+- **Starts / Entries**: 145 / 147
 - **World Titles**: 0 (None)
 - **Wins**: 4 | **Poles**: 0 | **Podiums**: 26 | **Fastest Laps**: 1
 - **Archive Summed Points**: 191.0
-- **Birth**: 1965-11-10 (Edmund Irvine Jr.  10 November 1965  Newtownards , County Down, Northern Ireland) | **Death**: Living / N/A
+- **Birth**: 1965-11-10 (Newtownards , County Down, Northern Ireland) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Eddie_Irvine
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171397.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -34,7 +34,7 @@
 - **World Titles**: 2 (1998, 1999)
 - **Wins**: 20 | **Poles**: 26 | **Podiums**: 51 | **Fastest Laps**: 25
 - **Archive Summed Points**: 420.0
-- **Birth**: 1968-09-28 (Mika Pauli Häkkinen  28 September 1968  Vantaa , Uusimaa, Finland) | **Death**: Living / N/A
+- **Birth**: 1968-09-28 (Vantaa , Uusimaa, Finland) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mika_H%C3%A4kkinen
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172842.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

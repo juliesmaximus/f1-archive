@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 323 / 326
+- **Starts / Entries**: 322 / 326
 - **World Titles**: 0 (None)
 - **Wins**: 11 | **Poles**: 14 | **Podiums**: 68 | **Fastest Laps**: 17
 - **Archive Summed Points**: 658.0
-- **Birth**: 1972-05-23 (Rubens Gonçalves Barrichello  23 May 1972  São Paulo , Brazil) | **Death**: Living / N/A
+- **Birth**: 1972-05-23 (São Paulo , Brazil) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Rubens_Barrichello
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q169846.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

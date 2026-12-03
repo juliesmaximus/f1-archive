@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1930-10-07 (Bernard Marie François Alexandre Collomb-Clerc  7 October 1930 Annecy , Haute-Savoie , France) | **Death**: 2011-09-19
+- **Birth**: 1930-10-07 (Annecy , Haute-Savoie , France) | **Death**: 2011-09-19
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Bernard_Collomb
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172805.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

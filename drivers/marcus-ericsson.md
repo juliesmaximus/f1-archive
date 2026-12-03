@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 18.0
-- **Birth**: 1990-09-02 (Marcus Thorbjörn Ericsson  2 September 1990  Kumla , Sweden) | **Death**: Living / N/A
+- **Birth**: 1990-09-02 (Kumla , Sweden) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Marcus_Ericsson
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q975207.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

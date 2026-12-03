@@ -23,7 +23,14 @@ from typing import Any
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from derive.common import get_official_pole_driver_id, iter_season_races, iter_seasons, load_json
+from derive.common import (
+    compute_driver_is_start,
+    compute_wiki_pos_by_driver,
+    get_official_pole_driver_id,
+    iter_season_races,
+    iter_seasons,
+    load_json,
+)
 from lib.http_client import fetch_json, fetch_text
 from lib.wiki_race_parser import clean_text, extract_table_grid
 
@@ -111,9 +118,11 @@ def parse_wiki_page_details(html: str) -> dict[str, Any]:
     soup = BeautifulSoup(html, "lxml")
 
     kv: dict[str, str] = {}
+    f1_kv: dict[str, str] = {}
     kv_multi: dict[str, list[str]] = collections.defaultdict(list)
     layouts: list[dict[str, str]] = []
     cur_layout: dict[str, str] | None = None
+    cur_section = ""
 
     ib = soup.select_one("table.infobox")
     if ib:
@@ -122,6 +131,7 @@ def parse_wiki_page_details(html: str) -> dict[str, Any]:
             td = tr.find("td")
             if th and not td:
                 hdr = clean_text(th.get_text(" ", strip=True))
+                cur_section = hdr
                 if hdr and any(w in hdr.lower() for w in ("circuit", "layout", "course", "track", "grand prix")):
                     if cur_layout and len(cur_layout) > 1:
                         layouts.append(cur_layout)
@@ -134,6 +144,8 @@ def parse_wiki_page_details(html: str) -> dict[str, Any]:
                     if k not in kv:
                         kv[k] = v
                     kv_multi[k].append(v)
+                    if "formula one" in cur_section.lower() and k not in f1_kv:
+                        f1_kv[k] = v
                     if cur_layout is not None and k.lower() in ("length", "turns", "lap record", "surface", "direction"):
                         cur_layout[k.lower().replace(" ", "_")] = v
         if cur_layout and len(cur_layout) > 1:
@@ -195,6 +207,8 @@ def parse_wiki_page_details(html: str) -> dict[str, Any]:
     return {
         "qid": qid,
         "kv": kv,
+        "f1_kv": f1_kv,
+        "has_f1_section": bool(f1_kv),
         "kv_multi": dict(kv_multi),
         "layouts": layouts,
         "geo_coords": geo_coords,
@@ -207,6 +221,20 @@ def extract_num(text: str | None) -> float | None:
         return None
     m = re.search(r"([0-9]+(?:\.[0-9]+)?)", text.replace(",", ""))
     return float(m.group(1)) if m else None
+
+
+def extract_title_count(text: str | None) -> float | None:
+    if not text:
+        return None
+    s = str(text).strip()
+    if re.search(r"\b\d+\s*cc\b", s, flags=re.I):
+        return None
+    m = re.match(r"^(\d+)(?:\s*\(|$|\s+[-–])", s)
+    if m:
+        val = int(m.group(1))
+        if val <= 20:
+            return float(val)
+    return None
 
 
 def parse_place_from_bio(text: str | None) -> str | None:
@@ -312,8 +340,13 @@ def compute_archive_entity_stats() -> tuple[dict, dict, dict]:
                 "winners": winners,
             })
 
+            wmap = compute_wiki_pos_by_driver(race)
             race_winners_con = set()
             seen_drv_start = set()
+            seen_drv_win = set()
+            seen_drv_pod = set()
+            seen_drv_pole = set()
+            seen_drv_fl = set()
             for r in race.get("Results", []):
                 drv = r["Driver"]
                 con = r["Constructor"]
@@ -371,8 +404,7 @@ def compute_archive_entity_stats() -> tuple[dict, dict, dict]:
 
                 pos_txt = str(r.get("positionText", ""))
                 pos_int = int(r["position"]) if str(r.get("position", "")).isdigit() else 999
-                st_low = str(r.get("status", "")).lower()
-                is_start = pos_txt not in ("F", "W", "N") and st_low not in ("did not qualify", "did not prequalify", "did not start", "withdrew")
+                is_start = compute_driver_is_start(r, wmap)
 
                 if is_start and did not in seen_drv_start:
                     seen_drv_start.add(did)
@@ -382,14 +414,17 @@ def compute_archive_entity_stats() -> tuple[dict, dict, dict]:
                     t_rec["starts"] += 1
                     t_rec["seasons"][yr]["starts"] += 1
 
-                if pos_int == 1:
+                if pos_int == 1 and did not in seen_drv_win:
+                    seen_drv_win.add(did)
                     d_rec["wins"] += 1
                     stint["wins"] += 1
-                    if con_id not in race_winners_con:
-                        race_winners_con.add(con_id)
-                        t_rec["wins"] += 1
-                        t_rec["seasons"][yr]["wins"] += 1
-                if pos_txt.isdigit() and pos_int <= 3:
+                if pos_int == 1 and con_id not in race_winners_con:
+                    race_winners_con.add(con_id)
+                    t_rec["wins"] += 1
+                    t_rec["seasons"][yr]["wins"] += 1
+
+                if pos_txt.isdigit() and pos_int <= 3 and did not in seen_drv_pod:
+                    seen_drv_pod.add(did)
                     d_rec["podiums"] += 1
                     stint["podiums"] += 1
                     t_rec["podiums"] += 1
@@ -400,12 +435,14 @@ def compute_archive_entity_stats() -> tuple[dict, dict, dict]:
                 stint["points"] = round(stint["points"] + pts, 4)
                 t_rec["seasons"][yr]["points"] = round(t_rec["seasons"][yr]["points"] + pts, 4)
 
-                if did == pole_id:
+                if did == pole_id and did not in seen_drv_pole:
+                    seen_drv_pole.add(did)
                     d_rec["poles"] += 1
                     stint["poles"] += 1
                     t_rec["poles"] += 1
                     t_rec["seasons"][yr]["poles"] += 1
-                if did in fl_ids:
+                if did in fl_ids and did not in seen_drv_fl:
+                    seen_drv_fl.add(did)
                     d_rec["fastest_laps"] += 1
                     t_rec["fastest_laps"] += 1
 
@@ -490,22 +527,38 @@ def build_driver_record(did: str, d_rec: dict, slug: str, info: dict, wd_data: d
         "titles": len(d_rec["titles"]),
         "title_seasons": d_rec["titles"],
     }
-    entries_raw = wiki_kv.get("Entries") or ""
-    starts_from_entries = None
-    m_st = re.search(r"\((\d+)\s+starts?\)", entries_raw, re.I)
-    if m_st:
-        starts_from_entries = float(m_st.group(1))
+    if "prebuilt_wiki_stats" in info:
+        wiki_stats = info["prebuilt_wiki_stats"]
+    elif "has_f1_section" in info and not info["has_f1_section"]:
+        wiki_stats = {
+            "starts": None,
+            "entries": None,
+            "wins": None,
+            "poles": None,
+            "podiums": None,
+            "fastest_laps": None,
+            "points": None,
+            "titles": None,
+            "non_f1_infobox_only": True,
+        }
+    else:
+        src_kv = info.get("f1_kv") if info.get("f1_kv") else wiki_kv
+        entries_raw = src_kv.get("Entries") or ""
+        starts_from_entries = None
+        m_st = re.search(r"\((\d+)\s+starts?\)", entries_raw, re.I)
+        if m_st:
+            starts_from_entries = float(m_st.group(1))
 
-    wiki_stats = {
-        "starts": starts_from_entries if starts_from_entries is not None else extract_num(wiki_kv.get("Starts")),
-        "entries": extract_num(entries_raw),
-        "wins": extract_num(wiki_kv.get("Wins")),
-        "poles": extract_num(wiki_kv.get("Pole positions")),
-        "podiums": extract_num(wiki_kv.get("Podiums")),
-        "fastest_laps": extract_num(wiki_kv.get("Fastest laps")),
-        "points": extract_num(wiki_kv.get("Career points")),
-        "titles": extract_num(wiki_kv.get("Championships")),
-    }
+        wiki_stats = {
+            "starts": starts_from_entries if starts_from_entries is not None else extract_num(src_kv.get("Starts")),
+            "entries": extract_num(entries_raw),
+            "wins": extract_num(src_kv.get("Wins")),
+            "poles": extract_num(src_kv.get("Pole positions")),
+            "podiums": extract_num(src_kv.get("Podiums")),
+            "fastest_laps": extract_num(src_kv.get("Fastest laps")),
+            "points": extract_num(src_kv.get("Career points")),
+            "titles": extract_title_count(src_kv.get("Championships")),
+        }
     discrepancies = []
     for k in ("starts", "wins", "poles", "podiums", "fastest_laps", "titles"):
         wv = wiki_stats.get(k)
@@ -715,6 +768,8 @@ def write_constructor_files(cid: str, c: dict, slug: str, info: dict, wd: dict |
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=0, help="Optional max entities per category for smoke testing")
+    parser.add_argument("--recompute-all", action="store_true", help="Recompute archive stats across all existing driver JSONs offline")
+    parser.add_argument("--refresh-wiki-drivers", default="", help="Comma-separated driver_ids to re-fetch from Wikipedia with F1-section scoping")
     args = parser.parse_args()
 
     drv_stats, con_stats, cir_stats = compute_archive_entity_stats()
@@ -733,6 +788,49 @@ def main() -> int:
     used_cir, cir_slugs = set(), {}
     for cid in sorted(cir_stats):
         cir_slugs[cid] = resolve_simple_slug(cid, CIRCUIT_SLUG_ALIASES, existing_cir_md, used_cir)
+
+    refresh_ids = {s.strip() for s in args.refresh_wiki_drivers.split(",") if s.strip()}
+    if refresh_ids:
+        updated = 0
+        for did in sorted(refresh_ids):
+            if did not in drv_stats:
+                continue
+            slug = drv_slugs[did]
+            jpath = REPO_ROOT / "drivers" / f"{slug}.json"
+            existing = load_json(jpath) if jpath.exists() else {}
+            info = fetch_entity_wiki(drv_stats[did]["url"])
+            wd = existing.get("wikidata")
+            rec = build_driver_record(did, drv_stats[did], slug, info, wd)
+            for bio_key in ("birth_place", "birth_info_wikipedia", "death_place", "death_info_wikipedia"):
+                if not rec.get(bio_key) and existing.get(bio_key):
+                    rec[bio_key] = existing[bio_key]
+            write_driver_files(rec, existing_drv_md)
+            updated += 1
+            if updated % 15 == 0 or updated == len(refresh_ids):
+                print(f"[refresh wiki drivers] {updated}/{len(refresh_ids)}", flush=True)
+        return 0
+
+    if args.recompute_all:
+        updated = 0
+        for did in sorted(drv_stats):
+            slug = drv_slugs[did]
+            jpath = REPO_ROOT / "drivers" / f"{slug}.json"
+            if not jpath.exists():
+                continue
+            existing = load_json(jpath)
+            info = {
+                "kv": {},
+                "ret": existing.get("retrieved_at"),
+                "prebuilt_wiki_stats": existing.get("wikipedia_infobox_totals", {}),
+            }
+            rec = build_driver_record(did, drv_stats[did], slug, info, existing.get("wikidata"))
+            for bio_key in ("birth_place", "birth_info_wikipedia", "death_place", "death_info_wikipedia"):
+                if existing.get(bio_key) is not None:
+                    rec[bio_key] = existing[bio_key]
+            write_driver_files(rec, existing_drv_md)
+            updated += 1
+        print(f"Recomputed {updated} driver files offline", flush=True)
+        return 0
 
     write_q: queue.Queue[tuple[str, str, str, Any] | None] = queue.Queue()
     wd_cache: dict[str, dict] = {}

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 2 | **Poles**: 6 | **Podiums**: 2 | **Fastest Laps**: 0
 - **Archive Summed Points**: 21.0
-- **Birth**: 1942-10-01 (Jean-Pierre Alain Jabouille  1 October 1942 Paris, France) | **Death**: 2023-02-02
+- **Birth**: 1942-10-01 (Paris, France) | **Death**: 2023-02-02
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jean-Pierre_Jabouille
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171462.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

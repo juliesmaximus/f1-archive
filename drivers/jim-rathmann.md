@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 4 | **Fastest Laps**: 2
 - **Archive Summed Points**: 29.0
-- **Birth**: 1928-07-16 (Royal Richard Rathmann  July 16, 1928 Alhambra, California , U.S.) | **Death**: 2011-11-23
+- **Birth**: 1928-07-16 (Alhambra, California , U.S.) | **Death**: 2011-11-23
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jim_Rathmann
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172510.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

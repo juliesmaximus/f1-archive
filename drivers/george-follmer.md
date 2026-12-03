@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 5.0
-- **Birth**: 1934-01-27 (George Richard Follmer  January 27, 1934  Phoenix, Arizona , U.S.) | **Death**: Living / N/A
+- **Birth**: 1934-01-27 (Phoenix, Arizona , U.S.) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/George_Follmer
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172096.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 1 | **Poles**: 0 | **Podiums**: 6 | **Fastest Laps**: 0
 - **Archive Summed Points**: 32.0
-- **Birth**: 1898-06-09 (Luigi Cristiano Fagioli  9 June 1898 Osimo , Ancona , Kingdom of Italy) | **Death**: 1952-06-20
+- **Birth**: 1898-06-09 (Osimo , Ancona , Kingdom of Italy) | **Death**: 1952-06-20
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Luigi_Fagioli
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173038.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

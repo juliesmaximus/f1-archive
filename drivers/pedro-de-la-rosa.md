@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 103 / 106
+- **Starts / Entries**: 104 / 106
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 1
 - **Archive Summed Points**: 35.0
-- **Birth**: 1971-02-24 (Pedro Martínez de la Rosa  24 February 1971  Barcelona , Catalonia, Spain) | **Death**: Living / N/A
+- **Birth**: 1971-02-24 (Barcelona , Catalonia, Spain) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Pedro_de_la_Rosa
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q82924.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

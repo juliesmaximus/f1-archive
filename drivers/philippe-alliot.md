@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 110 / 110
+- **Starts / Entries**: 109 / 110
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 7.0
-- **Birth**: 1953-07-27 (Philippe René Gabriel Alliot  27 July 1954  Voves, Eure-et-Loir , France) | **Death**: Living / N/A
+- **Birth**: 1953-07-27 (Voves, Eure-et-Loir , France) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Philippe_Alliot
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173305.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

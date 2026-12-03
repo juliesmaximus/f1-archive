@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 3.0
-- **Birth**: 1933-04-27 (Robert Lewis Bondurant  April 27, 1933 Evanston, Illinois , U.S.) | **Death**: 2021-11-12
+- **Birth**: 1933-04-27 (Evanston, Illinois , U.S.) | **Death**: 2021-11-12
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Bob_Bondurant
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172496.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

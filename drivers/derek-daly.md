@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 15.0
-- **Birth**: 1953-03-11 (Derek Patrick Daly  11 March 1953  Ballinteer , Dublin, Ireland) | **Death**: Living / N/A
+- **Birth**: 1953-03-11 (Ballinteer , Dublin, Ireland) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Derek_Daly
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171635.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

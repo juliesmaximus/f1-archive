@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 1.0
-- **Birth**: 1907-04-12 (Marius Eugène Chaboud  12 April 1907 Lyon , France) | **Death**: 1983-12-28
+- **Birth**: 1907-04-12 (Lyon , France) | **Death**: 1983-12-28
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Eug%C3%A8ne_Chaboud
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171970.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

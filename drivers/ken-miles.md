@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 0.0
-- **Birth**: 1918-11-01 (Kenneth Henry Jarvis Miles  1 November 1918 Sutton Coldfield , Warwickshire , England) | **Death**: 1966-08-17
+- **Birth**: 1918-11-01 (Sutton Coldfield , Warwickshire , England) | **Death**: 1966-08-17
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Ken_Miles
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q949196.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

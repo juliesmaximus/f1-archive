@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 1
 - **Archive Summed Points**: 12.0
-- **Birth**: 1942-09-25 (Henri Jacques William Pescarolo  25 September 1942  Montfermeil , Seine-Saint-Denis , France) | **Death**: Living / N/A
+- **Birth**: 1942-09-25 (Montfermeil , Seine-Saint-Denis , France) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Henri_Pescarolo
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171593.json
 - **Cross-check status**: Conflict flagged in JSON

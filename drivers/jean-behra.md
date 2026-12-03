@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 9 | **Fastest Laps**: 1
 - **Archive Summed Points**: 51.14
-- **Birth**: 1921-02-16 (Jean Marie Behra  16 February 1921 Nice , France) | **Death**: 1959-08-01
+- **Birth**: 1921-02-16 (Nice , France) | **Death**: 1959-08-01
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jean_Behra
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172250.json
 - **Cross-check status**: Conflict flagged in JSON

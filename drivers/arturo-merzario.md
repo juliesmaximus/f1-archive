@@ -5,14 +5,14 @@
 
 <!-- ARCHIVE_VERIFIED_STATS_START -->
 ## Verified Archive Statistics
-- **Starts / Entries**: 56 / 58
+- **Starts / Entries**: 57 / 58
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 11.0
-- **Birth**: 1943-03-11 (Arturo Francesco Merzario  11 March 1943  Civenna , Como , Kingdom of Italy) | **Death**: Living / N/A
+- **Birth**: 1943-03-11 (Civenna , Como , Kingdom of Italy) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Arturo_Merzario
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171518.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

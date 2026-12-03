@@ -12,7 +12,7 @@
 - **Birth**: 1923-03-29 (St. Helens , Lancashire , England) | **Death**: 2015-05-01
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Geoff_Duke
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q339600.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

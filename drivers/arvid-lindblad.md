@@ -9,7 +9,7 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
 - **Archive Summed Points**: 38.0
-- **Birth**: 2007-08-08 (Arvid Anand Olof Lindblad  8 August 2007  Virginia Water , Surrey, England) | **Death**: Living / N/A
+- **Birth**: 2007-08-08 (Virginia Water , Surrey, England) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Arvid_Lindblad
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q117035650.json
 - **Cross-check status**: Verified (matches Wikipedia infobox)

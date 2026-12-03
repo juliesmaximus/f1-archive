@@ -7,12 +7,12 @@
 ## Verified Archive Statistics
 - **Starts / Entries**: 95 / 96
 - **World Titles**: 0 (None)
-- **Wins**: 1 | **Poles**: 0 | **Podiums**: 1 | **Fastest Laps**: 0
+- **Wins**: 1 | **Poles**: 1 | **Podiums**: 1 | **Fastest Laps**: 0
 - **Archive Summed Points**: 76.0
-- **Birth**: 1985-03-09 (Pastor Rafael Maldonado Motta  9 March 1985  Maracay , Aragua , Venezuela) | **Death**: Living / N/A
+- **Birth**: 1985-03-09 (Maracay , Aragua , Venezuela) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Pastor_Maldonado
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q82845.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

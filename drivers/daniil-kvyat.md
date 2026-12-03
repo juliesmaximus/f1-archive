@@ -9,10 +9,10 @@
 - **World Titles**: 0 (None)
 - **Wins**: 0 | **Poles**: 0 | **Podiums**: 3 | **Fastest Laps**: 1
 - **Archive Summed Points**: 202.0
-- **Birth**: 1994-04-26 (Daniil Vyacheslavovich Kvyat  26 April 1994  Ufa , Bashkortostan, Russia) | **Death**: Living / N/A
+- **Birth**: 1994-04-26 (Ufa , Bashkortostan, Russia) | **Death**: Living / N/A
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Daniil_Kvyat
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q979668.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

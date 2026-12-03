@@ -2,16 +2,16 @@
   "table": "pole_to_win",
   "season_range": "1950-2026",
   "total_poles_counted": 1171,
-  "total_pole_wins": 511,
+  "total_pole_wins": 514,
   "omitted_non_qualifying_count": 0,
   "omitted_non_qualifying": [],
   "by_driver": [
     {
       "driver_id": "hamilton",
       "name": "Lewis Hamilton",
-      "poles": 106,
-      "pole_wins": 60,
-      "conversion_pct": 56.6,
+      "poles": 105,
+      "pole_wins": 61,
+      "conversion_pct": 58.1,
       "seasons": [
         "2007",
         "2008",
@@ -35,9 +35,9 @@
     {
       "driver_id": "michael_schumacher",
       "name": "Michael Schumacher",
-      "poles": 69,
+      "poles": 68,
       "pole_wins": 40,
-      "conversion_pct": 57.97,
+      "conversion_pct": 58.82,
       "seasons": [
         "1994",
         "1995",
@@ -51,8 +51,7 @@
         "2003",
         "2004",
         "2005",
-        "2006",
-        "2012"
+        "2006"
       ]
     },
     {
@@ -96,9 +95,9 @@
     {
       "driver_id": "max_verstappen",
       "name": "Max Verstappen",
-      "poles": 54,
-      "pole_wins": 42,
-      "conversion_pct": 77.78,
+      "poles": 51,
+      "pole_wins": 40,
+      "conversion_pct": 78.43,
       "seasons": [
         "2019",
         "2020",
@@ -108,6 +107,24 @@
         "2024",
         "2025",
         "2026"
+      ]
+    },
+    {
+      "driver_id": "prost",
+      "name": "Alain Prost",
+      "poles": 33,
+      "pole_wins": 18,
+      "conversion_pct": 54.55,
+      "seasons": [
+        "1981",
+        "1982",
+        "1983",
+        "1984",
+        "1985",
+        "1986",
+        "1988",
+        "1989",
+        "1993"
       ]
     },
     {
@@ -124,24 +141,6 @@
         "1966",
         "1967",
         "1968"
-      ]
-    },
-    {
-      "driver_id": "prost",
-      "name": "Alain Prost",
-      "poles": 32,
-      "pole_wins": 18,
-      "conversion_pct": 56.25,
-      "seasons": [
-        "1981",
-        "1982",
-        "1983",
-        "1984",
-        "1985",
-        "1986",
-        "1988",
-        "1989",
-        "1993"
       ]
     },
     {
@@ -193,6 +192,21 @@
       ]
     },
     {
+      "driver_id": "leclerc",
+      "name": "Charles Leclerc",
+      "poles": 27,
+      "pole_wins": 5,
+      "conversion_pct": 18.52,
+      "seasons": [
+        "2019",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    {
       "driver_id": "hakkinen",
       "name": "Mika Häkkinen",
       "poles": 26,
@@ -220,21 +234,6 @@
       ]
     },
     {
-      "driver_id": "leclerc",
-      "name": "Charles Leclerc",
-      "poles": 24,
-      "pole_wins": 5,
-      "conversion_pct": 20.83,
-      "seasons": [
-        "2019",
-        "2021",
-        "2022",
-        "2023",
-        "2024",
-        "2025"
-      ]
-    },
-    {
       "driver_id": "piquet",
       "name": "Nelson Piquet",
       "poles": 24,
@@ -254,9 +253,9 @@
     {
       "driver_id": "alonso",
       "name": "Fernando Alonso",
-      "poles": 23,
+      "poles": 22,
       "pole_wins": 14,
-      "conversion_pct": 60.87,
+      "conversion_pct": 63.64,
       "seasons": [
         "2003",
         "2004",
@@ -298,31 +297,14 @@
       "driver_id": "bottas",
       "name": "Valtteri Bottas",
       "poles": 20,
-      "pole_wins": 5,
-      "conversion_pct": 25.0,
+      "pole_wins": 6,
+      "conversion_pct": 30.0,
       "seasons": [
         "2017",
         "2018",
         "2019",
         "2020",
         "2021"
-      ]
-    },
-    {
-      "driver_id": "raikkonen",
-      "name": "Kimi Räikkönen",
-      "poles": 19,
-      "pole_wins": 6,
-      "conversion_pct": 31.58,
-      "seasons": [
-        "2003",
-        "2004",
-        "2005",
-        "2006",
-        "2007",
-        "2008",
-        "2017",
-        "2018"
       ]
     },
     {
@@ -337,6 +319,23 @@
         "1977",
         "1978",
         "1982"
+      ]
+    },
+    {
+      "driver_id": "raikkonen",
+      "name": "Kimi Räikkönen",
+      "poles": 18,
+      "pole_wins": 6,
+      "conversion_pct": 33.33,
+      "seasons": [
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2017",
+        "2018"
       ]
     },
     {
@@ -466,6 +465,19 @@
       ]
     },
     {
+      "driver_id": "russell",
+      "name": "George Russell",
+      "poles": 13,
+      "pole_wins": 6,
+      "conversion_pct": 46.15,
+      "seasons": [
+        "2022",
+        "2024",
+        "2025",
+        "2026"
+      ]
+    },
+    {
       "driver_id": "villeneuve",
       "name": "Jacques Villeneuve",
       "poles": 13,
@@ -506,16 +518,30 @@
       ]
     },
     {
-      "driver_id": "russell",
-      "name": "George Russell",
-      "poles": 12,
-      "pole_wins": 6,
-      "conversion_pct": 50.0,
+      "driver_id": "webber",
+      "name": "Mark Webber",
+      "poles": 13,
+      "pole_wins": 4,
+      "conversion_pct": 30.77,
       "seasons": [
-        "2022",
-        "2024",
-        "2025",
-        "2026"
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013"
+      ]
+    },
+    {
+      "driver_id": "montoya",
+      "name": "Juan Pablo Montoya",
+      "poles": 13,
+      "pole_wins": 3,
+      "conversion_pct": 23.08,
+      "seasons": [
+        "2001",
+        "2002",
+        "2003",
+        "2005"
       ]
     },
     {
@@ -535,20 +561,6 @@
       ]
     },
     {
-      "driver_id": "webber",
-      "name": "Mark Webber",
-      "poles": 12,
-      "pole_wins": 3,
-      "conversion_pct": 25.0,
-      "seasons": [
-        "2009",
-        "2010",
-        "2011",
-        "2012",
-        "2013"
-      ]
-    },
-    {
       "driver_id": "coulthard",
       "name": "David Coulthard",
       "poles": 12,
@@ -562,19 +574,6 @@
       ]
     },
     {
-      "driver_id": "montoya",
-      "name": "Juan Pablo Montoya",
-      "poles": 12,
-      "pole_wins": 2,
-      "conversion_pct": 16.67,
-      "seasons": [
-        "2001",
-        "2002",
-        "2003",
-        "2005"
-      ]
-    },
-    {
       "driver_id": "rindt",
       "name": "Jochen Rindt",
       "poles": 10,
@@ -584,16 +583,6 @@
         "1968",
         "1969",
         "1970"
-      ]
-    },
-    {
-      "driver_id": "antonelli",
-      "name": "Andrea Kimi Antonelli",
-      "poles": 8,
-      "pole_wins": 6,
-      "conversion_pct": 75.0,
-      "seasons": [
-        "2026"
       ]
     },
     {
@@ -637,6 +626,16 @@
         "1989",
         "1991",
         "1992"
+      ]
+    },
+    {
+      "driver_id": "antonelli",
+      "name": "Andrea Kimi Antonelli",
+      "poles": 7,
+      "pole_wins": 6,
+      "conversion_pct": 85.71,
+      "seasons": [
+        "2026"
       ]
     },
     {
@@ -688,6 +687,18 @@
       ]
     },
     {
+      "driver_id": "sainz",
+      "name": "Carlos Sainz",
+      "poles": 6,
+      "pole_wins": 3,
+      "conversion_pct": 50.0,
+      "seasons": [
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    {
       "driver_id": "jones",
       "name": "Alan Jones",
       "poles": 6,
@@ -731,18 +742,6 @@
         "2003",
         "2004",
         "2005"
-      ]
-    },
-    {
-      "driver_id": "sainz",
-      "name": "Carlos Sainz",
-      "poles": 5,
-      "pole_wins": 3,
-      "conversion_pct": 60.0,
-      "seasons": [
-        "2022",
-        "2023",
-        "2024"
       ]
     },
     {
@@ -877,17 +876,6 @@
       ]
     },
     {
-      "driver_id": "alboreto",
-      "name": "Michele Alboreto",
-      "poles": 3,
-      "pole_wins": 1,
-      "conversion_pct": 33.33,
-      "seasons": [
-        "1984",
-        "1985"
-      ]
-    },
-    {
       "driver_id": "gonzalez",
       "name": "José Froilán González",
       "poles": 3,
@@ -967,6 +955,17 @@
       ]
     },
     {
+      "driver_id": "alboreto",
+      "name": "Michele Alboreto",
+      "poles": 2,
+      "pole_wins": 1,
+      "conversion_pct": 50.0,
+      "seasons": [
+        "1984",
+        "1985"
+      ]
+    },
+    {
       "driver_id": "gilles_villeneuve",
       "name": "Gilles Villeneuve",
       "poles": 2,
@@ -1000,17 +999,6 @@
       ]
     },
     {
-      "driver_id": "faulkner",
-      "name": "Walt Faulkner",
-      "poles": 2,
-      "pole_wins": 0,
-      "conversion_pct": 0.0,
-      "seasons": [
-        "1950",
-        "1951"
-      ]
-    },
-    {
       "driver_id": "frentzen",
       "name": "Heinz-Harald Frentzen",
       "poles": 2,
@@ -1030,17 +1018,6 @@
       "seasons": [
         "1957",
         "1958"
-      ]
-    },
-    {
-      "driver_id": "mcgrath",
-      "name": "Jack McGrath",
-      "poles": 2,
-      "pole_wins": 0,
-      "conversion_pct": 0.0,
-      "seasons": [
-        "1954",
-        "1955"
       ]
     },
     {
@@ -1085,6 +1062,16 @@
       ]
     },
     {
+      "driver_id": "maldonado",
+      "name": "Pastor Maldonado",
+      "poles": 1,
+      "pole_wins": 1,
+      "conversion_pct": 100.0,
+      "seasons": [
+        "2012"
+      ]
+    },
+    {
       "driver_id": "vukovich",
       "name": "Bill Vukovich",
       "poles": 1,
@@ -1092,6 +1079,16 @@
       "conversion_pct": 100.0,
       "seasons": [
         "1953"
+      ]
+    },
+    {
+      "driver_id": "agabashian",
+      "name": "Fred Agabashian",
+      "poles": 1,
+      "pole_wins": 0,
+      "conversion_pct": 0.0,
+      "seasons": [
+        "1952"
       ]
     },
     {
@@ -1165,6 +1162,16 @@
       ]
     },
     {
+      "driver_id": "faulkner",
+      "name": "Walt Faulkner",
+      "poles": 1,
+      "pole_wins": 0,
+      "conversion_pct": 0.0,
+      "seasons": [
+        "1950"
+      ]
+    },
+    {
       "driver_id": "gasly",
       "name": "Pierre Gasly",
       "poles": 1,
@@ -1195,6 +1202,16 @@
       ]
     },
     {
+      "driver_id": "hoyt",
+      "name": "Jerry Hoyt",
+      "poles": 1,
+      "pole_wins": 0,
+      "conversion_pct": 0.0,
+      "seasons": [
+        "1955"
+      ]
+    },
+    {
       "driver_id": "hulkenberg",
       "name": "Nico Hülkenberg",
       "poles": 1,
@@ -1212,16 +1229,6 @@
       "conversion_pct": 0.0,
       "seasons": [
         "1973"
-      ]
-    },
-    {
-      "driver_id": "hurtubise",
-      "name": "Jim Hurtubise",
-      "poles": 1,
-      "pole_wins": 0,
-      "conversion_pct": 0.0,
-      "seasons": [
-        "1960"
       ]
     },
     {
@@ -1255,13 +1262,23 @@
       ]
     },
     {
-      "driver_id": "miller",
-      "name": "Chet Miller",
+      "driver_id": "mcgrath",
+      "name": "Jack McGrath",
       "poles": 1,
       "pole_wins": 0,
       "conversion_pct": 0.0,
       "seasons": [
-        "1952"
+        "1954"
+      ]
+    },
+    {
+      "driver_id": "nalon",
+      "name": "Duke Nalon",
+      "poles": 1,
+      "pole_wins": 0,
+      "conversion_pct": 0.0,
+      "seasons": [
+        "1951"
       ]
     },
     {
@@ -1302,6 +1319,16 @@
       "conversion_pct": 0.0,
       "seasons": [
         "1972"
+      ]
+    },
+    {
+      "driver_id": "sachs",
+      "name": "Eddie Sachs",
+      "poles": 1,
+      "pole_wins": 0,
+      "conversion_pct": 0.0,
+      "seasons": [
+        "1960"
       ]
     },
     {
@@ -1412,8 +1439,8 @@
           "conversion_pct": 100.0
         },
         {
-          "driver_id": "faulkner",
-          "name": "Walt Faulkner",
+          "driver_id": "nalon",
+          "name": "Duke Nalon",
           "poles": 1,
           "pole_wins": 0,
           "conversion_pct": 0.0
@@ -1451,8 +1478,8 @@
           "conversion_pct": 0.0
         },
         {
-          "driver_id": "miller",
-          "name": "Chet Miller",
+          "driver_id": "agabashian",
+          "name": "Fred Agabashian",
           "poles": 1,
           "pole_wins": 0,
           "conversion_pct": 0.0
@@ -1597,8 +1624,8 @@
           "conversion_pct": 0.0
         },
         {
-          "driver_id": "mcgrath",
-          "name": "Jack McGrath",
+          "driver_id": "hoyt",
+          "name": "Jerry Hoyt",
           "poles": 1,
           "pole_wins": 0,
           "conversion_pct": 0.0
@@ -1847,8 +1874,8 @@
           "conversion_pct": 100.0
         },
         {
-          "driver_id": "hurtubise",
-          "name": "Jim Hurtubise",
+          "driver_id": "sachs",
+          "name": "Eddie Sachs",
           "poles": 1,
           "pole_wins": 0,
           "conversion_pct": 0.0
@@ -3333,11 +3360,11 @@
           "conversion_pct": 14.29
         },
         {
-          "driver_id": "alboreto",
-          "name": "Michele Alboreto",
+          "driver_id": "prost",
+          "name": "Alain Prost",
           "poles": 2,
-          "pole_wins": 0,
-          "conversion_pct": 0.0
+          "pole_wins": 1,
+          "conversion_pct": 50.0
         },
         {
           "driver_id": "keke_rosberg",
@@ -3354,11 +3381,11 @@
           "conversion_pct": 100.0
         },
         {
-          "driver_id": "prost",
-          "name": "Alain Prost",
+          "driver_id": "alboreto",
+          "name": "Michele Alboreto",
           "poles": 1,
-          "pole_wins": 1,
-          "conversion_pct": 100.0
+          "pole_wins": 0,
+          "conversion_pct": 0.0
         },
         {
           "driver_id": "angelis",
@@ -4482,8 +4509,8 @@
         19
       ],
       "qualifying_poles": 19,
-      "pole_wins": 8,
-      "conversion_pct": 42.11,
+      "pole_wins": 9,
+      "conversion_pct": 47.37,
       "drivers": [
         {
           "driver_id": "alonso",
@@ -4495,8 +4522,15 @@
         {
           "driver_id": "raikkonen",
           "name": "Kimi Räikkönen",
-          "poles": 6,
+          "poles": 5,
           "pole_wins": 3,
+          "conversion_pct": 60.0
+        },
+        {
+          "driver_id": "montoya",
+          "name": "Juan Pablo Montoya",
+          "poles": 2,
+          "pole_wins": 1,
           "conversion_pct": 50.0
         },
         {
@@ -4523,13 +4557,6 @@
         {
           "driver_id": "michael_schumacher",
           "name": "Michael Schumacher",
-          "poles": 1,
-          "pole_wins": 0,
-          "conversion_pct": 0.0
-        },
-        {
-          "driver_id": "montoya",
-          "name": "Juan Pablo Montoya",
           "poles": 1,
           "pole_wins": 0,
           "conversion_pct": 0.0
@@ -4642,9 +4669,16 @@
         17
       ],
       "qualifying_poles": 17,
-      "pole_wins": 10,
-      "conversion_pct": 58.82,
+      "pole_wins": 11,
+      "conversion_pct": 64.71,
       "drivers": [
+        {
+          "driver_id": "hamilton",
+          "name": "Lewis Hamilton",
+          "poles": 6,
+          "pole_wins": 4,
+          "conversion_pct": 66.67
+        },
         {
           "driver_id": "massa",
           "name": "Felipe Massa",
@@ -4653,25 +4687,18 @@
           "conversion_pct": 50.0
         },
         {
-          "driver_id": "hamilton",
-          "name": "Lewis Hamilton",
-          "poles": 5,
-          "pole_wins": 3,
-          "conversion_pct": 60.0
-        },
-        {
-          "driver_id": "alonso",
-          "name": "Fernando Alonso",
-          "poles": 3,
-          "pole_wins": 2,
-          "conversion_pct": 66.67
-        },
-        {
           "driver_id": "raikkonen",
           "name": "Kimi Räikkönen",
           "poles": 3,
           "pole_wins": 2,
           "conversion_pct": 66.67
+        },
+        {
+          "driver_id": "alonso",
+          "name": "Fernando Alonso",
+          "poles": 2,
+          "pole_wins": 2,
+          "conversion_pct": 100.0
         }
       ]
     },
@@ -4967,15 +4994,15 @@
         20
       ],
       "qualifying_poles": 20,
-      "pole_wins": 8,
-      "conversion_pct": 40.0,
+      "pole_wins": 10,
+      "conversion_pct": 50.0,
       "drivers": [
         {
           "driver_id": "hamilton",
           "name": "Lewis Hamilton",
-          "poles": 8,
+          "poles": 7,
           "pole_wins": 2,
-          "conversion_pct": 25.0
+          "conversion_pct": 28.57
         },
         {
           "driver_id": "vettel",
@@ -4992,8 +5019,22 @@
           "conversion_pct": 50.0
         },
         {
+          "driver_id": "webber",
+          "name": "Mark Webber",
+          "poles": 2,
+          "pole_wins": 1,
+          "conversion_pct": 50.0
+        },
+        {
           "driver_id": "button",
           "name": "Jenson Button",
+          "poles": 1,
+          "pole_wins": 1,
+          "conversion_pct": 100.0
+        },
+        {
+          "driver_id": "maldonado",
+          "name": "Pastor Maldonado",
           "poles": 1,
           "pole_wins": 1,
           "conversion_pct": 100.0
@@ -5004,20 +5045,6 @@
           "poles": 1,
           "pole_wins": 1,
           "conversion_pct": 100.0
-        },
-        {
-          "driver_id": "michael_schumacher",
-          "name": "Michael Schumacher",
-          "poles": 1,
-          "pole_wins": 0,
-          "conversion_pct": 0.0
-        },
-        {
-          "driver_id": "webber",
-          "name": "Mark Webber",
-          "poles": 1,
-          "pole_wins": 0,
-          "conversion_pct": 0.0
         }
       ]
     },
@@ -5386,9 +5413,9 @@
         {
           "driver_id": "leclerc",
           "name": "Charles Leclerc",
-          "poles": 6,
+          "poles": 7,
           "pole_wins": 2,
-          "conversion_pct": 33.33
+          "conversion_pct": 28.57
         },
         {
           "driver_id": "hamilton",
@@ -5407,9 +5434,9 @@
         {
           "driver_id": "max_verstappen",
           "name": "Max Verstappen",
-          "poles": 3,
+          "poles": 2,
           "pole_wins": 1,
-          "conversion_pct": 33.33
+          "conversion_pct": 50.0
         },
         {
           "driver_id": "vettel",
@@ -5502,29 +5529,29 @@
         22
       ],
       "qualifying_poles": 22,
-      "pole_wins": 10,
-      "conversion_pct": 45.45,
+      "pole_wins": 11,
+      "conversion_pct": 50.0,
       "drivers": [
         {
           "driver_id": "max_verstappen",
           "name": "Max Verstappen",
-          "poles": 9,
+          "poles": 10,
           "pole_wins": 7,
-          "conversion_pct": 77.78
+          "conversion_pct": 70.0
         },
         {
           "driver_id": "hamilton",
           "name": "Lewis Hamilton",
-          "poles": 6,
+          "poles": 5,
           "pole_wins": 3,
-          "conversion_pct": 50.0
+          "conversion_pct": 60.0
         },
         {
           "driver_id": "bottas",
           "name": "Valtteri Bottas",
           "poles": 4,
-          "pole_wins": 0,
-          "conversion_pct": 0.0
+          "pole_wins": 1,
+          "conversion_pct": 25.0
         },
         {
           "driver_id": "leclerc",
@@ -5569,8 +5596,8 @@
         22
       ],
       "qualifying_poles": 22,
-      "pole_wins": 10,
-      "conversion_pct": 45.45,
+      "pole_wins": 9,
+      "conversion_pct": 40.91,
       "drivers": [
         {
           "driver_id": "leclerc",
@@ -5582,16 +5609,16 @@
         {
           "driver_id": "max_verstappen",
           "name": "Max Verstappen",
-          "poles": 8,
-          "pole_wins": 7,
-          "conversion_pct": 87.5
+          "poles": 7,
+          "pole_wins": 6,
+          "conversion_pct": 85.71
         },
         {
           "driver_id": "sainz",
           "name": "Carlos Sainz",
-          "poles": 2,
+          "poles": 3,
           "pole_wins": 1,
-          "conversion_pct": 50.0
+          "conversion_pct": 33.33
         },
         {
           "driver_id": "kevin_magnussen",
@@ -5643,20 +5670,20 @@
         22
       ],
       "qualifying_poles": 22,
-      "pole_wins": 15,
-      "conversion_pct": 68.18,
+      "pole_wins": 14,
+      "conversion_pct": 63.64,
       "drivers": [
         {
           "driver_id": "max_verstappen",
           "name": "Max Verstappen",
-          "poles": 13,
-          "pole_wins": 13,
+          "poles": 12,
+          "pole_wins": 12,
           "conversion_pct": 100.0
         },
         {
           "driver_id": "leclerc",
           "name": "Charles Leclerc",
-          "poles": 4,
+          "poles": 5,
           "pole_wins": 0,
           "conversion_pct": 0.0
         },
@@ -5712,15 +5739,15 @@
         24
       ],
       "qualifying_poles": 24,
-      "pole_wins": 12,
-      "conversion_pct": 50.0,
+      "pole_wins": 11,
+      "conversion_pct": 45.83,
       "drivers": [
         {
           "driver_id": "max_verstappen",
           "name": "Max Verstappen",
-          "poles": 10,
-          "pole_wins": 6,
-          "conversion_pct": 60.0
+          "poles": 8,
+          "pole_wins": 5,
+          "conversion_pct": 62.5
         },
         {
           "driver_id": "norris",
@@ -5732,16 +5759,16 @@
         {
           "driver_id": "russell",
           "name": "George Russell",
-          "poles": 3,
+          "poles": 4,
           "pole_wins": 1,
-          "conversion_pct": 33.33
+          "conversion_pct": 25.0
         },
         {
           "driver_id": "leclerc",
           "name": "Charles Leclerc",
-          "poles": 2,
+          "poles": 3,
           "pole_wins": 1,
-          "conversion_pct": 50.0
+          "conversion_pct": 33.33
         },
         {
           "driver_id": "sainz",
@@ -5848,15 +5875,15 @@
         22
       ],
       "qualifying_poles": 22,
-      "pole_wins": 14,
-      "conversion_pct": 63.64,
+      "pole_wins": 15,
+      "conversion_pct": 68.18,
       "drivers": [
         {
           "driver_id": "antonelli",
           "name": "Andrea Kimi Antonelli",
-          "poles": 8,
+          "poles": 7,
           "pole_wins": 6,
-          "conversion_pct": 75.0
+          "conversion_pct": 85.71
         },
         {
           "driver_id": "russell",
@@ -5875,8 +5902,8 @@
         {
           "driver_id": "max_verstappen",
           "name": "Max Verstappen",
-          "poles": 2,
-          "pole_wins": 2,
+          "poles": 3,
+          "pole_wins": 3,
           "conversion_pct": 100.0
         },
         {

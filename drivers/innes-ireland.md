@@ -7,12 +7,12 @@
 ## Verified Archive Statistics
 - **Starts / Entries**: 50 / 55
 - **World Titles**: 0 (None)
-- **Wins**: 1 | **Poles**: 0 | **Podiums**: 4 | **Fastest Laps**: 0
+- **Wins**: 1 | **Poles**: 0 | **Podiums**: 4 | **Fastest Laps**: 1
 - **Archive Summed Points**: 47.0
-- **Birth**: 1930-06-12 (Robert McGregor Innes Ireland  12 June 1930 Mytholmroyd , West Riding of Yorkshire , England) | **Death**: 1993-10-22
+- **Birth**: 1930-06-12 (Mytholmroyd , West Riding of Yorkshire , England) | **Death**: 1993-10-22
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Innes_Ireland
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173336.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
 
 ## Career Stints

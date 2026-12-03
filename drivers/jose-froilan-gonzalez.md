@@ -42,10 +42,10 @@ Last verified: 2026-10-29
 ## Verified Archive Statistics
 - **Starts / Entries**: 26 / 29
 - **World Titles**: 0 (None)
-- **Wins**: 2 | **Poles**: 3 | **Podiums**: 15 | **Fastest Laps**: 7
+- **Wins**: 2 | **Poles**: 3 | **Podiums**: 15 | **Fastest Laps**: 6
 - **Archive Summed Points**: 77.64
 - **Birth**: 1922-10-05 (Arrecifes , Argentina) | **Death**: 2013-06-15
 - **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jos%C3%A9_Froil%C3%A1n_Gonz%C3%A1lez
 - **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171447.json
-- **Cross-check status**: Conflict flagged in JSON
+- **Cross-check status**: Verified (matches Wikipedia infobox)
 <!-- ARCHIVE_VERIFIED_STATS_END -->
