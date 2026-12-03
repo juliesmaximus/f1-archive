@@ -1,0 +1,90 @@
+{
+  "season": "2016",
+  "round": "7",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Daniil Kvyat received a three-place grid penalty for causing an accident with Kevin Magnussen during the previous race in Monaco ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Marcus Ericsson received a three-place grid penalty for causing an accident with his teammate Felipe Nasr during the previous race in Monaco."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Kevin Magnussen received a five-place grid penalty for an unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Carlos Sainz Jr. received a five-place grid penalty for an unscheduled gearbox change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "williams",
+      "laps": "35",
+      "status": "Retired"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "jolyon_palmer",
+      "driver_name": "Jolyon Palmer",
+      "constructor_id": "renault",
+      "laps": "16",
+      "status": "Retired"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "mclaren",
+      "laps": "9",
+      "status": "Power Unit"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Felipe Massa",
+      "constructor": "Williams-Mercedes",
+      "laps": "35",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Jolyon Palmer",
+      "constructor": "Renault",
+      "laps": "16",
+      "status_text": "Water leak"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Honda",
+      "laps": "9",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2016_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:12:50Z"
+}

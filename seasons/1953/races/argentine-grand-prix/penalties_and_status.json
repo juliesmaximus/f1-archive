@@ -1,0 +1,166 @@
+{
+  "season": "1953",
+  "round": "1",
+  "race_name": "Argentine Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "10",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "manzon",
+      "driver_name": "Robert Manzon",
+      "constructor_id": "gordini",
+      "laps": "67",
+      "status": "Wheel"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "fangio",
+      "driver_name": "Juan Fangio",
+      "constructor_id": "maserati",
+      "laps": "36",
+      "status": "Transmission"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "bonetto",
+      "driver_name": "Felice Bonetto",
+      "constructor_id": "maserati",
+      "laps": "32",
+      "status": "Transmission"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "farina",
+      "driver_name": "Nino Farina",
+      "constructor_id": "ferrari",
+      "laps": "31",
+      "status": "Accident"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "menditeguy",
+      "driver_name": "Carlos Menditeguy",
+      "constructor_id": "gordini",
+      "laps": "24",
+      "status": "Gearbox"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "34",
+      "driver_id": "birger",
+      "driver_name": "Pablo Birger",
+      "constructor_id": "simca",
+      "laps": "21",
+      "status": "Differential"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "cruz",
+      "driver_name": "Adolfo Cruz",
+      "constructor_id": "cooper",
+      "laps": "20",
+      "status": "Wheel"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Robert Manzon",
+      "constructor": "Gordini",
+      "laps": "67",
+      "status_text": "Wheel"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Juan Manuel Fangio",
+      "constructor": "Maserati",
+      "laps": "36",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Felice Bonetto",
+      "constructor": "Maserati",
+      "laps": "32",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Nino Farina",
+      "constructor": "Ferrari",
+      "laps": "31",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "32",
+      "driver": "Carlos Menditeguy",
+      "constructor": "Gordini",
+      "laps": "24",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "34",
+      "driver": "Pablo Birger",
+      "constructor": "Simca-Gordini-Gordini",
+      "laps": "21",
+      "status_text": "Differential"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Adolfo Schwelm Cruz",
+      "constructor": "Cooper-Bristol",
+      "laps": "20",
+      "status_text": "Wheel"
+    }
+  ],
+  "shared_drives": [
+    {
+      "position": "7",
+      "car_number": "28",
+      "constructor": "Gordini",
+      "constructor_id": "gordini",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "schell",
+          "driver_name": "Harry Schell",
+          "points_awarded": 0.0,
+          "laps": "91",
+          "status": "+6 Laps"
+        },
+        {
+          "driver_id": "trintignant",
+          "driver_name": "Maurice Trintignant",
+          "points_awarded": 0.0,
+          "laps": "91",
+          "status": "+6 Laps"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1953_Argentine_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:59:04Z"
+}

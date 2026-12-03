@@ -1,0 +1,522 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2008_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:05:09Z",
+  "wikidata_qid": "Q66064",
+  "infobox": {
+    "date": "June 8, 2008",
+    "pole_position": {
+      "drivers": [
+        "Lewis Hamilton"
+      ],
+      "time": "1:17.886"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Kimi Räikkönen"
+      ],
+      "time": "1:17.387",
+      "lap": "14",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Kimi Räikkönen"
+        ],
+        "time": "1:17.387",
+        "lap": "14"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "22",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "part 1": "1:16.909",
+      "part 2": "1:17.034",
+      "part 3": "1:17.886",
+      "grid": "1"
+    },
+    {
+      "pos": "2",
+      "no": "4",
+      "driver": "Robert Kubica",
+      "constructor": "BMW Sauber",
+      "part 1": "1:17.471",
+      "part 2": "1:17.679",
+      "part 3": "1:18.498",
+      "grid": "2"
+    },
+    {
+      "pos": "3",
+      "no": "1",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "part 1": "1:17.301",
+      "part 2": "1:17.364",
+      "part 3": "1:18.735",
+      "grid": "3"
+    },
+    {
+      "pos": "4",
+      "no": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "part 1": "1:17.415",
+      "part 2": "1:17.488",
+      "part 3": "1:18.746",
+      "grid": "4"
+    },
+    {
+      "pos": "5",
+      "no": "7",
+      "driver": "Nico Rosberg",
+      "constructor": "Williams-Toyota",
+      "part 1": "1:17.991",
+      "part 2": "1:17.891",
+      "part 3": "1:18.844",
+      "grid": "5"
+    },
+    {
+      "pos": "6",
+      "no": "2",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "part 1": "1:17.231",
+      "part 2": "1:17.353",
+      "part 3": "1:19.048",
+      "grid": "6"
+    },
+    {
+      "pos": "7",
+      "no": "23",
+      "driver": "Heikki Kovalainen",
+      "constructor": "McLaren-Mercedes",
+      "part 1": "1:17.287",
+      "part 2": "1:17.684",
+      "part 3": "1:19.089",
+      "grid": "7"
+    },
+    {
+      "pos": "8",
+      "no": "3",
+      "driver": "Nick Heidfeld",
+      "constructor": "BMW Sauber",
+      "part 1": "1:18.082",
+      "part 2": "1:17.781",
+      "part 3": "1:19.633",
+      "grid": "8"
+    },
+    {
+      "pos": "9",
+      "no": "17",
+      "driver": "Rubens Barrichello",
+      "constructor": "Honda",
+      "part 1": "1:18.256",
+      "part 2": "1:18.020",
+      "part 3": "1:20.848",
+      "grid": "9"
+    },
+    {
+      "pos": "10",
+      "no": "10",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "part 1": "1:17.582",
+      "part 2": "1:17.523",
+      "part 3": "No time",
+      "grid": "10"
+    },
+    {
+      "pos": "11",
+      "no": "12",
+      "driver": "Timo Glock",
+      "constructor": "Toyota",
+      "part 1": "1:18.321",
+      "part 2": "1:18.031",
+      "part 3": "",
+      "grid": "11"
+    },
+    {
+      "pos": "12",
+      "no": "8",
+      "driver": "Kazuki Nakajima",
+      "constructor": "Williams-Toyota",
+      "part 1": "1:17.638",
+      "part 2": "1:18.062",
+      "part 3": "",
+      "grid": "12"
+    },
+    {
+      "pos": "13",
+      "no": "9",
+      "driver": "David Coulthard",
+      "constructor": "Red Bull-Renault",
+      "part 1": "1:18.168",
+      "part 2": "1:18.238",
+      "part 3": "",
+      "grid": "13"
+    },
+    {
+      "pos": "14",
+      "no": "11",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "part 1": "1:18.039",
+      "part 2": "1:18.327",
+      "part 3": "",
+      "grid": "14"
+    },
+    {
+      "pos": "15",
+      "no": "6",
+      "driver": "Nelson Piquet Jr.",
+      "constructor": "Renault",
+      "part 1": "1:18.505",
+      "part 2": "1:18.393",
+      "part 3": "",
+      "grid": "15"
+    },
+    {
+      "pos": "16",
+      "no": "14",
+      "driver": "Sébastien Bourdais",
+      "constructor": "Toro Rosso-Ferrari",
+      "part 1": "1:18.916",
+      "part 2": "",
+      "part 3": "",
+      "grid": "18"
+    },
+    {
+      "pos": "17",
+      "no": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Ferrari",
+      "part 1": "1:19.108",
+      "part 2": "",
+      "part 3": "",
+      "grid": "16"
+    },
+    {
+      "pos": "18",
+      "no": "21",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Force India-Ferrari",
+      "part 1": "1:19.165",
+      "part 2": "",
+      "part 3": "",
+      "grid": "17"
+    },
+    {
+      "pos": "19",
+      "no": "16",
+      "driver": "Jenson Button",
+      "constructor": "Honda",
+      "part 1": "1:23.565",
+      "part 2": "",
+      "part 3": "",
+      "grid": "19"
+    },
+    {
+      "pos": "20",
+      "no": "15",
+      "driver": "Sebastian Vettel",
+      "constructor": "Toro Rosso-Ferrari",
+      "part 1": "No time",
+      "part 2": "",
+      "part 3": "",
+      "grid": "20"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "4",
+      "driver": "Robert Kubica",
+      "constructor": "BMW Sauber",
+      "laps": "70",
+      "time/retired": "1:36:24.447",
+      "grid": "2",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "3",
+      "driver": "Nick Heidfeld",
+      "constructor": "BMW Sauber",
+      "laps": "70",
+      "time/retired": "+16.495",
+      "grid": "8",
+      "points": "8"
+    },
+    {
+      "pos": "3",
+      "no": "9",
+      "driver": "David Coulthard",
+      "constructor": "Red Bull-Renault",
+      "laps": "70",
+      "time/retired": "+23.352",
+      "grid": "13",
+      "points": "6"
+    },
+    {
+      "pos": "4",
+      "no": "12",
+      "driver": "Timo Glock",
+      "constructor": "Toyota",
+      "laps": "70",
+      "time/retired": "+42.627",
+      "grid": "11",
+      "points": "5"
+    },
+    {
+      "pos": "5",
+      "no": "2",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "laps": "70",
+      "time/retired": "+43.934",
+      "grid": "6",
+      "points": "4"
+    },
+    {
+      "pos": "6",
+      "no": "11",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "laps": "70",
+      "time/retired": "+47.775",
+      "grid": "14",
+      "points": "3"
+    },
+    {
+      "pos": "7",
+      "no": "17",
+      "driver": "Rubens Barrichello",
+      "constructor": "Honda",
+      "laps": "70",
+      "time/retired": "+53.597",
+      "grid": "9",
+      "points": "2"
+    },
+    {
+      "pos": "8",
+      "no": "15",
+      "driver": "Sebastian Vettel",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "70",
+      "time/retired": "+54.120",
+      "grid": "PL",
+      "points": "1"
+    },
+    {
+      "pos": "9",
+      "no": "23",
+      "driver": "Heikki Kovalainen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "70",
+      "time/retired": "+54.433",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "7",
+      "driver": "Nico Rosberg",
+      "constructor": "Williams-Toyota",
+      "laps": "70",
+      "time/retired": "+57.749",
+      "grid": "5",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "16",
+      "driver": "Jenson Button",
+      "constructor": "Honda",
+      "laps": "70",
+      "time/retired": "+1:07.540",
+      "grid": "PL",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "10",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "laps": "70",
+      "time/retired": "+1:11.229",
+      "grid": "10",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "14",
+      "driver": "Sébastien Bourdais",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "69",
+      "time/retired": "+1 Lap",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "21",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Force India-Ferrari",
+      "laps": "51",
+      "time/retired": "Spun off",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "8",
+      "driver": "Kazuki Nakajima",
+      "constructor": "Williams-Toyota",
+      "laps": "46",
+      "time/retired": "Accident",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "laps": "44",
+      "time/retired": "Spun off",
+      "grid": "4",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "6",
+      "driver": "Nelson Piquet Jr.",
+      "constructor": "Renault",
+      "laps": "39",
+      "time/retired": "Brakes",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "1",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "laps": "19",
+      "time/retired": "Collision damage",
+      "grid": "3",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "22",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "19",
+      "time/retired": "Collision",
+      "grid": "1",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Ferrari",
+      "laps": "13",
+      "time/retired": "Gearbox",
+      "grid": "16",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Mark Webber spun into the wall and damaged his right front suspension during the second part of qualifying, thus he was unable to compete in the third part."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Sébastien Bourdais incurred a five place grid penalty for a gearbox change."
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Force India-Ferrari",
+      "laps": "51",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Kazuki Nakajima",
+      "constructor": "Williams-Toyota",
+      "laps": "46",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "laps": "44",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Nelson Piquet Jr.",
+      "constructor": "Renault",
+      "laps": "39",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "laps": "19",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "19",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Ferrari",
+      "laps": "13",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "^1 – Mark Webber spun into the wall and damaged his right front suspension during the second part of qualifying, thus he was unable to compete in the third part.",
+      "^2 – Sebastian Vettel was unable to take part in qualifying due to damaging his car during third practice.",
+      "^3 – Sébastien Bourdais incurred a five place grid penalty for a gearbox change."
+    ],
+    "race": [
+      "^4 – Jenson Button and Sebastian Vettel started from the pitlane."
+    ]
+  }
+}

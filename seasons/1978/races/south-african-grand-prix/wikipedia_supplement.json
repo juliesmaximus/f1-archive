@@ -1,0 +1,765 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1978_South_African_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:12:30Z",
+  "wikidata_qid": "Q171693",
+  "infobox": {
+    "date": "4 March 1978",
+    "pole_position": {
+      "drivers": [
+        "Niki Lauda"
+      ],
+      "time": "1:14.65"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Mario Andretti"
+      ],
+      "time": "1:17.09",
+      "lap": "2",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Mario Andretti"
+        ],
+        "time": "1:17.09",
+        "lap": "2"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "1",
+      "driver": "Niki Lauda",
+      "constructor": "Brabham-Alfa Romeo",
+      "time": "1:14.65",
+      "gap": "—"
+    },
+    {
+      "pos": "2",
+      "no": "5",
+      "driver": "Mario Andretti",
+      "constructor": "Lotus-Ford",
+      "time": "1:14.90",
+      "gap": "+0.25"
+    },
+    {
+      "pos": "3",
+      "no": "7",
+      "driver": "James Hunt",
+      "constructor": "McLaren-Ford",
+      "time": "1:15.14",
+      "gap": "+0.49"
+    },
+    {
+      "pos": "4",
+      "no": "8",
+      "driver": "Patrick Tambay",
+      "constructor": "McLaren-Ford",
+      "time": "1:15.30",
+      "gap": "+0.65"
+    },
+    {
+      "pos": "5",
+      "no": "20",
+      "driver": "Jody Scheckter",
+      "constructor": "Wolf-Ford",
+      "time": "1:15.32",
+      "gap": "+0.67"
+    },
+    {
+      "pos": "6",
+      "no": "15",
+      "driver": "Jean-Pierre Jabouille",
+      "constructor": "Renault",
+      "time": "1:15.36",
+      "gap": "+0.71"
+    },
+    {
+      "pos": "7",
+      "no": "35",
+      "driver": "Riccardo Patrese",
+      "constructor": "Arrows-Ford",
+      "time": "1:15.48",
+      "gap": "+0.83"
+    },
+    {
+      "pos": "8",
+      "no": "12",
+      "driver": "Gilles Villeneuve",
+      "constructor": "Ferrari",
+      "time": "1:15.50",
+      "gap": "+0.85"
+    },
+    {
+      "pos": "9",
+      "no": "11",
+      "driver": "Carlos Reutemann",
+      "constructor": "Ferrari",
+      "time": "1:15.52",
+      "gap": "+0.87"
+    },
+    {
+      "pos": "10",
+      "no": "2",
+      "driver": "John Watson",
+      "constructor": "Brabham-Alfa Romeo",
+      "time": "1:15.62",
+      "gap": "+0.97"
+    },
+    {
+      "pos": "11",
+      "no": "6",
+      "driver": "Ronnie Peterson",
+      "constructor": "Lotus-Ford",
+      "time": "1:15.94",
+      "gap": "+1.29"
+    },
+    {
+      "pos": "12",
+      "no": "4",
+      "driver": "Patrick Depailler",
+      "constructor": "Tyrrell-Ford",
+      "time": "1:15.97",
+      "gap": "+1.32"
+    },
+    {
+      "pos": "13",
+      "no": "3",
+      "driver": "Didier Pironi",
+      "constructor": "Tyrrell-Ford",
+      "time": "1:16.38",
+      "gap": "+1.73"
+    },
+    {
+      "pos": "14",
+      "no": "26",
+      "driver": "Jacques Laffite",
+      "constructor": "Ligier-Matra",
+      "time": "1:16.40",
+      "gap": "+1.75"
+    },
+    {
+      "pos": "15",
+      "no": "14",
+      "driver": "Emerson Fittipaldi",
+      "constructor": "Fittipaldi-Ford",
+      "time": "1:16.47",
+      "gap": "+1.82"
+    },
+    {
+      "pos": "16",
+      "no": "9",
+      "driver": "Jochen Mass",
+      "constructor": "ATS-Ford",
+      "time": "1:16.60",
+      "gap": "+1.95"
+    },
+    {
+      "pos": "17",
+      "no": "10",
+      "driver": "Jean-Pierre Jarier",
+      "constructor": "ATS-Ford",
+      "time": "1:17.12",
+      "gap": "+2.47"
+    },
+    {
+      "pos": "18",
+      "no": "27",
+      "driver": "Alan Jones",
+      "constructor": "Williams-Ford",
+      "time": "1:17.16",
+      "gap": "+2.51"
+    },
+    {
+      "pos": "19",
+      "no": "30",
+      "driver": "Brett Lunger",
+      "constructor": "McLaren-Ford",
+      "time": "1:17.30",
+      "gap": "+2.65"
+    },
+    {
+      "pos": "20",
+      "no": "19",
+      "driver": "Vittorio Brambilla",
+      "constructor": "Surtees-Ford",
+      "time": "1:17.32",
+      "gap": "+2.67"
+    },
+    {
+      "pos": "21",
+      "no": "36",
+      "driver": "Rolf Stommelen",
+      "constructor": "Arrows-Ford",
+      "time": "1:17.49",
+      "gap": "+2.84"
+    },
+    {
+      "pos": "22",
+      "no": "25",
+      "driver": "Héctor Rebaque",
+      "constructor": "Lotus-Ford",
+      "time": "1:17.50",
+      "gap": "+2.85"
+    },
+    {
+      "pos": "23",
+      "no": "18",
+      "driver": "Rupert Keegan",
+      "constructor": "Surtees-Ford",
+      "time": "1:17.57",
+      "gap": "+2.92"
+    },
+    {
+      "pos": "24",
+      "no": "32",
+      "driver": "Keke Rosberg",
+      "constructor": "Theodore-Ford",
+      "time": "1:17.62",
+      "gap": "+2.97"
+    },
+    {
+      "pos": "25",
+      "no": "24",
+      "driver": "Eddie Cheever",
+      "constructor": "Hesketh-Ford",
+      "time": "1:17.83",
+      "gap": "+3.18"
+    },
+    {
+      "pos": "26",
+      "no": "37",
+      "driver": "Arturo Merzario",
+      "constructor": "Merzario-Ford",
+      "time": "1:18.15",
+      "gap": "+3.50"
+    },
+    {
+      "pos": "27",
+      "no": "31",
+      "driver": "René Arnoux",
+      "constructor": "Martini-Ford",
+      "time": "1:18.21",
+      "gap": "+3.56"
+    },
+    {
+      "pos": "28",
+      "no": "17",
+      "driver": "Clay Regazzoni",
+      "constructor": "Shadow-Ford",
+      "time": "1:18.30",
+      "gap": "+3.65"
+    },
+    {
+      "pos": "29",
+      "no": "22",
+      "driver": "Lamberto Leoni",
+      "constructor": "Ensign-Ford",
+      "time": "1:18.38",
+      "gap": "+3.73"
+    },
+    {
+      "pos": "30",
+      "no": "16",
+      "driver": "Hans-Joachim Stuck",
+      "constructor": "Shadow-Ford",
+      "time": "1:18.45",
+      "gap": "+3.80"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "6",
+      "driver": "Ronnie Peterson",
+      "constructor": "Lotus-Ford",
+      "tyre": "G",
+      "laps": "78",
+      "time/retired": "1:42:15.767",
+      "grid": "12",
+      "points": "9"
+    },
+    {
+      "pos": "2",
+      "no": "4",
+      "driver": "Patrick Depailler",
+      "constructor": "Tyrrell-Ford",
+      "tyre": "G",
+      "laps": "78",
+      "time/retired": "+0.466",
+      "grid": "11",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "2",
+      "driver": "John Watson",
+      "constructor": "Brabham-Alfa Romeo",
+      "tyre": "G",
+      "laps": "78",
+      "time/retired": "+4.442",
+      "grid": "10",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "27",
+      "driver": "Alan Jones",
+      "constructor": "Williams-Ford",
+      "tyre": "G",
+      "laps": "78",
+      "time/retired": "+30.986",
+      "grid": "18",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "26",
+      "driver": "Jacques Laffite",
+      "constructor": "Ligier-Matra",
+      "tyre": "G",
+      "laps": "78",
+      "time/retired": "+1:09.218",
+      "grid": "13",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "3",
+      "driver": "Didier Pironi",
+      "constructor": "Tyrrell-Ford",
+      "tyre": "G",
+      "laps": "77",
+      "time/retired": "+1 Lap",
+      "grid": "14",
+      "points": "1"
+    },
+    {
+      "pos": "7",
+      "no": "5",
+      "driver": "Mario Andretti",
+      "constructor": "Lotus-Ford",
+      "tyre": "G",
+      "laps": "77",
+      "time/retired": "+1 Lap",
+      "grid": "2",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "10",
+      "driver": "Jean-Pierre Jarier",
+      "constructor": "ATS-Ford",
+      "tyre": "G",
+      "laps": "77",
+      "time/retired": "+1 Lap",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "36",
+      "driver": "Rolf Stommelen",
+      "constructor": "Arrows-Ford",
+      "tyre": "G",
+      "laps": "77",
+      "time/retired": "+1 Lap",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "25",
+      "driver": "Héctor Rebaque",
+      "constructor": "Lotus-Ford",
+      "tyre": "G",
+      "laps": "77",
+      "time/retired": "+1 Lap",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "30",
+      "driver": "Brett Lunger",
+      "constructor": "McLaren-Ford",
+      "tyre": "G",
+      "laps": "76",
+      "time/retired": "+2 Laps",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "19",
+      "driver": "Vittorio Brambilla",
+      "constructor": "Surtees-Ford",
+      "tyre": "G",
+      "laps": "76",
+      "time/retired": "+2 Laps",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "35",
+      "driver": "Riccardo Patrese",
+      "constructor": "Arrows-Ford",
+      "tyre": "G",
+      "laps": "63",
+      "time/retired": "Engine",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "20",
+      "driver": "Jody Scheckter",
+      "constructor": "Wolf-Ford",
+      "tyre": "G",
+      "laps": "59",
+      "time/retired": "Spun Off",
+      "grid": "5",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "8",
+      "driver": "Patrick Tambay",
+      "constructor": "McLaren-Ford",
+      "tyre": "G",
+      "laps": "56",
+      "time/retired": "Accident",
+      "grid": "4",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "12",
+      "driver": "Gilles Villeneuve",
+      "constructor": "Ferrari",
+      "tyre": "M",
+      "laps": "55",
+      "time/retired": "Oil Leak",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "11",
+      "driver": "Carlos Reutemann",
+      "constructor": "Ferrari",
+      "tyre": "M",
+      "laps": "55",
+      "time/retired": "Spun Off",
+      "grid": "9",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "1",
+      "driver": "Niki Lauda",
+      "constructor": "Brabham-Alfa Romeo",
+      "tyre": "G",
+      "laps": "52",
+      "time/retired": "Engine",
+      "grid": "1",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "18",
+      "driver": "Rupert Keegan",
+      "constructor": "Surtees-Ford",
+      "tyre": "G",
+      "laps": "52",
+      "time/retired": "Engine",
+      "grid": "23",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "9",
+      "driver": "Jochen Mass",
+      "constructor": "ATS-Ford",
+      "tyre": "G",
+      "laps": "43",
+      "time/retired": "Engine",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "37",
+      "driver": "Arturo Merzario",
+      "constructor": "Merzario-Ford",
+      "tyre": "G",
+      "laps": "39",
+      "time/retired": "Suspension",
+      "grid": "26",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "15",
+      "driver": "Jean-Pierre Jabouille",
+      "constructor": "Renault",
+      "tyre": "M",
+      "laps": "38",
+      "time/retired": "Engine",
+      "grid": "6",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "32",
+      "driver": "Keke Rosberg",
+      "constructor": "Theodore-Ford",
+      "tyre": "G",
+      "laps": "15",
+      "time/retired": "Clutch",
+      "grid": "24",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "14",
+      "driver": "Emerson Fittipaldi",
+      "constructor": "Fittipaldi-Ford",
+      "tyre": "G",
+      "laps": "9",
+      "time/retired": "Transmission",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "24",
+      "driver": "Eddie Cheever",
+      "constructor": "Hesketh-Ford",
+      "tyre": "G",
+      "laps": "8",
+      "time/retired": "Oil Leak",
+      "grid": "25",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "7",
+      "driver": "James Hunt",
+      "constructor": "McLaren-Ford",
+      "tyre": "G",
+      "laps": "5",
+      "time/retired": "Engine",
+      "grid": "3",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "31",
+      "driver": "René Arnoux",
+      "constructor": "Martini-Ford",
+      "tyre": "G",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "17",
+      "driver": "Clay Regazzoni",
+      "constructor": "Shadow-Ford",
+      "tyre": "G",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "23",
+      "driver": "Lamberto Leoni",
+      "constructor": "Ensign-Ford",
+      "tyre": "G",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "16",
+      "driver": "Hans-Joachim Stuck",
+      "constructor": "Shadow-Ford",
+      "tyre": "G",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "35",
+      "driver": "Riccardo Patrese",
+      "constructor": "Arrows-Ford",
+      "laps": "63",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Jody Scheckter",
+      "constructor": "Wolf-Ford",
+      "laps": "59",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Patrick Tambay",
+      "constructor": "McLaren-Ford",
+      "laps": "56",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Gilles Villeneuve",
+      "constructor": "Ferrari",
+      "laps": "55",
+      "status_text": "Oil Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Carlos Reutemann",
+      "constructor": "Ferrari",
+      "laps": "55",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Niki Lauda",
+      "constructor": "Brabham-Alfa Romeo",
+      "laps": "52",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Rupert Keegan",
+      "constructor": "Surtees-Ford",
+      "laps": "52",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Jochen Mass",
+      "constructor": "ATS-Ford",
+      "laps": "43",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "37",
+      "driver": "Arturo Merzario",
+      "constructor": "Merzario-Ford",
+      "laps": "39",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Jean-Pierre Jabouille",
+      "constructor": "Renault",
+      "laps": "38",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "32",
+      "driver": "Keke Rosberg",
+      "constructor": "Theodore-Ford",
+      "laps": "15",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Emerson Fittipaldi",
+      "constructor": "Fittipaldi-Ford",
+      "laps": "9",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Eddie Cheever",
+      "constructor": "Hesketh-Ford",
+      "laps": "8",
+      "status_text": "Oil Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "James Hunt",
+      "constructor": "McLaren-Ford",
+      "laps": "5",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNQ",
+      "number": "31",
+      "driver": "René Arnoux",
+      "constructor": "Martini-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "17",
+      "driver": "Clay Regazzoni",
+      "constructor": "Shadow-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "23",
+      "driver": "Lamberto Leoni",
+      "constructor": "Ensign-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "16",
+      "driver": "Hans-Joachim Stuck",
+      "constructor": "Shadow-Ford",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "* Positions in red indicate entries that failed to qualify."
+    ],
+    "race": []
+  }
+}

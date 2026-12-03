@@ -1,0 +1,67 @@
+{
+  "season": "2012",
+  "round": "2",
+  "race_name": "Malaysian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Narain Karthikeyan finished 21st but was given a post-race 20 second penalty for causing a collision with Sebastian Vettel."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "19",
+      "number": "18",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "williams",
+      "laps": "54",
+      "status": "Engine"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "kobayashi",
+      "driver_name": "Kamui Kobayashi",
+      "constructor_id": "sauber",
+      "laps": "46",
+      "status": "Retired"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "lotus_f1",
+      "laps": "3",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Sauber-Ferrari",
+      "laps": "46",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Romain Grosjean",
+      "constructor": "Lotus-Renault",
+      "laps": "3",
+      "status_text": "Spun off"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2012_Malaysian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:09:23Z"
+}

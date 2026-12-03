@@ -1,0 +1,125 @@
+{
+  "season": "2024",
+  "round": "11",
+  "race_name": "Austrian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "sprint_qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Alexander Albon qualified 19th, but was required to start the sprint from the pit lane due to changes made to the set up of his car during parc fermé ."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^b – Nico Hülkenberg finished 14th on track, but received a post-sprint ten-second time penalty for forcing Fernando Alonso off track at turn 3."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Zhou Guanyu qualified 20th, but was required to start the race from the pit lane due to changes made to the set up of his car during parc fermé ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^a – Max Verstappen received a ten-second time penalty for causing a collision with Lando Norris . His final position was not affected by the penalty."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Alexander Albon finished 14th, but received a five-second time penalty for crossing the line at pit entry."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^c – Lando Norris was classified as he completed over 90% of the race distance. He also received a five-second time penalty for exceeding track limits. The penalty made no difference as he was classified in the last position."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "13",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "70",
+      "status": "Lapped"
+    },
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "rb",
+      "laps": "70",
+      "status": "Lapped"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "70",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "sauber",
+      "laps": "70",
+      "status": "Lapped"
+    },
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "24",
+      "driver_id": "zhou",
+      "driver_name": "Guanyu Zhou",
+      "constructor_id": "sauber",
+      "laps": "70",
+      "status": "Lapped"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "aston_martin",
+      "laps": "70",
+      "status": "Lapped"
+    },
+    {
+      "position": "19",
+      "position_text": "19",
+      "number": "2",
+      "driver_id": "sargeant",
+      "driver_name": "Logan Sargeant",
+      "constructor_id": "williams",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "20",
+      "position_text": "20",
+      "number": "4",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "64",
+      "status": "Lapped"
+    }
+  ],
+  "non_finishers_wikipedia": [],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2024_Austrian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:21:18Z"
+}

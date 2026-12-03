@@ -1,0 +1,205 @@
+{
+  "season": "1950",
+  "round": "3",
+  "race_name": "Indianapolis 500",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "49",
+      "driver_id": "mcgrath",
+      "driver_name": "Jack McGrath",
+      "constructor_id": "kurtis_kraft",
+      "laps": "131",
+      "status": "Spun off"
+    },
+    {
+      "position": "23",
+      "position_text": "23",
+      "number": "77",
+      "driver_id": "holmes",
+      "driver_name": "Jackie Holmes",
+      "constructor_id": "olson",
+      "laps": "123",
+      "status": "Spun off"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "banks",
+      "driver_name": "Henry Banks",
+      "constructor_id": "maserati",
+      "laps": "112",
+      "status": "Oil line"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "67",
+      "driver_id": "schindler",
+      "driver_name": "Bill Schindler",
+      "constructor_id": "snowberger",
+      "laps": "111",
+      "status": "Transmission"
+    },
+    {
+      "position": "27",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "levrett",
+      "driver_name": "Bayliss Levrett",
+      "constructor_id": "adams",
+      "laps": "108",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "27",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "cantrell",
+      "driver_name": "Bill Cantrell",
+      "constructor_id": "adams",
+      "laps": "108",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "28",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "agabashian",
+      "driver_name": "Fred Agabashian",
+      "constructor_id": "kurtis_kraft",
+      "laps": "64",
+      "status": "Oil leak"
+    },
+    {
+      "position": "29",
+      "position_text": "R",
+      "number": "61",
+      "driver_id": "jackson",
+      "driver_name": "Jimmy Jackson",
+      "constructor_id": "kurtis_kraft",
+      "laps": "52",
+      "status": "Supercharger"
+    },
+    {
+      "position": "30",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "hanks",
+      "driver_name": "Sam Hanks",
+      "constructor_id": "kurtis_kraft",
+      "laps": "42",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "31",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "bettenhausen",
+      "driver_name": "Tony Bettenhausen",
+      "constructor_id": "deidt",
+      "laps": "30",
+      "status": "Wheel bearing"
+    },
+    {
+      "position": "32",
+      "position_text": "R",
+      "number": "45",
+      "driver_id": "dick_rathmann",
+      "driver_name": "Dick Rathmann",
+      "constructor_id": "watson",
+      "laps": "25",
+      "status": "Stalled"
+    },
+    {
+      "position": "33",
+      "position_text": "R",
+      "number": "69",
+      "driver_id": "dinsmore",
+      "driver_name": "Duke Dinsmore",
+      "constructor_id": "kurtis_kraft",
+      "laps": "10",
+      "status": "Oil leak"
+    }
+  ],
+  "non_finishers_wikipedia": [],
+  "shared_drives": [
+    {
+      "position": "5",
+      "car_number": "17",
+      "constructor": "Kurtis Kraft",
+      "constructor_id": "kurtis_kraft",
+      "total_points_car": 2.0,
+      "drivers": [
+        {
+          "driver_id": "bettenhausen",
+          "driver_name": "Tony Bettenhausen",
+          "points_awarded": 1.0,
+          "laps": "136",
+          "status": "+2 Laps"
+        },
+        {
+          "driver_id": "chitwood",
+          "driver_name": "Joie Chitwood",
+          "points_awarded": 1.0,
+          "laps": "136",
+          "status": "+2 Laps"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "R",
+      "car_number": "24",
+      "constructor": "Adams",
+      "constructor_id": "adams",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "levrett",
+          "driver_name": "Bayliss Levrett",
+          "points_awarded": 0.0,
+          "laps": "108",
+          "status": "Oil pressure"
+        },
+        {
+          "driver_id": "cantrell",
+          "driver_name": "Bill Cantrell",
+          "points_awarded": 0.0,
+          "laps": "108",
+          "status": "Oil pressure"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "25",
+      "car_number": "12",
+      "constructor": "Maserati-Offenhauser",
+      "drivers_raw": [
+        "Henry Banks",
+        "(Fred Agabashian Laps 72–112)"
+      ],
+      "points_raw": "",
+      "source": "Wikipedia"
+    },
+    {
+      "position": "27",
+      "car_number": "24",
+      "constructor": "Adams-Offenhauser",
+      "drivers_raw": [
+        "Bayliss Levrett",
+        "(Bill Cantrell Laps 106–108)"
+      ],
+      "points_raw": "",
+      "source": "Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1950_Indianapolis_500",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:43:09Z"
+}

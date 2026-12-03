@@ -1,0 +1,126 @@
+{
+  "season": "2000",
+  "round": "5",
+  "race_name": "Spanish Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Pedro de la Rosa had started at the back of the grid for using illegal fuel in qualifying."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 3 Knutson, Dan (7 May 2000). \"Race Report: Spanish Grand Prix: Hakkinen Revives Championship Chase With Victory; Coulthard Second As McLaren Sweeps\" . USGP Indy. Archived from the original on 16 August 2000 . Retrieved 20 April 2022 ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "10",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "williams",
+      "laps": "61",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "verstappen",
+      "driver_name": "Jos Verstappen",
+      "constructor_id": "arrows",
+      "laps": "25",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "villeneuve",
+      "driver_name": "Jacques Villeneuve",
+      "constructor_id": "bar",
+      "laps": "21",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alesi",
+      "driver_name": "Jean Alesi",
+      "constructor_id": "prost",
+      "laps": "1",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "rosa",
+      "driver_name": "Pedro de la Rosa",
+      "constructor_id": "arrows",
+      "laps": "1",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "diniz",
+      "driver_name": "Pedro Diniz",
+      "constructor_id": "sauber",
+      "laps": "0",
+      "status": "Spun off"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Jos Verstappen",
+      "constructor": "Arrows-Supertec",
+      "laps": "25",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "laps": "21",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Jean Alesi",
+      "constructor": "Prost-Peugeot",
+      "laps": "1",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Arrows-Supertec",
+      "laps": "1",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Pedro Diniz",
+      "constructor": "Sauber-Petronas",
+      "laps": "0",
+      "status_text": "Spun off"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2000_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T07:58:36Z"
+}

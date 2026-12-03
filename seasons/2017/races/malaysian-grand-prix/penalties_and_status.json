@@ -1,0 +1,57 @@
+{
+  "season": "2017",
+  "round": "15",
+  "race_name": "Malaysian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Sebastian Vettel failed to set a time within the 107% requirement, but received permission from the stewards to start the race; he also received a 20-place grid penalty for exceeding his quota of power unit components."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "toro_rosso",
+      "laps": "29",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Battery"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Toro Rosso",
+      "laps": "29",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNS",
+      "number": "7",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "laps": "0",
+      "status_text": "Battery"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2017_Malaysian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:14:12Z"
+}

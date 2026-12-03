@@ -1,0 +1,93 @@
+{
+  "season": "2009",
+  "round": "10",
+  "race_name": "Hungarian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Felipe Massa was injured in the second phase of qualifying and therefore did not set a time for Q3."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "vettel",
+      "driver_name": "Sebastian Vettel",
+      "constructor_id": "red_bull",
+      "laps": "29",
+      "status": "Suspension"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "renault",
+      "laps": "15",
+      "status": "Wheel"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "sutil",
+      "driver_name": "Adrian Sutil",
+      "constructor_id": "force_india",
+      "laps": "1",
+      "status": "Overheating"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "3",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Withdrew"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull-Renault",
+      "laps": "29",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "laps": "15",
+      "status_text": "Wheel/Fuel pump"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "laps": "1",
+      "status_text": "Water pressure"
+    },
+    {
+      "pos": "DNS",
+      "number": "3‡",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "laps": "0",
+      "status_text": "Accident during qualifying"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2009_Hungarian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:06:17Z"
+}

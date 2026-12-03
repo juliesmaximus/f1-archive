@@ -1,0 +1,363 @@
+{
+  "season": "1984",
+  "round": "9",
+  "race_name": "Dallas Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Martin Brundle",
+      "number": "3",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "race",
+      "driver": "Stefan Bellof",
+      "number": "4",
+      "code": "DSQ",
+      "reason": "Disqualified",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "6",
+      "position_text": "6",
+      "number": "12",
+      "driver_id": "mansell",
+      "driver_name": "Nigel Mansell",
+      "constructor_id": "team_lotus",
+      "laps": "64",
+      "status": "Gearbox"
+    },
+    {
+      "position": "9",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "lauda",
+      "driver_name": "Niki Lauda",
+      "constructor_id": "mclaren",
+      "laps": "60",
+      "status": "Spun off"
+    },
+    {
+      "position": "10",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "prost",
+      "driver_name": "Alain Prost",
+      "constructor_id": "mclaren",
+      "laps": "56",
+      "status": "Spun off"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "boutsen",
+      "driver_name": "Thierry Boutsen",
+      "constructor_id": "arrows",
+      "laps": "55",
+      "status": "Spun off"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "alboreto",
+      "driver_name": "Michele Alboreto",
+      "constructor_id": "ferrari",
+      "laps": "54",
+      "status": "Spun off"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "surer",
+      "driver_name": "Marc Surer",
+      "constructor_id": "arrows",
+      "laps": "54",
+      "status": "Spun off"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "senna",
+      "driver_name": "Ayrton Senna",
+      "constructor_id": "toleman",
+      "laps": "47",
+      "status": "Clutch"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "palmer",
+      "driver_name": "Jonathan Palmer",
+      "constructor_id": "ram",
+      "laps": "46",
+      "status": "Electrical"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "piquet",
+      "driver_name": "Nelson Piquet",
+      "constructor_id": "brabham",
+      "laps": "45",
+      "status": "Spun off"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "tambay",
+      "driver_name": "Patrick Tambay",
+      "constructor_id": "renault",
+      "laps": "25",
+      "status": "Spun off"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "cecotto",
+      "driver_name": "Johnny Cecotto",
+      "constructor_id": "toleman",
+      "laps": "25",
+      "status": "Spun off"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "cesaris",
+      "driver_name": "Andrea de Cesaris",
+      "constructor_id": "ligier",
+      "laps": "15",
+      "status": "Spun off"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "rothengatter",
+      "driver_name": "Huub Rothengatter",
+      "constructor_id": "spirit",
+      "laps": "15",
+      "status": "Fuel leak"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "patrese",
+      "driver_name": "Riccardo Patrese",
+      "constructor_id": "alfa",
+      "laps": "12",
+      "status": "Spun off"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "warwick",
+      "driver_name": "Derek Warwick",
+      "constructor_id": "renault",
+      "laps": "10",
+      "status": "Spun off"
+    },
+    {
+      "position": "23",
+      "position_text": "D",
+      "number": "4",
+      "driver_id": "bellof",
+      "driver_name": "Stefan Bellof",
+      "constructor_id": "tyrrell",
+      "laps": "9",
+      "status": "Disqualified"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "cheever",
+      "driver_name": "Eddie Cheever",
+      "constructor_id": "alfa",
+      "laps": "8",
+      "status": "Spun off"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "hesnault",
+      "driver_name": "François Hesnault",
+      "constructor_id": "ligier",
+      "laps": "0",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Niki Lauda",
+      "constructor": "McLaren-TAG",
+      "laps": "60",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Alain Prost",
+      "constructor": "McLaren-TAG",
+      "laps": "56",
+      "status_text": "Puncture"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Thierry Boutsen",
+      "constructor": "Arrows-BMW",
+      "laps": "55",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Michele Alboreto",
+      "constructor": "Ferrari",
+      "laps": "54",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Marc Surer",
+      "constructor": "Arrows-BMW",
+      "laps": "54",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Ayrton Senna",
+      "constructor": "Toleman-Hart",
+      "laps": "47",
+      "status_text": "Driveshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Jonathan Palmer",
+      "constructor": "RAM-Hart",
+      "laps": "46",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Nelson Piquet",
+      "constructor": "Brabham-BMW",
+      "laps": "45",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Patrick Tambay",
+      "constructor": "Renault",
+      "laps": "25",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Johnny Cecotto",
+      "constructor": "Toleman-Hart",
+      "laps": "25",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Ligier-Renault",
+      "laps": "15",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Huub Rothengatter",
+      "constructor": "Spirit-Hart",
+      "laps": "15",
+      "status_text": "Fuel leak"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Riccardo Patrese",
+      "constructor": "Alfa Romeo",
+      "laps": "12",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Derek Warwick",
+      "constructor": "Renault",
+      "laps": "10",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "DSQ",
+      "number": "4",
+      "driver": "Stefan Bellof",
+      "constructor": "Tyrrell-Ford",
+      "laps": "9",
+      "status_text": "Disqualified"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Eddie Cheever",
+      "constructor": "Alfa Romeo",
+      "laps": "8",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "François Hesnault",
+      "constructor": "Ligier-Renault",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DNS",
+      "number": "9",
+      "driver": "Philippe Alliot",
+      "constructor": "RAM-Hart",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "3",
+      "driver": "Martin Brundle",
+      "constructor": "Tyrrell-Ford",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1984_Dallas_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:16:49Z"
+}

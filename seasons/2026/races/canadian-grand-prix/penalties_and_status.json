@@ -1,0 +1,279 @@
+{
+  "season": "2026",
+  "round": "5",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "sprint_qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Oliver Bearman , Pierre Gasly and Valtteri Bottas qualified 15th, 19th and 20th, respectively, but they were required to start the sprint from the pit lane as their cars were modified under parc fermé conditions."
+    },
+    {
+      "session": "sprint_qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Alexander Albon and Liam Lawson failed to set a time during sprint qualifying. They were permitted to race in the sprint at the stewards' discretion. Albon started the sprint from the pit lane as his car was modified under parc fermé conditions."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^a – Sergio Pérez finished 11th, but received a ten-second time penalty for forcing Liam Lawson off the track."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^b – Nico Hülkenberg finished 13th, but received a ten-second time penalty for leaving the track and gaining an advantage."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^c – Lance Stroll started from the pit lane due to issues with the front suspension."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Lance Stroll qualified 21st, but was required to start the race from the pit lane as his car was modified during parc fermé conditions."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^a – Gabriel Bortoleto received a five-second time penalty for a virtual safety car infringement. His final position was not affected by the penalty."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "5",
+      "position_text": "5",
+      "number": "6",
+      "driver_id": "hadjar",
+      "driver_name": "Isack Hadjar",
+      "constructor_id": "red_bull",
+      "laps": "67",
+      "status": "Lapped"
+    },
+    {
+      "position": "6",
+      "position_text": "6",
+      "number": "43",
+      "driver_id": "colapinto",
+      "driver_name": "Franco Colapinto",
+      "constructor_id": "alpine",
+      "laps": "67",
+      "status": "Lapped"
+    },
+    {
+      "position": "7",
+      "position_text": "7",
+      "number": "30",
+      "driver_id": "lawson",
+      "driver_name": "Liam Lawson",
+      "constructor_id": "rb",
+      "laps": "67",
+      "status": "Lapped"
+    },
+    {
+      "position": "8",
+      "position_text": "8",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alpine",
+      "laps": "67",
+      "status": "Lapped"
+    },
+    {
+      "position": "9",
+      "position_text": "9",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "williams",
+      "laps": "67",
+      "status": "Lapped"
+    },
+    {
+      "position": "10",
+      "position_text": "10",
+      "number": "87",
+      "driver_id": "bearman",
+      "driver_name": "Oliver Bearman",
+      "constructor_id": "haas",
+      "laps": "67",
+      "status": "Lapped"
+    },
+    {
+      "position": "11",
+      "position_text": "11",
+      "number": "81",
+      "driver_id": "piastri",
+      "driver_name": "Oscar Piastri",
+      "constructor_id": "mclaren",
+      "laps": "66",
+      "status": "Lapped"
+    },
+    {
+      "position": "12",
+      "position_text": "12",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "audi",
+      "laps": "66",
+      "status": "Lapped"
+    },
+    {
+      "position": "13",
+      "position_text": "13",
+      "number": "5",
+      "driver_id": "bortoleto",
+      "driver_name": "Gabriel Bortoleto",
+      "constructor_id": "audi",
+      "laps": "66",
+      "status": "Lapped"
+    },
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "haas",
+      "laps": "66",
+      "status": "Lapped"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "64",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "cadillac",
+      "laps": "64",
+      "status": "Lapped"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "cadillac",
+      "laps": "39",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "38",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "63",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "constructor_id": "mercedes",
+      "laps": "29",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "aston_martin",
+      "laps": "23",
+      "status": "Retired"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "11",
+      "status": "Retired"
+    },
+    {
+      "position": "22",
+      "position_text": "W",
+      "number": "41",
+      "driver_id": "arvid_lindblad",
+      "driver_name": "Arvid Lindblad",
+      "constructor_id": "rb",
+      "laps": "0",
+      "status": "Did not start"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Sergio Pérez",
+      "constructor": "Cadillac-Ferrari",
+      "laps": "39",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Lando Norris",
+      "constructor": "McLaren-Mercedes",
+      "laps": "38",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "63",
+      "driver": "George Russell",
+      "constructor": "Mercedes",
+      "laps": "29",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "Aston Martin Aramco-Honda",
+      "laps": "23",
+      "status_text": "Broken seat"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Alexander Albon",
+      "constructor": "Atlassian Williams-Mercedes",
+      "laps": "11",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DNS",
+      "number": "41",
+      "driver": "Arvid Lindblad",
+      "constructor": "Racing Bulls-Red Bull Ford",
+      "laps": "0",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2026_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:23:59Z"
+}

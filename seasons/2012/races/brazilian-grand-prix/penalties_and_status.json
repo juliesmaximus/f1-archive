@@ -1,0 +1,126 @@
+{
+  "season": "2012",
+  "round": "20",
+  "race_name": "Brazilian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Pastor Maldonado received a ten-place grid penalty after receiving his 3rd reprimand of the season, for missing a call in to the weighbridge from the FIA ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Pedro de la Rosa received a five-place grid penalty for replacing his gearbox."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "19",
+      "number": "11",
+      "driver_id": "resta",
+      "driver_name": "Paul di Resta",
+      "constructor_id": "force_india",
+      "laps": "68",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mclaren",
+      "laps": "54",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "lotus_f1",
+      "laps": "5",
+      "status": "Accident"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "williams",
+      "laps": "1",
+      "status": "Collision"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "bruno_senna",
+      "driver_name": "Bruno Senna",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "sauber",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "54",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Romain Grosjean",
+      "constructor": "Lotus-Renault",
+      "laps": "5",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Pastor Maldonado",
+      "constructor": "Williams-Renault",
+      "laps": "1",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Bruno Senna",
+      "constructor": "Williams-Renault",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Sergio Pérez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2012_Brazilian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:08:49Z"
+}

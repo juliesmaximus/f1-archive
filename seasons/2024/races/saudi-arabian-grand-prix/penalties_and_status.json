@@ -1,0 +1,127 @@
+{
+  "season": "2024",
+  "round": "2",
+  "race_name": "Saudi Arabian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Sergio Pérez received a five-second time penalty for an unsafe release. His final position was not affected by the penalty."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Kevin Magnussen finished 11th, but received two ten-second time penalties. The first was for causing a collision with Alexander Albon , and the second was for leaving the track and gaining an advantage while overtaking Yuki Tsunoda ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Yuki Tsunoda finished 14th on track, but received a post-race five-second time penalty for an unsafe release."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "13",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "alpine",
+      "laps": "49",
+      "status": "Lapped"
+    },
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "2",
+      "driver_id": "sargeant",
+      "driver_name": "Logan Sargeant",
+      "constructor_id": "williams",
+      "laps": "49",
+      "status": "Lapped"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "rb",
+      "laps": "49",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "rb",
+      "laps": "49",
+      "status": "Lapped"
+    },
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "sauber",
+      "laps": "49",
+      "status": "Lapped"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "24",
+      "driver_id": "zhou",
+      "driver_name": "Guanyu Zhou",
+      "constructor_id": "sauber",
+      "laps": "49",
+      "status": "Lapped"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "5",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alpine",
+      "laps": "1",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Aston Martin Aramco-Mercedes",
+      "laps": "5",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Pierre Gasly",
+      "constructor": "Alpine-Renault",
+      "laps": "1",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2024_Saudi_Arabian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:22:09Z"
+}

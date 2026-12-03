@@ -1,0 +1,62 @@
+{
+  "season": "2022",
+  "round": "6",
+  "race_name": "Spanish Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Fernando Alonso was required to start the race from the back of the grid for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Alexander Albon received a five-second time penalty for leaving the track multiple times. His final position was not affected by the penalty."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "zhou",
+      "driver_name": "Guanyu Zhou",
+      "constructor_id": "alfa",
+      "laps": "28",
+      "status": "Power loss"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "ferrari",
+      "laps": "27",
+      "status": "Turbo"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Zhou Guanyu",
+      "constructor": "Alfa Romeo-Ferrari",
+      "laps": "28",
+      "status_text": "Power loss"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Charles Leclerc",
+      "constructor": "Ferrari",
+      "laps": "27",
+      "status_text": "Turbo"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2022_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:20:01Z"
+}

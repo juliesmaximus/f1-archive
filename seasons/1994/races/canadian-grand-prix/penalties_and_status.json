@@ -1,0 +1,239 @@
+{
+  "season": "1994",
+  "round": "6",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Paul Belmondo",
+      "number": "33",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "race",
+      "driver": "Christian Fittipaldi",
+      "number": "9",
+      "code": "DSQ",
+      "reason": "Car underweight",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "10",
+      "position_text": "10",
+      "number": "4",
+      "driver_id": "blundell",
+      "driver_name": "Mark Blundell",
+      "constructor_id": "tyrrell",
+      "laps": "67",
+      "status": "Spun off"
+    },
+    {
+      "position": "16",
+      "position_text": "D",
+      "number": "9",
+      "driver_id": "fittipaldi",
+      "driver_name": "Christian Fittipaldi",
+      "constructor_id": "footwork",
+      "laps": "68",
+      "status": "Disqualified"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "hakkinen",
+      "driver_name": "Mika Häkkinen",
+      "constructor_id": "mclaren",
+      "laps": "61",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "beretta",
+      "driver_name": "Olivier Beretta",
+      "constructor_id": "larrousse",
+      "laps": "57",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "morbidelli",
+      "driver_name": "Gianni Morbidelli",
+      "constructor_id": "footwork",
+      "laps": "50",
+      "status": "Transmission"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "34",
+      "driver_id": "gachot",
+      "driver_name": "Bertrand Gachot",
+      "constructor_id": "pacific",
+      "laps": "47",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "comas",
+      "driver_name": "Érik Comas",
+      "constructor_id": "larrousse",
+      "laps": "45",
+      "status": "Clutch"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "katayama",
+      "driver_name": "Ukyo Katayama",
+      "constructor_id": "tyrrell",
+      "laps": "44",
+      "status": "Accident"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "irvine",
+      "driver_name": "Eddie Irvine",
+      "constructor_id": "jordan",
+      "laps": "40",
+      "status": "Spun off"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "29",
+      "driver_id": "cesaris",
+      "driver_name": "Andrea de Cesaris",
+      "constructor_id": "sauber",
+      "laps": "24",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "frentzen",
+      "driver_name": "Heinz-Harald Frentzen",
+      "constructor_id": "sauber",
+      "laps": "5",
+      "status": "Spun off"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "brundle",
+      "driver_name": "Martin Brundle",
+      "constructor_id": "mclaren",
+      "laps": "3",
+      "status": "Electrical"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Peugeot",
+      "laps": "61",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Olivier Beretta",
+      "constructor": "Larrousse-Ford",
+      "laps": "57",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Gianni Morbidelli",
+      "constructor": "Footwork-Ford",
+      "laps": "50",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "34",
+      "driver": "Bertrand Gachot",
+      "constructor": "Pacific-Ilmor",
+      "laps": "47",
+      "status_text": "Oil pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Érik Comas",
+      "constructor": "Larrousse-Ford",
+      "laps": "45",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Ukyo Katayama",
+      "constructor": "Tyrrell-Yamaha",
+      "laps": "44",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Eddie Irvine",
+      "constructor": "Jordan-Hart",
+      "laps": "40",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "29",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Sauber-Mercedes",
+      "laps": "24",
+      "status_text": "Oil pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Sauber-Mercedes",
+      "laps": "5",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Martin Brundle",
+      "constructor": "McLaren-Peugeot",
+      "laps": "3",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "DSQ",
+      "number": "9",
+      "driver": "Christian Fittipaldi",
+      "constructor": "Footwork-Ford",
+      "laps": "68",
+      "status_text": "Car underweight"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1994_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:24:50Z"
+}

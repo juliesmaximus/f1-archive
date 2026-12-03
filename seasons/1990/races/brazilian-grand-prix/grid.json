@@ -1,0 +1,360 @@
+{
+  "season": "1990",
+  "round": "2",
+  "race_name": "Brazilian Grand Prix",
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pole_eligible": true,
+  "pre_qualifying": [
+    {
+      "pos": "1",
+      "no": "29",
+      "driver": "Éric Bernard",
+      "constructor": "Lola-Lamborghini",
+      "time": "1:23.763",
+      "gap": "—"
+    },
+    {
+      "pos": "2",
+      "no": "30",
+      "driver": "Aguri Suzuki",
+      "constructor": "Lola-Lamborghini",
+      "time": "1:23.982",
+      "gap": "+0.219"
+    },
+    {
+      "pos": "3",
+      "no": "14",
+      "driver": "Olivier Grouillard",
+      "constructor": "Osella-Ford",
+      "time": "1:23.987",
+      "gap": "+0.224"
+    },
+    {
+      "pos": "4",
+      "no": "18",
+      "driver": "Yannick Dalmas",
+      "constructor": "AGS-Ford",
+      "time": "1:24.015",
+      "gap": "+0.252"
+    },
+    {
+      "pos": "5",
+      "no": "17",
+      "driver": "Gabriele Tarquini",
+      "constructor": "AGS-Ford",
+      "time": "1:24.265",
+      "gap": "+0.502"
+    },
+    {
+      "pos": "6",
+      "no": "33",
+      "driver": "Roberto Moreno",
+      "constructor": "EuroBrun-Judd",
+      "time": "1:25.763",
+      "gap": "+2.000"
+    },
+    {
+      "pos": "7",
+      "no": "31",
+      "driver": "Bertrand Gachot",
+      "constructor": "Coloni-Subaru",
+      "time": "1:34.046",
+      "gap": "+10.283"
+    },
+    {
+      "pos": "8",
+      "no": "34",
+      "driver": "Claudio Langes",
+      "constructor": "EuroBrun-Judd",
+      "time": "1:39.188",
+      "gap": "+15.425"
+    },
+    {
+      "pos": "9",
+      "no": "39",
+      "driver": "Gary Brabham",
+      "constructor": "Life",
+      "time": "no time",
+      "gap": "—"
+    }
+  ],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "27",
+      "driver": "Ayrton Senna",
+      "constructor": "McLaren-Honda",
+      "q1": "1:17.769",
+      "q2": "1:17.277",
+      "gap": "—"
+    },
+    {
+      "pos": "2",
+      "no": "28",
+      "driver": "Gerhard Berger",
+      "constructor": "McLaren-Honda",
+      "q1": "1:17.888",
+      "q2": "1:18.504",
+      "gap": "+0.611"
+    },
+    {
+      "pos": "3",
+      "no": "5",
+      "driver": "Thierry Boutsen",
+      "constructor": "Williams-Renault",
+      "q1": "1:18.375",
+      "q2": "1:18.150",
+      "gap": "+0.873"
+    },
+    {
+      "pos": "4",
+      "no": "6",
+      "driver": "Riccardo Patrese",
+      "constructor": "Williams-Renault",
+      "q1": "1:18.465",
+      "q2": "1:18.288",
+      "gap": "+1.011"
+    },
+    {
+      "pos": "5",
+      "no": "2",
+      "driver": "Nigel Mansell",
+      "constructor": "Ferrari",
+      "q1": "1:18.509",
+      "q2": "1:19.475",
+      "gap": "+1.232"
+    },
+    {
+      "pos": "6",
+      "no": "1",
+      "driver": "Alain Prost",
+      "constructor": "Ferrari",
+      "q1": "1:18.631",
+      "q2": "1:18.884",
+      "gap": "+1.354"
+    },
+    {
+      "pos": "7",
+      "no": "4",
+      "driver": "Jean Alesi",
+      "constructor": "Tyrrell-Ford",
+      "q1": "1:19.230",
+      "q2": "1:18.923",
+      "gap": "+1.646"
+    },
+    {
+      "pos": "8",
+      "no": "23",
+      "driver": "Pierluigi Martini",
+      "constructor": "Minardi-Ford",
+      "q1": "1:19.039",
+      "q2": "1:19.688",
+      "gap": "+1.762"
+    },
+    {
+      "pos": "9",
+      "no": "22",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Dallara-Ford",
+      "q1": "1:19.125",
+      "q2": "1:19.964",
+      "gap": "+1.848"
+    },
+    {
+      "pos": "10",
+      "no": "26",
+      "driver": "Philippe Alliot",
+      "constructor": "Ligier-Ford",
+      "q1": "1:19.309",
+      "q2": "—",
+      "gap": "+2.032"
+    },
+    {
+      "pos": "11",
+      "no": "29",
+      "driver": "Éric Bernard",
+      "constructor": "Lola-Lamborghini",
+      "q1": "1:19.406",
+      "q2": "1:21.024",
+      "gap": "+2.129"
+    },
+    {
+      "pos": "12",
+      "no": "8",
+      "driver": "Stefano Modena",
+      "constructor": "Brabham-Judd",
+      "q1": "1:19.425",
+      "q2": "1:20.126",
+      "gap": "+2.148"
+    },
+    {
+      "pos": "13",
+      "no": "20",
+      "driver": "Nelson Piquet",
+      "constructor": "Benetton-Ford",
+      "q1": "1:19.629",
+      "q2": "1:20.317",
+      "gap": "+2.352"
+    },
+    {
+      "pos": "14",
+      "no": "12",
+      "driver": "Martin Donnelly",
+      "constructor": "Lotus-Lamborghini",
+      "q1": "1:20.032",
+      "q2": "—",
+      "gap": "+2.755"
+    },
+    {
+      "pos": "15",
+      "no": "19",
+      "driver": "Alessandro Nannini",
+      "constructor": "Benetton-Ford",
+      "q1": "1:20.055",
+      "q2": "1:20.317",
+      "gap": "+2.778"
+    },
+    {
+      "pos": "16",
+      "no": "21",
+      "driver": "Gianni Morbidelli",
+      "constructor": "Dallara-Ford",
+      "q1": "1:20.164",
+      "q2": "1:20.229",
+      "gap": "+2.887"
+    },
+    {
+      "pos": "17",
+      "no": "24",
+      "driver": "Paolo Barilla",
+      "constructor": "Minardi-Ford",
+      "q1": "1:20.282",
+      "q2": "1:21.121",
+      "gap": "+3.005"
+    },
+    {
+      "pos": "18",
+      "no": "30",
+      "driver": "Aguri Suzuki",
+      "constructor": "Lola-Lamborghini",
+      "q1": "1:20.557",
+      "q2": "1:21.086",
+      "gap": "+3.280"
+    },
+    {
+      "pos": "19",
+      "no": "3",
+      "driver": "Satoru Nakajima",
+      "constructor": "Tyrrell-Ford",
+      "q1": "1:20.568",
+      "q2": "1:21.086",
+      "gap": "+3.291"
+    },
+    {
+      "pos": "20",
+      "no": "25",
+      "driver": "Nicola Larini",
+      "constructor": "Ligier-Ford",
+      "q1": "1:20.650",
+      "q2": "1:20.794",
+      "gap": "+3.373"
+    },
+    {
+      "pos": "21",
+      "no": "14",
+      "driver": "Olivier Grouillard",
+      "constructor": "Osella-Ford",
+      "q1": "1:21.292",
+      "q2": "1:20.884",
+      "gap": "+3.607"
+    },
+    {
+      "pos": "22",
+      "no": "7",
+      "driver": "Gregor Foitek",
+      "constructor": "Brabham-Judd",
+      "q1": "1:20.965",
+      "q2": "1:20.902",
+      "gap": "+3.625"
+    },
+    {
+      "pos": "23",
+      "no": "9",
+      "driver": "Michele Alboreto",
+      "constructor": "Arrows-Ford",
+      "q1": "1:20.920",
+      "q2": "1:21.002",
+      "gap": "+3.643"
+    },
+    {
+      "pos": "24",
+      "no": "11",
+      "driver": "Derek Warwick",
+      "constructor": "Lotus-Lamborghini",
+      "q1": "1:21.244",
+      "q2": "1:20.998",
+      "gap": "+3.721"
+    },
+    {
+      "pos": "25",
+      "no": "10",
+      "driver": "Alex Caffi",
+      "constructor": "Arrows-Ford",
+      "q1": "1:21.065",
+      "q2": "1:22.057",
+      "gap": "+3.788"
+    },
+    {
+      "pos": "26",
+      "no": "18",
+      "driver": "Yannick Dalmas",
+      "constructor": "AGS-Ford",
+      "q1": "1:22.426",
+      "q2": "1:21.087",
+      "gap": "+3.810"
+    },
+    {
+      "pos": "27",
+      "no": "35",
+      "driver": "Stefan Johansson",
+      "constructor": "Onyx-Ford",
+      "q1": "1:21.241",
+      "q2": "1:22.184",
+      "gap": "+3.964"
+    },
+    {
+      "pos": "28",
+      "no": "36",
+      "driver": "JJ Lehto",
+      "constructor": "Onyx-Ford",
+      "q1": "1:21.323",
+      "q2": "1:21.417",
+      "gap": "+4.046"
+    },
+    {
+      "pos": "29",
+      "no": "16",
+      "driver": "Ivan Capelli",
+      "constructor": "Leyton House-Judd",
+      "q1": "1:21.383",
+      "q2": "1:21.422",
+      "gap": "+4.106"
+    },
+    {
+      "pos": "30",
+      "no": "15",
+      "driver": "Maurício Gugelmin",
+      "constructor": "Leyton House-Judd",
+      "q1": "1:21.616",
+      "q2": "1:22.862",
+      "gap": "+4.339"
+    }
+  ],
+  "starting_grid": [],
+  "wikidata_qid": "Q54412",
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1990_Brazilian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:21:29Z"
+}

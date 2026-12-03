@@ -1,0 +1,136 @@
+{
+  "season": "2016",
+  "round": "10",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Sebastian Vettel received a five-place grid penalty for an unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Marcus Ericsson did not take part in qualifying following a heavy crash during FP3. His participation in the race came at the discretion of the stewards, who allowed him to start the race. He was required to start from the pit lane after getting a new survival cell."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Nico Rosberg originally finished second, but received a ten-second time penalty for receiving illegal assistance via team radio, demoting him to third."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Sebastian Vettel received a five-second penalty for forcing Felipe Massa off the track."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "renault",
+      "laps": "49",
+      "status": "Gearbox"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "jolyon_palmer",
+      "driver_name": "Jolyon Palmer",
+      "constructor_id": "renault",
+      "laps": "37",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "88",
+      "driver_id": "haryanto",
+      "driver_name": "Rio Haryanto",
+      "constructor_id": "manor",
+      "laps": "24",
+      "status": "Spun off"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "haas",
+      "laps": "17",
+      "status": "Retired"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "ericsson",
+      "driver_name": "Marcus Ericsson",
+      "constructor_id": "sauber",
+      "laps": "11",
+      "status": "Power Unit"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "94",
+      "driver_id": "wehrlein",
+      "driver_name": "Pascal Wehrlein",
+      "constructor_id": "manor",
+      "laps": "6",
+      "status": "Spun off"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Jolyon Palmer",
+      "constructor": "Renault",
+      "laps": "37",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "88",
+      "driver": "Rio Haryanto",
+      "constructor": "MRT-Mercedes",
+      "laps": "24",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Haas-Ferrari",
+      "laps": "17",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Marcus Ericsson",
+      "constructor": "Sauber-Ferrari",
+      "laps": "11",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "RET",
+      "number": "94",
+      "driver": "Pascal Wehrlein",
+      "constructor": "MRT-Mercedes",
+      "laps": "6",
+      "status_text": "Spun off"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2016_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:12:47Z"
+}

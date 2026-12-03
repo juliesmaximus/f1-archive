@@ -1,0 +1,72 @@
+{
+  "season": "2023",
+  "round": "10",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Valtteri Bottas qualified 15th, but he was disqualified as his car was unable to provide a 1 litre (0.22 imp gal; 0.26 US gal) sample of fuel. He was permitted to race at the stewards' discretion."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Lance Stroll finished 11th, but he received a five-second time penalty for causing a collision with Pierre Gasly ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alpine",
+      "laps": "46",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "haas",
+      "laps": "31",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "alpine",
+      "laps": "9",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Kevin Magnussen",
+      "constructor": "Haas-Ferrari",
+      "laps": "31",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "31",
+      "driver": "Esteban Ocon",
+      "constructor": "Alpine-Renault",
+      "laps": "9",
+      "status_text": "Oil leak"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2023_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:20:24Z"
+}

@@ -1,0 +1,54 @@
+{
+  "season": "2015",
+  "round": "19",
+  "race_name": "Abu Dhabi Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Romain Grosjean received a five-place grid penalty for an unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Will Stevens received a five-place grid penalty for a change of his Control Electronics unit."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Roberto Merhi started the race from pit lane after the team took his car out of parc fermé to alter his suspension set-up."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Max Verstappen originally finished twelfth, but received a five-second time penalty for overtaking Jenson Button outside track limits and another twenty-second penalty for ignoring blue flags while being lapped."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "13",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "lotus_f1",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "13",
+      "driver": "Pastor Maldonado",
+      "constructor": "Lotus-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2015_Abu_Dhabi_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:11:30Z"
+}

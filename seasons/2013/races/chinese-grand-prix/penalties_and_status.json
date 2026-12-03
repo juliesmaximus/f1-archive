@@ -1,0 +1,93 @@
+{
+  "season": "2013",
+  "round": "3",
+  "race_name": "Chinese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 Webber originally qualified 14th but was relegated to the back of the grid for failing to provide a one-litre fuel sample after qualifying. The Red Bull team opted to change Webber's gearbox to improve his straight line speed and overtaking ability, obliging them to start from the pit lane."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "rosberg",
+      "driver_name": "Nico Rosberg",
+      "constructor_id": "mercedes",
+      "laps": "21",
+      "status": "Suspension"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "red_bull",
+      "laps": "15",
+      "status": "Wheel"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "sutil",
+      "driver_name": "Adrian Sutil",
+      "constructor_id": "force_india",
+      "laps": "5",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "gutierrez",
+      "driver_name": "Esteban Gutiérrez",
+      "constructor_id": "sauber",
+      "laps": "4",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Nico Rosberg",
+      "constructor": "Mercedes",
+      "laps": "21",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "laps": "15",
+      "status_text": "Wheel"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "laps": "5",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Esteban Gutiérrez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "4",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2013_Chinese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:10:00Z"
+}

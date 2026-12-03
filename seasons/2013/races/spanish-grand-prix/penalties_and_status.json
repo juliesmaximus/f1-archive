@@ -1,0 +1,80 @@
+{
+  "season": "2013",
+  "round": "5",
+  "race_name": "Spanish Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Felipe Massa was given a three-place grid penalty for blocking Mark Webber ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 — Esteban Gutiérrez was given a three-place grid penalty for blocking Kimi Räikkönen ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "20",
+      "number": "18",
+      "driver_id": "vergne",
+      "driver_name": "Jean-Éric Vergne",
+      "constructor_id": "toro_rosso",
+      "laps": "52",
+      "status": "Accident"
+    },
+    {
+      "position": "21",
+      "position_text": "21",
+      "number": "21",
+      "driver_id": "garde",
+      "driver_name": "Giedo van der Garde",
+      "constructor_id": "caterham",
+      "laps": "21",
+      "status": "Wheel"
+    },
+    {
+      "position": "22",
+      "position_text": "22",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "lotus_f1",
+      "laps": "8",
+      "status": "Suspension"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Jean-Éric Vergne",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "52",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Giedo van der Garde",
+      "constructor": "Caterham-Renault",
+      "laps": "21",
+      "status_text": "Wheel"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Lotus-Renault",
+      "laps": "8",
+      "status_text": "Suspension"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2013_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:10:30Z"
+}

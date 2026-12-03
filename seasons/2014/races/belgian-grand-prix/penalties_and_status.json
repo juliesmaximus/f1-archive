@@ -1,0 +1,103 @@
+{
+  "season": "2014",
+  "round": "12",
+  "race_name": "Belgian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Kevin Magnussen originally finished sixth but had 20 seconds added to his race time for forcing Fernando Alonso off track."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "17",
+      "driver_id": "jules_bianchi",
+      "driver_name": "Jules Bianchi",
+      "constructor_id": "marussia",
+      "laps": "39",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "44",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mercedes",
+      "laps": "38",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "lotus_f1",
+      "laps": "33",
+      "status": "Retired"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "13",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "lotus_f1",
+      "laps": "1",
+      "status": "Mechanical"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "45",
+      "driver_id": "lotterer",
+      "driver_name": "André Lotterer",
+      "constructor_id": "caterham",
+      "laps": "1",
+      "status": "Power Unit"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "44",
+      "driver": "Lewis Hamilton",
+      "constructor": "Mercedes",
+      "laps": "38",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Lotus-Renault",
+      "laps": "33",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "RET",
+      "number": "45",
+      "driver": "André Lotterer",
+      "constructor": "Caterham-Renault",
+      "laps": "1",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "13",
+      "driver": "Pastor Maldonado",
+      "constructor": "Lotus-Renault",
+      "laps": "1",
+      "status_text": "Exhaust"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2014_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:10:44Z"
+}

@@ -1,0 +1,51 @@
+{
+  "season": "2021",
+  "round": "8",
+  "race_name": "Styrian Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "63",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "constructor_id": "williams",
+      "laps": "36",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alphatauri",
+      "laps": "1",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "63",
+      "driver": "George Russell",
+      "constructor": "Williams-Mercedes",
+      "laps": "36",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Pierre Gasly",
+      "constructor": "AlphaTauri-Honda",
+      "laps": "1",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2021_Styrian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:18:25Z"
+}

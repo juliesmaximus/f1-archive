@@ -1,0 +1,944 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1990_German_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:21:41Z",
+  "wikidata_qid": "Q296906",
+  "infobox": {
+    "date": "29 July 1990",
+    "pole_position": {
+      "drivers": [
+        "Ayrton Senna"
+      ],
+      "time": "1:40.198"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Thierry Boutsen"
+      ],
+      "time": "1:45.602",
+      "lap": "31",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Thierry Boutsen"
+        ],
+        "time": "1:45.602",
+        "lap": "31"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [
+    {
+      "pos": "1",
+      "no": "26",
+      "driver": "Philippe Alliot",
+      "constructor": "Ligier-Ford",
+      "time": "1:45.513",
+      "gap": "—"
+    },
+    {
+      "pos": "2",
+      "no": "25",
+      "driver": "Nicola Larini",
+      "constructor": "Ligier-Ford",
+      "time": "1:46.186",
+      "gap": "+0.673"
+    },
+    {
+      "pos": "3",
+      "no": "14",
+      "driver": "Olivier Grouillard",
+      "constructor": "Osella-Ford",
+      "time": "1:46.828",
+      "gap": "+1.315"
+    },
+    {
+      "pos": "4",
+      "no": "18",
+      "driver": "Yannick Dalmas",
+      "constructor": "AGS-Ford",
+      "time": "1:47.125",
+      "gap": "+1.612"
+    },
+    {
+      "pos": "5",
+      "no": "17",
+      "driver": "Gabriele Tarquini",
+      "constructor": "AGS-Ford",
+      "time": "1:48.127",
+      "gap": "+2.614"
+    },
+    {
+      "pos": "6",
+      "no": "33",
+      "driver": "Roberto Moreno",
+      "constructor": "EuroBrun-Judd",
+      "time": "1:48.983",
+      "gap": "+3.470"
+    },
+    {
+      "pos": "7",
+      "no": "31",
+      "driver": "Bertrand Gachot",
+      "constructor": "Coloni-Ford",
+      "time": "1:50.460",
+      "gap": "+4.947"
+    },
+    {
+      "pos": "8",
+      "no": "34",
+      "driver": "Claudio Langes",
+      "constructor": "EuroBrun-Judd",
+      "time": "1:50.897",
+      "gap": "+5.384"
+    },
+    {
+      "pos": "9",
+      "no": "39",
+      "driver": "Bruno Giacomelli",
+      "constructor": "Life",
+      "time": "2:10.786",
+      "gap": "+25.273"
+    }
+  ],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "27",
+      "driver": "Ayrton Senna",
+      "constructor": "McLaren-Honda",
+      "q1": "1:40.198",
+      "q2": "1:46.843",
+      "gap": "—"
+    },
+    {
+      "pos": "2",
+      "no": "28",
+      "driver": "Gerhard Berger",
+      "constructor": "McLaren-Honda",
+      "q1": "1:40.434",
+      "q2": "1:46.628",
+      "gap": "+0.236"
+    },
+    {
+      "pos": "3",
+      "no": "1",
+      "driver": "Alain Prost",
+      "constructor": "Ferrari",
+      "q1": "1:41.732",
+      "q2": "1:42.590",
+      "gap": "+1.532"
+    },
+    {
+      "pos": "4",
+      "no": "2",
+      "driver": "Nigel Mansell",
+      "constructor": "Ferrari",
+      "q1": "1:42.313",
+      "q2": "1:42.057",
+      "gap": "+1.859"
+    },
+    {
+      "pos": "5",
+      "no": "6",
+      "driver": "Riccardo Patrese",
+      "constructor": "Williams-Renault",
+      "q1": "1:43.736",
+      "q2": "1:42.195",
+      "gap": "+1.997"
+    },
+    {
+      "pos": "6",
+      "no": "5",
+      "driver": "Thierry Boutsen",
+      "constructor": "Williams-Renault",
+      "q1": "1:43.620",
+      "q2": "1:42.380",
+      "gap": "+2.182"
+    },
+    {
+      "pos": "7",
+      "no": "20",
+      "driver": "Nelson Piquet",
+      "constructor": "Benetton-Ford",
+      "q1": "1:42.926",
+      "q2": "1:42.872",
+      "gap": "+2.674"
+    },
+    {
+      "pos": "8",
+      "no": "4",
+      "driver": "Jean Alesi",
+      "constructor": "Tyrrell-Ford",
+      "q1": "1:43.255",
+      "q2": "1:44.652",
+      "gap": "+3.057"
+    },
+    {
+      "pos": "9",
+      "no": "19",
+      "driver": "Alessandro Nannini",
+      "constructor": "Benetton-Ford",
+      "q1": "1:43.594",
+      "q2": "1:44.559",
+      "gap": "+3.396"
+    },
+    {
+      "pos": "10",
+      "no": "16",
+      "driver": "Ivan Capelli",
+      "constructor": "Leyton House-Judd",
+      "q1": "1:45.025",
+      "q2": "1:44.349",
+      "gap": "+4.151"
+    },
+    {
+      "pos": "11",
+      "no": "30",
+      "driver": "Aguri Suzuki",
+      "constructor": "Lola-Lamborghini",
+      "q1": "1:45.382",
+      "q2": "1:44.363",
+      "gap": "+4.165"
+    },
+    {
+      "pos": "12",
+      "no": "29",
+      "driver": "Éric Bernard",
+      "constructor": "Lola-Lamborghini",
+      "q1": "1:44.998",
+      "q2": "1:44.496",
+      "gap": "+4.298"
+    },
+    {
+      "pos": "13",
+      "no": "3",
+      "driver": "Satoru Nakajima",
+      "constructor": "Tyrrell-Ford",
+      "q1": "1:44.873",
+      "q2": "1:44.650",
+      "gap": "+4.452"
+    },
+    {
+      "pos": "14",
+      "no": "15",
+      "driver": "Maurício Gugelmin",
+      "constructor": "Leyton House-Judd",
+      "q1": "no time",
+      "q2": "1:45.193",
+      "gap": "+4.995"
+    },
+    {
+      "pos": "15",
+      "no": "23",
+      "driver": "Pierluigi Martini",
+      "constructor": "Minardi-Ford",
+      "q1": "1:45.736",
+      "q2": "1:45.237",
+      "gap": "+5.039"
+    },
+    {
+      "pos": "16",
+      "no": "11",
+      "driver": "Derek Warwick",
+      "constructor": "Lotus-Lamborghini",
+      "q1": "1:45.364",
+      "q2": "1:45.244",
+      "gap": "+5.046"
+    },
+    {
+      "pos": "17",
+      "no": "8",
+      "driver": "Stefano Modena",
+      "constructor": "Brabham-Judd",
+      "q1": "1:45.547",
+      "q2": "1:47.269",
+      "gap": "+5.349"
+    },
+    {
+      "pos": "18",
+      "no": "10",
+      "driver": "Alex Caffi",
+      "constructor": "Arrows-Ford",
+      "q1": "1:46.201",
+      "q2": "1:45.604",
+      "gap": "+5.406"
+    },
+    {
+      "pos": "19",
+      "no": "9",
+      "driver": "Michele Alboreto",
+      "constructor": "Arrows-Ford",
+      "q1": "1:45.871",
+      "q2": "1:45.755",
+      "gap": "+5.557"
+    },
+    {
+      "pos": "20",
+      "no": "12",
+      "driver": "Martin Donnelly",
+      "constructor": "Lotus-Lamborghini",
+      "q1": "1:47.723",
+      "q2": "1:45.790",
+      "gap": "+5.592"
+    },
+    {
+      "pos": "21",
+      "no": "7",
+      "driver": "David Brabham",
+      "constructor": "Brabham-Judd",
+      "q1": "1:46.110",
+      "q2": "1:46.518",
+      "gap": "+5.912"
+    },
+    {
+      "pos": "22",
+      "no": "25",
+      "driver": "Nicola Larini",
+      "constructor": "Ligier-Ford",
+      "q1": "1:47.068",
+      "q2": "1:46.187",
+      "gap": "+5.989"
+    },
+    {
+      "pos": "23",
+      "no": "21",
+      "driver": "Emanuele Pirro",
+      "constructor": "Dallara-Ford",
+      "q1": "1:46.904",
+      "q2": "1:46.506",
+      "gap": "+6.308"
+    },
+    {
+      "pos": "24",
+      "no": "26",
+      "driver": "Philippe Alliot",
+      "constructor": "Ligier-Ford",
+      "q1": "1:46.596",
+      "q2": "1:57.287",
+      "gap": "+6.398"
+    },
+    {
+      "pos": "25",
+      "no": "36",
+      "driver": "JJ Lehto",
+      "constructor": "Onyx-Ford",
+      "q1": "1:48.856",
+      "q2": "1:46.867",
+      "gap": "+6.669"
+    },
+    {
+      "pos": "26",
+      "no": "35",
+      "driver": "Gregor Foitek",
+      "constructor": "Onyx-Ford",
+      "q1": "1:47.209",
+      "q2": "1:47.726",
+      "gap": "+7.011"
+    },
+    {
+      "pos": "27",
+      "no": "14",
+      "driver": "Olivier Grouillard",
+      "constructor": "Osella-Ford",
+      "q1": "1:47.429",
+      "q2": "1:48.172",
+      "gap": "+7.231"
+    },
+    {
+      "pos": "28",
+      "no": "24",
+      "driver": "Paolo Barilla",
+      "constructor": "Minardi-Ford",
+      "q1": "1:47.747",
+      "q2": "1:47.958",
+      "gap": "+7.549"
+    },
+    {
+      "pos": "29",
+      "no": "18",
+      "driver": "Yannick Dalmas",
+      "constructor": "AGS-Ford",
+      "q1": "1:47.789",
+      "q2": "1:47.874",
+      "gap": "+7.591"
+    },
+    {
+      "pos": "30",
+      "no": "22",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Dallara-Ford",
+      "q1": "1:48.118",
+      "q2": "1:48.032",
+      "gap": "+7.834"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "27",
+      "driver": "Ayrton Senna",
+      "constructor": "McLaren-Honda",
+      "laps": "45",
+      "time/retired": "1:20:47.164",
+      "grid": "1",
+      "points": "9"
+    },
+    {
+      "pos": "2",
+      "no": "19",
+      "driver": "Alessandro Nannini",
+      "constructor": "Benetton-Ford",
+      "laps": "45",
+      "time/retired": "+ 6.520",
+      "grid": "9",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "28",
+      "driver": "Gerhard Berger",
+      "constructor": "McLaren-Honda",
+      "laps": "45",
+      "time/retired": "+ 8.553",
+      "grid": "2",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "1",
+      "driver": "Alain Prost",
+      "constructor": "Ferrari",
+      "laps": "45",
+      "time/retired": "+ 45.270",
+      "grid": "3",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "6",
+      "driver": "Riccardo Patrese",
+      "constructor": "Williams-Renault",
+      "laps": "45",
+      "time/retired": "+ 48.028",
+      "grid": "5",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "5",
+      "driver": "Thierry Boutsen",
+      "constructor": "Williams-Renault",
+      "laps": "45",
+      "time/retired": "+ 1:21.491",
+      "grid": "6",
+      "points": "1"
+    },
+    {
+      "pos": "7",
+      "no": "16",
+      "driver": "Ivan Capelli",
+      "constructor": "Leyton House-Judd",
+      "laps": "44",
+      "time/retired": "+ 1 lap",
+      "grid": "10",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "11",
+      "driver": "Derek Warwick",
+      "constructor": "Lotus-Lamborghini",
+      "laps": "44",
+      "time/retired": "+ 1 lap",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "10",
+      "driver": "Alex Caffi",
+      "constructor": "Arrows-Ford",
+      "laps": "44",
+      "time/retired": "+ 1 lap",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "25",
+      "driver": "Nicola Larini",
+      "constructor": "Ligier-Ford",
+      "laps": "43",
+      "time/retired": "+ 2 laps",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "4",
+      "driver": "Jean Alesi",
+      "constructor": "Tyrrell-Ford",
+      "laps": "40",
+      "time/retired": "Transmission",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "NC",
+      "no": "36",
+      "driver": "JJ Lehto",
+      "constructor": "Onyx-Ford",
+      "laps": "39",
+      "time/retired": "+6 laps",
+      "grid": "25",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "29",
+      "driver": "Éric Bernard",
+      "constructor": "Lola-Lamborghini",
+      "laps": "35",
+      "time/retired": "Fuel pump",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "30",
+      "driver": "Aguri Suzuki",
+      "constructor": "Lola-Lamborghini",
+      "laps": "33",
+      "time/retired": "Clutch",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "3",
+      "driver": "Satoru Nakajima",
+      "constructor": "Tyrrell-Ford",
+      "laps": "24",
+      "time/retired": "Engine",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "20",
+      "driver": "Nelson Piquet",
+      "constructor": "Benetton-Ford",
+      "laps": "23",
+      "time/retired": "Engine",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "23",
+      "driver": "Pierluigi Martini",
+      "constructor": "Minardi-Ford",
+      "laps": "20",
+      "time/retired": "Engine",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "35",
+      "driver": "Gregor Foitek",
+      "constructor": "Onyx-Ford",
+      "laps": "19",
+      "time/retired": "Spun off",
+      "grid": "26",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "2",
+      "driver": "Nigel Mansell",
+      "constructor": "Ferrari",
+      "laps": "15",
+      "time/retired": "Broken wing",
+      "grid": "4",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "15",
+      "driver": "Maurício Gugelmin",
+      "constructor": "Leyton House-Judd",
+      "laps": "12",
+      "time/retired": "Engine",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "7",
+      "driver": "David Brabham",
+      "constructor": "Brabham-Judd",
+      "laps": "12",
+      "time/retired": "Engine",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "9",
+      "driver": "Michele Alboreto",
+      "constructor": "Arrows-Ford",
+      "laps": "10",
+      "time/retired": "Engine",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "12",
+      "driver": "Martin Donnelly",
+      "constructor": "Lotus-Lamborghini",
+      "laps": "1",
+      "time/retired": "Clutch",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "8",
+      "driver": "Stefano Modena",
+      "constructor": "Brabham-Judd",
+      "laps": "0",
+      "time/retired": "Clutch",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "21",
+      "driver": "Emanuele Pirro",
+      "constructor": "Dallara-Ford",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "23",
+      "points": ""
+    },
+    {
+      "pos": "DSQ",
+      "no": "26",
+      "driver": "Philippe Alliot",
+      "constructor": "Ligier-Ford",
+      "laps": "0",
+      "time/retired": "Outside assistance",
+      "grid": "24",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "14",
+      "driver": "Olivier Grouillard",
+      "constructor": "Osella-Ford",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "24",
+      "driver": "Paolo Barilla",
+      "constructor": "Minardi-Ford",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "18",
+      "driver": "Yannick Dalmas",
+      "constructor": "AGS-Ford",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "22",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Dallara-Ford",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNPQ",
+      "no": "17",
+      "driver": "Gabriele Tarquini",
+      "constructor": "AGS-Ford",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNPQ",
+      "no": "33",
+      "driver": "Roberto Moreno",
+      "constructor": "EuroBrun-Judd",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNPQ",
+      "no": "31",
+      "driver": "Bertrand Gachot",
+      "constructor": "Coloni-Ford",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNPQ",
+      "no": "34",
+      "driver": "Claudio Langes",
+      "constructor": "EuroBrun-Judd",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNPQ",
+      "no": "39",
+      "driver": "Bruno Giacomelli",
+      "constructor": "Life",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "race",
+      "driver": "Philippe Alliot",
+      "number": "26",
+      "code": "DSQ",
+      "reason": "Outside assistance",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "NC",
+      "number": "36",
+      "driver": "JJ Lehto",
+      "constructor": "Onyx-Ford",
+      "laps": "39",
+      "status_text": "+6 laps"
+    },
+    {
+      "pos": "RET",
+      "number": "29",
+      "driver": "Éric Bernard",
+      "constructor": "Lola-Lamborghini",
+      "laps": "35",
+      "status_text": "Fuel pump"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Aguri Suzuki",
+      "constructor": "Lola-Lamborghini",
+      "laps": "33",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Satoru Nakajima",
+      "constructor": "Tyrrell-Ford",
+      "laps": "24",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Nelson Piquet",
+      "constructor": "Benetton-Ford",
+      "laps": "23",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Pierluigi Martini",
+      "constructor": "Minardi-Ford",
+      "laps": "20",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "35",
+      "driver": "Gregor Foitek",
+      "constructor": "Onyx-Ford",
+      "laps": "19",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Nigel Mansell",
+      "constructor": "Ferrari",
+      "laps": "15",
+      "status_text": "Broken wing"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Maurício Gugelmin",
+      "constructor": "Leyton House-Judd",
+      "laps": "12",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "David Brabham",
+      "constructor": "Brabham-Judd",
+      "laps": "12",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Michele Alboreto",
+      "constructor": "Arrows-Ford",
+      "laps": "10",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Martin Donnelly",
+      "constructor": "Lotus-Lamborghini",
+      "laps": "1",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Stefano Modena",
+      "constructor": "Brabham-Judd",
+      "laps": "0",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Emanuele Pirro",
+      "constructor": "Dallara-Ford",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DSQ",
+      "number": "26",
+      "driver": "Philippe Alliot",
+      "constructor": "Ligier-Ford",
+      "laps": "0",
+      "status_text": "Outside assistance"
+    },
+    {
+      "pos": "DNQ",
+      "number": "14",
+      "driver": "Olivier Grouillard",
+      "constructor": "Osella-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "24",
+      "driver": "Paolo Barilla",
+      "constructor": "Minardi-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "18",
+      "driver": "Yannick Dalmas",
+      "constructor": "AGS-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "22",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Dallara-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "17",
+      "driver": "Gabriele Tarquini",
+      "constructor": "AGS-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "33",
+      "driver": "Roberto Moreno",
+      "constructor": "EuroBrun-Judd",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "31",
+      "driver": "Bertrand Gachot",
+      "constructor": "Coloni-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "34",
+      "driver": "Claudio Langes",
+      "constructor": "EuroBrun-Judd",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "39",
+      "driver": "Bruno Giacomelli",
+      "constructor": "Life",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "pre_qualifying": [],
+    "qualifying": [],
+    "race": []
+  }
+}

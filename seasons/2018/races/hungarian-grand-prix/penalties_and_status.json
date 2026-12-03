@@ -1,0 +1,90 @@
+{
+  "season": "2018",
+  "round": "12",
+  "race_name": "Hungarian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Lance Stroll was required to start from the pit lane after changing his front wing."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"Formula 1 Rolex Magyar Nagydíj 2018 – Qualifying\" . Formula1.com . Formula One World Championship Limited. 28 July 2018 . Retrieved 28 July 2018 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Valtteri Bottas received a 10-second time penalty for causing a collision with Daniel Ricciardo ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"Formula 1 Rolex Magyar Nagydíj 2018 – Race Result\" . Formula1.com . Formula One World Championship Limited. 29 July 2018 . Retrieved 29 July 2018 ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "vandoorne",
+      "driver_name": "Stoffel Vandoorne",
+      "constructor_id": "mclaren",
+      "laps": "49",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "red_bull",
+      "laps": "5",
+      "status": "Power loss"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "sauber",
+      "laps": "0",
+      "status": "Suspension"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Stoffel Vandoorne",
+      "constructor": "McLaren-Renault",
+      "laps": "49",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Max Verstappen",
+      "constructor": "Red Bull Racing-TAG Heuer",
+      "laps": "5",
+      "status_text": "Power loss"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Charles Leclerc",
+      "constructor": "Sauber-Ferrari",
+      "laps": "0",
+      "status_text": "Suspension"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2018_Hungarian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:15:10Z"
+}

@@ -1,0 +1,67 @@
+{
+  "season": "2019",
+  "round": "18",
+  "race_name": "Mexican Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Max Verstappen set the fastest time in qualifying, but received a three-place grid penalty for failing to slow for yellow flags."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Daniil Kvyat originally finished 9th, but received a 10-second time penalty for causing a collision with Nico Hülkenberg ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"Mexico 2019 – Result\" . Stats F1 . Retrieved 28 October 2019 ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "alfa",
+      "laps": "58",
+      "status": "Overheating"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "4",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "48",
+      "status": "Withdrew"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Alfa Romeo Racing-Ferrari",
+      "laps": "58",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Lando Norris",
+      "constructor": "McLaren-Renault",
+      "laps": "48",
+      "status_text": "Withdrew"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2019_Mexican_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:16:24Z"
+}

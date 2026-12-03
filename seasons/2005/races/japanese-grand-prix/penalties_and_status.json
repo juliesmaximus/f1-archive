@@ -1,0 +1,236 @@
+{
+  "season": "2005",
+  "round": "18",
+  "race_name": "Japanese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Kimi Räikkönen received a 10-place grid penalty for an engine change."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Jarno Trulli started from the pit lane."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^6 – Jacques Villeneuve was handed a 25-second time penalty for his collision with Juan Pablo Montoya ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^7 – Takuma Sato finished thirteenth but was disqualified from the final classification for his collision with Jarno Trulli ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "pizzonia",
+      "driver_name": "Antônio Pizzonia",
+      "constructor_id": "williams",
+      "laps": "9",
+      "status": "Accident"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "toyota",
+      "laps": "9",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "montoya",
+      "driver_name": "Juan Pablo Montoya",
+      "constructor_id": "mclaren",
+      "laps": "0",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "4",
+      "driver_id": "sato",
+      "driver_name": "Takuma Sato",
+      "constructor_id": "bar",
+      "laps": "52",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "",
+      "number": "9",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "53",
+      "status_text": "1:29:02.212"
+    },
+    {
+      "pos": "",
+      "number": "6",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Renault",
+      "laps": "53",
+      "status_text": "+1.633"
+    },
+    {
+      "pos": "",
+      "number": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "laps": "53",
+      "status_text": "+17.456"
+    },
+    {
+      "pos": "",
+      "number": "7",
+      "driver": "Mark Webber",
+      "constructor": "Williams-BMW",
+      "laps": "53",
+      "status_text": "+22.274"
+    },
+    {
+      "pos": "",
+      "number": "3",
+      "driver": "Jenson Button",
+      "constructor": "BAR-Honda",
+      "laps": "53",
+      "status_text": "+29.507"
+    },
+    {
+      "pos": "",
+      "number": "14",
+      "driver": "David Coulthard",
+      "constructor": "Red Bull-Cosworth",
+      "laps": "53",
+      "status_text": "+31.601"
+    },
+    {
+      "pos": "",
+      "number": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "laps": "53",
+      "status_text": "+33.879"
+    },
+    {
+      "pos": "",
+      "number": "17",
+      "driver": "Ralf Schumacher",
+      "constructor": "Toyota",
+      "laps": "53",
+      "status_text": "+49.548"
+    },
+    {
+      "pos": "",
+      "number": "15",
+      "driver": "Christian Klien",
+      "constructor": "Red Bull-Cosworth",
+      "laps": "53",
+      "status_text": "+51.925"
+    },
+    {
+      "pos": "",
+      "number": "12",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "laps": "53",
+      "status_text": "+57.509"
+    },
+    {
+      "pos": "",
+      "number": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "laps": "53",
+      "status_text": "+1:00.633"
+    },
+    {
+      "pos": "",
+      "number": "11",
+      "driver": "Jacques Villeneuve",
+      "constructor": "Sauber-Petronas",
+      "laps": "53",
+      "status_text": "+1:23.221"
+    },
+    {
+      "pos": "",
+      "number": "18",
+      "driver": "Tiago Monteiro",
+      "constructor": "Jordan-Toyota",
+      "laps": "52",
+      "status_text": "+1 Lap"
+    },
+    {
+      "pos": "",
+      "number": "20",
+      "driver": "Robert Doornbos",
+      "constructor": "Minardi-Cosworth",
+      "laps": "51",
+      "status_text": "+2 Laps"
+    },
+    {
+      "pos": "",
+      "number": "19",
+      "driver": "Narain Karthikeyan",
+      "constructor": "Jordan-Toyota",
+      "laps": "51",
+      "status_text": "+2 Laps"
+    },
+    {
+      "pos": "",
+      "number": "21",
+      "driver": "Christijan Albers",
+      "constructor": "Minardi-Cosworth",
+      "laps": "49",
+      "status_text": "+4 Laps"
+    },
+    {
+      "pos": "",
+      "number": "8",
+      "driver": "Antônio Pizzonia",
+      "constructor": "Williams-BMW",
+      "laps": "9",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "",
+      "number": "16",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "laps": "9",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "",
+      "number": "10",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "McLaren-Mercedes",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "",
+      "number": "4",
+      "driver": "Takuma Sato",
+      "constructor": "BAR-Honda",
+      "laps": "52",
+      "status_text": "Caused collision with Trulli"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2005_Japanese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:02:45Z"
+}

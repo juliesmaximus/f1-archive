@@ -1,0 +1,190 @@
+{
+  "season": "1957",
+  "round": "8",
+  "race_name": "Italian Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "collins",
+      "driver_name": "Peter Collins",
+      "constructor_id": "ferrari",
+      "laps": "62",
+      "status": "Engine"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "lewis-evans",
+      "driver_name": "Stuart Lewis-Evans",
+      "constructor_id": "vanwall",
+      "laps": "49",
+      "status": "Engine"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "behra",
+      "driver_name": "Jean Behra",
+      "constructor_id": "maserati",
+      "laps": "49",
+      "status": "Overheating"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "halford",
+      "driver_name": "Bruce Halford",
+      "constructor_id": "maserati",
+      "laps": "47",
+      "status": "Engine"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "schell",
+      "driver_name": "Harry Schell",
+      "constructor_id": "maserati",
+      "laps": "34",
+      "status": "Oil leak"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "bonnier",
+      "driver_name": "Jo Bonnier",
+      "constructor_id": "maserati",
+      "laps": "31",
+      "status": "Overheating"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "piotti",
+      "driver_name": "Luigi Piotti",
+      "constructor_id": "maserati",
+      "laps": "3",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Peter Collins",
+      "constructor": "Ferrari",
+      "laps": "62",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Stuart Lewis-Evans",
+      "constructor": "Vanwall",
+      "laps": "49",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Jean Behra",
+      "constructor": "Maserati",
+      "laps": "49",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Bruce Halford",
+      "constructor": "Maserati",
+      "laps": "47",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Harry Schell",
+      "constructor": "Maserati",
+      "laps": "34",
+      "status_text": "Oil Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Jo Bonnier",
+      "constructor": "Maserati",
+      "laps": "31",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Luigi Piotti",
+      "constructor": "Maserati",
+      "laps": "3",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [
+    {
+      "position": "5",
+      "car_number": "8",
+      "constructor": "Maserati",
+      "constructor_id": "maserati",
+      "total_points_car": 2.0,
+      "drivers": [
+        {
+          "driver_id": "schell",
+          "driver_name": "Harry Schell",
+          "points_awarded": 1.0,
+          "laps": "84",
+          "status": "+3 Laps"
+        },
+        {
+          "driver_id": "scarlatti",
+          "driver_name": "Giorgio Scarlatti",
+          "points_awarded": 1.0,
+          "laps": "84",
+          "status": "+3 Laps"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "11",
+      "car_number": "28",
+      "constructor": "Maserati",
+      "constructor_id": "maserati",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "volonterio",
+          "driver_name": "Ottorino Volonterio",
+          "points_awarded": 0.0,
+          "laps": "72",
+          "status": "+15 Laps"
+        },
+        {
+          "driver_id": "simon",
+          "driver_name": "André Simon",
+          "points_awarded": 0.0,
+          "laps": "72",
+          "status": "+15 Laps"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1957_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:00:26Z"
+}

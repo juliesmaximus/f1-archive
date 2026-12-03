@@ -1,0 +1,228 @@
+{
+  "season": "1953",
+  "round": "3",
+  "race_name": "Dutch Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "10",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "villoresi",
+      "driver_name": "Luigi Villoresi",
+      "constructor_id": "ferrari",
+      "laps": "67",
+      "status": "Throttle"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "mcalpine",
+      "driver_name": "Kenneth McAlpine",
+      "constructor_id": "connaught",
+      "laps": "63",
+      "status": "Engine"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "schell",
+      "driver_name": "Harry Schell",
+      "constructor_id": "gordini",
+      "laps": "59",
+      "status": "Transmission"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "claes",
+      "driver_name": "Johnny Claes",
+      "constructor_id": "connaught",
+      "laps": "52",
+      "status": "Not classified"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "fangio",
+      "driver_name": "Juan Fangio",
+      "constructor_id": "maserati",
+      "laps": "36",
+      "status": "Axle"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "mieres",
+      "driver_name": "Roberto Mieres",
+      "constructor_id": "gordini",
+      "laps": "28",
+      "status": "Transmission"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "gonzalez",
+      "driver_name": "José Froilán González",
+      "constructor_id": "maserati",
+      "laps": "22",
+      "status": "Axle"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "wharton",
+      "driver_name": "Ken Wharton",
+      "constructor_id": "cooper",
+      "laps": "19",
+      "status": "Physical"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "salvadori",
+      "driver_name": "Roy Salvadori",
+      "constructor_id": "connaught",
+      "laps": "14",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "38",
+      "driver_id": "macklin",
+      "driver_name": "Lance Macklin",
+      "constructor_id": "hwm",
+      "laps": "7",
+      "status": "Throttle"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Luigi Villoresi",
+      "constructor": "Ferrari",
+      "laps": "67",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Kenneth McAlpine",
+      "constructor": "Connaught-Lea-Francis",
+      "laps": "63",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Harry Schell",
+      "constructor": "Gordini",
+      "laps": "59",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "NC",
+      "number": "30",
+      "driver": "Johnny Claes",
+      "constructor": "Connaught-Lea-Francis",
+      "laps": "52",
+      "status_text": "Not Classified"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Juan Manuel Fangio",
+      "constructor": "Maserati",
+      "laps": "36",
+      "status_text": "Axle"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Roberto Mieres",
+      "constructor": "Gordini",
+      "laps": "28",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "José Froilán González",
+      "constructor": "Maserati",
+      "laps": "22",
+      "status_text": "Rear Axle"
+    },
+    {
+      "pos": "RET",
+      "number": "32",
+      "driver": "Ken Wharton",
+      "constructor": "Cooper-Bristol",
+      "laps": "19",
+      "status_text": "Physical"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Roy Salvadori",
+      "constructor": "Connaught-Lea-Francis",
+      "laps": "14",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "38",
+      "driver": "Lance Macklin",
+      "constructor": "HWM-Alta",
+      "laps": "7",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "DNS",
+      "number": "40",
+      "driver": "Fred Wacker",
+      "constructor": "Gordini",
+      "laps": "0",
+      "status_text": "Did not start"
+    }
+  ],
+  "shared_drives": [
+    {
+      "position": "3",
+      "car_number": "16",
+      "constructor": "Maserati",
+      "constructor_id": "maserati",
+      "total_points_car": 4.0,
+      "drivers": [
+        {
+          "driver_id": "gonzalez",
+          "driver_name": "José Froilán González",
+          "points_awarded": 2.0,
+          "laps": "89",
+          "status": "+1 Lap"
+        },
+        {
+          "driver_id": "bonetto",
+          "driver_name": "Felice Bonetto",
+          "points_awarded": 2.0,
+          "laps": "89",
+          "status": "+1 Lap"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1953_Dutch_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:59:13Z"
+}

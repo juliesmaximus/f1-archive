@@ -1,0 +1,521 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2009_Singapore_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:06:32Z",
+  "wikidata_qid": "Q172927",
+  "infobox": {
+    "date": "27 September 2009",
+    "pole_position": {
+      "drivers": [
+        "Lewis Hamilton"
+      ],
+      "time": "1:47.891"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Fernando Alonso"
+      ],
+      "time": "1:48.240",
+      "lap": "53",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Fernando Alonso"
+        ],
+        "time": "1:48.240",
+        "lap": "53"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "1‡",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "part 1": "1:46.977",
+      "part 2": "1:46.657",
+      "part 3": "1:47.891",
+      "grid": "1"
+    },
+    {
+      "pos": "2",
+      "no": "15",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull-Renault",
+      "part 1": "1:47.541",
+      "part 2": "1:46.362",
+      "part 3": "1:48.204",
+      "grid": "2"
+    },
+    {
+      "pos": "3",
+      "no": "16",
+      "driver": "Nico Rosberg",
+      "constructor": "Williams-Toyota",
+      "part 1": "1:47.390",
+      "part 2": "1:46.197",
+      "part 3": "1:48.348",
+      "grid": "3"
+    },
+    {
+      "pos": "4",
+      "no": "14",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "part 1": "1:47.646",
+      "part 2": "1:46.328",
+      "part 3": "1:48.722",
+      "grid": "4"
+    },
+    {
+      "pos": "5",
+      "no": "23",
+      "driver": "Rubens Barrichello",
+      "constructor": "Brawn-Mercedes",
+      "part 1": "1:47.397",
+      "part 2": "1:46.787",
+      "part 3": "1:48.828",
+      "grid": "9"
+    },
+    {
+      "pos": "6",
+      "no": "7",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "part 1": "1:47.757",
+      "part 2": "1:46.767",
+      "part 3": "1:49.054",
+      "grid": "5"
+    },
+    {
+      "pos": "7",
+      "no": "10",
+      "driver": "Timo Glock",
+      "constructor": "Toyota",
+      "part 1": "1:47.770",
+      "part 2": "1:46.707",
+      "part 3": "1:49.180",
+      "grid": "6"
+    },
+    {
+      "pos": "8",
+      "no": "6",
+      "driver": "Nick Heidfeld",
+      "constructor": "BMW Sauber",
+      "part 1": "1:47.347",
+      "part 2": "1:46.832",
+      "part 3": "1:49.307",
+      "grid": "20"
+    },
+    {
+      "pos": "9",
+      "no": "5",
+      "driver": "Robert Kubica",
+      "constructor": "BMW Sauber",
+      "part 1": "1:47.615",
+      "part 2": "1:46.813",
+      "part 3": "1:49.514",
+      "grid": "7"
+    },
+    {
+      "pos": "10",
+      "no": "2‡",
+      "driver": "Heikki Kovalainen",
+      "constructor": "McLaren-Mercedes",
+      "part 1": "1:47.542",
+      "part 2": "1:46.842",
+      "part 3": "1:49.778",
+      "grid": "8"
+    },
+    {
+      "pos": "11",
+      "no": "17",
+      "driver": "Kazuki Nakajima",
+      "constructor": "Williams-Toyota",
+      "part 1": "1:47.637",
+      "part 2": "1:47.013",
+      "part 3": "",
+      "grid": "10"
+    },
+    {
+      "pos": "12",
+      "no": "22",
+      "driver": "Jenson Button",
+      "constructor": "Brawn-Mercedes",
+      "part 1": "1:47.180",
+      "part 2": "1:47.141",
+      "part 3": "",
+      "grid": "11"
+    },
+    {
+      "pos": "13",
+      "no": "4‡",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "part 1": "1:47.293",
+      "part 2": "1:47.177",
+      "part 3": "",
+      "grid": "12"
+    },
+    {
+      "pos": "14",
+      "no": "12",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "part 1": "1:47.677",
+      "part 2": "1:47.369",
+      "part 3": "",
+      "grid": "13"
+    },
+    {
+      "pos": "15",
+      "no": "9",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "part 1": "1:47.690",
+      "part 2": "1:47.413",
+      "part 3": "",
+      "grid": "14"
+    },
+    {
+      "pos": "16",
+      "no": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "part 1": "1:48.231",
+      "part 2": "",
+      "part 3": "",
+      "grid": "15"
+    },
+    {
+      "pos": "17",
+      "no": "11",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "part 1": "1:48.340",
+      "part 2": "",
+      "part 3": "",
+      "grid": "16"
+    },
+    {
+      "pos": "18",
+      "no": "3‡",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Ferrari",
+      "part 1": "1:48.350",
+      "part 2": "",
+      "part 3": "",
+      "grid": "17"
+    },
+    {
+      "pos": "19",
+      "no": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Renault",
+      "part 1": "1:48.544",
+      "part 2": "",
+      "part 3": "",
+      "grid": "18"
+    },
+    {
+      "pos": "20",
+      "no": "21",
+      "driver": "Vitantonio Liuzzi",
+      "constructor": "Force India-Mercedes",
+      "part 1": "1:48.792",
+      "part 2": "",
+      "part 3": "",
+      "grid": "19"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "1‡",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "61",
+      "time/retired": "1:56:06.337",
+      "grid": "1",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "10",
+      "driver": "Timo Glock",
+      "constructor": "Toyota",
+      "laps": "61",
+      "time/retired": "+9.634",
+      "grid": "6",
+      "points": "8"
+    },
+    {
+      "pos": "3",
+      "no": "7",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "laps": "61",
+      "time/retired": "+16.624",
+      "grid": "5",
+      "points": "6"
+    },
+    {
+      "pos": "4",
+      "no": "15",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull-Renault",
+      "laps": "61",
+      "time/retired": "+20.621",
+      "grid": "2",
+      "points": "5"
+    },
+    {
+      "pos": "5",
+      "no": "22",
+      "driver": "Jenson Button",
+      "constructor": "Brawn-Mercedes",
+      "laps": "61",
+      "time/retired": "+30.015",
+      "grid": "11",
+      "points": "4"
+    },
+    {
+      "pos": "6",
+      "no": "23",
+      "driver": "Rubens Barrichello",
+      "constructor": "Brawn-Mercedes",
+      "laps": "61",
+      "time/retired": "+31.858",
+      "grid": "9",
+      "points": "3"
+    },
+    {
+      "pos": "7",
+      "no": "2‡",
+      "driver": "Heikki Kovalainen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "61",
+      "time/retired": "+36.157",
+      "grid": "8",
+      "points": "2"
+    },
+    {
+      "pos": "8",
+      "no": "5",
+      "driver": "Robert Kubica",
+      "constructor": "BMW Sauber",
+      "laps": "61",
+      "time/retired": "+55.054",
+      "grid": "7",
+      "points": "1"
+    },
+    {
+      "pos": "9",
+      "no": "17",
+      "driver": "Kazuki Nakajima",
+      "constructor": "Williams-Toyota",
+      "laps": "61",
+      "time/retired": "+56.054",
+      "grid": "10",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "4‡",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "laps": "61",
+      "time/retired": "+58.892",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "16",
+      "driver": "Nico Rosberg",
+      "constructor": "Williams-Toyota",
+      "laps": "61",
+      "time/retired": "+59.777",
+      "grid": "3",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "9",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "laps": "61",
+      "time/retired": "+1:13.009",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "3‡",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Ferrari",
+      "laps": "61",
+      "time/retired": "+1:19.890",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "14",
+      "no": "21",
+      "driver": "Vitantonio Liuzzi",
+      "constructor": "Force India-Mercedes",
+      "laps": "61",
+      "time/retired": "+1:33.502",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "11",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "47",
+      "time/retired": "Brakes",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "12",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "47",
+      "time/retired": "Gearbox",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "14",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "laps": "45",
+      "time/retired": "Brakes/accident",
+      "grid": "4",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "laps": "23",
+      "time/retired": "Collision damage",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "6",
+      "driver": "Nick Heidfeld",
+      "constructor": "BMW Sauber",
+      "laps": "19",
+      "time/retired": "Collision",
+      "grid": "PL",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Renault",
+      "laps": "3",
+      "time/retired": "Brakes",
+      "grid": "18",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Rubens Barrichello was given a five-place grid penalty for a gearbox change prior to qualifying."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Nick Heidfeld was excluded from the qualifying results for an underweight car. He has also had gearbox and engine change prior to race, and he started from the pit lane."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Nick Heidfeld started the race from the pit lane."
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "47",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "47",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "laps": "45",
+      "status_text": "Brakes/accident"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "laps": "23",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Nick Heidfeld",
+      "constructor": "BMW Sauber",
+      "laps": "19",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Renault",
+      "laps": "3",
+      "status_text": "Brakes"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "^1 – Rubens Barrichello was given a five-place grid penalty for a gearbox change prior to qualifying.",
+      "^2 – Nick Heidfeld was excluded from the qualifying results for an underweight car. He has also had gearbox and engine change prior to race, and he started from the pit lane.",
+      "1 2 3 \"Singapore GP Qualifying Results\" . formula1.com . Formula One Association. 26 September 2009. Archived from the original on 29 September 2009 . Retrieved 2009-09-26 .",
+      "↑ \"Singapore GP Grid\" . BBC Sport . BBC . 27 September 2009 . Retrieved 27 September 2009 ."
+    ],
+    "race": [
+      "^3 – Nick Heidfeld started the race from the pit lane.",
+      "1 2 \"Singapore GP Race Results\" . BBC Sport . BBC . 27 September 2009 . Retrieved 27 September 2009 ."
+    ]
+  }
+}

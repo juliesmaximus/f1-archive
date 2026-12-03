@@ -1,0 +1,139 @@
+{
+  "season": "2014",
+  "round": "11",
+  "race_name": "Hungarian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Lewis Hamilton failed to set a time in Q1 after his car caught fire due to a fuel leak."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 — Pastor Maldonado was imposed a five-place grid penalty for a gearbox change."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^6 — Lewis Hamilton and Kevin Magnussen started from pit lane after chassis changes."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "gutierrez",
+      "driver_name": "Esteban Gutiérrez",
+      "constructor_id": "sauber",
+      "laps": "32",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "kobayashi",
+      "driver_name": "Kamui Kobayashi",
+      "constructor_id": "caterham",
+      "laps": "24",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "force_india",
+      "laps": "22",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "force_india",
+      "laps": "14",
+      "status": "Accident"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "lotus_f1",
+      "laps": "10",
+      "status": "Accident"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "ericsson",
+      "driver_name": "Marcus Ericsson",
+      "constructor_id": "caterham",
+      "laps": "7",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Esteban Gutiérrez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "32",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Caterham-Renault",
+      "laps": "24",
+      "status_text": "Fuel system"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Sergio Pérez",
+      "constructor": "Force India-Mercedes",
+      "laps": "22",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Force India-Mercedes",
+      "laps": "14",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Lotus-Renault",
+      "laps": "10",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Marcus Ericsson",
+      "constructor": "Caterham-Renault",
+      "laps": "7",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2014_Hungarian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:11:03Z"
+}

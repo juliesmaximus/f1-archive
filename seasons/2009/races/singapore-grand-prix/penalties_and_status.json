@@ -1,0 +1,139 @@
+{
+  "season": "2009",
+  "round": "14",
+  "race_name": "Singapore Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Rubens Barrichello was given a five-place grid penalty for a gearbox change prior to qualifying."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Nick Heidfeld was excluded from the qualifying results for an underweight car. He has also had gearbox and engine change prior to race, and he started from the pit lane."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Nick Heidfeld started the race from the pit lane."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "alguersuari",
+      "driver_name": "Jaime Alguersuari",
+      "constructor_id": "toro_rosso",
+      "laps": "47",
+      "status": "Brakes"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "buemi",
+      "driver_name": "Sébastien Buemi",
+      "constructor_id": "toro_rosso",
+      "laps": "47",
+      "status": "Gearbox"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "red_bull",
+      "laps": "45",
+      "status": "Brakes"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "sutil",
+      "driver_name": "Adrian Sutil",
+      "constructor_id": "force_india",
+      "laps": "23",
+      "status": "Collision"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "heidfeld",
+      "driver_name": "Nick Heidfeld",
+      "constructor_id": "bmw_sauber",
+      "laps": "19",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "renault",
+      "laps": "3",
+      "status": "Brakes"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "47",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "47",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "laps": "45",
+      "status_text": "Brakes/accident"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "laps": "23",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Nick Heidfeld",
+      "constructor": "BMW Sauber",
+      "laps": "19",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Renault",
+      "laps": "3",
+      "status_text": "Brakes"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2009_Singapore_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:06:32Z"
+}

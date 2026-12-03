@@ -1,0 +1,398 @@
+{
+  "season": "1982",
+  "round": "5",
+  "race_name": "Belgian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Niki Lauda",
+      "number": "8",
+      "code": "DSQ",
+      "reason": "Underweight",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "10",
+      "position_text": "D",
+      "number": "8",
+      "driver_id": "lauda",
+      "driver_name": "Niki Lauda",
+      "constructor_id": "mclaren",
+      "laps": "70",
+      "status": "Disqualified"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "daly",
+      "driver_name": "Derek Daly",
+      "constructor_id": "williams",
+      "laps": "60",
+      "status": "Spun off"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "mass",
+      "driver_name": "Jochen Mass",
+      "constructor_id": "march",
+      "laps": "60",
+      "status": "Engine"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "prost",
+      "driver_name": "Alain Prost",
+      "constructor_id": "renault",
+      "laps": "59",
+      "status": "Spun off"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "patrese",
+      "driver_name": "Riccardo Patrese",
+      "constructor_id": "brabham",
+      "laps": "52",
+      "status": "Spun off"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "baldi",
+      "driver_name": "Mauro Baldi",
+      "constructor_id": "arrows",
+      "laps": "51",
+      "status": "Throttle"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "31",
+      "driver_id": "jarier",
+      "driver_name": "Jean-Pierre Jarier",
+      "constructor_id": "osella",
+      "laps": "37",
+      "status": "Broken wing"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "cesaris",
+      "driver_name": "Andrea de Cesaris",
+      "constructor_id": "alfa",
+      "laps": "34",
+      "status": "Gearbox"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "henton",
+      "driver_name": "Brian Henton",
+      "constructor_id": "tyrrell",
+      "laps": "33",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "alboreto",
+      "driver_name": "Michele Alboreto",
+      "constructor_id": "tyrrell",
+      "laps": "29",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "35",
+      "driver_id": "warwick",
+      "driver_name": "Derek Warwick",
+      "constructor_id": "toleman",
+      "laps": "29",
+      "status": "Transmission"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "36",
+      "driver_id": "fabi",
+      "driver_name": "Teo Fabi",
+      "constructor_id": "toleman",
+      "laps": "13",
+      "status": "Brakes"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "mansell",
+      "driver_name": "Nigel Mansell",
+      "constructor_id": "team_lotus",
+      "laps": "9",
+      "status": "Clutch"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "arnoux",
+      "driver_name": "René Arnoux",
+      "constructor_id": "renault",
+      "laps": "7",
+      "status": "Turbo"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "manfred_winkelhock",
+      "driver_name": "Manfred Winkelhock",
+      "constructor_id": "ats",
+      "laps": "0",
+      "status": "Clutch"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "giacomelli",
+      "driver_name": "Bruno Giacomelli",
+      "constructor_id": "alfa",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "salazar",
+      "driver_name": "Eliseo Salazar",
+      "constructor_id": "ats",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "27",
+      "position_text": "W",
+      "number": "28",
+      "driver_id": "pironi",
+      "driver_name": "Didier Pironi",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Withdrew"
+    },
+    {
+      "position": "28",
+      "position_text": "W",
+      "number": "27",
+      "driver_id": "gilles_villeneuve",
+      "driver_name": "Gilles Villeneuve",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "DSQ",
+      "number": "8",
+      "driver": "Niki Lauda",
+      "constructor": "McLaren-Ford",
+      "laps": "70",
+      "status_text": "Underweight"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Derek Daly",
+      "constructor": "Williams-Ford",
+      "laps": "60",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Jochen Mass",
+      "constructor": "March-Ford",
+      "laps": "60",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Alain Prost",
+      "constructor": "Renault",
+      "laps": "59",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Riccardo Patrese",
+      "constructor": "Brabham-BMW",
+      "laps": "52",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Mauro Baldi",
+      "constructor": "Arrows-Ford",
+      "laps": "51",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "RET",
+      "number": "31",
+      "driver": "Jean-Pierre Jarier",
+      "constructor": "Osella-Ford",
+      "laps": "37",
+      "status_text": "Broken Wing"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Alfa Romeo",
+      "laps": "34",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Brian Henton",
+      "constructor": "Tyrrell-Ford",
+      "laps": "33",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Michele Alboreto",
+      "constructor": "Tyrrell-Ford",
+      "laps": "29",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "35",
+      "driver": "Derek Warwick",
+      "constructor": "Toleman-Hart",
+      "laps": "29",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "36",
+      "driver": "Teo Fabi",
+      "constructor": "Toleman-Hart",
+      "laps": "13",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Nigel Mansell",
+      "constructor": "Lotus-Ford",
+      "laps": "9",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "René Arnoux",
+      "constructor": "Renault",
+      "laps": "7",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Manfred Winkelhock",
+      "constructor": "ATS-Ford",
+      "laps": "0",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Bruno Giacomelli",
+      "constructor": "Alfa Romeo",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Eliseo Salazar",
+      "constructor": "ATS-Ford",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DNS",
+      "number": "28",
+      "driver": "Didier Pironi",
+      "constructor": "Ferrari",
+      "laps": "",
+      "status_text": "Withdrew due to Villeneuve's death"
+    },
+    {
+      "pos": "DNS",
+      "number": "27",
+      "driver": "Gilles Villeneuve",
+      "constructor": "Ferrari",
+      "laps": "",
+      "status_text": "Fatal accident during qualifying"
+    },
+    {
+      "pos": "DNQ",
+      "number": "14",
+      "driver": "Roberto Guerrero",
+      "constructor": "Ensign-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "33",
+      "driver": "Jan Lammers",
+      "constructor": "Theodore-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "32",
+      "driver": "Riccardo Paletti",
+      "constructor": "Osella-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "19",
+      "driver": "Emilio de Villota",
+      "constructor": "March-Ford",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1982_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:15:02Z"
+}

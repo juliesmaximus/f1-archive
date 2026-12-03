@@ -1,0 +1,85 @@
+{
+  "season": "2019",
+  "round": "1",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "1 2 3 4 \"Formula 1 Rolex Australian Grand Prix 2019 – Qualifying\" . Formula1.com . 16 March 2019 . Retrieved 16 March 2019 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 3 \"Formula 1 Rolex Australian Grand Prix 2019 – Race Result\" . Formula1.com. 17 March 2019 . Retrieved 17 March 2019 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 \"Formula 1 Rolex Australian Grand Prix 2019 – Fastest Lap\" . Formula1.com. 1 April 2019 . Retrieved 1 April 2019 ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "haas",
+      "laps": "29",
+      "status": "Wheel"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "renault",
+      "laps": "28",
+      "status": "Damage"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "mclaren",
+      "laps": "9",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Haas-Ferrari",
+      "laps": "29",
+      "status_text": "Wheel"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Renault",
+      "laps": "28",
+      "status_text": "Accident damage"
+    },
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "McLaren-Renault",
+      "laps": "9",
+      "status_text": "Power unit"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2019_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:15:41Z"
+}

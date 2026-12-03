@@ -1,0 +1,131 @@
+{
+  "season": "2015",
+  "round": "13",
+  "race_name": "Singapore Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Will Stevens received a five-place grid penalty for an unscheduled gearbox change, but remained 19th due to Rossi's identical penalty."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Alexander Rossi received a five-place grid penalty for an unscheduled gearbox change."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Nico Hülkenberg was penalised with a three-place grid penalty at the Japanese Grand Prix for causing the collision with Massa."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "13",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "lotus_f1",
+      "laps": "59",
+      "status": "Tyre"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "mclaren",
+      "laps": "52",
+      "status": "Gearbox"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "33",
+      "status": "Gearbox"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "44",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mercedes",
+      "laps": "32",
+      "status": "Throttle"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "williams",
+      "laps": "30",
+      "status": "Gearbox"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "force_india",
+      "laps": "12",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Honda",
+      "laps": "52",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "McLaren-Honda",
+      "laps": "33",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "44",
+      "driver": "Lewis Hamilton",
+      "constructor": "Mercedes",
+      "laps": "32",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Felipe Massa",
+      "constructor": "Williams-Mercedes",
+      "laps": "30",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Force India-Mercedes",
+      "laps": "12",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2015_Singapore_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:12:20Z"
+}

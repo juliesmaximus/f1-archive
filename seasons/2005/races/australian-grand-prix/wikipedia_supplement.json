@@ -1,0 +1,538 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2005_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:02:09Z",
+  "wikidata_qid": "Q15066",
+  "infobox": {
+    "date": "6 March 2005",
+    "pole_position": {
+      "drivers": [
+        "Giancarlo Fisichella"
+      ],
+      "time": "3:01.460 (aggregate)"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Fernando Alonso"
+      ],
+      "time": "1:25.683",
+      "lap": "24",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Fernando Alonso"
+        ],
+        "time": "1:25.683",
+        "lap": "24"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "6",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Renault",
+      "q1": "1:33.171",
+      "q2": "1:28.289",
+      "total": "3:01.460",
+      "gap": "",
+      "grid": "1"
+    },
+    {
+      "pos": "2",
+      "no": "16",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "q1": "1:35.270",
+      "q2": "1:29.159",
+      "total": "3:04.429",
+      "gap": "+2.969",
+      "grid": "2"
+    },
+    {
+      "pos": "3",
+      "no": "7",
+      "driver": "Mark Webber",
+      "constructor": "Williams-BMW",
+      "q1": "1:36.717",
+      "q2": "1:28.279",
+      "total": "3:04.996",
+      "gap": "+3.536",
+      "grid": "3"
+    },
+    {
+      "pos": "4",
+      "no": "11",
+      "driver": "Jacques Villeneuve",
+      "constructor": "Sauber-Petronas",
+      "q1": "1:36.984",
+      "q2": "1:29.862",
+      "total": "3:06.846",
+      "gap": "+5.386",
+      "grid": "4"
+    },
+    {
+      "pos": "5",
+      "no": "14",
+      "driver": "David Coulthard",
+      "constructor": "Red Bull-Cosworth",
+      "q1": "1:38.320",
+      "q2": "1:28.892",
+      "total": "3:07.212",
+      "gap": "+5.752",
+      "grid": "5"
+    },
+    {
+      "pos": "6",
+      "no": "15",
+      "driver": "Christian Klien",
+      "constructor": "Red Bull-Cosworth",
+      "q1": "1:37.486",
+      "q2": "1:29.991",
+      "total": "3:07.477",
+      "gap": "+6.017",
+      "grid": "6"
+    },
+    {
+      "pos": "7",
+      "no": "8",
+      "driver": "Nick Heidfeld",
+      "constructor": "Williams-BMW",
+      "q1": "1:39.717",
+      "q2": "1:29.413",
+      "total": "3:09.130",
+      "gap": "+7.670",
+      "grid": "7"
+    },
+    {
+      "pos": "8",
+      "no": "3",
+      "driver": "Jenson Button",
+      "constructor": "BAR-Honda",
+      "q1": "1:41.512",
+      "q2": "1:30.616",
+      "total": "3:12.128",
+      "gap": "+10.668",
+      "grid": "8"
+    },
+    {
+      "pos": "9",
+      "no": "10",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "McLaren-Mercedes",
+      "q1": "1:45.325",
+      "q2": "1:29.320",
+      "total": "3:14.645",
+      "gap": "+13.185",
+      "grid": "9"
+    },
+    {
+      "pos": "10",
+      "no": "9",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "q1": "1:44.997",
+      "q2": "1:30.561",
+      "total": "3:15.558",
+      "gap": "+14.098",
+      "grid": "10"
+    },
+    {
+      "pos": "11",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "q1": "1:45.481",
+      "q2": "1:31.341",
+      "total": "3:16.822",
+      "gap": "+15.362",
+      "grid": "11"
+    },
+    {
+      "pos": "12",
+      "no": "19",
+      "driver": "Narain Karthikeyan",
+      "constructor": "Jordan-Toyota",
+      "q1": "1:44.357",
+      "q2": "1:32.735",
+      "total": "3:17.092",
+      "gap": "+15.632",
+      "grid": "12"
+    },
+    {
+      "pos": "13",
+      "no": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "q1": "1:47.708",
+      "q2": "1:29.758",
+      "total": "3:17.466",
+      "gap": "+16.006",
+      "grid": "13"
+    },
+    {
+      "pos": "14",
+      "no": "18",
+      "driver": "Tiago Monteiro",
+      "constructor": "Jordan-Toyota",
+      "q1": "1:46.846",
+      "q2": "1:33.483",
+      "total": "3:20.329",
+      "gap": "+18.869",
+      "grid": "14"
+    },
+    {
+      "pos": "15",
+      "no": "17",
+      "driver": "Ralf Schumacher",
+      "constructor": "Toyota",
+      "q1": "1:51.495",
+      "q2": "1:31.222",
+      "total": "3:22.717",
+      "gap": "+21.257",
+      "grid": "15"
+    },
+    {
+      "pos": "16",
+      "no": "20",
+      "driver": "Patrick Friesacher",
+      "constructor": "Minardi-Cosworth",
+      "q1": "1:50.864",
+      "q2": "1:37.499",
+      "total": "3:28.363",
+      "gap": "+26.903",
+      "grid": "16"
+    },
+    {
+      "pos": "17",
+      "no": "21",
+      "driver": "Christijan Albers",
+      "constructor": "Minardi-Cosworth",
+      "q1": "1:49.230",
+      "q2": "No time",
+      "total": "",
+      "gap": "",
+      "grid": "17"
+    },
+    {
+      "pos": "18",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "q1": "1:57.931",
+      "q2": "No time",
+      "total": "",
+      "gap": "",
+      "grid": "19"
+    },
+    {
+      "pos": "19",
+      "no": "4",
+      "driver": "Takuma Sato",
+      "constructor": "BAR-Honda",
+      "q1": "No time",
+      "q2": "No time",
+      "total": "",
+      "gap": "",
+      "grid": "20"
+    },
+    {
+      "pos": "20",
+      "no": "12",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "q1": "No time",
+      "q2": "No time",
+      "total": "",
+      "gap": "",
+      "grid": "18"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "6",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Renault",
+      "tyre": "M",
+      "laps": "57",
+      "time/retired": "1:24:17.336",
+      "grid": "1",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "57",
+      "time/retired": "+5.553",
+      "grid": "11",
+      "points": "8"
+    },
+    {
+      "pos": "3",
+      "no": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "tyre": "M",
+      "laps": "57",
+      "time/retired": "+6.712",
+      "grid": "13",
+      "points": "6"
+    },
+    {
+      "pos": "4",
+      "no": "14",
+      "driver": "David Coulthard",
+      "constructor": "Red Bull-Cosworth",
+      "tyre": "M",
+      "laps": "57",
+      "time/retired": "+16.131",
+      "grid": "5",
+      "points": "5"
+    },
+    {
+      "pos": "5",
+      "no": "7",
+      "driver": "Mark Webber",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "57",
+      "time/retired": "+16.908",
+      "grid": "3",
+      "points": "4"
+    },
+    {
+      "pos": "6",
+      "no": "10",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "M",
+      "laps": "57",
+      "time/retired": "+35.033",
+      "grid": "9",
+      "points": "3"
+    },
+    {
+      "pos": "7",
+      "no": "15",
+      "driver": "Christian Klien",
+      "constructor": "Red Bull-Cosworth",
+      "tyre": "M",
+      "laps": "57",
+      "time/retired": "+38.997",
+      "grid": "6",
+      "points": "2"
+    },
+    {
+      "pos": "8",
+      "no": "9",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "M",
+      "laps": "57",
+      "time/retired": "+39.633",
+      "grid": "PL",
+      "points": "1"
+    },
+    {
+      "pos": "9",
+      "no": "16",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "tyre": "M",
+      "laps": "57",
+      "time/retired": "+1:03.108",
+      "grid": "2",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "12",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "tyre": "M",
+      "laps": "57",
+      "time/retired": "+1:04.393",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "3",
+      "driver": "Jenson Button",
+      "constructor": "BAR-Honda",
+      "tyre": "M",
+      "laps": "56",
+      "time/retired": "Withdrawn",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "17",
+      "driver": "Ralf Schumacher",
+      "constructor": "Toyota",
+      "tyre": "M",
+      "laps": "56",
+      "time/retired": "+1 Lap",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "11",
+      "driver": "Jacques Villeneuve",
+      "constructor": "Sauber-Petronas",
+      "tyre": "M",
+      "laps": "56",
+      "time/retired": "+1 Lap",
+      "grid": "4",
+      "points": ""
+    },
+    {
+      "pos": "14",
+      "no": "4",
+      "driver": "Takuma Sato",
+      "constructor": "BAR-Honda",
+      "tyre": "M",
+      "laps": "55",
+      "time/retired": "Withdrawn",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "15",
+      "no": "19",
+      "driver": "Narain Karthikeyan",
+      "constructor": "Jordan-Toyota",
+      "tyre": "B",
+      "laps": "55",
+      "time/retired": "+2 Laps",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "16",
+      "no": "18",
+      "driver": "Tiago Monteiro",
+      "constructor": "Jordan-Toyota",
+      "tyre": "B",
+      "laps": "55",
+      "time/retired": "+2 Laps",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "17",
+      "no": "20",
+      "driver": "Patrick Friesacher",
+      "constructor": "Minardi-Cosworth",
+      "tyre": "B",
+      "laps": "53",
+      "time/retired": "+4 Laps",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "42",
+      "time/retired": "Collision damage",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "8",
+      "driver": "Nick Heidfeld",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "42",
+      "time/retired": "Collision",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "21",
+      "driver": "Christijan Albers",
+      "constructor": "Minardi-Cosworth",
+      "tyre": "B",
+      "laps": "16",
+      "time/retired": "Gearbox",
+      "grid": "17",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Michael Schumacher and Takuma Sato did not get time in Q2 after, having already received a 10-place grid penalty for an engine change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Felipe Massa did not get a time in Q2 with no time in the first session, there was no point setting one in the second."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^6 – Michael Schumacher and Takuma Sato received a 10-place grid penalty for engine changes."
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "laps": "42",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Nick Heidfeld",
+      "constructor": "Williams-BMW",
+      "laps": "42",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Christijan Albers",
+      "constructor": "Minardi-Cosworth",
+      "laps": "16",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "^1 – Takuma Sato did not get a time in Q1 after going out on a wet track.",
+      "^2 – Felipe Massa did not get a time in Q1 after abandoning the attempt after driving on dry tires on a wet track.",
+      "^3 – Christijan Albers did not get time in Q2 after as the red light turned red before he could get on the track.",
+      "^4 – Michael Schumacher and Takuma Sato did not get time in Q2 after, having already received a 10-place grid penalty for an engine change.",
+      "^5 – Felipe Massa did not get a time in Q2 with no time in the first session, there was no point setting one in the second.",
+      "^6 – Michael Schumacher and Takuma Sato received a 10-place grid penalty for engine changes."
+    ],
+    "race": [
+      "^1 – Kimi Räikkönen started the race from the pitlane."
+    ]
+  }
+}

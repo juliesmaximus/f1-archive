@@ -1,0 +1,252 @@
+{
+  "season": "1976",
+  "round": "10",
+  "race_name": "German Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Lella Lombardi",
+      "number": "37",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Henri Pescarolo",
+      "number": "38",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "merzario",
+      "driver_name": "Arturo Merzario",
+      "constructor_id": "wolf",
+      "laps": "3",
+      "status": "Brakes"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "brambilla",
+      "driver_name": "Vittorio Brambilla",
+      "constructor_id": "march",
+      "laps": "1",
+      "status": "Accident"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "depailler",
+      "driver_name": "Patrick Depailler",
+      "constructor_id": "tyrrell",
+      "laps": "0",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "reutemann",
+      "driver_name": "Carlos Reutemann",
+      "constructor_id": "brabham-alfa_romeo",
+      "laps": "0",
+      "status": "Fuel system"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "peterson",
+      "driver_name": "Ronnie Peterson",
+      "constructor_id": "march",
+      "laps": "0",
+      "status": "Accident"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "34",
+      "driver_id": "stuck",
+      "driver_name": "Hans-Joachim Stuck",
+      "constructor_id": "march",
+      "laps": "0",
+      "status": "Clutch"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "laffite",
+      "driver_name": "Jacques Laffite",
+      "constructor_id": "ligier",
+      "laps": "0",
+      "status": "Gearbox"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "amon",
+      "driver_name": "Chris Amon",
+      "constructor_id": "ensign",
+      "laps": "0",
+      "status": "Retired"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "lauda",
+      "driver_name": "Niki Lauda",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Accident"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "lunger",
+      "driver_name": "Brett Lunger",
+      "constructor_id": "surtees",
+      "laps": "0",
+      "status": "Accident"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "ertl",
+      "driver_name": "Harald Ertl",
+      "constructor_id": "hesketh",
+      "laps": "0",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Arturo Merzario",
+      "constructor": "Wolf-Williams-Ford",
+      "laps": "3",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Vittorio Brambilla",
+      "constructor": "March-Ford",
+      "laps": "1",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Patrick Depailler",
+      "constructor": "Tyrrell-Ford",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Carlos Reutemann",
+      "constructor": "Brabham-Alfa Romeo",
+      "laps": "0",
+      "status_text": "Fuel System"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Ronnie Peterson",
+      "constructor": "March-Ford",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "34",
+      "driver": "Hans Joachim Stuck",
+      "constructor": "March-Ford",
+      "laps": "0",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Jacques Laffite",
+      "constructor": "Ligier-Matra",
+      "laps": "0",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Chris Amon",
+      "constructor": "Ensign-Ford",
+      "laps": "(1)",
+      "status_text": "Withdrew after first race"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Niki Lauda",
+      "constructor": "Ferrari",
+      "laps": "(1)",
+      "status_text": "Accident in first race"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Brett Lunger",
+      "constructor": "Surtees-Ford",
+      "laps": "(1)",
+      "status_text": "Accident in first race"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Harald Ertl",
+      "constructor": "Hesketh-Ford",
+      "laps": "(1)",
+      "status_text": "Accident in first race"
+    },
+    {
+      "pos": "DNS",
+      "number": "36",
+      "driver": "Rolf Stommelen",
+      "constructor": "Brabham-Ford",
+      "laps": "",
+      "status_text": "Car seized by Police"
+    },
+    {
+      "pos": "DNQ",
+      "number": "37",
+      "driver": "Lella Lombardi",
+      "constructor": "Brabham-Ford",
+      "laps": "",
+      "status_text": "Car seized by Police"
+    },
+    {
+      "pos": "DNQ",
+      "number": "38",
+      "driver": "Henri Pescarolo",
+      "constructor": "Surtees-Ford",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1976_German_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:10:39Z"
+}

@@ -1,0 +1,274 @@
+{
+  "season": "1974",
+  "round": "8",
+  "race_name": "Dutch Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Vern Schuppan",
+      "number": "22",
+      "code": "DSQ",
+      "reason": "Illegal Tyre Change",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "D",
+      "number": "22",
+      "driver_id": "schuppan",
+      "driver_name": "Vern Schuppan",
+      "constructor_id": "ensign",
+      "laps": "69",
+      "status": "Disqualified"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "hulme",
+      "driver_name": "Denny Hulme",
+      "constructor_id": "mclaren",
+      "laps": "65",
+      "status": "Ignition"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "37",
+      "driver_id": "migault",
+      "driver_name": "François Migault",
+      "constructor_id": "brm",
+      "laps": "60",
+      "status": "Gearbox"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "merzario",
+      "driver_name": "Arturo Merzario",
+      "constructor_id": "iso_marlboro",
+      "laps": "54",
+      "status": "Gearbox"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "edwards",
+      "driver_name": "Guy Edwards",
+      "constructor_id": "lola",
+      "laps": "36",
+      "status": "Fuel system"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "jarier",
+      "driver_name": "Jean-Pierre Jarier",
+      "constructor_id": "shadow",
+      "laps": "28",
+      "status": "Clutch"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "beltoise",
+      "driver_name": "Jean-Pierre Beltoise",
+      "constructor_id": "brm",
+      "laps": "18",
+      "status": "Gearbox"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "hill",
+      "driver_name": "Graham Hill",
+      "constructor_id": "lola",
+      "laps": "16",
+      "status": "Gearbox"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "pescarolo",
+      "driver_name": "Henri Pescarolo",
+      "constructor_id": "brm",
+      "laps": "15",
+      "status": "Handling"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "mass",
+      "driver_name": "Jochen Mass",
+      "constructor_id": "surtees",
+      "laps": "8",
+      "status": "Transmission"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "hunt",
+      "driver_name": "James Hunt",
+      "constructor_id": "hesketh",
+      "laps": "2",
+      "status": "Collision"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "pryce",
+      "driver_name": "Tom Pryce",
+      "constructor_id": "shadow",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "stuck",
+      "driver_name": "Hans-Joachim Stuck",
+      "constructor_id": "march",
+      "laps": "0",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "DSQ",
+      "number": "22",
+      "driver": "Vern Schuppan",
+      "constructor": "Ensign-Ford",
+      "laps": "69",
+      "status_text": "Illegal Tyre Change"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Denny Hulme",
+      "constructor": "McLaren-Ford",
+      "laps": "65",
+      "status_text": "Ignition"
+    },
+    {
+      "pos": "RET",
+      "number": "37",
+      "driver": "François Migault",
+      "constructor": "BRM",
+      "laps": "60",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Arturo Merzario",
+      "constructor": "Iso-Marlboro-Ford",
+      "laps": "54",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Guy Edwards",
+      "constructor": "Lola-Ford",
+      "laps": "36",
+      "status_text": "Fuel System"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Jean-Pierre Jarier",
+      "constructor": "Shadow-Ford",
+      "laps": "28",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Jean-Pierre Beltoise",
+      "constructor": "BRM",
+      "laps": "18",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Graham Hill",
+      "constructor": "Lola-Ford",
+      "laps": "16",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Henri Pescarolo",
+      "constructor": "BRM",
+      "laps": "15",
+      "status_text": "Handling"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Jochen Mass",
+      "constructor": "Surtees-Ford",
+      "laps": "8",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "James Hunt",
+      "constructor": "Hesketh-Ford",
+      "laps": "2",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Tom Pryce",
+      "constructor": "Shadow-Ford",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Hans-Joachim Stuck",
+      "constructor": "March-Ford",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DNQ",
+      "number": "23",
+      "driver": "Tim Schenken",
+      "constructor": "Trojan-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "21",
+      "driver": "Gijs van Lennep",
+      "constructor": "Iso-Marlboro-Ford",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1974_Dutch_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:09:11Z"
+}

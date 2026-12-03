@@ -1,0 +1,280 @@
+{
+  "season": "1981",
+  "round": "15",
+  "race_name": "Caesars Palace Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Gilles Villeneuve",
+      "number": "27",
+      "code": "DSQ",
+      "reason": "Improper Grid Formation",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "13",
+      "number": "4",
+      "driver_id": "alboreto",
+      "driver_name": "Michele Alboreto",
+      "constructor_id": "tyrrell",
+      "laps": "67",
+      "status": "Engine"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "salazar",
+      "driver_name": "Eliseo Salazar",
+      "constructor_id": "ensign",
+      "laps": "61",
+      "status": "Not classified"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "36",
+      "driver_id": "warwick",
+      "driver_name": "Derek Warwick",
+      "constructor_id": "toleman",
+      "laps": "43",
+      "status": "Gearbox"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "mario_andretti",
+      "driver_name": "Mario Andretti",
+      "constructor_id": "alfa",
+      "laps": "29",
+      "status": "Suspension"
+    },
+    {
+      "position": "17",
+      "position_text": "D",
+      "number": "27",
+      "driver_id": "gilles_villeneuve",
+      "driver_name": "Gilles Villeneuve",
+      "constructor_id": "ferrari",
+      "laps": "22",
+      "status": "Disqualified"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "rebaque",
+      "driver_name": "Hector Rebaque",
+      "constructor_id": "brabham",
+      "laps": "20",
+      "status": "Throttle"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "surer",
+      "driver_name": "Marc Surer",
+      "constructor_id": "theodore",
+      "laps": "19",
+      "status": "Suspension"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "cheever",
+      "driver_name": "Eddie Cheever",
+      "constructor_id": "tyrrell",
+      "laps": "10",
+      "status": "Engine"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "arnoux",
+      "driver_name": "René Arnoux",
+      "constructor_id": "renault",
+      "laps": "10",
+      "status": "Electrical"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "tambay",
+      "driver_name": "Patrick Tambay",
+      "constructor_id": "ligier",
+      "laps": "2",
+      "status": "Accident"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "angelis",
+      "driver_name": "Elio de Angelis",
+      "constructor_id": "team_lotus",
+      "laps": "2",
+      "status": "Water leak"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "jarier",
+      "driver_name": "Jean-Pierre Jarier",
+      "constructor_id": "osella",
+      "laps": "0",
+      "status": "Transmission"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "NC",
+      "number": "14",
+      "driver": "Eliseo Salazar",
+      "constructor": "Ensign-Ford",
+      "laps": "61",
+      "status_text": "+ 14 Laps"
+    },
+    {
+      "pos": "RET",
+      "number": "36",
+      "driver": "Derek Warwick",
+      "constructor": "Toleman-Hart",
+      "laps": "43",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Mario Andretti",
+      "constructor": "Alfa Romeo",
+      "laps": "29",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "DSQ",
+      "number": "27",
+      "driver": "Gilles Villeneuve",
+      "constructor": "Ferrari",
+      "laps": "22",
+      "status_text": "Improper Grid Formation"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Héctor Rebaque",
+      "constructor": "Brabham-Ford",
+      "laps": "20",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Marc Surer",
+      "constructor": "Theodore-Ford",
+      "laps": "19",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Eddie Cheever",
+      "constructor": "Tyrrell-Ford",
+      "laps": "10",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "René Arnoux",
+      "constructor": "Renault",
+      "laps": "10",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Patrick Tambay",
+      "constructor": "Ligier-Matra",
+      "laps": "2",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Elio de Angelis",
+      "constructor": "Lotus-Ford",
+      "laps": "2",
+      "status_text": "Water Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "32",
+      "driver": "Jean-Pierre Jarier",
+      "constructor": "Osella-Ford",
+      "laps": "0",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "DNQ",
+      "number": "9",
+      "driver": "Slim Borgudd",
+      "constructor": "ATS-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "21",
+      "driver": "Chico Serra",
+      "constructor": "Fittipaldi-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "17",
+      "driver": "Derek Daly",
+      "constructor": "March-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "30",
+      "driver": "Jacques Villeneuve",
+      "constructor": "Arrows-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "35",
+      "driver": "Brian Henton",
+      "constructor": "Toleman-Hart",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "31",
+      "driver": "Beppe Gabbiani",
+      "constructor": "Osella-Ford",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1981_Caesars_Palace_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:14:28Z"
+}

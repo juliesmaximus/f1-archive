@@ -1,0 +1,159 @@
+{
+  "season": "2026",
+  "round": "15",
+  "race_name": "Azerbaijan Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Carlos Sainz Jr. received a five-place grid penalty for failing to slow for yellow flags in Q3."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Fernando Alonso received a 30-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Sergio Pérez received a three-place grid penalty for impeding Oscar Piastri in Q1."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^d – Lance Stroll received a 20-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^a – Gabriel Bortoleto finished 13th on track, but received a post-race 10-second time penalty for overtaking under yellow flags."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "cadillac",
+      "laps": "49",
+      "status": "Retired"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "43",
+      "driver_id": "colapinto",
+      "driver_name": "Franco Colapinto",
+      "constructor_id": "alpine",
+      "laps": "36",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alpine",
+      "laps": "35",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "35",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "29",
+      "status": "Retired"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "aston_martin",
+      "laps": "20",
+      "status": "Retired"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "7",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "43",
+      "driver": "Franco Colapinto",
+      "constructor": "Alpine-Mercedes",
+      "laps": "36",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Pierre Gasly",
+      "constructor": "Alpine-Mercedes",
+      "laps": "35",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Lando Norris",
+      "constructor": "McLaren-Mercedes",
+      "laps": "35",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Alexander Albon",
+      "constructor": "Atlassian Williams-Mercedes",
+      "laps": "29",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "Aston Martin Aramco-Honda",
+      "laps": "20",
+      "status_text": "Water pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Aston Martin Aramco-Honda",
+      "laps": "7",
+      "status_text": "Water pressure"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2026_Azerbaijan_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:23:40Z"
+}

@@ -1,0 +1,143 @@
+{
+  "season": "1957",
+  "round": "1",
+  "race_name": "Argentine Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "castellotti",
+      "driver_name": "Eugenio Castellotti",
+      "constructor_id": "ferrari",
+      "laps": "75",
+      "status": "Wheel"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "hawthorn",
+      "driver_name": "Mike Hawthorn",
+      "constructor_id": "ferrari",
+      "laps": "35",
+      "status": "Clutch"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "musso",
+      "driver_name": "Luigi Musso",
+      "constructor_id": "ferrari",
+      "laps": "31",
+      "status": "Clutch"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "collins",
+      "driver_name": "Peter Collins",
+      "constructor_id": "ferrari",
+      "laps": "26",
+      "status": "Clutch"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Eugenio Castellotti",
+      "constructor": "Ferrari",
+      "laps": "75",
+      "status_text": "Wheel"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Mike Hawthorn",
+      "constructor": "Ferrari",
+      "laps": "35",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Luigi Musso",
+      "constructor": "Ferrari",
+      "laps": "31",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Peter Collins",
+      "constructor": "Ferrari",
+      "laps": "26",
+      "status_text": "Clutch"
+    }
+  ],
+  "shared_drives": [
+    {
+      "position": "5",
+      "car_number": "20",
+      "constructor": "Ferrari",
+      "constructor_id": "ferrari",
+      "total_points_car": 2.0,
+      "drivers": [
+        {
+          "driver_id": "portago",
+          "driver_name": "Alfonso de Portago",
+          "points_awarded": 1.0,
+          "laps": "98",
+          "status": "+2 Laps"
+        },
+        {
+          "driver_id": "gonzalez",
+          "driver_name": "José Froilán González",
+          "points_awarded": 1.0,
+          "laps": "98",
+          "status": "+2 Laps"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "6",
+      "car_number": "18",
+      "constructor": "Ferrari",
+      "constructor_id": "ferrari",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "trips",
+          "driver_name": "Wolfgang von Trips",
+          "points_awarded": 0.0,
+          "laps": "98",
+          "status": "+2 Laps"
+        },
+        {
+          "driver_id": "collins",
+          "driver_name": "Peter Collins",
+          "points_awarded": 0.0,
+          "laps": "98",
+          "status": "+2 Laps"
+        },
+        {
+          "driver_id": "perdisa",
+          "driver_name": "Cesare Perdisa",
+          "points_awarded": 0.0,
+          "laps": "98",
+          "status": "+2 Laps"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1957_Argentine_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:00:17Z"
+}

@@ -1,0 +1,227 @@
+{
+  "season": "2001",
+  "round": "6",
+  "race_name": "Austrian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Jarno Trulli was disqualified from the Grand Prix for passing a red light at the exit of the pit lane ."
+    },
+    {
+      "session": "race",
+      "driver": "Jarno Trulli",
+      "number": "12",
+      "code": "DSQ",
+      "reason": "Exited pits under red light",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "benetton",
+      "laps": "60",
+      "status": "Engine"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "rosa",
+      "driver_name": "Pedro de la Rosa",
+      "constructor_id": "jaguar",
+      "laps": "48",
+      "status": "Transmission"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "montoya",
+      "driver_name": "Juan Pablo Montoya",
+      "constructor_id": "williams",
+      "laps": "41",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "minardi",
+      "laps": "38",
+      "status": "Gearbox"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "marques",
+      "driver_name": "Tarso Marques",
+      "constructor_id": "minardi",
+      "laps": "25",
+      "status": "Gearbox"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "bernoldi",
+      "driver_name": "Enrique Bernoldi",
+      "constructor_id": "arrows",
+      "laps": "17",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "18",
+      "position_text": "D",
+      "number": "12",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "jordan",
+      "laps": "14",
+      "status": "Disqualified"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "ralf_schumacher",
+      "driver_name": "Ralf Schumacher",
+      "constructor_id": "williams",
+      "laps": "10",
+      "status": "Brakes"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "fisichella",
+      "driver_name": "Giancarlo Fisichella",
+      "constructor_id": "benetton",
+      "laps": "3",
+      "status": "Engine"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "hakkinen",
+      "driver_name": "Mika Häkkinen",
+      "constructor_id": "mclaren",
+      "laps": "1",
+      "status": "Transmission"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "frentzen",
+      "driver_name": "Heinz-Harald Frentzen",
+      "constructor_id": "jordan",
+      "laps": "0",
+      "status": "Gearbox"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Jenson Button",
+      "constructor": "Benetton-Renault",
+      "laps": "60",
+      "status_text": "Engine/Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "48",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "laps": "41",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Fernando Alonso",
+      "constructor": "Minardi-European",
+      "laps": "38",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Tarso Marques",
+      "constructor": "Minardi-European",
+      "laps": "25",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Asiatech",
+      "laps": "17",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "laps": "10",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Benetton-Renault",
+      "laps": "3",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "1",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Jordan-Honda",
+      "laps": "0",
+      "status_text": "Gearbox/Stalled"
+    },
+    {
+      "pos": "DSQ",
+      "number": "12",
+      "driver": "Jarno Trulli",
+      "constructor": "Jordan-Honda",
+      "laps": "14",
+      "status_text": "Exited pits under red light"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2001_Austrian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T07:58:46Z"
+}

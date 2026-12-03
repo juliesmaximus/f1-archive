@@ -1,0 +1,93 @@
+{
+  "season": "2016",
+  "round": "4",
+  "race_name": "Russian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Sebastian Vettel received a five place grid penalty for an unscheduled gearbox change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "toro_rosso",
+      "laps": "33",
+      "status": "Power Unit"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "vettel",
+      "driver_name": "Sebastian Vettel",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "force_india",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "88",
+      "driver_id": "haryanto",
+      "driver_name": "Rio Haryanto",
+      "constructor_id": "manor",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Max Verstappen",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "33",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Sebastian Vettel",
+      "constructor": "Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Force India-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "88",
+      "driver": "Rio Haryanto",
+      "constructor": "MRT-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2016_Russian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:13:21Z"
+}

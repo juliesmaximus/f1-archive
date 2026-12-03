@@ -1,0 +1,591 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2011_Monaco_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:08:25Z",
+  "wikidata_qid": "Q171383",
+  "infobox": {
+    "date": "29 May 2011",
+    "pole_position": {
+      "drivers": [
+        "Sebastian Vettel"
+      ],
+      "time": "1:13.556"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Mark Webber"
+      ],
+      "time": "1:16.234",
+      "lap": "78",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Mark Webber"
+        ],
+        "time": "1:16.234",
+        "lap": "78"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "1",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull Racing-Renault",
+      "part 1": "1:15.606",
+      "part 2": "1:14.277",
+      "part 3": "1:13.556",
+      "grid": "1"
+    },
+    {
+      "pos": "2",
+      "no": "4",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Mercedes",
+      "part 1": "1:15.397",
+      "part 2": "1:14.545",
+      "part 3": "1:13.997",
+      "grid": "2"
+    },
+    {
+      "pos": "3",
+      "no": "2",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull Racing-Renault",
+      "part 1": "1:16.087",
+      "part 2": "1:14.742",
+      "part 3": "1:14.019",
+      "grid": "3"
+    },
+    {
+      "pos": "4",
+      "no": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Ferrari",
+      "part 1": "1:16.051",
+      "part 2": "1:14.569",
+      "part 3": "1:14.483",
+      "grid": "4"
+    },
+    {
+      "pos": "5",
+      "no": "7",
+      "driver": "Michael Schumacher",
+      "constructor": "Mercedes",
+      "part 1": "1:16.092",
+      "part 2": "1:14.981",
+      "part 3": "1:14.682",
+      "grid": "5"
+    },
+    {
+      "pos": "6",
+      "no": "6",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "part 1": "1:16.309",
+      "part 2": "1:14.648",
+      "part 3": "1:14.877",
+      "grid": "6"
+    },
+    {
+      "pos": "7",
+      "no": "8",
+      "driver": "Nico Rosberg",
+      "constructor": "Mercedes",
+      "part 1": "1:15.858",
+      "part 2": "1:14.741",
+      "part 3": "1:15.766",
+      "grid": "7"
+    },
+    {
+      "pos": "8",
+      "no": "12",
+      "driver": "Pastor Maldonado",
+      "constructor": "Williams-Cosworth",
+      "part 1": "1:15.819",
+      "part 2": "1:15.545",
+      "part 3": "1:16.528",
+      "grid": "8"
+    },
+    {
+      "pos": "9",
+      "no": "3",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "part 1": "1:15.207",
+      "part 2": "1:14.275",
+      "part 3": "no time",
+      "grid": "9"
+    },
+    {
+      "pos": "10",
+      "no": "17",
+      "driver": "Sergio Pérez",
+      "constructor": "Sauber-Ferrari",
+      "part 1": "1:15.918",
+      "part 2": "1:15.482",
+      "part 3": "no time",
+      "grid": "DNS"
+    },
+    {
+      "pos": "11",
+      "no": "10",
+      "driver": "Vitaly Petrov",
+      "constructor": "Renault",
+      "part 1": "1:16.378",
+      "part 2": "1:15.815",
+      "part 3": "",
+      "grid": "10"
+    },
+    {
+      "pos": "12",
+      "no": "11",
+      "driver": "Rubens Barrichello",
+      "constructor": "Williams-Cosworth",
+      "part 1": "1:16.616",
+      "part 2": "1:15.826",
+      "part 3": "",
+      "grid": "11"
+    },
+    {
+      "pos": "13",
+      "no": "16",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Sauber-Ferrari",
+      "part 1": "1:16.513",
+      "part 2": "1:15.973",
+      "part 3": "",
+      "grid": "12"
+    },
+    {
+      "pos": "14",
+      "no": "15",
+      "driver": "Paul di Resta",
+      "constructor": "Force India-Mercedes",
+      "part 1": "1:16.813",
+      "part 2": "1:16.118",
+      "part 3": "",
+      "grid": "13"
+    },
+    {
+      "pos": "15",
+      "no": "14",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "part 1": "1:16.600",
+      "part 2": "1:16.121",
+      "part 3": "",
+      "grid": "14"
+    },
+    {
+      "pos": "16",
+      "no": "9",
+      "driver": "Nick Heidfeld",
+      "constructor": "Renault",
+      "part 1": "1:16.681",
+      "part 2": "1:16.214",
+      "part 3": "",
+      "grid": "15"
+    },
+    {
+      "pos": "17",
+      "no": "18",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "part 1": "1:16.358",
+      "part 2": "1:16.300",
+      "part 3": "",
+      "grid": "16"
+    },
+    {
+      "pos": "18",
+      "no": "20",
+      "driver": "Heikki Kovalainen",
+      "constructor": "Lotus-Renault",
+      "part 1": "1:17.343",
+      "part 2": "",
+      "part 3": "",
+      "grid": "17"
+    },
+    {
+      "pos": "19",
+      "no": "21",
+      "driver": "Jarno Trulli",
+      "constructor": "Lotus-Renault",
+      "part 1": "1:17.381",
+      "part 2": "",
+      "part 3": "",
+      "grid": "18"
+    },
+    {
+      "pos": "20",
+      "no": "19",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "part 1": "1:17.820",
+      "part 2": "",
+      "part 3": "",
+      "grid": "19"
+    },
+    {
+      "pos": "21",
+      "no": "24",
+      "driver": "Timo Glock",
+      "constructor": "Virgin-Cosworth",
+      "part 1": "1:17.914",
+      "part 2": "",
+      "part 3": "",
+      "grid": "20"
+    },
+    {
+      "pos": "22",
+      "no": "25",
+      "driver": "Jérôme d'Ambrosio",
+      "constructor": "Virgin-Cosworth",
+      "part 1": "1:18.736",
+      "part 2": "",
+      "part 3": "",
+      "grid": "21"
+    },
+    {
+      "pos": "23",
+      "no": "22",
+      "driver": "Narain Karthikeyan",
+      "constructor": "HRT-Cosworth",
+      "part 1": "no time",
+      "part 2": "",
+      "part 3": "",
+      "grid": "22"
+    },
+    {
+      "pos": "24",
+      "no": "23",
+      "driver": "Vitantonio Liuzzi",
+      "constructor": "HRT-Cosworth",
+      "part 1": "no time",
+      "part 2": "",
+      "part 3": "",
+      "grid": "23"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "1",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull Racing-Renault",
+      "laps": "78",
+      "time/retired": "2:09:38.373",
+      "grid": "1",
+      "points": "25"
+    },
+    {
+      "pos": "2",
+      "no": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Ferrari",
+      "laps": "78",
+      "time/retired": "+1.138",
+      "grid": "4",
+      "points": "18"
+    },
+    {
+      "pos": "3",
+      "no": "4",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Mercedes",
+      "laps": "78",
+      "time/retired": "+2.378",
+      "grid": "2",
+      "points": "15"
+    },
+    {
+      "pos": "4",
+      "no": "2",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull Racing-Renault",
+      "laps": "78",
+      "time/retired": "+23.101",
+      "grid": "3",
+      "points": "12"
+    },
+    {
+      "pos": "5",
+      "no": "16",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Sauber-Ferrari",
+      "laps": "78",
+      "time/retired": "+26.916",
+      "grid": "12",
+      "points": "10"
+    },
+    {
+      "pos": "6",
+      "no": "3",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "78",
+      "time/retired": "+47.210",
+      "grid": "9",
+      "points": "8"
+    },
+    {
+      "pos": "7",
+      "no": "14",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "laps": "77",
+      "time/retired": "+1 Lap",
+      "grid": "14",
+      "points": "6"
+    },
+    {
+      "pos": "8",
+      "no": "9",
+      "driver": "Nick Heidfeld",
+      "constructor": "Renault",
+      "laps": "77",
+      "time/retired": "+1 Lap",
+      "grid": "15",
+      "points": "4"
+    },
+    {
+      "pos": "9",
+      "no": "11",
+      "driver": "Rubens Barrichello",
+      "constructor": "Williams-Cosworth",
+      "laps": "77",
+      "time/retired": "+1 Lap",
+      "grid": "11",
+      "points": "2"
+    },
+    {
+      "pos": "10",
+      "no": "18",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "77",
+      "time/retired": "+1 Lap",
+      "grid": "16",
+      "points": "1"
+    },
+    {
+      "pos": "11",
+      "no": "8",
+      "driver": "Nico Rosberg",
+      "constructor": "Mercedes",
+      "laps": "76",
+      "time/retired": "+2 Laps",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "15",
+      "driver": "Paul di Resta",
+      "constructor": "Force India-Mercedes",
+      "laps": "76",
+      "time/retired": "+2 Laps",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "21",
+      "driver": "Jarno Trulli",
+      "constructor": "Lotus-Renault",
+      "laps": "76",
+      "time/retired": "+2 Laps",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "14",
+      "no": "20",
+      "driver": "Heikki Kovalainen",
+      "constructor": "Lotus-Renault",
+      "laps": "76",
+      "time/retired": "+2 Laps",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "15",
+      "no": "25",
+      "driver": "Jérôme d'Ambrosio",
+      "constructor": "Virgin-Cosworth",
+      "laps": "75",
+      "time/retired": "+3 Laps",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "16",
+      "no": "23",
+      "driver": "Vitantonio Liuzzi",
+      "constructor": "HRT-Cosworth",
+      "laps": "75",
+      "time/retired": "+3 Laps",
+      "grid": "23",
+      "points": ""
+    },
+    {
+      "pos": "17",
+      "no": "22",
+      "driver": "Narain Karthikeyan",
+      "constructor": "HRT-Cosworth",
+      "laps": "74",
+      "time/retired": "+4 Laps",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "18",
+      "no": "12",
+      "driver": "Pastor Maldonado",
+      "constructor": "Williams-Cosworth",
+      "laps": "73",
+      "time/retired": "Collision",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "10",
+      "driver": "Vitaly Petrov",
+      "constructor": "Renault",
+      "laps": "67",
+      "time/retired": "Collision",
+      "grid": "10",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "19",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "66",
+      "time/retired": "Collision",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "6",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "laps": "32",
+      "time/retired": "Collision",
+      "grid": "6",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "7",
+      "driver": "Michael Schumacher",
+      "constructor": "Mercedes",
+      "laps": "32",
+      "time/retired": "Fire",
+      "grid": "5",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "24",
+      "driver": "Timo Glock",
+      "constructor": "Virgin-Cosworth",
+      "laps": "30",
+      "time/retired": "Suspension",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "DNS",
+      "no": "17",
+      "driver": "Sergio Pérez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "0",
+      "time/retired": "Injured",
+      "grid": "–",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^ – Lewis Hamilton was given a 20-second penalty post-race, for causing an avoidable collision with Pastor Maldonado, but he didn't lose any place after receiving it."
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Vitaly Petrov",
+      "constructor": "Renault",
+      "laps": "67",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "66",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "laps": "32",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Michael Schumacher",
+      "constructor": "Mercedes",
+      "laps": "32",
+      "status_text": "Fire"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Timo Glock",
+      "constructor": "Virgin-Cosworth",
+      "laps": "30",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "DNS",
+      "number": "17",
+      "driver": "Sergio Pérez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "0",
+      "status_text": "Injured"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "^ – Lewis Hamilton had his only Q3 time of 1:15.280 deleted for cutting the chicane, demoting him from 7th to 9th on the grid. But despite making it into the top 10, he was allowed to choose whatever tyre he wanted to start on. [ citation needed ]",
+      "^ – Sergio Pérez was injured and deemed unfit for the race by doctors after crashing heavily at the Nouvelle Chicane in the final period of qualifying. Everyone else moved up one position on the grid to fill his place.",
+      "^ – Vitantonio Liuzzi and Narain Karthikeyan failed to set a lap time in qualifying after both cars were damaged in free practice. However, both cars set a practice time within the 107% standard during the final practice session, and the stewards allowed both drivers to race."
+    ],
+    "race": [
+      "Notes:",
+      "^ – Lewis Hamilton was given a 20-second penalty post-race, for causing an avoidable collision with Pastor Maldonado, but he didn't lose any place after receiving it.",
+      "^ – Pastor Maldonado crashed at Sainte Dévote on lap 73 after a collision with Lewis Hamilton, but he was classified as he had completed more than 90% of the winner's distance."
+    ]
+  }
+}

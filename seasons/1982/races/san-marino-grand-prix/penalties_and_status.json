@@ -1,0 +1,186 @@
+{
+  "season": "1982",
+  "round": "4",
+  "race_name": "San Marino Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Manfred Winkelhock",
+      "number": "9",
+      "code": "DSQ",
+      "reason": "Underweight",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "6",
+      "position_text": "D",
+      "number": "9",
+      "driver_id": "manfred_winkelhock",
+      "driver_name": "Manfred Winkelhock",
+      "constructor_id": "ats",
+      "laps": "54",
+      "status": "Disqualified"
+    },
+    {
+      "position": "7",
+      "position_text": "R",
+      "number": "36",
+      "driver_id": "fabi",
+      "driver_name": "Teo Fabi",
+      "constructor_id": "toleman",
+      "laps": "52",
+      "status": "Not classified"
+    },
+    {
+      "position": "8",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "arnoux",
+      "driver_name": "René Arnoux",
+      "constructor_id": "renault",
+      "laps": "44",
+      "status": "Turbo"
+    },
+    {
+      "position": "9",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "giacomelli",
+      "driver_name": "Bruno Giacomelli",
+      "constructor_id": "alfa",
+      "laps": "24",
+      "status": "Engine"
+    },
+    {
+      "position": "10",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "paletti",
+      "driver_name": "Riccardo Paletti",
+      "constructor_id": "osella",
+      "laps": "7",
+      "status": "Suspension"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "prost",
+      "driver_name": "Alain Prost",
+      "constructor_id": "renault",
+      "laps": "6",
+      "status": "Engine"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "cesaris",
+      "driver_name": "Andrea de Cesaris",
+      "constructor_id": "alfa",
+      "laps": "4",
+      "status": "Electrical"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "henton",
+      "driver_name": "Brian Henton",
+      "constructor_id": "tyrrell",
+      "laps": "0",
+      "status": "Transmission"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "35",
+      "driver_id": "warwick",
+      "driver_name": "Derek Warwick",
+      "constructor_id": "toleman",
+      "laps": "0",
+      "status": "Electrical"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "DSQ",
+      "number": "9",
+      "driver": "Manfred Winkelhock",
+      "constructor": "ATS-Ford",
+      "laps": "54",
+      "status_text": "Underweight"
+    },
+    {
+      "pos": "NC",
+      "number": "36",
+      "driver": "Teo Fabi",
+      "constructor": "Toleman-Hart",
+      "laps": "52",
+      "status_text": "+8 laps"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "René Arnoux",
+      "constructor": "Renault",
+      "laps": "44",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Bruno Giacomelli",
+      "constructor": "Alfa Romeo",
+      "laps": "24",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "32",
+      "driver": "Riccardo Paletti",
+      "constructor": "Osella-Ford",
+      "laps": "7",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Alain Prost",
+      "constructor": "Renault",
+      "laps": "6",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Alfa Romeo",
+      "laps": "4",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Brian Henton",
+      "constructor": "Tyrrell-Ford",
+      "laps": "0",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "35",
+      "driver": "Derek Warwick",
+      "constructor": "Toleman-Hart",
+      "laps": "0",
+      "status_text": "Electrical"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1982_San_Marino_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:15:36Z"
+}

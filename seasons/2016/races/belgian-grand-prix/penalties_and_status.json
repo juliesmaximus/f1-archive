@@ -1,0 +1,126 @@
+{
+  "season": "2016",
+  "round": "13",
+  "race_name": "Belgian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Esteban Gutiérrez received a five-place grid penalty for impeding Pascal Wehrlein during the final practice session on Saturday."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Marcus Ericsson was penalised 10 grid places for unscheduled power unit element changes."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Lewis Hamilton received a 60-place grid penalty after Mercedes opted to replace several elements on his power unit, then remove a seal from his gearbox."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Fernando Alonso received a 60-place grid penalty after McLaren opted to replace several elements on his power unit. As Alonso also failed to set a qualifying time, his participation in the race came at the stewards' discretion."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "renault",
+      "laps": "5",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "ericsson",
+      "driver_name": "Marcus Ericsson",
+      "constructor_id": "sauber",
+      "laps": "3",
+      "status": "Gearbox"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "toro_rosso",
+      "laps": "1",
+      "status": "Puncture"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "mclaren",
+      "laps": "1",
+      "status": "Collision damage"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "94",
+      "driver_id": "wehrlein",
+      "driver_name": "Pascal Wehrlein",
+      "constructor_id": "manor",
+      "laps": "0",
+      "status": "Collision damage"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Kevin Magnussen",
+      "constructor": "Renault",
+      "laps": "5",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Marcus Ericsson",
+      "constructor": "Sauber-Ferrari",
+      "laps": "3",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "1",
+      "status_text": "Puncture damage"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Honda",
+      "laps": "1",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "94",
+      "driver": "Pascal Wehrlein",
+      "constructor": "MRT-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2016_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:12:41Z"
+}

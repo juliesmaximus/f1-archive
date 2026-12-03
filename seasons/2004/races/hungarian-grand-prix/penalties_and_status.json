@@ -1,0 +1,116 @@
+{
+  "season": "2004",
+  "round": "13",
+  "race_name": "Hungarian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Multiple engine issues during practice, Sauber decided to save the Petronas engine and abort Massa's effort in the second qualifying session."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Felipe Massa received a 10-place grid penalty for an engine change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "pantano",
+      "driver_name": "Giorgio Pantano",
+      "constructor_id": "jordan",
+      "laps": "48",
+      "status": "Gearbox"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "renault",
+      "laps": "41",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "zonta",
+      "driver_name": "Ricardo Zonta",
+      "constructor_id": "toyota",
+      "laps": "31",
+      "status": "Electronics"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "sauber",
+      "laps": "21",
+      "status": "Brakes"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "mclaren",
+      "laps": "13",
+      "status": "Electrical"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Giorgio Pantano",
+      "constructor": "Jordan-Ford",
+      "laps": "48",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Jarno Trulli",
+      "constructor": "Renault",
+      "laps": "41",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Ricardo Zonta",
+      "constructor": "Toyota",
+      "laps": "31",
+      "status_text": "Electronics"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "laps": "21",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "13",
+      "status_text": "Electrical"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2004_Hungarian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:01:45Z"
+}

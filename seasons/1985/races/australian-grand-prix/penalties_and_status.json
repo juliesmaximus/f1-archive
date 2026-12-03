@@ -1,0 +1,330 @@
+{
+  "season": "1985",
+  "round": "16",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Elio de Angelis",
+      "number": "11",
+      "code": "DSQ",
+      "reason": "Illegal start",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "9",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "senna",
+      "driver_name": "Ayrton Senna",
+      "constructor_id": "team_lotus",
+      "laps": "62",
+      "status": "Engine"
+    },
+    {
+      "position": "10",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "alboreto",
+      "driver_name": "Michele Alboreto",
+      "constructor_id": "ferrari",
+      "laps": "61",
+      "status": "Transmission"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "lauda",
+      "driver_name": "Niki Lauda",
+      "constructor_id": "mclaren",
+      "laps": "57",
+      "status": "Accident"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "warwick",
+      "driver_name": "Derek Warwick",
+      "constructor_id": "renault",
+      "laps": "57",
+      "status": "Transmission"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "brundle",
+      "driver_name": "Martin Brundle",
+      "constructor_id": "tyrrell",
+      "laps": "49",
+      "status": "Not classified"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "surer",
+      "driver_name": "Marc Surer",
+      "constructor_id": "brabham",
+      "laps": "42",
+      "status": "Engine"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "patrese",
+      "driver_name": "Riccardo Patrese",
+      "constructor_id": "alfa",
+      "laps": "42",
+      "status": "Exhaust"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "fabi",
+      "driver_name": "Teo Fabi",
+      "constructor_id": "toleman",
+      "laps": "40",
+      "status": "Engine"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "boutsen",
+      "driver_name": "Thierry Boutsen",
+      "constructor_id": "arrows",
+      "laps": "37",
+      "status": "Oil leak"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "ghinzani",
+      "driver_name": "Piercarlo Ghinzani",
+      "constructor_id": "toleman",
+      "laps": "28",
+      "status": "Clutch"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "prost",
+      "driver_name": "Alain Prost",
+      "constructor_id": "mclaren",
+      "laps": "26",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "tambay",
+      "driver_name": "Patrick Tambay",
+      "constructor_id": "renault",
+      "laps": "20",
+      "status": "Transmission"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "jones",
+      "driver_name": "Alan Jones",
+      "constructor_id": "lola",
+      "laps": "20",
+      "status": "Electrical"
+    },
+    {
+      "position": "22",
+      "position_text": "D",
+      "number": "11",
+      "driver_id": "angelis",
+      "driver_name": "Elio de Angelis",
+      "constructor_id": "team_lotus",
+      "laps": "18",
+      "status": "Disqualified"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "piquet",
+      "driver_name": "Nelson Piquet",
+      "constructor_id": "brabham",
+      "laps": "14",
+      "status": "Heat shield fire"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "cheever",
+      "driver_name": "Eddie Cheever",
+      "constructor_id": "alfa",
+      "laps": "5",
+      "status": "Engine"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "mansell",
+      "driver_name": "Nigel Mansell",
+      "constructor_id": "williams",
+      "laps": "1",
+      "status": "Transmission"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Ayrton Senna",
+      "constructor": "Lotus-Renault",
+      "laps": "62",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Michele Alboreto",
+      "constructor": "Ferrari",
+      "laps": "61",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Niki Lauda",
+      "constructor": "McLaren-TAG",
+      "laps": "57",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Derek Warwick",
+      "constructor": "Renault",
+      "laps": "57",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "NC",
+      "number": "3",
+      "driver": "Martin Brundle",
+      "constructor": "Tyrrell-Renault",
+      "laps": "49",
+      "status_text": "+ 33 laps"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Marc Surer",
+      "constructor": "Brabham-BMW",
+      "laps": "42",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Riccardo Patrese",
+      "constructor": "Alfa Romeo",
+      "laps": "42",
+      "status_text": "Exhaust"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Teo Fabi",
+      "constructor": "Toleman-Hart",
+      "laps": "40",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Thierry Boutsen",
+      "constructor": "Arrows-BMW",
+      "laps": "37",
+      "status_text": "Oil Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Toleman-Hart",
+      "laps": "28",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Alain Prost",
+      "constructor": "McLaren-TAG",
+      "laps": "26",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Patrick Tambay",
+      "constructor": "Renault",
+      "laps": "20",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Alan Jones",
+      "constructor": "Lola-Hart",
+      "laps": "20",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "DSQ",
+      "number": "11",
+      "driver": "Elio de Angelis",
+      "constructor": "Lotus-Renault",
+      "laps": "18",
+      "status_text": "Illegal start"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Nelson Piquet",
+      "constructor": "Brabham-BMW",
+      "laps": "14",
+      "status_text": "Fire"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Eddie Cheever",
+      "constructor": "Alfa Romeo",
+      "laps": "5",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Nigel Mansell",
+      "constructor": "Williams-Honda",
+      "laps": "1",
+      "status_text": "Transmission"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1985_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:17:23Z"
+}

@@ -1,0 +1,121 @@
+{
+  "season": "2021",
+  "round": "14",
+  "race_name": "Italian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^a – Valtteri Bottas won the sprint, but he was required to start the race from the back of the grid for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^b – Pierre Gasly received a five-place grid penalty for an unscheduled gearbox change. He was also required to start the race from the back of the grid for exceeding his quota of power unit elements. He was then required to start the race from the pit lane for a new energy store specification."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Sergio Pérez finished third, but received a five-second time penalty for leaving the track and gaining an advantage."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "mazepin",
+      "driver_name": "Nikita Mazepin",
+      "constructor_id": "haas",
+      "laps": "41",
+      "status": "Power Unit"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "44",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mercedes",
+      "laps": "25",
+      "status": "Collision"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "red_bull",
+      "laps": "25",
+      "status": "Collision"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alphatauri",
+      "laps": "3",
+      "status": "Suspension"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "alphatauri",
+      "laps": "0",
+      "status": "Brakes"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Nikita Mazepin",
+      "constructor": "Haas-Ferrari",
+      "laps": "41",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "RET",
+      "number": "44",
+      "driver": "Lewis Hamilton",
+      "constructor": "Mercedes",
+      "laps": "25",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Max Verstappen",
+      "constructor": "Red Bull Racing-Honda",
+      "laps": "25",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Pierre Gasly",
+      "constructor": "AlphaTauri-Honda",
+      "laps": "3",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "DNS",
+      "number": "22",
+      "driver": "Yuki Tsunoda",
+      "constructor": "AlphaTauri-Honda",
+      "laps": "",
+      "status_text": "Brakes"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2021_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:17:59Z"
+}

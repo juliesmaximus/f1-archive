@@ -1,0 +1,57 @@
+{
+  "season": "2013",
+  "round": "12",
+  "race_name": "Italian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Adrian Sutil was given a three-place grid penalty for blocking Lewis Hamilton ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "vergne",
+      "driver_name": "Jean-Éric Vergne",
+      "constructor_id": "toro_rosso",
+      "laps": "14",
+      "status": "Transmission"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "resta",
+      "driver_name": "Paul di Resta",
+      "constructor_id": "force_india",
+      "laps": "0",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Jean-Éric Vergne",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "14",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Paul di Resta",
+      "constructor": "Force India–Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2013_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:10:12Z"
+}

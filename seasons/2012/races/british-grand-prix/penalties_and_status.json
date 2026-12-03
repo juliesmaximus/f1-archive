@@ -1,0 +1,90 @@
+{
+  "season": "2012",
+  "round": "9",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Nico Hülkenberg was given a five-place grid penalty for changing his gearbox."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Kamui Kobayashi was given a five-place grid penalty for causing an avoidable accident with Felipe Massa in Valencia ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Jean-Éric Vergne was given a ten-place grid penalty for causing an avoidable accident with Heikki Kovalainen in Valencia."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Charles Pic failed to set a lap time within 107% of the fastest lap time set in Q1. His entry into the race depended on an injunction from the race stewards. He received a five-place grid penalty for changing his gearbox, before being given permission to enter the race by the stewards, leaving him twenty-fourth overall."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "sauber",
+      "laps": "11",
+      "status": "Collision"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "resta",
+      "driver_name": "Paul di Resta",
+      "constructor_id": "force_india",
+      "laps": "2",
+      "status": "Collision"
+    },
+    {
+      "position": "24",
+      "position_text": "W",
+      "number": "21",
+      "driver_id": "petrov",
+      "driver_name": "Vitaly Petrov",
+      "constructor_id": "caterham",
+      "laps": "0",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Sergio Pérez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "11",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Paul di Resta",
+      "constructor": "Force India-Mercedes",
+      "laps": "2",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "DNS",
+      "number": "21",
+      "driver": "Vitaly Petrov",
+      "constructor": "Caterham-Renault",
+      "laps": "0",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2012_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:08:53Z"
+}

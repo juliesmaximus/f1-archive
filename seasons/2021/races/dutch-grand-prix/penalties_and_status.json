@@ -1,0 +1,72 @@
+{
+  "season": "2021",
+  "round": "13",
+  "race_name": "Dutch Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Nicholas Latifi received a five-place grid penalty for an unscheduled gearbox change. He was then required to start the race from the pit lane for a front wing change and nose assembly in parc fermé ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Sergio Pérez was required to start the race from the back of the grid for exceeding his quota of power unit elements. He was then required to start the race from the pit lane for a new energy store specification."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "63",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "constructor_id": "williams",
+      "laps": "69",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "alphatauri",
+      "laps": "48",
+      "status": "Power Unit"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "mazepin",
+      "driver_name": "Nikita Mazepin",
+      "constructor_id": "haas",
+      "laps": "41",
+      "status": "Hydraulics"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Yuki Tsunoda",
+      "constructor": "AlphaTauri-Honda",
+      "laps": "48",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Nikita Mazepin",
+      "constructor": "Haas-Ferrari",
+      "laps": "41",
+      "status_text": "Water leak"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2021_Dutch_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:17:47Z"
+}

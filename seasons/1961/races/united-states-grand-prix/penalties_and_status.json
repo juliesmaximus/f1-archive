@@ -1,0 +1,226 @@
+{
+  "season": "1961",
+  "round": "8",
+  "race_name": "United States Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "salvadori",
+      "driver_name": "Roy Salvadori",
+      "constructor_id": "cooper-climax",
+      "laps": "96",
+      "status": "Engine"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "hall",
+      "driver_name": "Jim Hall",
+      "constructor_id": "lotus-climax",
+      "laps": "76",
+      "status": "Fuel leak"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "ruby",
+      "driver_name": "Lloyd Ruby",
+      "constructor_id": "lotus-climax",
+      "laps": "76",
+      "status": "Magneto"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "moss",
+      "driver_name": "Stirling Moss",
+      "constructor_id": "lotus-climax",
+      "laps": "58",
+      "status": "Engine"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "jack_brabham",
+      "driver_name": "Jack Brabham",
+      "constructor_id": "cooper-climax",
+      "laps": "57",
+      "status": "Overheating"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "gregory",
+      "driver_name": "Masten Gregory",
+      "constructor_id": "lotus-climax",
+      "laps": "23",
+      "status": "Gearbox"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "60",
+      "driver_id": "hansgen",
+      "driver_name": "Walt Hansgen",
+      "constructor_id": "cooper-climax",
+      "laps": "14",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "surtees",
+      "driver_name": "John Surtees",
+      "constructor_id": "cooper-climax",
+      "laps": "0",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "23",
+      "driver_id": "ken_miles",
+      "driver_name": "Ken Miles",
+      "constructor_id": "lotus-climax",
+      "laps": "0",
+      "status": "Withdrew"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Roy Salvadori",
+      "constructor": "Cooper-Climax",
+      "laps": "96",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Jim Hall",
+      "constructor": "Lotus-Climax",
+      "laps": "76",
+      "status_text": "Fuel Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Lloyd Ruby",
+      "constructor": "Lotus-Climax",
+      "laps": "76",
+      "status_text": "Magneto"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Stirling Moss",
+      "constructor": "Lotus-Climax",
+      "laps": "58",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Jack Brabham",
+      "constructor": "Cooper-Climax",
+      "laps": "57",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Masten Gregory",
+      "constructor": "Lotus-Climax",
+      "laps": "23",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "60",
+      "driver": "Walt Hansgen",
+      "constructor": "Cooper-Climax",
+      "laps": "14",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "John Surtees",
+      "constructor": "Cooper-Climax",
+      "laps": "0",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "WD",
+      "number": "8",
+      "driver": "Phil Hill",
+      "constructor": "Ferrari",
+      "laps": "",
+      "status_text": "Team withdrew"
+    },
+    {
+      "pos": "WD",
+      "number": "9",
+      "driver": "Richie Ginther",
+      "constructor": "Ferrari",
+      "laps": "",
+      "status_text": "Team withdrew"
+    },
+    {
+      "pos": "WD",
+      "number": "10",
+      "driver": "Pedro Rodríguez",
+      "constructor": "Ferrari",
+      "laps": "",
+      "status_text": "Team withdrew"
+    },
+    {
+      "pos": "DNA",
+      "number": "23",
+      "driver": "Ken Miles",
+      "constructor": "Lotus-Climax",
+      "laps": "",
+      "status_text": "Not present"
+    }
+  ],
+  "shared_drives": [
+    {
+      "position": "11",
+      "car_number": "21",
+      "constructor": "Lotus-Climax",
+      "constructor_id": "lotus-climax",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "gregory",
+          "driver_name": "Masten Gregory",
+          "points_awarded": 0.0,
+          "laps": "92",
+          "status": "+8 Laps"
+        },
+        {
+          "driver_id": "gendebien",
+          "driver_name": "Olivier Gendebien",
+          "points_awarded": 0.0,
+          "laps": "92",
+          "status": "+8 Laps"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1961_United_States_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:02:06Z"
+}

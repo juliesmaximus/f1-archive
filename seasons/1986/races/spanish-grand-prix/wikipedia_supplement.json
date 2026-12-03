@@ -1,0 +1,687 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1986_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:18:56Z",
+  "wikidata_qid": "Q430999",
+  "infobox": {
+    "date": "13 April 1986",
+    "pole_position": {
+      "drivers": [
+        "Ayrton Senna"
+      ],
+      "time": "1:21.605"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Nigel Mansell"
+      ],
+      "time": "1:27.176",
+      "lap": "65",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Nigel Mansell"
+        ],
+        "time": "1:27.176",
+        "lap": "65"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "12",
+      "driver": "Ayrton Senna",
+      "constructor": "Lotus-Renault",
+      "q1": "1:21.605",
+      "q2": "1:21.924",
+      "gap": "—"
+    },
+    {
+      "pos": "2",
+      "no": "6",
+      "driver": "Nelson Piquet",
+      "constructor": "Williams-Honda",
+      "q1": "1:23.097",
+      "q2": "1:22.431",
+      "gap": "+0.826"
+    },
+    {
+      "pos": "3",
+      "no": "5",
+      "driver": "Nigel Mansell",
+      "constructor": "Williams-Honda",
+      "q1": "1:23.024",
+      "q2": "1:22.576",
+      "gap": "+0.971"
+    },
+    {
+      "pos": "4",
+      "no": "1",
+      "driver": "Alain Prost",
+      "constructor": "McLaren-TAG",
+      "q1": "1:23.702",
+      "q2": "1:22.886",
+      "gap": "+1.281"
+    },
+    {
+      "pos": "5",
+      "no": "2",
+      "driver": "Keke Rosberg",
+      "constructor": "McLaren-TAG",
+      "q1": "1:23.948",
+      "q2": "1:23.004",
+      "gap": "+1.399"
+    },
+    {
+      "pos": "6",
+      "no": "25",
+      "driver": "René Arnoux",
+      "constructor": "Ligier-Renault",
+      "q1": "1:24.566",
+      "q2": "1:24.274",
+      "gap": "+2.669"
+    },
+    {
+      "pos": "7",
+      "no": "20",
+      "driver": "Gerhard Berger",
+      "constructor": "Benetton-BMW",
+      "q1": "1:24.501",
+      "q2": "1:25.235",
+      "gap": "+2.896"
+    },
+    {
+      "pos": "8",
+      "no": "26",
+      "driver": "Jacques Laffite",
+      "constructor": "Ligier-Renault",
+      "q1": "1:24.817",
+      "q2": "1:25.863",
+      "gap": "+3.212"
+    },
+    {
+      "pos": "9",
+      "no": "19",
+      "driver": "Teo Fabi",
+      "constructor": "Benetton-BMW",
+      "q1": "1:25.052",
+      "q2": "1:26.196",
+      "gap": "+3.447"
+    },
+    {
+      "pos": "10",
+      "no": "11",
+      "driver": "Johnny Dumfries",
+      "constructor": "Lotus-Renault",
+      "q1": "1:29.093",
+      "q2": "1:25.107",
+      "gap": "+3.502"
+    },
+    {
+      "pos": "11",
+      "no": "28",
+      "driver": "Stefan Johansson",
+      "constructor": "Ferrari",
+      "q1": "1:25.466",
+      "q2": "1:25.655",
+      "gap": "+3.861"
+    },
+    {
+      "pos": "12",
+      "no": "3",
+      "driver": "Martin Brundle",
+      "constructor": "Tyrrell-Renault",
+      "q1": "1:25.831",
+      "q2": "1:41.631",
+      "gap": "+4.226"
+    },
+    {
+      "pos": "13",
+      "no": "27",
+      "driver": "Michele Alboreto",
+      "constructor": "Ferrari",
+      "q1": "1:26.554",
+      "q2": "1:26.094",
+      "gap": "+4.489"
+    },
+    {
+      "pos": "14",
+      "no": "7",
+      "driver": "Riccardo Patrese",
+      "constructor": "Brabham-BMW",
+      "q1": "1:26.231",
+      "q2": "1:29.911",
+      "gap": "+4.626"
+    },
+    {
+      "pos": "15",
+      "no": "8",
+      "driver": "Elio de Angelis",
+      "constructor": "Brabham-BMW",
+      "q1": "1:27.300",
+      "q2": "1:26.550",
+      "gap": "+4.945"
+    },
+    {
+      "pos": "16",
+      "no": "14",
+      "driver": "Jonathan Palmer",
+      "constructor": "Zakspeed",
+      "q1": "1:27.600",
+      "q2": "1:26.918",
+      "gap": "+5.313"
+    },
+    {
+      "pos": "17",
+      "no": "15",
+      "driver": "Alan Jones",
+      "constructor": "Lola-Hart",
+      "q1": "1:28.645",
+      "q2": "1:26.946",
+      "gap": "+5.341"
+    },
+    {
+      "pos": "18",
+      "no": "16",
+      "driver": "Patrick Tambay",
+      "constructor": "Lola-Hart",
+      "q1": "1:27.045",
+      "q2": "1:26.992",
+      "gap": "+5.387"
+    },
+    {
+      "pos": "19",
+      "no": "18",
+      "driver": "Thierry Boutsen",
+      "constructor": "Arrows-BMW",
+      "q1": "1:28.812",
+      "q2": "1:27.169",
+      "gap": "+5.564"
+    },
+    {
+      "pos": "20",
+      "no": "4",
+      "driver": "Philippe Streiff",
+      "constructor": "Tyrrell-Renault",
+      "q1": "1:27.637",
+      "q2": "1:28.086",
+      "gap": "+6.032"
+    },
+    {
+      "pos": "21",
+      "no": "21",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Osella-Alfa Romeo",
+      "q1": "1:28.894",
+      "q2": "1:28.423",
+      "gap": "+6.818"
+    },
+    {
+      "pos": "22",
+      "no": "17",
+      "driver": "Marc Surer",
+      "constructor": "Arrows-BMW",
+      "q1": "1:28.803",
+      "q2": "1:28.443",
+      "gap": "+6.838"
+    },
+    {
+      "pos": "23",
+      "no": "22",
+      "driver": "Christian Danner",
+      "constructor": "Osella-Alfa Romeo",
+      "q1": "1:29.046",
+      "q2": "",
+      "gap": "+7.441"
+    },
+    {
+      "pos": "24",
+      "no": "23",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Minardi-Motori Moderni",
+      "q1": "1:29.195",
+      "q2": "17:53.811",
+      "gap": "+7.590"
+    },
+    {
+      "pos": "25",
+      "no": "24",
+      "driver": "Alessandro Nannini",
+      "constructor": "Minardi-Motori Moderni",
+      "q1": "",
+      "q2": "1:30.062",
+      "gap": "+8.457"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "12",
+      "driver": "Ayrton Senna",
+      "constructor": "Lotus-Renault",
+      "tyre": "G",
+      "laps": "72",
+      "time/retired": "1:48:47.735",
+      "grid": "1",
+      "pts": "9"
+    },
+    {
+      "pos": "2",
+      "no": "5",
+      "driver": "Nigel Mansell",
+      "constructor": "Williams-Honda",
+      "tyre": "G",
+      "laps": "72",
+      "time/retired": "+ 0.014",
+      "grid": "3",
+      "pts": "6"
+    },
+    {
+      "pos": "3",
+      "no": "1",
+      "driver": "Alain Prost",
+      "constructor": "McLaren-TAG",
+      "tyre": "G",
+      "laps": "72",
+      "time/retired": "+ 21.552",
+      "grid": "4",
+      "pts": "4"
+    },
+    {
+      "pos": "4",
+      "no": "2",
+      "driver": "Keke Rosberg",
+      "constructor": "McLaren-TAG",
+      "tyre": "G",
+      "laps": "71",
+      "time/retired": "+ 1 lap",
+      "grid": "5",
+      "pts": "3"
+    },
+    {
+      "pos": "5",
+      "no": "19",
+      "driver": "Teo Fabi",
+      "constructor": "Benetton-BMW",
+      "tyre": "P",
+      "laps": "71",
+      "time/retired": "+ 1 lap",
+      "grid": "9",
+      "pts": "2"
+    },
+    {
+      "pos": "6",
+      "no": "20",
+      "driver": "Gerhard Berger",
+      "constructor": "Benetton-BMW",
+      "tyre": "P",
+      "laps": "71",
+      "time/retired": "+ 1 lap",
+      "grid": "7",
+      "pts": "1"
+    },
+    {
+      "pos": "7",
+      "no": "18",
+      "driver": "Thierry Boutsen",
+      "constructor": "Arrows-BMW",
+      "tyre": "G",
+      "laps": "68",
+      "time/retired": "+ 4 laps",
+      "grid": "19",
+      "pts": ""
+    },
+    {
+      "pos": "8",
+      "no": "16",
+      "driver": "Patrick Tambay",
+      "constructor": "Lola-Hart",
+      "tyre": "G",
+      "laps": "66",
+      "time/retired": "+ 6 laps",
+      "grid": "18",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "11",
+      "driver": "Johnny Dumfries",
+      "constructor": "Lotus-Renault",
+      "tyre": "G",
+      "laps": "52",
+      "time/retired": "Gearbox",
+      "grid": "10",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "3",
+      "driver": "Martin Brundle",
+      "constructor": "Tyrrell-Renault",
+      "tyre": "G",
+      "laps": "41",
+      "time/retired": "Engine",
+      "grid": "12",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "26",
+      "driver": "Jacques Laffite",
+      "constructor": "Ligier-Renault",
+      "tyre": "P",
+      "laps": "40",
+      "time/retired": "Halfshaft",
+      "grid": "8",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "17",
+      "driver": "Marc Surer",
+      "constructor": "Arrows-BMW",
+      "tyre": "G",
+      "laps": "39",
+      "time/retired": "Fuel system",
+      "grid": "22",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "6",
+      "driver": "Nelson Piquet",
+      "constructor": "Williams-Honda",
+      "tyre": "G",
+      "laps": "39",
+      "time/retired": "Engine",
+      "grid": "2",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "8",
+      "driver": "Elio de Angelis",
+      "constructor": "Brabham-BMW",
+      "tyre": "P",
+      "laps": "29",
+      "time/retired": "Gearbox",
+      "grid": "15",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "25",
+      "driver": "René Arnoux",
+      "constructor": "Ligier-Renault",
+      "tyre": "P",
+      "laps": "29",
+      "time/retired": "Halfshaft",
+      "grid": "6",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "27",
+      "driver": "Michele Alboreto",
+      "constructor": "Ferrari",
+      "tyre": "G",
+      "laps": "22",
+      "time/retired": "Wheel bearing",
+      "grid": "13",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "4",
+      "driver": "Philippe Streiff",
+      "constructor": "Tyrrell-Renault",
+      "tyre": "G",
+      "laps": "22",
+      "time/retired": "Engine",
+      "grid": "20",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "22",
+      "driver": "Christian Danner",
+      "constructor": "Osella-Alfa Romeo",
+      "tyre": "P",
+      "laps": "14",
+      "time/retired": "Engine",
+      "grid": "23",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "28",
+      "driver": "Stefan Johansson",
+      "constructor": "Ferrari",
+      "tyre": "G",
+      "laps": "11",
+      "time/retired": "Brakes",
+      "grid": "11",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "21",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Osella-Alfa Romeo",
+      "tyre": "P",
+      "laps": "10",
+      "time/retired": "Engine",
+      "grid": "21",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "7",
+      "driver": "Riccardo Patrese",
+      "constructor": "Brabham-BMW",
+      "tyre": "P",
+      "laps": "8",
+      "time/retired": "Gearbox",
+      "grid": "14",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "23",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Minardi-Motori Moderni",
+      "tyre": "P",
+      "laps": "1",
+      "time/retired": "Differential",
+      "grid": "24",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "14",
+      "driver": "Jonathan Palmer",
+      "constructor": "Zakspeed",
+      "tyre": "G",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "16",
+      "pts": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "15",
+      "driver": "Alan Jones",
+      "constructor": "Lola-Hart",
+      "tyre": "G",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "17",
+      "pts": ""
+    },
+    {
+      "pos": "DNS",
+      "no": "24",
+      "driver": "Alessandro Nannini",
+      "constructor": "Minardi-Motori Moderni",
+      "tyre": "P",
+      "laps": "0",
+      "time/retired": "Differential",
+      "grid": "25",
+      "pts": ""
+    }
+  ],
+  "penalties_and_dsq": [],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Johnny Dumfries",
+      "constructor": "Lotus-Renault",
+      "laps": "52",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Martin Brundle",
+      "constructor": "Tyrrell-Renault",
+      "laps": "41",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Jacques Laffite",
+      "constructor": "Ligier-Renault",
+      "laps": "40",
+      "status_text": "Halfshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Marc Surer",
+      "constructor": "Arrows-BMW",
+      "laps": "39",
+      "status_text": "Fuel system"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Nelson Piquet",
+      "constructor": "Williams-Honda",
+      "laps": "39",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Elio de Angelis",
+      "constructor": "Brabham-BMW",
+      "laps": "29",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "René Arnoux",
+      "constructor": "Ligier-Renault",
+      "laps": "29",
+      "status_text": "Halfshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Michele Alboreto",
+      "constructor": "Ferrari",
+      "laps": "22",
+      "status_text": "Wheel bearing"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Philippe Streiff",
+      "constructor": "Tyrrell-Renault",
+      "laps": "22",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Christian Danner",
+      "constructor": "Osella-Alfa Romeo",
+      "laps": "14",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Stefan Johansson",
+      "constructor": "Ferrari",
+      "laps": "11",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Osella-Alfa Romeo",
+      "laps": "10",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Riccardo Patrese",
+      "constructor": "Brabham-BMW",
+      "laps": "8",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Minardi-Motori Moderni",
+      "laps": "1",
+      "status_text": "Differential"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Jonathan Palmer",
+      "constructor": "Zakspeed",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Alan Jones",
+      "constructor": "Lola-Hart",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DNS",
+      "number": "24",
+      "driver": "Alessandro Nannini",
+      "constructor": "Minardi-Motori Moderni",
+      "laps": "0",
+      "status_text": "Differential"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [],
+    "race": [
+      "↑ \"1986 Spanish Grand Prix – Race Results & History\" . GPArchive.com . 13 April 1986 . Retrieved 26 November 2021 ."
+    ]
+  }
+}

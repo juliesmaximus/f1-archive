@@ -1,0 +1,203 @@
+{
+  "season": "2002",
+  "round": "3",
+  "race_name": "Brazilian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – The fastest qualifying lap times of Rubens Barrichello (1:13.919) and Takuma Sato (1:15.283) were cancelled because both drivers exited the pit lane when the red light was on during free practice. Their starting positions were unaffected by the penalties."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "10",
+      "position_text": "10",
+      "number": "11",
+      "driver_id": "villeneuve",
+      "driver_name": "Jacques Villeneuve",
+      "constructor_id": "bar",
+      "laps": "68",
+      "status": "Engine"
+    },
+    {
+      "position": "12",
+      "position_text": "12",
+      "number": "4",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "mclaren",
+      "laps": "67",
+      "status": "Wheel rim"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "heidfeld",
+      "driver_name": "Nick Heidfeld",
+      "constructor_id": "sauber",
+      "laps": "61",
+      "status": "Brakes"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "renault",
+      "laps": "60",
+      "status": "Engine"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "sauber",
+      "laps": "41",
+      "status": "Collision"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "mcnish",
+      "driver_name": "Allan McNish",
+      "constructor_id": "toyota",
+      "laps": "40",
+      "status": "Spun off"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "panis",
+      "driver_name": "Olivier Panis",
+      "constructor_id": "bar",
+      "laps": "25",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "frentzen",
+      "driver_name": "Heinz-Harald Frentzen",
+      "constructor_id": "arrows",
+      "laps": "25",
+      "status": "Suspension"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "bernoldi",
+      "driver_name": "Enrique Bernoldi",
+      "constructor_id": "arrows",
+      "laps": "19",
+      "status": "Suspension"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "constructor_id": "ferrari",
+      "laps": "16",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "fisichella",
+      "driver_name": "Giancarlo Fisichella",
+      "constructor_id": "jordan",
+      "laps": "6",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Nick Heidfeld",
+      "constructor": "Sauber-Petronas",
+      "laps": "61",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Jarno Trulli",
+      "constructor": "Renault",
+      "laps": "60",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "laps": "41",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Allan McNish",
+      "constructor": "Toyota",
+      "laps": "40",
+      "status_text": "Spin"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "laps": "25",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Arrows-Cosworth",
+      "laps": "25",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Cosworth",
+      "laps": "19",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "laps": "16",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Jordan-Honda",
+      "laps": "6",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2002_Brazilian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T07:59:43Z"
+}

@@ -1,0 +1,207 @@
+{
+  "season": "2023",
+  "round": "18",
+  "race_name": "United States Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Kevin Magnussen qualified 14th, but he was required to start the race from the pit lane as elements of different specifications from the ones originally used were installed on his car during parc fermé conditions."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Nico Hülkenberg qualified 16th, but he was required to start the race from the pit lane as elements of different specifications from the ones originally used were installed on his car during parc fermé conditions."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Fernando Alonso qualified 17th, but he was required to start the race from the pit lane as elements of different specifications from the ones originally used were installed on his car during parc fermé conditions."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^d – Lance Stroll qualified 19th, but he was required to start the race from the pit lane as elements of different specifications from the ones originally used were installed on his car during parc fermé conditions."
+    },
+    {
+      "session": "sprint_qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – George Russell received a three-place grid penalty for impeding Charles Leclerc in SQ1."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^a – George Russell finished seventh, but he received a five-second time penalty for leaving the track and gaining an advantage."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^b – Zhou Guanyu finished 16th, but he received a five-second time penalty for leaving the track and gaining an advantage."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Alexander Albon received a five-second time penalty for exceeding track limits. His final position was not affected by the penalty."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Lewis Hamilton and Charles Leclerc finished second and sixth, respectively, but were disqualified for having excessive wear on their rear skid blocks."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 \"Infringement - Car 16 - Technical non-compliance (Plank)\" (PDF) . FIA. Archived (PDF) from the original on November 6, 2023 . Retrieved November 6, 2023 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 \"Infringement - Car 44 - Technical non-compliance (Plank)\" (PDF) . FIA. Archived (PDF) from the original on October 24, 2023 . Retrieved November 6, 2023 ."
+    },
+    {
+      "session": "race",
+      "driver": "Lewis Hamilton",
+      "number": "44",
+      "code": "DSQ",
+      "reason": "Skid block",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Charles Leclerc",
+      "number": "16",
+      "code": "DSQ",
+      "reason": "Skid block",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "13",
+      "number": "24",
+      "driver_id": "zhou",
+      "driver_name": "Guanyu Zhou",
+      "constructor_id": "alfa",
+      "laps": "55",
+      "status": "Lapped"
+    },
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "haas",
+      "laps": "55",
+      "status": "Lapped"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "alphatauri",
+      "laps": "55",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "aston_martin",
+      "laps": "49",
+      "status": "Retired"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "81",
+      "driver_id": "piastri",
+      "driver_name": "Oscar Piastri",
+      "constructor_id": "mclaren",
+      "laps": "10",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "alpine",
+      "laps": "6",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "19",
+      "number": "44",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mercedes",
+      "laps": "56",
+      "status": "Disqualified"
+    },
+    {
+      "position": "20",
+      "position_text": "20",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "ferrari",
+      "laps": "56",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "Aston Martin Aramco-Mercedes",
+      "laps": "49",
+      "status_text": "Undertray"
+    },
+    {
+      "pos": "RET",
+      "number": "81",
+      "driver": "Oscar Piastri",
+      "constructor": "McLaren-Mercedes",
+      "laps": "10",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "31",
+      "driver": "Esteban Ocon",
+      "constructor": "Alpine-Renault",
+      "laps": "6",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "DSQ",
+      "number": "44",
+      "driver": "Lewis Hamilton",
+      "constructor": "Mercedes",
+      "laps": "56",
+      "status_text": "Skid block"
+    },
+    {
+      "pos": "DSQ",
+      "number": "16",
+      "driver": "Charles Leclerc",
+      "constructor": "Ferrari",
+      "laps": "56",
+      "status_text": "Skid block"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2023_United_States_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:21:09Z"
+}

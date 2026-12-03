@@ -1,0 +1,131 @@
+{
+  "season": "2019",
+  "round": "16",
+  "race_name": "Russian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Max Verstappen and Pierre Gasly both received a five-place grid penalty for exceeding their quota for power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Robert Kubica was required to start from the back of the grid for exceeding his quota for power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Alexander Albon initially received a five-place grid penalty for exceeding his quota for power unit components, but due to crashing in qualifying he was required to start the race from the pit lane for changing the floor."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^d – Daniil Kvyat was initially required to start from the back of the grid for exceeding his quota for power unit components, but he did not take part in qualifying and was allowed to race at the stewards' discretion."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Kevin Magnussen originally finished 8th, but received a five-second time penalty for leaving the track and not re-joining as instructed."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "88",
+      "driver_id": "kubica",
+      "driver_name": "Robert Kubica",
+      "constructor_id": "williams",
+      "laps": "28",
+      "status": "Brakes"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "63",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "constructor_id": "williams",
+      "laps": "27",
+      "status": "Brakes"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "vettel",
+      "driver_name": "Sebastian Vettel",
+      "constructor_id": "ferrari",
+      "laps": "26",
+      "status": "Power loss"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "renault",
+      "laps": "24",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "haas",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "88",
+      "driver": "Robert Kubica",
+      "constructor": "Williams-Mercedes",
+      "laps": "30",
+      "status_text": "Withdrew"
+    },
+    {
+      "pos": "RET",
+      "number": "63",
+      "driver": "George Russell",
+      "constructor": "Williams-Mercedes",
+      "laps": "29",
+      "status_text": "Wheel/Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Sebastian Vettel",
+      "constructor": "Ferrari",
+      "laps": "28",
+      "status_text": "Power loss"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Renault",
+      "laps": "27",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Haas-Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2019_Russian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:16:30Z"
+}

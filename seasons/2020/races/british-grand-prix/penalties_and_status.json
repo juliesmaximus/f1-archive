@@ -1,0 +1,85 @@
+{
+  "season": "2020",
+  "round": "4",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Daniil Kvyat received a five-place grid penalty for an unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – George Russell received a five-place grid penalty for failing to slow for double yellow flags."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Antonio Giovinazzi finished 12th on the track, but received a five-second time penalty for speeding under safety car conditions."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "kvyat",
+      "driver_name": "Daniil Kvyat",
+      "constructor_id": "alphatauri",
+      "laps": "11",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "haas",
+      "laps": "1",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "racing_point",
+      "laps": "0",
+      "status": "Power Unit"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Daniil Kvyat",
+      "constructor": "AlphaTauri-Honda",
+      "laps": "11",
+      "status_text": "Puncture/Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Kevin Magnussen",
+      "constructor": "Haas-Ferrari",
+      "laps": "1",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DNS",
+      "number": "27",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Racing Point-BWT Mercedes",
+      "laps": "0",
+      "status_text": "Clutch"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2020_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:16:56Z"
+}

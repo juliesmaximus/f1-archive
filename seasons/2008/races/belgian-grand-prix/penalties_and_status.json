@@ -1,0 +1,82 @@
+{
+  "season": "2008",
+  "round": "13",
+  "race_name": "Belgian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Lewis Hamilton finished first, but was given a 25-second penalty for cutting a chicane and gaining an advantage after giving back the position in an inconvenient manner."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Timo Glock finished eighth, but was given a 25-second penalty for overtaking Mark Webber under yellow flags."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "10",
+      "position_text": "10",
+      "number": "23",
+      "driver_id": "kovalainen",
+      "driver_name": "Heikki Kovalainen",
+      "constructor_id": "mclaren",
+      "laps": "43",
+      "status": "Gearbox"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "1",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "ferrari",
+      "laps": "42",
+      "status": "Spun off"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "constructor_id": "honda",
+      "laps": "19",
+      "status": "Gearbox"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "piquet_jr",
+      "driver_name": "Nelson Piquet Jr.",
+      "constructor_id": "renault",
+      "laps": "13",
+      "status": "Spun off"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Rubens Barrichello",
+      "constructor": "Honda",
+      "laps": "19",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Nelson Piquet Jr.",
+      "constructor": "Renault",
+      "laps": "13",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2008_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:05:01Z"
+}

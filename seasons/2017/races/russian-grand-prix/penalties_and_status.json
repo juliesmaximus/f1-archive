@@ -1,0 +1,98 @@
+{
+  "season": "2017",
+  "round": "4",
+  "race_name": "Russian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Carlos Sainz, Jr. was given a three-place grid penalty for causing an avoidable accident with Lance Stroll at the 2017 Bahrain Grand Prix ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Stoffel Vandoorne received a fifteen-place grid penalty for changing various engine components."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "red_bull",
+      "laps": "5",
+      "status": "Brakes"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "jolyon_palmer",
+      "driver_name": "Jolyon Palmer",
+      "constructor_id": "renault",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "haas",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "0",
+      "status": "Power Unit"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Red Bull Racing-TAG Heuer",
+      "laps": "5",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Jolyon Palmer",
+      "constructor": "Renault",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Haas-Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DNS",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "McLaren-Honda",
+      "laps": "0",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2017_Russian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:14:22Z"
+}

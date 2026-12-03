@@ -1,0 +1,386 @@
+{
+  "season": "1987",
+  "round": "16",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "* Dalmas did not receive points towards the Drivers' Championship or the Jim Clark Trophy, as he was driving Larrousse-Lola's second car and the team had officially entered only one car for the entire championship."
+    },
+    {
+      "session": "qualifying",
+      "driver": "Alex Caffi",
+      "number": "21",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "race",
+      "driver": "Ayrton Senna",
+      "number": "12",
+      "code": "DSQ",
+      "reason": "Illegal brake ducts",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "8",
+      "position_text": "8",
+      "number": "8",
+      "driver_id": "cesaris",
+      "driver_name": "Andrea de Cesaris",
+      "constructor_id": "brabham",
+      "laps": "78",
+      "status": "Spun off"
+    },
+    {
+      "position": "9",
+      "position_text": "9",
+      "number": "5",
+      "driver_id": "patrese",
+      "driver_name": "Riccardo Patrese",
+      "constructor_id": "williams",
+      "laps": "76",
+      "status": "Oil leak"
+    },
+    {
+      "position": "10",
+      "position_text": "D",
+      "number": "12",
+      "driver_id": "senna",
+      "driver_name": "Ayrton Senna",
+      "constructor_id": "team_lotus",
+      "laps": "82",
+      "status": "Disqualified"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "piquet",
+      "driver_name": "Nelson Piquet",
+      "constructor_id": "williams",
+      "laps": "58",
+      "status": "Brakes"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "capelli",
+      "driver_name": "Ivan Capelli",
+      "constructor_id": "march",
+      "laps": "58",
+      "status": "Spun off"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "prost",
+      "driver_name": "Alain Prost",
+      "constructor_id": "mclaren",
+      "laps": "53",
+      "status": "Brakes"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "cheever",
+      "driver_name": "Eddie Cheever",
+      "constructor_id": "arrows",
+      "laps": "53",
+      "status": "Overheating"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "johansson",
+      "driver_name": "Stefan Johansson",
+      "constructor_id": "mclaren",
+      "laps": "48",
+      "status": "Brakes"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "fabi",
+      "driver_name": "Teo Fabi",
+      "constructor_id": "benetton",
+      "laps": "46",
+      "status": "Brakes"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "campos",
+      "driver_name": "Adrián Campos",
+      "constructor_id": "minardi",
+      "laps": "46",
+      "status": "Transmission"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "alliot",
+      "driver_name": "Philippe Alliot",
+      "constructor_id": "larrousse",
+      "laps": "45",
+      "status": "Electrical"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "arnoux",
+      "driver_name": "René Arnoux",
+      "constructor_id": "ligier",
+      "laps": "41",
+      "status": "Ignition"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "modena",
+      "driver_name": "Stefano Modena",
+      "constructor_id": "brabham",
+      "laps": "31",
+      "status": "Physical"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "ghinzani",
+      "driver_name": "Piercarlo Ghinzani",
+      "constructor_id": "ligier",
+      "laps": "26",
+      "status": "Ignition"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "satoru_nakajima",
+      "driver_name": "Satoru Nakajima",
+      "constructor_id": "team_lotus",
+      "laps": "22",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "warwick",
+      "driver_name": "Derek Warwick",
+      "constructor_id": "arrows",
+      "laps": "19",
+      "status": "Transmission"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "brundle",
+      "driver_name": "Martin Brundle",
+      "constructor_id": "zakspeed",
+      "laps": "18",
+      "status": "Engine"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "streiff",
+      "driver_name": "Philippe Streiff",
+      "constructor_id": "tyrrell",
+      "laps": "6",
+      "status": "Spun off"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "nannini",
+      "driver_name": "Alessandro Nannini",
+      "constructor_id": "minardi",
+      "laps": "0",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "4 (1)",
+      "number": "3",
+      "driver": "Jonathan Palmer",
+      "constructor": "Tyrrell-Ford",
+      "laps": "80",
+      "status_text": "+ 2 laps"
+    },
+    {
+      "pos": "5 (2)",
+      "number": "29",
+      "driver": "Yannick Dalmas",
+      "constructor": "Lola-Ford",
+      "laps": "79",
+      "status_text": "+ 3 laps"
+    },
+    {
+      "pos": "6 (3)",
+      "number": "14",
+      "driver": "Roberto Moreno",
+      "constructor": "AGS-Ford",
+      "laps": "79",
+      "status_text": "+ 3 laps"
+    },
+    {
+      "pos": "DSQ",
+      "number": "12",
+      "driver": "Ayrton Senna",
+      "constructor": "Lotus-Honda",
+      "laps": "82",
+      "status_text": "Illegal brake ducts"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Nelson Piquet",
+      "constructor": "Williams-Honda",
+      "laps": "58",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Ivan Capelli",
+      "constructor": "March-Ford",
+      "laps": "58",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Alain Prost",
+      "constructor": "McLaren-TAG",
+      "laps": "53",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Eddie Cheever",
+      "constructor": "Arrows-Megatron",
+      "laps": "53",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Stefan Johansson",
+      "constructor": "McLaren-TAG",
+      "laps": "48",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Teo Fabi",
+      "constructor": "Benetton-Ford",
+      "laps": "46",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Adrián Campos",
+      "constructor": "Minardi-Motori Moderni",
+      "laps": "46",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Philippe Alliot",
+      "constructor": "Lola-Ford",
+      "laps": "45",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "René Arnoux",
+      "constructor": "Ligier-Megatron",
+      "laps": "41",
+      "status_text": "Ignition"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Stefano Modena",
+      "constructor": "Brabham-BMW",
+      "laps": "31",
+      "status_text": "Physical"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Ligier-Megatron",
+      "laps": "26",
+      "status_text": "Ignition"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Satoru Nakajima",
+      "constructor": "Lotus-Honda",
+      "laps": "22",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Derek Warwick",
+      "constructor": "Arrows-Megatron",
+      "laps": "19",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Martin Brundle",
+      "constructor": "Zakspeed",
+      "laps": "18",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Philippe Streiff",
+      "constructor": "Tyrrell-Ford",
+      "laps": "6",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Alessandro Nannini",
+      "constructor": "Minardi-Motori Moderni",
+      "laps": "0",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1987_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:18:59Z"
+}

@@ -1,0 +1,293 @@
+{
+  "season": "1962",
+  "round": "4",
+  "race_name": "French Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "10",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "bonnier",
+      "driver_name": "Jo Bonnier",
+      "constructor_id": "porsche",
+      "laps": "43",
+      "status": "Fuel system"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "clark",
+      "driver_name": "Jim Clark",
+      "constructor_id": "lotus-climax",
+      "laps": "34",
+      "status": "Suspension"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "42",
+      "driver_id": "lewis",
+      "driver_name": "Jackie Lewis",
+      "constructor_id": "cooper",
+      "laps": "28",
+      "status": "Accident"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "salvadori",
+      "driver_name": "Roy Salvadori",
+      "constructor_id": "lola",
+      "laps": "21",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "34",
+      "driver_id": "gregory",
+      "driver_name": "Masten Gregory",
+      "constructor_id": "lotus-brm",
+      "laps": "15",
+      "status": "Overheating"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "jack_brabham",
+      "driver_name": "Jack Brabham",
+      "constructor_id": "lotus-climax",
+      "laps": "11",
+      "status": "Suspension"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "40",
+      "driver_id": "siffert",
+      "driver_name": "Jo Siffert",
+      "constructor_id": "lotus-brm",
+      "laps": "6",
+      "status": "Clutch"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "36",
+      "driver_id": "ireland",
+      "driver_name": "Innes Ireland",
+      "constructor_id": "lotus-climax",
+      "laps": "1",
+      "status": "Puncture"
+    },
+    {
+      "position": "18",
+      "position_text": "W",
+      "number": "16",
+      "driver_id": "arundell",
+      "driver_name": "Peter Arundell",
+      "constructor_id": "team_lotus",
+      "laps": "0",
+      "status": "Withdrew"
+    },
+    {
+      "position": "19",
+      "position_text": "W",
+      "number": "None",
+      "driver_id": "marsh",
+      "driver_name": "Tony Marsh",
+      "constructor_id": "brm",
+      "laps": "0",
+      "status": "Withdrew"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "None",
+      "driver_id": "davis",
+      "driver_name": "Colin Davis",
+      "constructor_id": "porsche",
+      "laps": "0",
+      "status": "Withdrew"
+    },
+    {
+      "position": "21",
+      "position_text": "W",
+      "number": "None",
+      "driver_id": "abate",
+      "driver_name": "Carlo Abate",
+      "constructor_id": "lotus-climax",
+      "laps": "0",
+      "status": "Withdrew"
+    },
+    {
+      "position": "22",
+      "position_text": "W",
+      "number": "None",
+      "driver_id": "burgess",
+      "driver_name": "Ian Burgess",
+      "constructor_id": "cooper-climax",
+      "laps": "0",
+      "status": "Withdrew"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Jim Clark",
+      "constructor": "Lotus-Climax",
+      "laps": "34",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "42",
+      "driver": "Jackie Lewis",
+      "constructor": "Cooper-Climax",
+      "laps": "28",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Roy Salvadori",
+      "constructor": "Lola-Climax",
+      "laps": "21",
+      "status_text": "Oil Pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "34",
+      "driver": "Masten Gregory",
+      "constructor": "Lotus-BRM",
+      "laps": "15",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Jack Brabham",
+      "constructor": "Lotus-Climax",
+      "laps": "11",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "40",
+      "driver": "Jo Siffert",
+      "constructor": "Lotus-BRM",
+      "laps": "6",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "36",
+      "driver": "Innes Ireland",
+      "constructor": "Lotus-Climax",
+      "laps": "1",
+      "status_text": "Puncture"
+    },
+    {
+      "pos": "WD",
+      "number": "16",
+      "driver": "Peter Arundell",
+      "constructor": "Lotus",
+      "laps": "",
+      "status_text": "No Car"
+    },
+    {
+      "pos": "WD",
+      "number": "-",
+      "driver": "Tony Marsh",
+      "constructor": "BRM",
+      "laps": "",
+      "status_text": "No Car"
+    },
+    {
+      "pos": "WD",
+      "number": "-",
+      "driver": "Colin Davis",
+      "constructor": "Porsche",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "WD",
+      "number": "-",
+      "driver": "Carlo Abate",
+      "constructor": "Lotus-Climax",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "WD",
+      "number": "-",
+      "driver": "Ian Burgess",
+      "constructor": "Cooper-Climax",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [
+    {
+      "position": "W",
+      "car_number": "None",
+      "constructor": "BRM",
+      "constructor_id": "brm",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "marsh",
+          "driver_name": "Tony Marsh",
+          "points_awarded": 0.0,
+          "laps": "0",
+          "status": "Withdrew"
+        },
+        {
+          "driver_id": "davis",
+          "driver_name": "Colin Davis",
+          "points_awarded": 0.0,
+          "laps": "0",
+          "status": "Withdrew"
+        },
+        {
+          "driver_id": "abate",
+          "driver_name": "Carlo Abate",
+          "points_awarded": 0.0,
+          "laps": "0",
+          "status": "Withdrew"
+        },
+        {
+          "driver_id": "burgess",
+          "driver_name": "Ian Burgess",
+          "points_awarded": 0.0,
+          "laps": "0",
+          "status": "Withdrew"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "WD",
+      "car_number": "-",
+      "constructor": "BRM",
+      "drivers_raw": [
+        "Tony Marsh",
+        "Colin Davis",
+        "Carlo Abate",
+        "Ian Burgess"
+      ],
+      "points_raw": " /  /  / ",
+      "source": "Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1962_French_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:02:19Z"
+}

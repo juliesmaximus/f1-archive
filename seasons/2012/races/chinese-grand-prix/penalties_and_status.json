@@ -1,0 +1,44 @@
+{
+  "season": "2012",
+  "round": "3",
+  "race_name": "Chinese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Lewis Hamilton was given a five-place grid penalty for a gearbox change prior to the weekend."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Jean-Éric Vergne started from pit lane after his team carried out various changes to his car, contravening parc ferme regulations."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "michael_schumacher",
+      "driver_name": "Michael Schumacher",
+      "constructor_id": "mercedes",
+      "laps": "12",
+      "status": "Wheel nut"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Michael Schumacher",
+      "constructor": "Mercedes",
+      "laps": "12",
+      "status_text": "Wheel"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2012_Chinese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:08:58Z"
+}

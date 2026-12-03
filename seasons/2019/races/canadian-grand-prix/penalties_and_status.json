@@ -1,0 +1,67 @@
+{
+  "season": "2019",
+  "round": "7",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Carlos Sainz Jr. received a three-place grid penalty for impeding Alexander Albon during qualifying."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Kevin Magnussen was required to start from the pit lane after having his chassis replaced due to a crash in qualifying. He also received a 15-place grid penalty: 10 places for his third Control Electronics (CE) and 5 places for an unscheduled gearbox change."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Sebastian Vettel completed the race first but received a 5-second penalty for re-joining the track unsafely and forcing Lewis Hamilton off the track."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "toro_rosso",
+      "laps": "59",
+      "status": "Collision damage"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "8",
+      "status": "Suspension"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Alexander Albon",
+      "constructor": "Scuderia Toro Rosso-Honda",
+      "laps": "59",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Lando Norris",
+      "constructor": "McLaren-Renault",
+      "laps": "8",
+      "status_text": "Suspension"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2019_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:16:02Z"
+}

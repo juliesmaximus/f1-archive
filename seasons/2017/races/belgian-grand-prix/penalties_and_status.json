@@ -1,0 +1,100 @@
+{
+  "season": "2017",
+  "round": "12",
+  "race_name": "Belgian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Jolyon Palmer , Marcus Ericsson and Pascal Wehrlein each received a five-place grid penalty for unscheduled gearbox changes."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Stoffel Vandoorne received a series of grid penalties totalling sixty-five places for exceeding his quota of power unit elements and an unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Felipe Massa received a five-place grid penalty for ignoring yellow flags in Free Practice 3. [ N 1 ]"
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Daniil Kvyat received a twenty-place grid penalty for exceeding his quota of power unit elements."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "11",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "force_india",
+      "laps": "42",
+      "status": "Gearbox"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "25",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "red_bull",
+      "laps": "7",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "94",
+      "driver_id": "wehrlein",
+      "driver_name": "Pascal Wehrlein",
+      "constructor_id": "sauber",
+      "laps": "2",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "McLaren-Honda",
+      "laps": "25",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Max Verstappen",
+      "constructor": "Red Bull Racing-TAG Heuer",
+      "laps": "7",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "RET",
+      "number": "94",
+      "driver": "Pascal Wehrlein",
+      "constructor": "Sauber-Ferrari",
+      "laps": "2",
+      "status_text": "Suspension"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2017_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:13:49Z"
+}

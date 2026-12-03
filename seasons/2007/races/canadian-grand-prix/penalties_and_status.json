@@ -1,0 +1,227 @@
+{
+  "season": "2007",
+  "round": "6",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Heikki Kovalainen was given a ten-place grid penalty after he made an unscheduled engine change. This was due to an engine failure during the Saturday practice session (P3)."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Christijan Albers began from the pit lane."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Felipe Massa and Giancarlo Fisichella were disqualified for exiting the pit lane when the red light was on."
+    },
+    {
+      "session": "race",
+      "driver": "Felipe Massa",
+      "number": "5",
+      "code": "DSQ",
+      "reason": "Exited pits under red light",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Giancarlo Fisichella",
+      "number": "3",
+      "code": "DSQ",
+      "reason": "Exited pits under red light",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "toyota",
+      "laps": "58",
+      "status": "Accident"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "liuzzi",
+      "driver_name": "Vitantonio Liuzzi",
+      "constructor_id": "toro_rosso",
+      "laps": "54",
+      "status": "Accident"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "albers",
+      "driver_name": "Christijan Albers",
+      "constructor_id": "spyker",
+      "laps": "47",
+      "status": "Front wing"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "coulthard",
+      "driver_name": "David Coulthard",
+      "constructor_id": "red_bull",
+      "laps": "36",
+      "status": "Gearbox"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "kubica",
+      "driver_name": "Robert Kubica",
+      "constructor_id": "bmw_sauber",
+      "laps": "26",
+      "status": "Accident"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "sutil",
+      "driver_name": "Adrian Sutil",
+      "constructor_id": "spyker",
+      "laps": "21",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "speed",
+      "driver_name": "Scott Speed",
+      "constructor_id": "toro_rosso",
+      "laps": "8",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "honda",
+      "laps": "0",
+      "status": "Gearbox"
+    },
+    {
+      "position": "21",
+      "position_text": "D",
+      "number": "5",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "ferrari",
+      "laps": "51",
+      "status": "Disqualified"
+    },
+    {
+      "position": "22",
+      "position_text": "D",
+      "number": "3",
+      "driver_id": "fisichella",
+      "driver_name": "Giancarlo Fisichella",
+      "constructor_id": "renault",
+      "laps": "51",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "laps": "58",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Vitantonio Liuzzi",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "54",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Christijan Albers",
+      "constructor": "Spyker-Ferrari",
+      "laps": "47",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "David Coulthard",
+      "constructor": "Red Bull-Renault",
+      "laps": "36",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Robert Kubica",
+      "constructor": "BMW Sauber",
+      "laps": "26",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Spyker-Ferrari",
+      "laps": "21",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Scott Speed",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "8",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Jenson Button",
+      "constructor": "Honda",
+      "laps": "0",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "DSQ",
+      "number": "5",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "laps": "51",
+      "status_text": "Exited pits under red light"
+    },
+    {
+      "pos": "DSQ",
+      "number": "3",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Renault",
+      "laps": "51",
+      "status_text": "Exited pits under red light"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2007_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:04:17Z"
+}

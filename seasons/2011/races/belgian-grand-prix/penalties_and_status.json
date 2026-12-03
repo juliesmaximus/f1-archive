@@ -1,0 +1,111 @@
+{
+  "season": "2011",
+  "round": "12",
+  "race_name": "Belgian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^ – Pastor Maldonado was penalised 5 grid places for causing an avoidable accident with Lewis Hamilton at the end of the second qualifying session."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "sauber",
+      "laps": "27",
+      "status": "Suspension"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "hrt",
+      "laps": "13",
+      "status": "Engine"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mclaren",
+      "laps": "12",
+      "status": "Collision"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "buemi",
+      "driver_name": "Sébastien Buemi",
+      "constructor_id": "toro_rosso",
+      "laps": "6",
+      "status": "Rear wing"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "alguersuari",
+      "driver_name": "Jaime Alguersuari",
+      "constructor_id": "toro_rosso",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Sergio Pérez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "27",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Daniel Ricciardo",
+      "constructor": "HRT-Cosworth",
+      "laps": "13",
+      "status_text": "Vibration"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "12",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "6",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2011_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:07:46Z"
+}

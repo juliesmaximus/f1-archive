@@ -1,0 +1,111 @@
+{
+  "season": "2020",
+  "round": "11",
+  "race_name": "Eifel Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Alexander Albon received a five-second time penalty for causing a collision with Daniil Kvyat , but it was unapplied as he retired from the race."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "42",
+      "status": "Power Unit"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "red_bull",
+      "laps": "23",
+      "status": "Radiator"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "renault",
+      "laps": "22",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "mercedes",
+      "laps": "18",
+      "status": "Power Unit"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "63",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "constructor_id": "williams",
+      "laps": "12",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Lando Norris",
+      "constructor": "McLaren-Renault",
+      "laps": "42",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Alexander Albon",
+      "constructor": "Red Bull Racing-Honda",
+      "laps": "23",
+      "status_text": "Radiator"
+    },
+    {
+      "pos": "RET",
+      "number": "31",
+      "driver": "Esteban Ocon",
+      "constructor": "Renault",
+      "laps": "22",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "77",
+      "driver": "Valtteri Bottas",
+      "constructor": "Mercedes",
+      "laps": "18",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "RET",
+      "number": "63",
+      "driver": "George Russell",
+      "constructor": "Williams-Mercedes",
+      "laps": "12",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2020_Eifel_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:17:00Z"
+}

@@ -1,0 +1,329 @@
+{
+  "season": "1990",
+  "round": "1",
+  "race_name": "United States Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Philippe Alliot",
+      "number": "26",
+      "code": "EX",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "race",
+      "driver": "Philippe Alliot",
+      "number": "26",
+      "code": "EX",
+      "reason": "",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "barilla",
+      "driver_name": "Paolo Barilla",
+      "constructor_id": "minardi",
+      "laps": "54",
+      "status": "Physical"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "suzuki",
+      "driver_name": "Aguri Suzuki",
+      "constructor_id": "larrousse",
+      "laps": "53",
+      "status": "Brakes"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "mansell",
+      "driver_name": "Nigel Mansell",
+      "constructor_id": "ferrari",
+      "laps": "49",
+      "status": "Clutch"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "berger",
+      "driver_name": "Gerhard Berger",
+      "constructor_id": "mclaren",
+      "laps": "44",
+      "status": "Clutch"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "foitek",
+      "driver_name": "Gregor Foitek",
+      "constructor_id": "brabham",
+      "laps": "39",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "grouillard",
+      "driver_name": "Olivier Grouillard",
+      "constructor_id": "osella",
+      "laps": "39",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "cesaris",
+      "driver_name": "Andrea de Cesaris",
+      "constructor_id": "dallara",
+      "laps": "25",
+      "status": "Engine"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "prost",
+      "driver_name": "Alain Prost",
+      "constructor_id": "ferrari",
+      "laps": "21",
+      "status": "Oil leak"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "capelli",
+      "driver_name": "Ivan Capelli",
+      "constructor_id": "leyton",
+      "laps": "20",
+      "status": "Electrical"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "warwick",
+      "driver_name": "Derek Warwick",
+      "constructor_id": "team_lotus",
+      "laps": "6",
+      "status": "Gearbox"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "larini",
+      "driver_name": "Nicola Larini",
+      "constructor_id": "ligier",
+      "laps": "4",
+      "status": "Throttle"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "donnelly",
+      "driver_name": "Martin Donnelly",
+      "constructor_id": "team_lotus",
+      "laps": "0",
+      "status": "Gearbox"
+    },
+    {
+      "position": "27",
+      "position_text": "D",
+      "number": "26",
+      "driver_id": "alliot",
+      "driver_name": "Philippe Alliot",
+      "constructor_id": "ligier",
+      "laps": "0",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Paolo Barilla",
+      "constructor": "Minardi-Ford",
+      "laps": "54",
+      "status_text": "Physical"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Aguri Suzuki",
+      "constructor": "Lola-Lamborghini",
+      "laps": "53",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Nigel Mansell",
+      "constructor": "Ferrari",
+      "laps": "49",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Gerhard Berger",
+      "constructor": "McLaren-Honda",
+      "laps": "44",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Gregor Foitek",
+      "constructor": "Brabham-Judd",
+      "laps": "39",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Olivier Grouillard",
+      "constructor": "Osella-Ford",
+      "laps": "39",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Dallara-Ford",
+      "laps": "25",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Alain Prost",
+      "constructor": "Ferrari",
+      "laps": "21",
+      "status_text": "Oil leak"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Ivan Capelli",
+      "constructor": "Leyton House-Judd",
+      "laps": "20",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Derek Warwick",
+      "constructor": "Lotus-Lamborghini",
+      "laps": "6",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Nicola Larini",
+      "constructor": "Ligier-Ford",
+      "laps": "4",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "DNS",
+      "number": "12",
+      "driver": "Martin Donnelly",
+      "constructor": "Lotus-Lamborghini",
+      "laps": "0",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "DNQ",
+      "number": "35",
+      "driver": "Stefan Johansson",
+      "constructor": "Onyx-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "21",
+      "driver": "Gianni Morbidelli",
+      "constructor": "Dallara-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "36",
+      "driver": "JJ Lehto",
+      "constructor": "Onyx-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "EX",
+      "number": "26",
+      "driver": "Philippe Alliot",
+      "constructor": "Ligier-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "17",
+      "driver": "Gabriele Tarquini",
+      "constructor": "AGS-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "18",
+      "driver": "Yannick Dalmas",
+      "constructor": "AGS-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "34",
+      "driver": "Claudio Langes",
+      "constructor": "EuroBrun-Judd",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "39",
+      "driver": "Gary Brabham",
+      "constructor": "Life",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "31",
+      "driver": "Bertrand Gachot",
+      "constructor": "Coloni-Subaru",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1990_United_States_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:22:09Z"
+}

@@ -1,0 +1,74 @@
+{
+  "season": "2021",
+  "round": "15",
+  "race_name": "Russian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Valtteri Bottas received a 15-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Nicholas Latifi was required to start the race from the back of the grid for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Charles Leclerc was required to start the race from the back of the grid for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Antonio Giovinazzi received a five-place grid penalty for unscheduled gearbox change. The penalty was nullified by penalties incurred by other drivers. As a result, he made a net gain of one place from his qualifying position."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Max Verstappen received a three-place grid penalty for causing a collision at the previous round. He was later required to start the race from the back of the grid for exceeding his quota of power unit elements. Verstappen neglected to set a qualifying time because of his penalties. However, the penalties did not affect his last position."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Lance Stroll received a post-race ten-second time penalty for causing a collision with Pierre Gasly . His final position was not affected by the penalty."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "19",
+      "number": "6",
+      "driver_id": "latifi",
+      "driver_name": "Nicholas Latifi",
+      "constructor_id": "williams",
+      "laps": "47",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "47",
+      "driver_id": "mick_schumacher",
+      "driver_name": "Mick Schumacher",
+      "constructor_id": "haas",
+      "laps": "32",
+      "status": "Oil leak"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "47",
+      "driver": "Mick Schumacher",
+      "constructor": "Haas-Ferrari",
+      "laps": "32",
+      "status_text": "Oil leak"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2021_Russian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:18:14Z"
+}

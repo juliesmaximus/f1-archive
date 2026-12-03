@@ -1,0 +1,111 @@
+{
+  "season": "2020",
+  "round": "13",
+  "race_name": "Emilia Romagna Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Romain Grosjean finished 12th on the track, but received a five-second time penalty for exceeding track limits."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "63",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "constructor_id": "williams",
+      "laps": "51",
+      "status": "Accident"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "red_bull",
+      "laps": "50",
+      "status": "Puncture"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "haas",
+      "laps": "47",
+      "status": "Illness"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "renault",
+      "laps": "27",
+      "status": "Gearbox"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alphatauri",
+      "laps": "8",
+      "status": "Water pressure"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "63",
+      "driver": "George Russell",
+      "constructor": "Williams-Mercedes",
+      "laps": "51",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Max Verstappen",
+      "constructor": "Red Bull Racing-Honda",
+      "laps": "50",
+      "status_text": "Puncture/Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Kevin Magnussen",
+      "constructor": "Haas-Ferrari",
+      "laps": "47",
+      "status_text": "Gearbox/Illness"
+    },
+    {
+      "pos": "RET",
+      "number": "31",
+      "driver": "Esteban Ocon",
+      "constructor": "Renault",
+      "laps": "27",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Pierre Gasly",
+      "constructor": "AlphaTauri-Honda",
+      "laps": "8",
+      "status_text": "Coolant leak"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2020_Emilia_Romagna_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:17:03Z"
+}

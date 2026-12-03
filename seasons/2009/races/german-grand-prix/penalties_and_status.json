@@ -1,0 +1,62 @@
+{
+  "season": "2009",
+  "round": "9",
+  "race_name": "German Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Timo Glock received a 3 place grid-penalty for obstructing Fernando Alonso . As he was already 19th on the grid, he was sent to the rear."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Timo Glock started the race from the pit lane ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "ferrari",
+      "laps": "34",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "bourdais",
+      "driver_name": "Sébastien Bourdais",
+      "constructor_id": "toro_rosso",
+      "laps": "18",
+      "status": "Hydraulics"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "4‡",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "laps": "34",
+      "status_text": "Radiator"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Sébastien Bourdais",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "18",
+      "status_text": "Hydraulics"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2009_German_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:06:14Z"
+}

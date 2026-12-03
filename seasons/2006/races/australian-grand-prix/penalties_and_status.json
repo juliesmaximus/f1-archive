@@ -1,0 +1,193 @@
+{
+  "season": "2006",
+  "round": "3",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Jacques Villeneuve was handed a 10 place grid penalty following an engine change before qualifying."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Felipe Massa lost control of his Ferrari during the second qualifying session (Q2) after running over a curb through turn 11 and crashing his car into the wall. It also prompted the session to be red flagged for some time."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Scott Speed finished eighth but had 25 seconds added to his race time when he overtook David Coulthard under yellow flags."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "montoya",
+      "driver_name": "Juan Pablo Montoya",
+      "constructor_id": "mclaren",
+      "laps": "46",
+      "status": "Electrical"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "monteiro",
+      "driver_name": "Tiago Monteiro",
+      "constructor_id": "mf1",
+      "laps": "39",
+      "status": "Mechanical"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "liuzzi",
+      "driver_name": "Vitantonio Liuzzi",
+      "constructor_id": "toro_rosso",
+      "laps": "37",
+      "status": "Accident"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "michael_schumacher",
+      "driver_name": "Michael Schumacher",
+      "constructor_id": "ferrari",
+      "laps": "32",
+      "status": "Accident"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "williams",
+      "laps": "22",
+      "status": "Transmission"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "klien",
+      "driver_name": "Christian Klien",
+      "constructor_id": "red_bull",
+      "laps": "4",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "toyota",
+      "laps": "0",
+      "status": "Accident"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "rosberg",
+      "driver_name": "Nico Rosberg",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Accident"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "McLaren-Mercedes",
+      "laps": "46",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Tiago Monteiro",
+      "constructor": "MF1-Toyota",
+      "laps": "39",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Vitantonio Liuzzi",
+      "constructor": "Toro Rosso-Cosworth",
+      "laps": "37",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "laps": "32",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Mark Webber",
+      "constructor": "Williams-Cosworth",
+      "laps": "22",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Christian Klien",
+      "constructor": "Red Bull-Ferrari",
+      "laps": "4",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Nico Rosberg",
+      "constructor": "Williams-Cosworth",
+      "laps": "0",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2006_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:03:07Z"
+}

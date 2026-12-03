@@ -1,0 +1,243 @@
+{
+  "season": "2004",
+  "round": "8",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Felipe Massa did not set a time in the second section after suffering a puncture and abandoning the attempt."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Takuma Sato and Gianmaria Bruni started from the pit lane."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Ralf Schumacher , Juan Pablo Montoya , Cristiano da Matta and Olivier Panis originally finished second, fifth, eighth and tenth respectively, were disqualified for an irregularity in the size of their brake ducts."
+    },
+    {
+      "session": "race",
+      "driver": "Ralf Schumacher",
+      "number": "4",
+      "code": "DSQ",
+      "reason": "Illegal brake ducts (+1.062)",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Juan Pablo Montoya",
+      "number": "3",
+      "code": "DSQ",
+      "reason": "Illegal brake ducts (+21.200)",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Cristiano da Matta",
+      "number": "16",
+      "code": "DSQ",
+      "reason": "Illegal brake ducts (+1 Lap)",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Olivier Panis",
+      "number": "17",
+      "code": "DSQ",
+      "reason": "Illegal brake ducts (+1 Lap)",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "sauber",
+      "laps": "62",
+      "status": "Accident"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "sato",
+      "driver_name": "Takuma Sato",
+      "constructor_id": "bar",
+      "laps": "48",
+      "status": "Engine"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "renault",
+      "laps": "44",
+      "status": "Driveshaft"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "bruni",
+      "driver_name": "Gianmaria Bruni",
+      "constructor_id": "minardi",
+      "laps": "30",
+      "status": "Gearbox"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "jaguar",
+      "laps": "6",
+      "status": "Suspension"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "renault",
+      "laps": "0",
+      "status": "Transmission"
+    },
+    {
+      "position": "17",
+      "position_text": "D",
+      "number": "4",
+      "driver_id": "ralf_schumacher",
+      "driver_name": "Ralf Schumacher",
+      "constructor_id": "williams",
+      "laps": "70",
+      "status": "Disqualified"
+    },
+    {
+      "position": "18",
+      "position_text": "D",
+      "number": "3",
+      "driver_id": "montoya",
+      "driver_name": "Juan Pablo Montoya",
+      "constructor_id": "williams",
+      "laps": "70",
+      "status": "Disqualified"
+    },
+    {
+      "position": "19",
+      "position_text": "D",
+      "number": "16",
+      "driver_id": "matta",
+      "driver_name": "Cristiano da Matta",
+      "constructor_id": "toyota",
+      "laps": "69",
+      "status": "Disqualified"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "17",
+      "driver_id": "panis",
+      "driver_name": "Olivier Panis",
+      "constructor_id": "toyota",
+      "laps": "69",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "laps": "62",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Takuma Sato",
+      "constructor": "BAR-Honda",
+      "laps": "48",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "laps": "44",
+      "status_text": "Driveshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Gianmaria Bruni",
+      "constructor": "Minardi-Cosworth",
+      "laps": "30",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Mark Webber",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "6",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Jarno Trulli",
+      "constructor": "Renault",
+      "laps": "0",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "DSQ",
+      "number": "4",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "laps": "70",
+      "status_text": "Illegal brake ducts (+1.062)"
+    },
+    {
+      "pos": "DSQ",
+      "number": "3",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "laps": "70",
+      "status_text": "Illegal brake ducts (+21.200)"
+    },
+    {
+      "pos": "DSQ",
+      "number": "16",
+      "driver": "Cristiano da Matta",
+      "constructor": "Toyota",
+      "laps": "69",
+      "status_text": "Illegal brake ducts (+1 Lap)"
+    },
+    {
+      "pos": "DSQ",
+      "number": "17",
+      "driver": "Olivier Panis",
+      "constructor": "Toyota",
+      "laps": "69",
+      "status_text": "Illegal brake ducts (+1 Lap)"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2004_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:01:29Z"
+}

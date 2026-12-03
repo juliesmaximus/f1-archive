@@ -1,0 +1,111 @@
+{
+  "season": "2007",
+  "round": "16",
+  "race_name": "Chinese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Sebastian Vettel took a five-place grid penalty for impeding Heikki Kovalainen during qualifying."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "kubica",
+      "driver_name": "Robert Kubica",
+      "constructor_id": "bmw_sauber",
+      "laps": "33",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mclaren",
+      "laps": "30",
+      "status": "Spun off"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "ralf_schumacher",
+      "driver_name": "Ralf Schumacher",
+      "constructor_id": "toyota",
+      "laps": "25",
+      "status": "Spun off"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "sutil",
+      "driver_name": "Adrian Sutil",
+      "constructor_id": "spyker",
+      "laps": "24",
+      "status": "Accident"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "davidson",
+      "driver_name": "Anthony Davidson",
+      "constructor_id": "super_aguri",
+      "laps": "11",
+      "status": "Brakes"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Robert Kubica",
+      "constructor": "BMW Sauber",
+      "laps": "33",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "30",
+      "status_text": "Stuck in Gravel"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Ralf Schumacher",
+      "constructor": "Toyota",
+      "laps": "25",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Spyker-Ferrari",
+      "laps": "24",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Anthony Davidson",
+      "constructor": "Super Aguri-Honda",
+      "laps": "11",
+      "status_text": "Brakes"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2007_Chinese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:04:20Z"
+}

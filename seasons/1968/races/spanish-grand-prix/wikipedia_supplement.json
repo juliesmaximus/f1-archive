@@ -1,0 +1,373 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1968_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:05:41Z",
+  "wikidata_qid": "Q171835",
+  "infobox": {
+    "date": "12 May 1968",
+    "pole_position": {
+      "drivers": [
+        "Chris Amon"
+      ],
+      "time": "1:27.9"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Jean-Pierre Beltoise"
+      ],
+      "time": "1:28.3",
+      "lap": "47",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Jean-Pierre Beltoise"
+        ],
+        "time": "1:28.3",
+        "lap": "47"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "19",
+      "driver": "Chris Amon",
+      "constructor": "Ferrari",
+      "time": "1:27.9",
+      "gap": "—"
+    },
+    {
+      "pos": "2",
+      "no": "9",
+      "driver": "Pedro Rodríguez",
+      "constructor": "BRM",
+      "time": "1:28.1",
+      "gap": "+0.2"
+    },
+    {
+      "pos": "3",
+      "no": "1",
+      "driver": "Denny Hulme",
+      "constructor": "McLaren-Ford",
+      "time": "1:28.3",
+      "gap": "+0.4"
+    },
+    {
+      "pos": "4",
+      "no": "2",
+      "driver": "Bruce McLaren",
+      "constructor": "McLaren-Ford",
+      "time": "1:28.3",
+      "gap": "+0.4"
+    },
+    {
+      "pos": "5",
+      "no": "6",
+      "driver": "Jean-Pierre Beltoise",
+      "constructor": "Matra-Ford",
+      "time": "1:28.3",
+      "gap": "+0.4"
+    },
+    {
+      "pos": "6",
+      "no": "10",
+      "driver": "Graham Hill",
+      "constructor": "Lotus-Ford",
+      "time": "1:28.4",
+      "gap": "+0.5"
+    },
+    {
+      "pos": "7",
+      "no": "7",
+      "driver": "John Surtees",
+      "constructor": "Honda",
+      "time": "1:28.8",
+      "gap": "+0.9"
+    },
+    {
+      "pos": "8",
+      "no": "21",
+      "driver": "Jacky Ickx",
+      "constructor": "Ferrari",
+      "time": "1:29.6",
+      "gap": "+1.7"
+    },
+    {
+      "pos": "9",
+      "no": "4",
+      "driver": "Jochen Rindt",
+      "constructor": "Brabham-Repco",
+      "time": "1:29.7",
+      "gap": "+1.8"
+    },
+    {
+      "pos": "10",
+      "no": "16",
+      "driver": "Jo Siffert",
+      "constructor": "Lotus-Ford",
+      "time": "1:29.7",
+      "gap": "+1.8"
+    },
+    {
+      "pos": "11",
+      "no": "5",
+      "driver": "Piers Courage",
+      "constructor": "BRM",
+      "time": "1:29.9",
+      "gap": "+2.0"
+    },
+    {
+      "pos": "12",
+      "no": "15",
+      "driver": "Ludovico Scarfiotti",
+      "constructor": "Cooper-BRM",
+      "time": "1:30.8",
+      "gap": "+2.9"
+    },
+    {
+      "pos": "13",
+      "no": "14",
+      "driver": "Brian Redman",
+      "constructor": "Cooper-BRM",
+      "time": "1:31.0",
+      "gap": "+3.1"
+    },
+    {
+      "pos": "14",
+      "no": "3",
+      "driver": "Jack Brabham",
+      "constructor": "Brabham-Repco",
+      "time": "1:44.2",
+      "gap": "+16.3"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "10",
+      "driver": "Graham Hill",
+      "constructor": "Lotus-Ford",
+      "laps": "90",
+      "time/retired": "2:15:20.1",
+      "grid": "6",
+      "points": "9"
+    },
+    {
+      "pos": "2",
+      "no": "1",
+      "driver": "Denny Hulme",
+      "constructor": "McLaren-Ford",
+      "laps": "90",
+      "time/retired": "+ 15.9",
+      "grid": "3",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "14",
+      "driver": "Brian Redman",
+      "constructor": "Cooper-BRM",
+      "laps": "89",
+      "time/retired": "+ 1 Lap",
+      "grid": "13",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "15",
+      "driver": "Ludovico Scarfiotti",
+      "constructor": "Cooper-BRM",
+      "laps": "89",
+      "time/retired": "+ 1 Lap",
+      "grid": "12",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "6",
+      "driver": "Jean-Pierre Beltoise",
+      "constructor": "Matra-Ford",
+      "laps": "81",
+      "time/retired": "+ 9 Laps",
+      "grid": "5",
+      "points": "2"
+    },
+    {
+      "pos": "Ret",
+      "no": "2",
+      "driver": "Bruce McLaren",
+      "constructor": "McLaren-Ford",
+      "laps": "77",
+      "time/retired": "Oil Leak",
+      "grid": "4",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "7",
+      "driver": "John Surtees",
+      "constructor": "Honda",
+      "laps": "74",
+      "time/retired": "Gearbox",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "16",
+      "driver": "Jo Siffert",
+      "constructor": "Lotus-Ford",
+      "laps": "62",
+      "time/retired": "Transmission",
+      "grid": "10",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "19",
+      "driver": "Chris Amon",
+      "constructor": "Ferrari",
+      "laps": "57",
+      "time/retired": "Fuel Pump",
+      "grid": "1",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "5",
+      "driver": "Piers Courage",
+      "constructor": "BRM",
+      "laps": "52",
+      "time/retired": "Fuel Pump",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "9",
+      "driver": "Pedro Rodríguez",
+      "constructor": "BRM",
+      "laps": "27",
+      "time/retired": "Accident",
+      "grid": "2",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "21",
+      "driver": "Jacky Ickx",
+      "constructor": "Ferrari",
+      "laps": "13",
+      "time/retired": "Ignition",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "4",
+      "driver": "Jochen Rindt",
+      "constructor": "Brabham-Repco",
+      "laps": "10",
+      "time/retired": "Oil Pressure",
+      "grid": "9",
+      "points": ""
+    },
+    {
+      "pos": "DNS",
+      "no": "3",
+      "driver": "Jack Brabham",
+      "constructor": "Brabham-Repco",
+      "laps": "",
+      "time/retired": "Engine",
+      "grid": "",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Bruce McLaren",
+      "constructor": "McLaren-Ford",
+      "laps": "77",
+      "status_text": "Oil Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "John Surtees",
+      "constructor": "Honda",
+      "laps": "74",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Jo Siffert",
+      "constructor": "Lotus-Ford",
+      "laps": "62",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Chris Amon",
+      "constructor": "Ferrari",
+      "laps": "57",
+      "status_text": "Fuel Pump"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Piers Courage",
+      "constructor": "BRM",
+      "laps": "52",
+      "status_text": "Fuel Pump"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Pedro Rodríguez",
+      "constructor": "BRM",
+      "laps": "27",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Jacky Ickx",
+      "constructor": "Ferrari",
+      "laps": "13",
+      "status_text": "Ignition"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Jochen Rindt",
+      "constructor": "Brabham-Repco",
+      "laps": "10",
+      "status_text": "Oil Pressure"
+    },
+    {
+      "pos": "DNS",
+      "number": "3",
+      "driver": "Jack Brabham",
+      "constructor": "Brabham-Repco",
+      "laps": "",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [],
+    "race": []
+  }
+}

@@ -2,14 +2,240 @@
   "MRData": {
     "xmlns": "",
     "series": "f1",
-    "url": "https://api.jolpi.ca/ergast/f1/1958/1/qualifying.json",
-    "limit": "30",
+    "url": "https://en.wikipedia.org/wiki/1958_Argentine_Grand_Prix",
+    "limit": "10",
     "offset": "0",
-    "total": "0",
+    "total": "10",
+    "origin": "wikipedia",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1958_Argentine_Grand_Prix",
+    "licence": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-02T18:00:35Z",
+    "grid_basis": "qualifying",
     "RaceTable": {
       "season": "1958",
       "round": "1",
-      "Races": []
+      "Races": [
+        {
+          "season": "1958",
+          "round": "1",
+          "url": "https://en.wikipedia.org/wiki/1958_Argentine_Grand_Prix",
+          "raceName": "Argentine Grand Prix",
+          "Circuit": {
+            "circuitId": "galvez",
+            "url": "https://en.wikipedia.org/wiki/Autódromo_Oscar_y_Juan_Gálvez",
+            "circuitName": "Autódromo Juan y Oscar Gálvez",
+            "Location": {
+              "lat": "-34.6943",
+              "long": "-58.4593",
+              "locality": "Buenos Aires",
+              "country": "Argentina"
+            }
+          },
+          "date": "1958-01-19",
+          "QualifyingResults": [
+            {
+              "number": "2",
+              "position": "1",
+              "Driver": {
+                "driverId": "fangio",
+                "url": "http://en.wikipedia.org/wiki/Juan_Manuel_Fangio",
+                "givenName": "Juan",
+                "familyName": "Fangio",
+                "dateOfBirth": "1911-06-24",
+                "nationality": "Argentine"
+              },
+              "Constructor": {
+                "constructorId": "maserati",
+                "url": "https://en.wikipedia.org/wiki/Maserati",
+                "name": "Maserati",
+                "nationality": "Italian"
+              },
+              "Q1": "1:42.0"
+            },
+            {
+              "number": "20",
+              "position": "2",
+              "Driver": {
+                "driverId": "hawthorn",
+                "url": "http://en.wikipedia.org/wiki/Mike_Hawthorn",
+                "givenName": "Mike",
+                "familyName": "Hawthorn",
+                "dateOfBirth": "1929-04-10",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "1:42.6",
+              "gap": "+0.6"
+            },
+            {
+              "number": "18",
+              "position": "3",
+              "Driver": {
+                "driverId": "collins",
+                "url": "http://en.wikipedia.org/wiki/Peter_Collins_(racing_driver)",
+                "givenName": "Peter",
+                "familyName": "Collins",
+                "dateOfBirth": "1931-11-06",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "1:42.6",
+              "gap": "+0.6"
+            },
+            {
+              "number": "4",
+              "position": "4",
+              "Driver": {
+                "driverId": "behra",
+                "url": "http://en.wikipedia.org/wiki/Jean_Behra",
+                "givenName": "Jean",
+                "familyName": "Behra",
+                "dateOfBirth": "1921-02-16",
+                "nationality": "French"
+              },
+              "Constructor": {
+                "constructorId": "maserati",
+                "url": "https://en.wikipedia.org/wiki/Maserati",
+                "name": "Maserati",
+                "nationality": "Italian"
+              },
+              "Q1": "1:42.7",
+              "gap": "+0.7"
+            },
+            {
+              "number": "16",
+              "position": "5",
+              "Driver": {
+                "driverId": "musso",
+                "url": "http://en.wikipedia.org/wiki/Luigi_Musso",
+                "givenName": "Luigi",
+                "familyName": "Musso",
+                "dateOfBirth": "1924-07-28",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "1:42.9",
+              "gap": "+0.9"
+            },
+            {
+              "number": "6",
+              "position": "6",
+              "Driver": {
+                "driverId": "menditeguy",
+                "url": "http://en.wikipedia.org/wiki/Carlos_Menditeguy",
+                "givenName": "Carlos",
+                "familyName": "Menditeguy",
+                "dateOfBirth": "1914-08-10",
+                "nationality": "Argentine"
+              },
+              "Constructor": {
+                "constructorId": "maserati",
+                "url": "https://en.wikipedia.org/wiki/Maserati",
+                "name": "Maserati",
+                "nationality": "Italian"
+              },
+              "Q1": "1:43.7",
+              "gap": "+1.7"
+            },
+            {
+              "number": "14",
+              "position": "7",
+              "Driver": {
+                "driverId": "moss",
+                "url": "http://en.wikipedia.org/wiki/Stirling_Moss",
+                "givenName": "Stirling",
+                "familyName": "Moss",
+                "dateOfBirth": "1929-09-17",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "cooper",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper",
+                "nationality": "British"
+              },
+              "Q1": "1:44.0",
+              "gap": "+2.0"
+            },
+            {
+              "number": "8",
+              "position": "8",
+              "Driver": {
+                "driverId": "schell",
+                "url": "http://en.wikipedia.org/wiki/Harry_Schell",
+                "givenName": "Harry",
+                "familyName": "Schell",
+                "dateOfBirth": "1921-06-29",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "maserati",
+                "url": "https://en.wikipedia.org/wiki/Maserati",
+                "name": "Maserati",
+                "nationality": "Italian"
+              },
+              "Q1": "1:44.2",
+              "gap": "+2.2"
+            },
+            {
+              "number": "10",
+              "position": "9",
+              "Driver": {
+                "driverId": "godia",
+                "url": "http://en.wikipedia.org/wiki/Paco_Godia",
+                "givenName": "Paco",
+                "familyName": "Godia",
+                "dateOfBirth": "1921-03-21",
+                "nationality": "Spanish"
+              },
+              "Constructor": {
+                "constructorId": "maserati",
+                "url": "https://en.wikipedia.org/wiki/Maserati",
+                "name": "Maserati",
+                "nationality": "Italian"
+              },
+              "Q1": "1:49.3",
+              "gap": "+7.3"
+            },
+            {
+              "number": "12",
+              "position": "10",
+              "Driver": {
+                "driverId": "gould",
+                "url": "http://en.wikipedia.org/wiki/Horace_Gould",
+                "givenName": "Horace",
+                "familyName": "Gould",
+                "dateOfBirth": "1918-09-20",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "maserati",
+                "url": "https://en.wikipedia.org/wiki/Maserati",
+                "name": "Maserati",
+                "nationality": "Italian"
+              },
+              "Q1": "1:51.7",
+              "gap": "+9.7"
+            }
+          ]
+        }
+      ]
     }
   }
 }

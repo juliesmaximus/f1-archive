@@ -1,0 +1,204 @@
+{
+  "season": "1996",
+  "round": "9",
+  "race_name": "French Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Johnny Herbert",
+      "number": "14",
+      "code": "DSQ",
+      "reason": "Bodywork",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "D",
+      "number": "14",
+      "driver_id": "herbert",
+      "driver_name": "Johnny Herbert",
+      "constructor_id": "sauber",
+      "laps": "70",
+      "status": "Disqualified"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "frentzen",
+      "driver_name": "Heinz-Harald Frentzen",
+      "constructor_id": "sauber",
+      "laps": "56",
+      "status": "Throttle"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "katayama",
+      "driver_name": "Ukyo Katayama",
+      "constructor_id": "tyrrell",
+      "laps": "33",
+      "status": "Engine"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "badoer",
+      "driver_name": "Luca Badoer",
+      "constructor_id": "forti",
+      "laps": "29",
+      "status": "Fuel system"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "diniz",
+      "driver_name": "Pedro Diniz",
+      "constructor_id": "ligier",
+      "laps": "28",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "verstappen",
+      "driver_name": "Jos Verstappen",
+      "constructor_id": "footwork",
+      "laps": "10",
+      "status": "Steering"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "irvine",
+      "driver_name": "Eddie Irvine",
+      "constructor_id": "ferrari",
+      "laps": "5",
+      "status": "Gearbox"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "fisichella",
+      "driver_name": "Giancarlo Fisichella",
+      "constructor_id": "minardi",
+      "laps": "2",
+      "status": "Fuel pump"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "montermini",
+      "driver_name": "Andrea Montermini",
+      "constructor_id": "forti",
+      "laps": "2",
+      "status": "Electrical"
+    },
+    {
+      "position": "22",
+      "position_text": "W",
+      "number": "1",
+      "driver_id": "michael_schumacher",
+      "driver_name": "Michael Schumacher",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "DSQ",
+      "number": "14",
+      "driver": "Johnny Herbert",
+      "constructor": "Sauber-Ford",
+      "laps": "70",
+      "status_text": "Bodywork"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Sauber-Ford",
+      "laps": "56",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Ukyo Katayama",
+      "constructor": "Tyrrell-Yamaha",
+      "laps": "33",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Luca Badoer",
+      "constructor": "Forti-Ford",
+      "laps": "29",
+      "status_text": "Fuel system"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Pedro Diniz",
+      "constructor": "Ligier-Mugen-Honda",
+      "laps": "28",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Jos Verstappen",
+      "constructor": "Footwork-Hart",
+      "laps": "10",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Eddie Irvine",
+      "constructor": "Ferrari",
+      "laps": "5",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Minardi-Ford",
+      "laps": "2",
+      "status_text": "Fuel pump"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Andrea Montermini",
+      "constructor": "Forti-Ford",
+      "laps": "2",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "DNS",
+      "number": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "laps": "0",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1996_French_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:26:41Z"
+}

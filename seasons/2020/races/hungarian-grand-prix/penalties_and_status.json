@@ -1,0 +1,44 @@
+{
+  "season": "2020",
+  "round": "3",
+  "race_name": "Hungarian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Kevin Magnussen qualified 16th, but his place on the grid was left vacant as he came into the pits during the formation lap. He originally finished 9th, but received a ten-second time penalty for breaching rules regarding radio communications on the formation lap."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Romain Grosjean qualified 18th, but his place on the grid was left vacant as he came into the pits during the formation lap. He originally finished 15th, but received a ten-second time penalty for breaching rules regarding radio communications on the formation lap."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alphatauri",
+      "laps": "15",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Pierre Gasly",
+      "constructor": "AlphaTauri-Honda",
+      "laps": "15",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2020_Hungarian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:17:07Z"
+}

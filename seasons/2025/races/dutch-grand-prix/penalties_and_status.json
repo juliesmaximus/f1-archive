@@ -1,0 +1,72 @@
+{
+  "season": "2025",
+  "round": "15",
+  "race_name": "Dutch Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Oliver Bearman qualified 19th, but was required to start the race from the pit lane for exceeding his quota of power unit elements and replacing them under parc fermé conditions."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Kimi Antonelli finished sixth, but received a ten-second time penalty for causing a collision with Charles Leclerc and a five-second time penalty for speeding in the pit lane."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "4",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "64",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "ferrari",
+      "laps": "52",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "44",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "ferrari",
+      "laps": "22",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Charles Leclerc",
+      "constructor": "Ferrari",
+      "laps": "52",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "44",
+      "driver": "Lewis Hamilton",
+      "constructor": "Ferrari",
+      "laps": "22",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2025_Dutch_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:22:48Z"
+}

@@ -1,0 +1,842 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1992_Brazilian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:23:07Z",
+  "wikidata_qid": "Q54414",
+  "infobox": {
+    "date": "5 April 1992",
+    "pole_position": {
+      "drivers": [
+        "Nigel Mansell"
+      ],
+      "time": "1:15.703"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Riccardo Patrese"
+      ],
+      "time": "1:19.490",
+      "lap": "34",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Riccardo Patrese"
+        ],
+        "time": "1:19.490",
+        "lap": "34"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [
+    {
+      "pos": "1",
+      "no": "29",
+      "driver": "Bertrand Gachot",
+      "constructor": "Venturi-Lamborghini",
+      "time": "1:22.161",
+      "gap": ""
+    },
+    {
+      "pos": "2",
+      "no": "9",
+      "driver": "Michele Alboreto",
+      "constructor": "Footwork-Mugen-Honda",
+      "time": "1:22.346",
+      "gap": "+0.185"
+    },
+    {
+      "pos": "3",
+      "no": "14",
+      "driver": "Andrea Chiesa",
+      "constructor": "Fondmetal-Ford",
+      "time": "1:22.860",
+      "gap": "+0.699"
+    },
+    {
+      "pos": "4",
+      "no": "30",
+      "driver": "Ukyo Katayama",
+      "constructor": "Venturi-Lamborghini",
+      "time": "1:23.272",
+      "gap": "+1.111"
+    },
+    {
+      "pos": "5",
+      "no": "34",
+      "driver": "Roberto Moreno",
+      "constructor": "Andrea Moda-Judd",
+      "time": "1:38.569",
+      "gap": "+16.408"
+    }
+  ],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "5",
+      "driver": "Nigel Mansell",
+      "constructor": "Williams-Renault",
+      "q1": "1:15.703",
+      "q2": "1:16.091",
+      "gap": ""
+    },
+    {
+      "pos": "2",
+      "no": "6",
+      "driver": "Riccardo Patrese",
+      "constructor": "Williams-Renault",
+      "q1": "1:17.591",
+      "q2": "1:16.894",
+      "gap": "+1.191"
+    },
+    {
+      "pos": "3",
+      "no": "1",
+      "driver": "Ayrton Senna",
+      "constructor": "McLaren-Honda",
+      "q1": "1:19.358",
+      "q2": "1:17.902",
+      "gap": "+2.199"
+    },
+    {
+      "pos": "4",
+      "no": "2",
+      "driver": "Gerhard Berger",
+      "constructor": "McLaren-Honda",
+      "q1": "1:19.277",
+      "q2": "1:18.416",
+      "gap": "+2.713"
+    },
+    {
+      "pos": "5",
+      "no": "19",
+      "driver": "Michael Schumacher",
+      "constructor": "Benetton-Ford",
+      "q1": "1:18.541",
+      "q2": "1:18.582",
+      "gap": "+2.838"
+    },
+    {
+      "pos": "6",
+      "no": "27",
+      "driver": "Jean Alesi",
+      "constructor": "Ferrari",
+      "q1": "1:19.340",
+      "q2": "1:18.647",
+      "gap": "+2.944"
+    },
+    {
+      "pos": "7",
+      "no": "20",
+      "driver": "Martin Brundle",
+      "constructor": "Benetton-Ford",
+      "q1": "1:19.488",
+      "q2": "1:18.711",
+      "gap": "+3.008"
+    },
+    {
+      "pos": "8",
+      "no": "22",
+      "driver": "Pierluigi Martini",
+      "constructor": "Dallara-Ferrari",
+      "q1": "1:18.953",
+      "q2": "1:20.018",
+      "gap": "+3.250"
+    },
+    {
+      "pos": "9",
+      "no": "16",
+      "driver": "Karl Wendlinger",
+      "constructor": "March-Ilmor",
+      "q1": "1:19.897",
+      "q2": "1:19.007",
+      "gap": "+3.304"
+    },
+    {
+      "pos": "10",
+      "no": "25",
+      "driver": "Thierry Boutsen",
+      "constructor": "Ligier-Renault",
+      "q1": "1:20.823",
+      "q2": "1:19.038",
+      "gap": "+3.335"
+    },
+    {
+      "pos": "11",
+      "no": "28",
+      "driver": "Ivan Capelli",
+      "constructor": "Ferrari",
+      "q1": "1:19.895",
+      "q2": "1:19.300",
+      "gap": "+3.597"
+    },
+    {
+      "pos": "12",
+      "no": "32",
+      "driver": "Stefano Modena",
+      "constructor": "Jordan-Yamaha",
+      "q1": "1:19.344",
+      "q2": "1:19.314",
+      "gap": "+3.611"
+    },
+    {
+      "pos": "13",
+      "no": "4",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Tyrrell-Ilmor",
+      "q1": "1:19.343",
+      "q2": "1:19.497",
+      "gap": "+3.640"
+    },
+    {
+      "pos": "14",
+      "no": "9",
+      "driver": "Michele Alboreto",
+      "constructor": "Footwork-Mugen-Honda",
+      "q1": "1:19.533",
+      "q2": "1:20.159",
+      "gap": "+3.830"
+    },
+    {
+      "pos": "15",
+      "no": "26",
+      "driver": "Érik Comas",
+      "constructor": "Ligier-Renault",
+      "q1": "1:19.541",
+      "q2": "1:19.537",
+      "gap": "+3.834"
+    },
+    {
+      "pos": "16",
+      "no": "21",
+      "driver": "JJ Lehto",
+      "constructor": "Dallara-Ferrari",
+      "q1": "1:20.502",
+      "q2": "1:19.834",
+      "gap": "+4.131"
+    },
+    {
+      "pos": "17",
+      "no": "3",
+      "driver": "Olivier Grouillard",
+      "constructor": "Tyrrell-Ilmor",
+      "q1": "1:21.930",
+      "q2": "1:19.849",
+      "gap": "+4.146"
+    },
+    {
+      "pos": "18",
+      "no": "29",
+      "driver": "Bertrand Gachot",
+      "constructor": "Venturi-Lamborghini",
+      "q1": "1:20.413",
+      "q2": "1:19.927",
+      "gap": "+4.224"
+    },
+    {
+      "pos": "19",
+      "no": "15",
+      "driver": "Gabriele Tarquini",
+      "constructor": "Fondmetal-Ford",
+      "q1": "1:20.533",
+      "q2": "1:19.993",
+      "gap": "+4.290"
+    },
+    {
+      "pos": "20",
+      "no": "23",
+      "driver": "Christian Fittipaldi",
+      "constructor": "Minardi-Lamborghini",
+      "q1": "1:21.019",
+      "q2": "1:20.133",
+      "gap": "+4.430"
+    },
+    {
+      "pos": "21",
+      "no": "33",
+      "driver": "Maurício Gugelmin",
+      "constructor": "Jordan-Yamaha",
+      "q1": "1:20.817",
+      "q2": "1:20.266",
+      "gap": "+4.563"
+    },
+    {
+      "pos": "22",
+      "no": "10",
+      "driver": "Aguri Suzuki",
+      "constructor": "Footwork-Mugen-Honda",
+      "q1": "1:20.891",
+      "q2": "1:20.435",
+      "gap": "+4.732"
+    },
+    {
+      "pos": "23",
+      "no": "24",
+      "driver": "Gianni Morbidelli",
+      "constructor": "Minardi-Lamborghini",
+      "q1": "1:20.445",
+      "q2": "1:20.862",
+      "gap": "+4.742"
+    },
+    {
+      "pos": "24",
+      "no": "11",
+      "driver": "Mika Häkkinen",
+      "constructor": "Lotus-Ford",
+      "q1": "1:20.577",
+      "q2": "1:20.734",
+      "gap": "+4.874"
+    },
+    {
+      "pos": "25",
+      "no": "30",
+      "driver": "Ukyo Katayama",
+      "constructor": "Venturi-Lamborghini",
+      "q1": "1:21.568",
+      "q2": "1:20.648",
+      "gap": "+4.945"
+    },
+    {
+      "pos": "26",
+      "no": "12",
+      "driver": "Johnny Herbert",
+      "constructor": "Lotus-Ford",
+      "q1": "1:21.161",
+      "q2": "1:20.650",
+      "gap": "+4.947"
+    },
+    {
+      "pos": "27",
+      "no": "14",
+      "driver": "Andrea Chiesa",
+      "constructor": "Fondmetal-Ford",
+      "q1": "no time",
+      "q2": "1:20.809",
+      "gap": "+5.066"
+    },
+    {
+      "pos": "28",
+      "no": "17",
+      "driver": "Paul Belmondo",
+      "constructor": "March-Ilmor",
+      "q1": "1:20.886",
+      "q2": "1:22.875",
+      "gap": "+5.183"
+    },
+    {
+      "pos": "29",
+      "no": "7",
+      "driver": "Eric van de Poele",
+      "constructor": "Brabham-Judd",
+      "q1": "1:22.742",
+      "q2": "1:21.770",
+      "gap": "+6.067"
+    },
+    {
+      "pos": "30",
+      "no": "8",
+      "driver": "Giovanna Amati",
+      "constructor": "Brabham-Judd",
+      "q1": "1:30.420",
+      "q2": "1:26.645",
+      "gap": "+10.942"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "5",
+      "driver": "Nigel Mansell",
+      "constructor": "Williams-Renault",
+      "laps": "71",
+      "time/retired": "1:36:51.856",
+      "grid": "1",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "6",
+      "driver": "Riccardo Patrese",
+      "constructor": "Williams-Renault",
+      "laps": "71",
+      "time/retired": "+ 29.330",
+      "grid": "2",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "19",
+      "driver": "Michael Schumacher",
+      "constructor": "Benetton-Ford",
+      "laps": "70",
+      "time/retired": "+ 1 lap",
+      "grid": "5",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "27",
+      "driver": "Jean Alesi",
+      "constructor": "Ferrari",
+      "laps": "70",
+      "time/retired": "+ 1 lap",
+      "grid": "6",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "28",
+      "driver": "Ivan Capelli",
+      "constructor": "Ferrari",
+      "laps": "70",
+      "time/retired": "+ 1 lap",
+      "grid": "11",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "9",
+      "driver": "Michele Alboreto",
+      "constructor": "Footwork-Mugen-Honda",
+      "laps": "70",
+      "time/retired": "+ 1 lap",
+      "grid": "14",
+      "points": "1"
+    },
+    {
+      "pos": "7",
+      "no": "24",
+      "driver": "Gianni Morbidelli",
+      "constructor": "Minardi-Lamborghini",
+      "laps": "69",
+      "time/retired": "+ 2 laps",
+      "grid": "23",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "21",
+      "driver": "JJ Lehto",
+      "constructor": "Dallara-Ferrari",
+      "laps": "69",
+      "time/retired": "+ 2 laps",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "30",
+      "driver": "Ukyo Katayama",
+      "constructor": "Venturi-Lamborghini",
+      "laps": "68",
+      "time/retired": "+ 3 laps",
+      "grid": "25",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "11",
+      "driver": "Mika Häkkinen",
+      "constructor": "Lotus-Ford",
+      "laps": "67",
+      "time/retired": "+ 4 laps",
+      "grid": "24",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "15",
+      "driver": "Gabriele Tarquini",
+      "constructor": "Fondmetal-Ford",
+      "laps": "62",
+      "time/retired": "Engine",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "16",
+      "driver": "Karl Wendlinger",
+      "constructor": "March-Ilmor",
+      "laps": "55",
+      "time/retired": "Clutch",
+      "grid": "9",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "23",
+      "driver": "Christian Fittipaldi",
+      "constructor": "Minardi-Lamborghini",
+      "laps": "54",
+      "time/retired": "Gearbox",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "3",
+      "driver": "Olivier Grouillard",
+      "constructor": "Tyrrell-Ilmor",
+      "laps": "52",
+      "time/retired": "Engine",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "26",
+      "driver": "Érik Comas",
+      "constructor": "Ligier-Renault",
+      "laps": "42",
+      "time/retired": "Gearbox",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "12",
+      "driver": "Johnny Herbert",
+      "constructor": "Lotus-Ford",
+      "laps": "36",
+      "time/retired": "Collision",
+      "grid": "26",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "25",
+      "driver": "Thierry Boutsen",
+      "constructor": "Ligier-Renault",
+      "laps": "36",
+      "time/retired": "Collision",
+      "grid": "10",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "33",
+      "driver": "Maurício Gugelmin",
+      "constructor": "Jordan-Yamaha",
+      "laps": "36",
+      "time/retired": "Gearbox",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "20",
+      "driver": "Martin Brundle",
+      "constructor": "Benetton-Ford",
+      "laps": "30",
+      "time/retired": "Collision",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "22",
+      "driver": "Pierluigi Martini",
+      "constructor": "Dallara-Ferrari",
+      "laps": "24",
+      "time/retired": "Clutch",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "29",
+      "driver": "Bertrand Gachot",
+      "constructor": "Venturi-Lamborghini",
+      "laps": "23",
+      "time/retired": "Suspension",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "4",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Tyrrell-Ilmor",
+      "laps": "21",
+      "time/retired": "Engine",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "1",
+      "driver": "Ayrton Senna",
+      "constructor": "McLaren-Honda",
+      "laps": "17",
+      "time/retired": "Engine",
+      "grid": "3",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "2",
+      "driver": "Gerhard Berger",
+      "constructor": "McLaren-Honda",
+      "laps": "4",
+      "time/retired": "Electrical",
+      "grid": "4",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "10",
+      "driver": "Aguri Suzuki",
+      "constructor": "Footwork-Mugen-Honda",
+      "laps": "2",
+      "time/retired": "Engine",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "32",
+      "driver": "Stefano Modena",
+      "constructor": "Jordan-Yamaha",
+      "laps": "1",
+      "time/retired": "Gearbox",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "14",
+      "driver": "Andrea Chiesa",
+      "constructor": "Fondmetal-Ford",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "17",
+      "driver": "Paul Belmondo",
+      "constructor": "March-Ilmor",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "7",
+      "driver": "Eric van de Poele",
+      "constructor": "Brabham-Judd",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "8",
+      "driver": "Giovanna Amati",
+      "constructor": "Brabham-Judd",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNPQ",
+      "no": "34",
+      "driver": "Roberto Moreno",
+      "constructor": "Andrea Moda-Judd",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Gabriele Tarquini",
+      "constructor": "Fondmetal-Ford",
+      "laps": "62",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Karl Wendlinger",
+      "constructor": "March-Ilmor",
+      "laps": "55",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Christian Fittipaldi",
+      "constructor": "Minardi-Lamborghini",
+      "laps": "54",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Olivier Grouillard",
+      "constructor": "Tyrrell-Ilmor",
+      "laps": "52",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Érik Comas",
+      "constructor": "Ligier-Renault",
+      "laps": "42",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Johnny Herbert",
+      "constructor": "Lotus-Ford",
+      "laps": "36",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Thierry Boutsen",
+      "constructor": "Ligier-Renault",
+      "laps": "36",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Maurício Gugelmin",
+      "constructor": "Jordan-Yamaha",
+      "laps": "36",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Martin Brundle",
+      "constructor": "Benetton-Ford",
+      "laps": "30",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Pierluigi Martini",
+      "constructor": "Dallara-Ferrari",
+      "laps": "24",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "29",
+      "driver": "Bertrand Gachot",
+      "constructor": "Venturi-Lamborghini",
+      "laps": "23",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Tyrrell-Ilmor",
+      "laps": "21",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Ayrton Senna",
+      "constructor": "McLaren-Honda",
+      "laps": "17",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Gerhard Berger",
+      "constructor": "McLaren-Honda",
+      "laps": "4",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Aguri Suzuki",
+      "constructor": "Footwork-Mugen-Honda",
+      "laps": "2",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "32",
+      "driver": "Stefano Modena",
+      "constructor": "Jordan-Yamaha",
+      "laps": "1",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "DNQ",
+      "number": "14",
+      "driver": "Andrea Chiesa",
+      "constructor": "Fondmetal-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "17",
+      "driver": "Paul Belmondo",
+      "constructor": "March-Ilmor",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "7",
+      "driver": "Eric van de Poele",
+      "constructor": "Brabham-Judd",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "8",
+      "driver": "Giovanna Amati",
+      "constructor": "Brabham-Judd",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "34",
+      "driver": "Roberto Moreno",
+      "constructor": "Andrea Moda-Judd",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "pre_qualifying": [],
+    "qualifying": [
+      "↑ \"Brazilian Grand Prix – Qualifying 1\" . Formula1.com . Retrieved 5 January 2024 .",
+      "↑ \"Brazilian Grand Prix – Qualifying 2\" . Formula1.com . Retrieved 5 January 2024 ."
+    ],
+    "race": []
+  }
+}

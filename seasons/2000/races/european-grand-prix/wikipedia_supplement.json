@@ -1,0 +1,546 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2000_European_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T07:58:09Z",
+  "wikidata_qid": "Q172944",
+  "infobox": {
+    "date": "21 May 2000",
+    "pole_position": {
+      "drivers": [
+        "David Coulthard"
+      ],
+      "time": "1:17.529"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Michael Schumacher"
+      ],
+      "time": "1:22.269",
+      "lap": "8",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Michael Schumacher"
+        ],
+        "time": "1:22.269",
+        "lap": "8"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "2",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "time": "1:17.529",
+      "gap": "—"
+    },
+    {
+      "pos": "2",
+      "no": "3",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "time": "1:17.667",
+      "gap": "+0.138"
+    },
+    {
+      "pos": "3",
+      "no": "1",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "time": "1:17.785",
+      "gap": "+0.256"
+    },
+    {
+      "pos": "4",
+      "no": "4",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "time": "1:18.227",
+      "gap": "+0.698"
+    },
+    {
+      "pos": "5",
+      "no": "9",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "time": "1:18.515",
+      "gap": "+0.986"
+    },
+    {
+      "pos": "6",
+      "no": "6",
+      "driver": "Jarno Trulli",
+      "constructor": "Jordan-Mugen-Honda",
+      "time": "1:18.612",
+      "gap": "+1.083"
+    },
+    {
+      "pos": "7",
+      "no": "11",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Benetton-Playlife",
+      "time": "1:18.697",
+      "gap": "+1.168"
+    },
+    {
+      "pos": "8",
+      "no": "7",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "time": "1:18.703",
+      "gap": "+1.174"
+    },
+    {
+      "pos": "9",
+      "no": "22",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "time": "1:18.742",
+      "gap": "+1.213"
+    },
+    {
+      "pos": "10",
+      "no": "5",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Jordan-Mugen-Honda",
+      "time": "1:18.830",
+      "gap": "+1.301"
+    },
+    {
+      "pos": "11",
+      "no": "10",
+      "driver": "Jenson Button",
+      "constructor": "Williams-BMW",
+      "time": "1:18.887",
+      "gap": "+1.358"
+    },
+    {
+      "pos": "12",
+      "no": "18",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Arrows-Supertec",
+      "time": "1:19.024",
+      "gap": "+1.495"
+    },
+    {
+      "pos": "EX",
+      "no": "15",
+      "driver": "Nick Heidfeld",
+      "constructor": "Prost-Peugeot",
+      "time": "1:19.147",
+      "gap": "+1.618"
+    },
+    {
+      "pos": "13",
+      "no": "19",
+      "driver": "Jos Verstappen",
+      "constructor": "Arrows-Supertec",
+      "time": "1:19.190",
+      "gap": "+1.661"
+    },
+    {
+      "pos": "14",
+      "no": "12",
+      "driver": "Alexander Wurz",
+      "constructor": "Benetton-Playlife",
+      "time": "1:19.378",
+      "gap": "+1.849"
+    },
+    {
+      "pos": "15",
+      "no": "16",
+      "driver": "Pedro Diniz",
+      "constructor": "Sauber-Petronas",
+      "time": "1:19.422",
+      "gap": "+1.893"
+    },
+    {
+      "pos": "16",
+      "no": "8",
+      "driver": "Johnny Herbert",
+      "constructor": "Jaguar-Cosworth",
+      "time": "1:19.638",
+      "gap": "+2.109"
+    },
+    {
+      "pos": "17",
+      "no": "14",
+      "driver": "Jean Alesi",
+      "constructor": "Prost-Peugeot",
+      "time": "1:19.651",
+      "gap": "+2.122"
+    },
+    {
+      "pos": "18",
+      "no": "23",
+      "driver": "Ricardo Zonta",
+      "constructor": "BAR-Honda",
+      "time": "1:19.766",
+      "gap": "+2.237"
+    },
+    {
+      "pos": "19",
+      "no": "17",
+      "driver": "Mika Salo",
+      "constructor": "Sauber-Petronas",
+      "time": "1:19.814",
+      "gap": "+2.285"
+    },
+    {
+      "pos": "20",
+      "no": "20",
+      "driver": "Marc Gené",
+      "constructor": "Minardi-Fondmetal",
+      "time": "1:20.162",
+      "gap": "+2.633"
+    },
+    {
+      "pos": "21",
+      "no": "21",
+      "driver": "Gastón Mazzacane",
+      "constructor": "Minardi-Fondmetal",
+      "time": "1:21.015",
+      "gap": "+3.486"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "3",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "laps": "67",
+      "time/retired": "1:42:00.307",
+      "grid": "2",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "1",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "67",
+      "time/retired": "+13.822",
+      "grid": "3",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "2",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "laps": "66",
+      "time/retired": "+1 Lap",
+      "grid": "1",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "4",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "laps": "66",
+      "time/retired": "+1 Lap",
+      "grid": "4",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "11",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Benetton-Playlife",
+      "laps": "66",
+      "time/retired": "+1 Lap",
+      "grid": "7",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "18",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Arrows-Supertec",
+      "laps": "66",
+      "time/retired": "+1 Lap",
+      "grid": "12",
+      "points": "1"
+    },
+    {
+      "pos": "7",
+      "no": "16",
+      "driver": "Pedro Diniz",
+      "constructor": "Sauber-Petronas",
+      "laps": "65",
+      "time/retired": "+2 Laps",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "21",
+      "driver": "Gastón Mazzacane",
+      "constructor": "Minardi-Fondmetal",
+      "laps": "65",
+      "time/retired": "+2 Laps",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "14",
+      "driver": "Jean Alesi",
+      "constructor": "Prost-Peugeot",
+      "laps": "65",
+      "time/retired": "+2 Laps",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "10",
+      "driver": "Jenson Button",
+      "constructor": "Williams-BMW",
+      "laps": "62",
+      "time/retired": "Electrical",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "8",
+      "driver": "Johnny Herbert",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "61",
+      "time/retired": "Collision",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "12",
+      "driver": "Alexander Wurz",
+      "constructor": "Benetton-Playlife",
+      "laps": "61",
+      "time/retired": "Collision",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "23",
+      "driver": "Ricardo Zonta",
+      "constructor": "BAR-Honda",
+      "laps": "51",
+      "time/retired": "Spun off",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "20",
+      "driver": "Marc Gené",
+      "constructor": "Minardi-Fondmetal",
+      "laps": "47",
+      "time/retired": "Throttle",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "22",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "laps": "46",
+      "time/retired": "Engine",
+      "grid": "9",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "7",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "29",
+      "time/retired": "Collision",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "19",
+      "driver": "Jos Verstappen",
+      "constructor": "Arrows-Supertec",
+      "laps": "29",
+      "time/retired": "Spun off/Accident",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "9",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "laps": "29",
+      "time/retired": "Collision",
+      "grid": "5",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "17",
+      "driver": "Mika Salo",
+      "constructor": "Sauber-Petronas",
+      "laps": "27",
+      "time/retired": "Halfshaft/Spun off",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "5",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Jordan-Mugen-Honda",
+      "laps": "2",
+      "time/retired": "Engine",
+      "grid": "10",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "6",
+      "driver": "Jarno Trulli",
+      "constructor": "Jordan-Mugen-Honda",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "6",
+      "points": ""
+    },
+    {
+      "pos": "EX",
+      "no": "15",
+      "driver": "Nick Heidfeld",
+      "constructor": "Prost-Peugeot",
+      "laps": "—",
+      "time/retired": "Excluded",
+      "grid": "—",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "qualifying",
+      "driver": "Nick Heidfeld",
+      "number": "15",
+      "code": "EX",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "race",
+      "driver": "Nick Heidfeld",
+      "number": "15",
+      "code": "EX",
+      "reason": "Excluded",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Ricardo Zonta",
+      "constructor": "BAR-Honda",
+      "laps": "51",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Marc Gené",
+      "constructor": "Minardi-Fondmetal",
+      "laps": "47",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "laps": "46",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "29",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Jos Verstappen",
+      "constructor": "Arrows-Supertec",
+      "laps": "29",
+      "status_text": "Spun off/Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "laps": "29",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Mika Salo",
+      "constructor": "Sauber-Petronas",
+      "laps": "27",
+      "status_text": "Halfshaft/Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Jordan-Mugen-Honda",
+      "laps": "2",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Jarno Trulli",
+      "constructor": "Jordan-Mugen-Honda",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "EX",
+      "number": "15",
+      "driver": "Nick Heidfeld",
+      "constructor": "Prost-Peugeot",
+      "laps": "—",
+      "status_text": "Excluded"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "^1 – Nick Heidfeld was found to have a car 2 kg (4.4 lb) underweight and was barred from the race.",
+      "1 2 \"2000 European Grand Prix results\" . ESPN . Archived from the original on 13 January 2016 . Retrieved 13 March 2020 ."
+    ],
+    "race": [
+      "1 2 \"2000 European Grand Prix results\" . ESPN . Archived from the original on 13 January 2016 . Retrieved 13 March 2020 ."
+    ]
+  }
+}

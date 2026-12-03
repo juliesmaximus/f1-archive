@@ -1,0 +1,67 @@
+{
+  "season": "2016",
+  "round": "12",
+  "race_name": "German Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Nico Hülkenberg received a one-place grid penalty for incorrectly using his tyre allocation during the first part of qualifying."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Carlos Sainz Jr. received a three-place grid penalty for impeding Felipe Massa during qualifying."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Romain Grosjean received a five-place grid penalty for an unscheduled gearbox change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "nasr",
+      "driver_name": "Felipe Nasr",
+      "constructor_id": "sauber",
+      "laps": "57",
+      "status": "Power Unit"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "williams",
+      "laps": "36",
+      "status": "Suspension"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Felipe Nasr",
+      "constructor": "Sauber-Ferrari",
+      "laps": "57",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Felipe Massa",
+      "constructor": "Williams-Mercedes",
+      "laps": "36",
+      "status_text": "Suspension"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2016_German_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:13:00Z"
+}

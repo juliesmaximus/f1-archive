@@ -1,0 +1,125 @@
+{
+  "season": "2010",
+  "round": "5",
+  "race_name": "Spanish Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "2",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mclaren",
+      "laps": "64",
+      "status": "Puncture"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "15",
+      "driver_id": "liuzzi",
+      "driver_name": "Vitantonio Liuzzi",
+      "constructor_id": "force_india",
+      "laps": "64",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "buemi",
+      "driver_name": "Sébastien Buemi",
+      "constructor_id": "toro_rosso",
+      "laps": "42",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "chandhok",
+      "driver_name": "Karun Chandhok",
+      "constructor_id": "hrt",
+      "laps": "27",
+      "status": "Suspension"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "rosa",
+      "driver_name": "Pedro de la Rosa",
+      "constructor_id": "sauber",
+      "laps": "18",
+      "status": "Collision"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "bruno_senna",
+      "driver_name": "Bruno Senna",
+      "constructor_id": "hrt",
+      "laps": "0",
+      "status": "Accident"
+    },
+    {
+      "position": "24",
+      "position_text": "W",
+      "number": "19",
+      "driver_id": "kovalainen",
+      "driver_name": "Heikki Kovalainen",
+      "constructor_id": "lotus_racing",
+      "laps": "0",
+      "status": "Gearbox"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "42",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Karun Chandhok",
+      "constructor": "HRT-Cosworth",
+      "laps": "27",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Pedro de la Rosa",
+      "constructor": "BMW Sauber-Ferrari",
+      "laps": "20",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Bruno Senna",
+      "constructor": "HRT-Cosworth",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DNS",
+      "number": "19",
+      "driver": "Heikki Kovalainen",
+      "constructor": "Lotus-Cosworth",
+      "laps": "0",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2010_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:07:32Z"
+}

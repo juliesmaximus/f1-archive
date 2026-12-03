@@ -1,0 +1,215 @@
+{
+  "season": "2026",
+  "round": "11",
+  "race_name": "Hungarian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Lewis Hamilton received a three-place grid penalty for impeding Oscar Piastri in Q3."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Kimi Antonelli received a three-place grid penalty for a yellow flag infringement."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Sergio Pérez qualified 22nd, but was required to start the race from the pit lane as his car was modified under parc fermé conditions."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^a – Lewis Hamilton finished fourth, but received a five-second time penalty for speeding in the pit lane."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Oliver Bearman finished seventeenth, but received a five-second time penalty for ignoring blue flags."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "8",
+      "position_text": "8",
+      "number": "30",
+      "driver_id": "lawson",
+      "driver_name": "Liam Lawson",
+      "constructor_id": "rb",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "9",
+      "position_text": "9",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "audi",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "10",
+      "position_text": "10",
+      "number": "41",
+      "driver_id": "arvid_lindblad",
+      "driver_name": "Arvid Lindblad",
+      "constructor_id": "rb",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "11",
+      "position_text": "11",
+      "number": "5",
+      "driver_id": "bortoleto",
+      "driver_name": "Gabriel Bortoleto",
+      "constructor_id": "audi",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "12",
+      "position_text": "12",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alpine",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "13",
+      "position_text": "13",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "aston_martin",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "43",
+      "driver_id": "colapinto",
+      "driver_name": "Franco Colapinto",
+      "constructor_id": "alpine",
+      "laps": "68",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "haas",
+      "laps": "68",
+      "status": "Lapped"
+    },
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "68",
+      "status": "Lapped"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "williams",
+      "laps": "68",
+      "status": "Lapped"
+    },
+    {
+      "position": "19",
+      "position_text": "19",
+      "number": "87",
+      "driver_id": "bearman",
+      "driver_name": "Oliver Bearman",
+      "constructor_id": "haas",
+      "laps": "68",
+      "status": "Lapped"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "81",
+      "driver_id": "piastri",
+      "driver_name": "Oscar Piastri",
+      "constructor_id": "mclaren",
+      "laps": "55",
+      "status": "Retired"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "cadillac",
+      "laps": "48",
+      "status": "Retired"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "cadillac",
+      "laps": "13",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "81",
+      "driver": "Oscar Piastri",
+      "constructor": "McLaren-Mercedes",
+      "laps": "55",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Sergio Pérez",
+      "constructor": "Cadillac-Ferrari",
+      "laps": "48",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "77",
+      "driver": "Valtteri Bottas",
+      "constructor": "Cadillac-Ferrari",
+      "laps": "13",
+      "status_text": "Brakes"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2026_Hungarian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:24:07Z"
+}

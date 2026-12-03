@@ -1,0 +1,95 @@
+{
+  "season": "2022",
+  "round": "21",
+  "race_name": "São Paulo Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^a – Carlos Sainz Jr. received a five-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^b – Yuki Tsunoda was due to start 15th, but he was required to start the race from the pit lane due to modifications to the floor, front wing and rear wing."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^c – Lance Stroll finished 12th, but he received a ten-second time penalty for a dangerous manoeuvre on Sebastian Vettel . [ failed verification ]"
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^d – Fernando Alonso finished 15th on track, but he received a post-sprint five-second time penalty for causing a collision with Esteban Ocon . [ failed verification ]"
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Pierre Gasly finished 12th, but he received a five-second time penalty for speeding in the pit lane."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "50",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "haas",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "mclaren",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Lando Norris",
+      "constructor": "McLaren-Mercedes",
+      "laps": "50",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Kevin Magnussen",
+      "constructor": "Haas-Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "McLaren-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2022_São_Paulo_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:27:02Z"
+}

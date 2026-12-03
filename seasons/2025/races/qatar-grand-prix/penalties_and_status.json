@@ -1,0 +1,122 @@
+{
+  "season": "2025",
+  "round": "23",
+  "race_name": "Qatar Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "sprint_qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Lance Stroll , Lewis Hamilton , Pierre Gasly and Franco Colapinto qualified 16th, 18th, 19th and 20th, respectively, but were required to start the sprint from the pit lane as their cars were modified under parc fermé conditions."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Yuki Tsunoda and Kimi Antonelli received a five-second time penalty for exceeding track limits. Their final positions were not affected by the penalty."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Gabriel Bortoleto received a five-place grid penalty for causing a collision with Lance Stroll at the preceding Las Vegas Grand Prix ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Franco Colapinto qualified 20th, but was required to start the race from the pit lane as his car was modified under parc fermé conditions."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "43",
+      "driver_id": "colapinto",
+      "driver_name": "Franco Colapinto",
+      "constructor_id": "alpine",
+      "laps": "56",
+      "status": "Lapped"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "haas",
+      "laps": "56",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alpine",
+      "laps": "56",
+      "status": "Lapped"
+    },
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "55",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "6",
+      "driver_id": "hadjar",
+      "driver_name": "Isack Hadjar",
+      "constructor_id": "rb",
+      "laps": "55",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "87",
+      "driver_id": "bearman",
+      "driver_name": "Oliver Bearman",
+      "constructor_id": "haas",
+      "laps": "41",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "sauber",
+      "laps": "6",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "87",
+      "driver": "Oliver Bearman",
+      "constructor": "Haas-Ferrari",
+      "laps": "41",
+      "status_text": "Pit stop issue"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Kick Sauber-Ferrari",
+      "laps": "6",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2025_Qatar_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:23:17Z"
+}

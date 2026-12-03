@@ -1,0 +1,134 @@
+{
+  "season": "2016",
+  "round": "1",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Valtteri Bottas received a five-place grid penalty for unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Rio Haryanto received a three-place grid penalty after a pit lane collision with Romain Grosjean during the third practice session."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "ericsson",
+      "driver_name": "Marcus Ericsson",
+      "constructor_id": "sauber",
+      "laps": "38",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "ferrari",
+      "laps": "21",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "88",
+      "driver_id": "haryanto",
+      "driver_name": "Rio Haryanto",
+      "constructor_id": "manor",
+      "laps": "17",
+      "status": "Mechanical"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "gutierrez",
+      "driver_name": "Esteban Gutiérrez",
+      "constructor_id": "haas",
+      "laps": "16",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "16",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "W",
+      "number": "26",
+      "driver_id": "kvyat",
+      "driver_name": "Daniil Kvyat",
+      "constructor_id": "red_bull",
+      "laps": "0",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Marcus Ericsson",
+      "constructor": "Sauber-Ferrari",
+      "laps": "38",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "laps": "21",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "88",
+      "driver": "Rio Haryanto",
+      "constructor": "MRT-Mercedes",
+      "laps": "17",
+      "status_text": "Driveshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Esteban Gutiérrez",
+      "constructor": "Haas-Ferrari",
+      "laps": "16",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "McLaren-Honda",
+      "laps": "16",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DNS",
+      "number": "26",
+      "driver": "Daniil Kvyat",
+      "constructor": "Red Bull Racing-TAG Heuer",
+      "laps": "0",
+      "status_text": "Electrical"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2016_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:12:31Z"
+}

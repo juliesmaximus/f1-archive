@@ -1,0 +1,211 @@
+{
+  "season": "2011",
+  "round": "1",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Sergio Pérez and Kamui Kobayashi finished 7th and 8th, but were disqualified after the race as they were found to have illegal rear wings on their cars."
+    },
+    {
+      "session": "qualifying",
+      "driver": "Vitantonio Liuzzi",
+      "number": "23",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Narain Karthikeyan",
+      "number": "22",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "race",
+      "driver": "Sergio Pérez",
+      "number": "17",
+      "code": "DSQ",
+      "reason": "Illegal rear wing (+1:05.845)",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Kamui Kobayashi",
+      "number": "16",
+      "code": "DSQ",
+      "reason": "Illegal rear wing (+1:16.872)",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "glock",
+      "driver_name": "Timo Glock",
+      "constructor_id": "virgin",
+      "laps": "49",
+      "status": "+9 Laps"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "constructor_id": "williams",
+      "laps": "48",
+      "status": "Transmission"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "rosberg",
+      "driver_name": "Nico Rosberg",
+      "constructor_id": "mercedes",
+      "laps": "22",
+      "status": "Collision"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "kovalainen",
+      "driver_name": "Heikki Kovalainen",
+      "constructor_id": "lotus_racing",
+      "laps": "19",
+      "status": "Water leak"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "michael_schumacher",
+      "driver_name": "Michael Schumacher",
+      "constructor_id": "mercedes",
+      "laps": "19",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "williams",
+      "laps": "9",
+      "status": "Transmission"
+    },
+    {
+      "position": "21",
+      "position_text": "D",
+      "number": "16",
+      "driver_id": "kobayashi",
+      "driver_name": "Kamui Kobayashi",
+      "constructor_id": "sauber",
+      "laps": "58",
+      "status": "Disqualified"
+    },
+    {
+      "position": "22",
+      "position_text": "D",
+      "number": "17",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "sauber",
+      "laps": "58",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "NC",
+      "number": "24",
+      "driver": "Timo Glock",
+      "constructor": "Virgin-Cosworth",
+      "laps": "49",
+      "status_text": "+9 Laps"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Rubens Barrichello",
+      "constructor": "Williams-Cosworth",
+      "laps": "48",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Nico Rosberg",
+      "constructor": "Mercedes",
+      "laps": "22",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Heikki Kovalainen",
+      "constructor": "Lotus-Renault",
+      "laps": "19",
+      "status_text": "Water leak"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Michael Schumacher",
+      "constructor": "Mercedes",
+      "laps": "19",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Pastor Maldonado",
+      "constructor": "Williams-Cosworth",
+      "laps": "9",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "DSQ",
+      "number": "17",
+      "driver": "Sergio Pérez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "58",
+      "status_text": "Illegal rear wing (+1:05.845)"
+    },
+    {
+      "pos": "DSQ",
+      "number": "16",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Sauber-Ferrari",
+      "laps": "58",
+      "status_text": "Illegal rear wing (+1:16.872)"
+    },
+    {
+      "pos": "DNQ",
+      "number": "23",
+      "driver": "Vitantonio Liuzzi",
+      "constructor": "HRT-Cosworth",
+      "laps": "-",
+      "status_text": "Failed to reach 107% time"
+    },
+    {
+      "pos": "DNQ",
+      "number": "22",
+      "driver": "Narain Karthikeyan",
+      "constructor": "HRT-Cosworth",
+      "laps": "-",
+      "status_text": "Failed to reach 107% time"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2011_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:07:42Z"
+}

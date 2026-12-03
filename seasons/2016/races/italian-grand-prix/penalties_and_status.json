@@ -1,0 +1,103 @@
+{
+  "season": "2016",
+  "round": "14",
+  "race_name": "Italian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Romain Grosjean and Esteban Ocon received a five-place grid penalty for an unscheduled gearbox change."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Daniil Kvyat received a 5-second time penalty for speeding in the pit-lane, which was added to his finishing time (despite his being retired and not classified in the race)."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Felipe Nasr received a 10-second penalty for causing a collision with Jolyon Palmer , which, unlike Kvyat's penalty, was not added to his finishing time."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "kvyat",
+      "driver_name": "Daniil Kvyat",
+      "constructor_id": "toro_rosso",
+      "laps": "36",
+      "status": "Battery"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "94",
+      "driver_id": "wehrlein",
+      "driver_name": "Pascal Wehrlein",
+      "constructor_id": "manor",
+      "laps": "26",
+      "status": "Oil leak"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "jolyon_palmer",
+      "driver_name": "Jolyon Palmer",
+      "constructor_id": "renault",
+      "laps": "7",
+      "status": "Collision damage"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "nasr",
+      "driver_name": "Felipe Nasr",
+      "constructor_id": "sauber",
+      "laps": "6",
+      "status": "Collision damage"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Daniil Kvyat",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "36",
+      "status_text": "Battery"
+    },
+    {
+      "pos": "RET",
+      "number": "94",
+      "driver": "Pascal Wehrlein",
+      "constructor": "MRT-Mercedes",
+      "laps": "26",
+      "status_text": "Oil leak"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Jolyon Palmer",
+      "constructor": "Renault",
+      "laps": "7",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Felipe Nasr",
+      "constructor": "Sauber-Ferrari",
+      "laps": "6",
+      "status_text": "Collision damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2016_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:13:05Z"
+}

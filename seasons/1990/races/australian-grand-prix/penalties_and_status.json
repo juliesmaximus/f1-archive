@@ -1,0 +1,310 @@
+{
+  "season": "1990",
+  "round": "16",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Michele Alboreto",
+      "number": "9",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Yannick Dalmas",
+      "number": "18",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Alex Caffi",
+      "number": "10",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Bertrand Gachot",
+      "number": "31",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "pirro",
+      "driver_name": "Emanuele Pirro",
+      "constructor_id": "dallara",
+      "laps": "68",
+      "status": "Engine"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "senna",
+      "driver_name": "Ayrton Senna",
+      "constructor_id": "mclaren",
+      "laps": "61",
+      "status": "Spun off"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "tarquini",
+      "driver_name": "Gabriele Tarquini",
+      "constructor_id": "ags",
+      "laps": "58",
+      "status": "Engine"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "herbert",
+      "driver_name": "Johnny Herbert",
+      "constructor_id": "team_lotus",
+      "laps": "57",
+      "status": "Clutch"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "satoru_nakajima",
+      "driver_name": "Satoru Nakajima",
+      "constructor_id": "tyrrell",
+      "laps": "53",
+      "status": "Spun off"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "capelli",
+      "driver_name": "Ivan Capelli",
+      "constructor_id": "leyton",
+      "laps": "46",
+      "status": "Throttle"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "warwick",
+      "driver_name": "Derek Warwick",
+      "constructor_id": "team_lotus",
+      "laps": "43",
+      "status": "Gearbox"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "gugelmin",
+      "driver_name": "Maurício Gugelmin",
+      "constructor_id": "leyton",
+      "laps": "27",
+      "status": "Brakes"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "cesaris",
+      "driver_name": "Andrea de Cesaris",
+      "constructor_id": "dallara",
+      "laps": "23",
+      "status": "Electrical"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "29",
+      "driver_id": "bernard",
+      "driver_name": "Éric Bernard",
+      "constructor_id": "larrousse",
+      "laps": "21",
+      "status": "Gearbox"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "morbidelli",
+      "driver_name": "Gianni Morbidelli",
+      "constructor_id": "minardi",
+      "laps": "20",
+      "status": "Gearbox"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "brabham",
+      "driver_name": "David Brabham",
+      "constructor_id": "brabham",
+      "laps": "18",
+      "status": "Spun off"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "suzuki",
+      "driver_name": "Aguri Suzuki",
+      "constructor_id": "larrousse",
+      "laps": "6",
+      "status": "Transmission"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Emanuele Pirro",
+      "constructor": "Dallara-Ford",
+      "laps": "68",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Ayrton Senna",
+      "constructor": "McLaren-Honda",
+      "laps": "61",
+      "status_text": "Gearbox / Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Gabriele Tarquini",
+      "constructor": "AGS-Ford",
+      "laps": "58",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Johnny Herbert",
+      "constructor": "Lotus-Lamborghini",
+      "laps": "57",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Satoru Nakajima",
+      "constructor": "Tyrrell-Ford",
+      "laps": "53",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Ivan Capelli",
+      "constructor": "Leyton House-Judd",
+      "laps": "46",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Derek Warwick",
+      "constructor": "Lotus-Lamborghini",
+      "laps": "43",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Maurício Gugelmin",
+      "constructor": "Leyton House-Judd",
+      "laps": "27",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Dallara-Ford",
+      "laps": "23",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "29",
+      "driver": "Éric Bernard",
+      "constructor": "Lola-Lamborghini",
+      "laps": "21",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Gianni Morbidelli",
+      "constructor": "Minardi-Ford",
+      "laps": "20",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "David Brabham",
+      "constructor": "Brabham-Judd",
+      "laps": "18",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Aguri Suzuki",
+      "constructor": "Lola-Lamborghini",
+      "laps": "6",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "DNQ",
+      "number": "9",
+      "driver": "Michele Alboreto",
+      "constructor": "Arrows-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "18",
+      "driver": "Yannick Dalmas",
+      "constructor": "AGS-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "10",
+      "driver": "Alex Caffi",
+      "constructor": "Arrows-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "31",
+      "driver": "Bertrand Gachot",
+      "constructor": "Coloni-Ford",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1990_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:21:23Z"
+}

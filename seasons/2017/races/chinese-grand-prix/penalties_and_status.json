@@ -1,0 +1,116 @@
+{
+  "season": "2017",
+  "round": "2",
+  "race_name": "Chinese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Romain Grosjean and Jolyon Palmer received five-place grid penalties for ignoring yellow flags during qualifying."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Antonio Giovinazzi received a five-place grid penalty for an unscheduled gearbox change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "33",
+      "status": "Driveshaft"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "kvyat",
+      "driver_name": "Daniil Kvyat",
+      "constructor_id": "toro_rosso",
+      "laps": "18",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "vandoorne",
+      "driver_name": "Stoffel Vandoorne",
+      "constructor_id": "mclaren",
+      "laps": "17",
+      "status": "Fuel pressure"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "36",
+      "driver_id": "giovinazzi",
+      "driver_name": "Antonio Giovinazzi",
+      "constructor_id": "sauber",
+      "laps": "3",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "McLaren-Honda",
+      "laps": "33",
+      "status_text": "Driveshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Daniil Kvyat",
+      "constructor": "Toro Rosso",
+      "laps": "18",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Stoffel Vandoorne",
+      "constructor": "McLaren-Honda",
+      "laps": "17",
+      "status_text": "Fuel pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "36",
+      "driver": "Antonio Giovinazzi",
+      "constructor": "Sauber-Ferrari",
+      "laps": "3",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Williams-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2017_Chinese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:14:01Z"
+}

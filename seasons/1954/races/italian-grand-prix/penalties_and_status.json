@@ -1,0 +1,218 @@
+{
+  "season": "1954",
+  "round": "8",
+  "race_name": "Italian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Giovanni de Riu",
+      "number": "2",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "34",
+      "driver_id": "ascari",
+      "driver_name": "Alberto Ascari",
+      "constructor_id": "ferrari",
+      "laps": "48",
+      "status": "Engine"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "villoresi",
+      "driver_name": "Luigi Villoresi",
+      "constructor_id": "maserati",
+      "laps": "42",
+      "status": "Clutch"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "kling",
+      "driver_name": "Karl Kling",
+      "constructor_id": "mercedes",
+      "laps": "36",
+      "status": "Accident"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "mieres",
+      "driver_name": "Roberto Mieres",
+      "constructor_id": "maserati",
+      "laps": "34",
+      "status": "Suspension"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "musso",
+      "driver_name": "Luigi Musso",
+      "constructor_id": "maserati",
+      "laps": "32",
+      "status": "Transmission"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "gonzalez",
+      "driver_name": "José Froilán González",
+      "constructor_id": "ferrari",
+      "laps": "16",
+      "status": "Gearbox"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "manzon",
+      "driver_name": "Robert Manzon",
+      "constructor_id": "ferrari",
+      "laps": "16",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "46",
+      "driver_id": "bucci",
+      "driver_name": "Clemar Bucci",
+      "constructor_id": "gordini",
+      "laps": "13",
+      "status": "Transmission"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "44",
+      "driver_id": "behra",
+      "driver_name": "Jean Behra",
+      "constructor_id": "gordini",
+      "laps": "2",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "34",
+      "driver": "Alberto Ascari",
+      "constructor": "Ferrari",
+      "laps": "48",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Luigi Villoresi",
+      "constructor": "Maserati",
+      "laps": "42",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Karl Kling",
+      "constructor": "Mercedes",
+      "laps": "36",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Roberto Mieres",
+      "constructor": "Maserati",
+      "laps": "34",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Luigi Musso",
+      "constructor": "Maserati",
+      "laps": "32",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "32",
+      "driver": "José Froilán González",
+      "constructor": "Ferrari",
+      "laps": "16",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Robert Manzon",
+      "constructor": "Ferrari",
+      "laps": "16",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "46",
+      "driver": "Clemar Bucci",
+      "constructor": "Gordini",
+      "laps": "13",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "44",
+      "driver": "Jean Behra",
+      "constructor": "Gordini",
+      "laps": "2",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNQ",
+      "number": "2",
+      "driver": "Giovanni de Riu",
+      "constructor": "Maserati",
+      "laps": "",
+      "status_text": "Did not qualify"
+    }
+  ],
+  "shared_drives": [
+    {
+      "position": "3",
+      "car_number": "38",
+      "constructor": "Ferrari",
+      "constructor_id": "ferrari",
+      "total_points_car": 5.0,
+      "drivers": [
+        {
+          "driver_id": "gonzalez",
+          "driver_name": "José Froilán González",
+          "points_awarded": 3.0,
+          "laps": "78",
+          "status": "+2 Laps"
+        },
+        {
+          "driver_id": "maglioli",
+          "driver_name": "Umberto Maglioli",
+          "points_awarded": 2.0,
+          "laps": "78",
+          "status": "+2 Laps"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1954_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:59:34Z"
+}

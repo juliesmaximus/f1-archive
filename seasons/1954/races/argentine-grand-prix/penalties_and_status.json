@@ -1,0 +1,194 @@
+{
+  "season": "1954",
+  "round": "1",
+  "race_name": "Argentine Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Jean Behra",
+      "number": "18",
+      "code": "DSQ",
+      "reason": "Push Start",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Mike Hawthorn",
+      "number": "14",
+      "code": "DSQ",
+      "reason": "Push Start",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "10",
+      "position_text": "D",
+      "number": "18",
+      "driver_id": "behra",
+      "driver_name": "Jean Behra",
+      "constructor_id": "gordini",
+      "laps": "61",
+      "status": "Disqualified"
+    },
+    {
+      "position": "11",
+      "position_text": "D",
+      "number": "14",
+      "driver_id": "hawthorn",
+      "driver_name": "Mike Hawthorn",
+      "constructor_id": "ferrari",
+      "laps": "52",
+      "status": "Disqualified"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "marimon",
+      "driver_name": "Onofre Marimón",
+      "constructor_id": "maserati",
+      "laps": "48",
+      "status": "Engine"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "mieres",
+      "driver_name": "Roberto Mieres",
+      "constructor_id": "maserati",
+      "laps": "37",
+      "status": "Oil leak"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "loyer",
+      "driver_name": "Roger Loyer",
+      "constructor_id": "gordini",
+      "laps": "19",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "34",
+      "driver_id": "daponte",
+      "driver_name": "Jorge Daponte",
+      "constructor_id": "maserati",
+      "laps": "19",
+      "status": "Gearbox"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "rosier",
+      "driver_name": "Louis Rosier",
+      "constructor_id": "ferrari",
+      "laps": "1",
+      "status": "Accident"
+    },
+    {
+      "position": "17",
+      "position_text": "W",
+      "number": "6",
+      "driver_id": "musso",
+      "driver_name": "Luigi Musso",
+      "constructor_id": "maserati",
+      "laps": "0",
+      "status": "Withdrew"
+    },
+    {
+      "position": "18",
+      "position_text": "W",
+      "number": "36",
+      "driver_id": "menditeguy",
+      "driver_name": "Carlos Menditeguy",
+      "constructor_id": "maserati",
+      "laps": "0",
+      "status": "Withdrew"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "DSQ",
+      "number": "18",
+      "driver": "Jean Behra",
+      "constructor": "Gordini",
+      "laps": "61",
+      "status_text": "Push Start"
+    },
+    {
+      "pos": "DSQ",
+      "number": "14",
+      "driver": "Mike Hawthorn",
+      "constructor": "Ferrari",
+      "laps": "52",
+      "status_text": "Push Start"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Onofre Marimón",
+      "constructor": "Maserati",
+      "laps": "48",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "32",
+      "driver": "Roberto Mieres",
+      "constructor": "Maserati",
+      "laps": "37",
+      "status_text": "Oil Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Roger Loyer",
+      "constructor": "Gordini",
+      "laps": "19",
+      "status_text": "Oil Pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "34",
+      "driver": "Jorge Daponte",
+      "constructor": "Maserati",
+      "laps": "19",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Louis Rosier",
+      "constructor": "Ferrari",
+      "laps": "1",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DNS",
+      "number": "6",
+      "driver": "Luigi Musso",
+      "constructor": "Maserati",
+      "laps": "",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNS",
+      "number": "36",
+      "driver": "Carlos Menditeguy",
+      "constructor": "Maserati",
+      "laps": "",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1954_Argentine_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:59:22Z"
+}

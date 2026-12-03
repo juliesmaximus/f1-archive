@@ -1,0 +1,367 @@
+{
+  "season": "1985",
+  "round": "3",
+  "race_name": "San Marino Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "Alain Prost finished first, but was disqualified as his car was found to be underweight."
+    },
+    {
+      "session": "race",
+      "driver": "Alain Prost",
+      "number": "2",
+      "code": "DSQ",
+      "reason": "(1:33:57.118) / Underweight",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "6",
+      "position_text": "6",
+      "number": "28",
+      "driver_id": "johansson",
+      "driver_name": "Stefan Johansson",
+      "constructor_id": "ferrari",
+      "laps": "57",
+      "status": "Out of fuel"
+    },
+    {
+      "position": "7",
+      "position_text": "7",
+      "number": "12",
+      "driver_id": "senna",
+      "driver_name": "Ayrton Senna",
+      "constructor_id": "team_lotus",
+      "laps": "57",
+      "status": "Out of fuel"
+    },
+    {
+      "position": "8",
+      "position_text": "8",
+      "number": "7",
+      "driver_id": "piquet",
+      "driver_name": "Nelson Piquet",
+      "constructor_id": "brabham",
+      "laps": "57",
+      "status": "Out of fuel"
+    },
+    {
+      "position": "9",
+      "position_text": "9",
+      "number": "3",
+      "driver_id": "brundle",
+      "driver_name": "Martin Brundle",
+      "constructor_id": "tyrrell",
+      "laps": "56",
+      "status": "Out of fuel"
+    },
+    {
+      "position": "10",
+      "position_text": "10",
+      "number": "16",
+      "driver_id": "warwick",
+      "driver_name": "Derek Warwick",
+      "constructor_id": "renault",
+      "laps": "56",
+      "status": "Out of fuel"
+    },
+    {
+      "position": "11",
+      "position_text": "D",
+      "number": "2",
+      "driver_id": "prost",
+      "driver_name": "Alain Prost",
+      "constructor_id": "mclaren",
+      "laps": "60",
+      "status": "Disqualified"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "cheever",
+      "driver_name": "Eddie Cheever",
+      "constructor_id": "alfa",
+      "laps": "50",
+      "status": "Engine"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "ghinzani",
+      "driver_name": "Piercarlo Ghinzani",
+      "constructor_id": "osella",
+      "laps": "46",
+      "status": "Not classified"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "alboreto",
+      "driver_name": "Michele Alboreto",
+      "constructor_id": "ferrari",
+      "laps": "29",
+      "status": "Electrical"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "manfred_winkelhock",
+      "driver_name": "Manfred Winkelhock",
+      "constructor_id": "ram",
+      "laps": "27",
+      "status": "Engine"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "alliot",
+      "driver_name": "Philippe Alliot",
+      "constructor_id": "ram",
+      "laps": "24",
+      "status": "Engine"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "keke_rosberg",
+      "driver_name": "Keke Rosberg",
+      "constructor_id": "williams",
+      "laps": "23",
+      "status": "Brakes"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "laffite",
+      "driver_name": "Jacques Laffite",
+      "constructor_id": "ligier",
+      "laps": "22",
+      "status": "Turbo"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "29",
+      "driver_id": "martini",
+      "driver_name": "Pierluigi Martini",
+      "constructor_id": "minardi",
+      "laps": "14",
+      "status": "Turbo"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "cesaris",
+      "driver_name": "Andrea de Cesaris",
+      "constructor_id": "ligier",
+      "laps": "11",
+      "status": "Spun off"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "baldi",
+      "driver_name": "Mauro Baldi",
+      "constructor_id": "spirit",
+      "laps": "9",
+      "status": "Electrical"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "hesnault",
+      "driver_name": "François Hesnault",
+      "constructor_id": "brabham",
+      "laps": "5",
+      "status": "Engine"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "bellof",
+      "driver_name": "Stefan Bellof",
+      "constructor_id": "tyrrell",
+      "laps": "5",
+      "status": "Engine"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "berger",
+      "driver_name": "Gerhard Berger",
+      "constructor_id": "arrows",
+      "laps": "4",
+      "status": "Engine"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "patrese",
+      "driver_name": "Riccardo Patrese",
+      "constructor_id": "alfa",
+      "laps": "4",
+      "status": "Engine"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "palmer",
+      "driver_name": "Jonathan Palmer",
+      "constructor_id": "zakspeed",
+      "laps": "0",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "DSQ",
+      "number": "2",
+      "driver": "Alain Prost",
+      "constructor": "McLaren-TAG",
+      "laps": "60",
+      "status_text": "(1:33:57.118) / Underweight"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Eddie Cheever",
+      "constructor": "Alfa Romeo",
+      "laps": "50",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "NC",
+      "number": "24",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Osella-Alfa Romeo",
+      "laps": "46",
+      "status_text": "+ 14 Laps"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Michele Alboreto",
+      "constructor": "Ferrari",
+      "laps": "29",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Manfred Winkelhock",
+      "constructor": "RAM-Hart",
+      "laps": "27",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Philippe Alliot",
+      "constructor": "RAM-Hart",
+      "laps": "24",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Keke Rosberg",
+      "constructor": "Williams-Honda",
+      "laps": "23",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Jacques Laffite",
+      "constructor": "Ligier-Renault",
+      "laps": "22",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "29",
+      "driver": "Pierluigi Martini",
+      "constructor": "Minardi-Motori Moderni",
+      "laps": "14",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Ligier-Renault",
+      "laps": "11",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Mauro Baldi",
+      "constructor": "Spirit-Hart",
+      "laps": "9",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "François Hesnault",
+      "constructor": "Brabham-BMW",
+      "laps": "5",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Stefan Bellof",
+      "constructor": "Tyrrell-Ford",
+      "laps": "5",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Gerhard Berger",
+      "constructor": "Arrows-BMW",
+      "laps": "4",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Riccardo Patrese",
+      "constructor": "Alfa Romeo",
+      "laps": "4",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNS",
+      "number": "30",
+      "driver": "Jonathan Palmer",
+      "constructor": "Zakspeed",
+      "laps": "0",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1985_San_Marino_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:18:05Z"
+}

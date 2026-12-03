@@ -1,0 +1,322 @@
+{
+  "season": "1995",
+  "round": "5",
+  "race_name": "Monaco Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 Montermini was black flagged for failing to serve his stop-and-go penalty within the required three laps since its issue."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 Verstappen's result is often given as a retirement rather than a failure to start, even though he did not take the second start as his gearbox failed at the start of the second formation lap."
+    },
+    {
+      "session": "race",
+      "driver": "Andrea Montermini",
+      "number": "17",
+      "code": "DSQ",
+      "reason": "Failed to serve stop-go penalty",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "badoer",
+      "driver_name": "Luca Badoer",
+      "constructor_id": "minardi",
+      "laps": "68",
+      "status": "Suspension"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "panis",
+      "driver_name": "Olivier Panis",
+      "constructor_id": "ligier",
+      "laps": "65",
+      "status": "Spun off"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "salo",
+      "driver_name": "Mika Salo",
+      "constructor_id": "tyrrell",
+      "laps": "63",
+      "status": "Gearbox"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "constructor_id": "jordan",
+      "laps": "60",
+      "status": "Throttle"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "gachot",
+      "driver_name": "Bertrand Gachot",
+      "constructor_id": "pacific",
+      "laps": "42",
+      "status": "Gearbox"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "alesi",
+      "driver_name": "Jean Alesi",
+      "constructor_id": "ferrari",
+      "laps": "41",
+      "status": "Spun off"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "brundle",
+      "driver_name": "Martin Brundle",
+      "constructor_id": "ligier",
+      "laps": "40",
+      "status": "Spun off"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "inoue",
+      "driver_name": "Taki Inoue",
+      "constructor_id": "footwork",
+      "laps": "27",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "katayama",
+      "driver_name": "Ukyo Katayama",
+      "constructor_id": "tyrrell",
+      "laps": "26",
+      "status": "Spun off"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "17",
+      "driver_id": "montermini",
+      "driver_name": "Andrea Montermini",
+      "constructor_id": "pacific",
+      "laps": "23",
+      "status": "Disqualified"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "irvine",
+      "driver_name": "Eddie Irvine",
+      "constructor_id": "jordan",
+      "laps": "22",
+      "status": "Spun off"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "coulthard",
+      "driver_name": "David Coulthard",
+      "constructor_id": "williams",
+      "laps": "16",
+      "status": "Gearbox"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "moreno",
+      "driver_name": "Roberto Moreno",
+      "constructor_id": "forti",
+      "laps": "9",
+      "status": "Brakes"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "hakkinen",
+      "driver_name": "Mika Häkkinen",
+      "constructor_id": "mclaren",
+      "laps": "8",
+      "status": "Engine"
+    },
+    {
+      "position": "25",
+      "position_text": "W",
+      "number": "12",
+      "driver_id": "verstappen",
+      "driver_name": "Jos Verstappen",
+      "constructor_id": "simtek",
+      "laps": "0",
+      "status": "Gearbox"
+    },
+    {
+      "position": "26",
+      "position_text": "W",
+      "number": "11",
+      "driver_id": "schiattarella",
+      "driver_name": "Domenico Schiattarella",
+      "constructor_id": "simtek",
+      "laps": "0",
+      "status": "Withdrew"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Luca Badoer",
+      "constructor": "Minardi-Ford",
+      "laps": "68",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Olivier Panis",
+      "constructor": "Ligier-Mugen-Honda",
+      "laps": "65",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Mika Salo",
+      "constructor": "Tyrrell-Yamaha",
+      "laps": "63",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Rubens Barrichello",
+      "constructor": "Jordan-Peugeot",
+      "laps": "60",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Bertrand Gachot",
+      "constructor": "Pacific-Ford",
+      "laps": "42",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Jean Alesi",
+      "constructor": "Ferrari",
+      "laps": "41",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Martin Brundle",
+      "constructor": "Ligier-Mugen-Honda",
+      "laps": "40",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Taki Inoue",
+      "constructor": "Footwork-Hart",
+      "laps": "27",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Ukyo Katayama",
+      "constructor": "Tyrrell-Yamaha",
+      "laps": "26",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "DSQ",
+      "number": "17",
+      "driver": "Andrea Montermini",
+      "constructor": "Pacific-Ford",
+      "laps": "23",
+      "status_text": "Failed to serve stop-go penalty"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Eddie Irvine",
+      "constructor": "Jordan-Peugeot",
+      "laps": "22",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "David Coulthard",
+      "constructor": "Williams-Renault",
+      "laps": "16",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Roberto Moreno",
+      "constructor": "Forti-Ford",
+      "laps": "9",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "8",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNS",
+      "number": "12",
+      "driver": "Jos Verstappen",
+      "constructor": "Simtek-Ford",
+      "laps": "0",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "DNS",
+      "number": "11",
+      "driver": "Domenico Schiattarella",
+      "constructor": "Simtek-Ford",
+      "laps": "0",
+      "status_text": "Car damaged"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1995_Monaco_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:26:04Z"
+}

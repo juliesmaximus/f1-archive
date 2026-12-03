@@ -1,0 +1,126 @@
+{
+  "season": "2006",
+  "round": "18",
+  "race_name": "Brazilian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Michael Schumacher did not set a time in Q3 due to fuel pressure problems."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Robert Doornbos received a 10-place grid penalty for an engine change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "16",
+      "driver_id": "heidfeld",
+      "driver_name": "Nick Heidfeld",
+      "constructor_id": "bmw_sauber",
+      "laps": "63",
+      "status": "Accident"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "coulthard",
+      "driver_name": "David Coulthard",
+      "constructor_id": "red_bull",
+      "laps": "14",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "toyota",
+      "laps": "10",
+      "status": "Suspension"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "ralf_schumacher",
+      "driver_name": "Ralf Schumacher",
+      "constructor_id": "toyota",
+      "laps": "9",
+      "status": "Suspension"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "williams",
+      "laps": "1",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "rosberg",
+      "driver_name": "Nico Rosberg",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "David Coulthard",
+      "constructor": "Red Bull-Ferrari",
+      "laps": "",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "laps": "",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Ralf Schumacher",
+      "constructor": "Toyota",
+      "laps": "",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Mark Webber",
+      "constructor": "Williams-Cosworth",
+      "laps": "",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Nico Rosberg",
+      "constructor": "Williams-Cosworth",
+      "laps": "",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2006_Brazilian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:03:14Z"
+}

@@ -1,0 +1,131 @@
+{
+  "season": "2005",
+  "round": "5",
+  "race_name": "Spanish Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Nick Heidfeld and Rubens Barrichello did not set a time in Q2, to save fuel and tyres."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Rubens Barrichello received a 10-place grid penalty for an engine change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Nick Heidfeld received a 20-place grid penalty for engine changes."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "11",
+      "position_text": "11",
+      "number": "12",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "sauber",
+      "laps": "63",
+      "status": "Wheel rim"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "villeneuve",
+      "driver_name": "Jacques Villeneuve",
+      "constructor_id": "sauber",
+      "laps": "51",
+      "status": "Engine"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "michael_schumacher",
+      "driver_name": "Michael Schumacher",
+      "constructor_id": "ferrari",
+      "laps": "46",
+      "status": "Puncture"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "albers",
+      "driver_name": "Christijan Albers",
+      "constructor_id": "minardi",
+      "laps": "19",
+      "status": "Gearbox"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "friesacher",
+      "driver_name": "Patrick Friesacher",
+      "constructor_id": "minardi",
+      "laps": "11",
+      "status": "Spun off"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "liuzzi",
+      "driver_name": "Vitantonio Liuzzi",
+      "constructor_id": "red_bull",
+      "laps": "9",
+      "status": "Spun off"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Jacques Villeneuve",
+      "constructor": "Sauber-Petronas",
+      "laps": "51",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "laps": "46",
+      "status_text": "Puncture"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Christijan Albers",
+      "constructor": "Minardi-Cosworth",
+      "laps": "19",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Patrick Friesacher",
+      "constructor": "Minardi-Cosworth",
+      "laps": "11",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Vitantonio Liuzzi",
+      "constructor": "Red Bull-Cosworth",
+      "laps": "9",
+      "status_text": "Spun off"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2005_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:02:58Z"
+}

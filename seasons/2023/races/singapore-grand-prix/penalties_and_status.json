@@ -1,0 +1,108 @@
+{
+  "season": "2023",
+  "round": "15",
+  "race_name": "Singapore Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Zhou Guanyu qualified 19th, but he was required to start the race from the pit lane as the car was fitted with new power unit elements without the approval of the technical delegate during parc fermé ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Sergio Pérez received a five-second time penalty for causing a collision with Alexander Albon . His final position was not affected by the penalty."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "63",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "constructor_id": "mercedes",
+      "laps": "61",
+      "status": "Retired"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "alfa",
+      "laps": "51",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "alpine",
+      "laps": "42",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "alphatauri",
+      "laps": "0",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "0",
+      "status": "Withdrew"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "77",
+      "driver": "Valtteri Bottas",
+      "constructor": "Alfa Romeo-Ferrari",
+      "laps": "51",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "31",
+      "driver": "Esteban Ocon",
+      "constructor": "Alpine-Renault",
+      "laps": "42",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Yuki Tsunoda",
+      "constructor": "AlphaTauri-Honda RBPT",
+      "laps": "0",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "WD",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Aston Martin Aramco-Mercedes",
+      "laps": "0",
+      "status_text": "Qualifying accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2023_Singapore_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:21:02Z"
+}

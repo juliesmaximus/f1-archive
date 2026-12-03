@@ -1,0 +1,98 @@
+{
+  "season": "2012",
+  "round": "16",
+  "race_name": "Korean Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Daniel Ricciardo received a five-place grid penalty for an unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 — Charles Pic was given a ten-place grid penalty for exceeding the maximum number of engines permitted for use over the course of the season."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "rosa",
+      "driver_name": "Pedro de la Rosa",
+      "constructor_id": "hrt",
+      "laps": "16",
+      "status": "Throttle"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "kobayashi",
+      "driver_name": "Kamui Kobayashi",
+      "constructor_id": "sauber",
+      "laps": "16",
+      "status": "Collision damage"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "rosberg",
+      "driver_name": "Nico Rosberg",
+      "constructor_id": "mercedes",
+      "laps": "1",
+      "status": "Collision"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "mclaren",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Pedro de la Rosa",
+      "constructor": "HRT-Cosworth",
+      "laps": "16",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Sauber-Ferrari",
+      "laps": "16",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Nico Rosberg",
+      "constructor": "Mercedes",
+      "laps": "1",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2012_Korean_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:09:19Z"
+}

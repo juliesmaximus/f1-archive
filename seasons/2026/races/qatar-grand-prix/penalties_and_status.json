@@ -1,0 +1,150 @@
+{
+  "season": "2026",
+  "round": "22",
+  "race_name": "Qatar Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Rafael Câmara received a three-place grid penalty for impeding Gabriel Bortoleto in Q2."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Sergio Pérez received a five-place grid penalty for causing a collision at the preceding Las Vegas Grand Prix . The penalty made no difference as he qualified in the last position."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "2",
+      "position_text": "2",
+      "number": "63",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "constructor_id": "mercedes",
+      "laps": "57",
+      "status": "31.476"
+    },
+    {
+      "position": "3",
+      "position_text": "3",
+      "number": "81",
+      "driver_id": "piastri",
+      "driver_name": "Oscar Piastri",
+      "constructor_id": "mclaren",
+      "laps": "57",
+      "status": "33.017"
+    },
+    {
+      "position": "4",
+      "position_text": "4",
+      "number": "3",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "red_bull",
+      "laps": "57",
+      "status": "34.254"
+    },
+    {
+      "position": "5",
+      "position_text": "5",
+      "number": "1",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "57",
+      "status": "39.131"
+    },
+    {
+      "position": "6",
+      "position_text": "6",
+      "number": "44",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "ferrari",
+      "laps": "57",
+      "status": "57.518"
+    },
+    {
+      "position": "7",
+      "position_text": "7",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "ferrari",
+      "laps": "57",
+      "status": "58.001"
+    },
+    {
+      "position": "8",
+      "position_text": "8",
+      "number": "6",
+      "driver_id": "hadjar",
+      "driver_name": "Isack Hadjar",
+      "constructor_id": "red_bull",
+      "laps": "57",
+      "status": "59.323"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "aston_martin",
+      "laps": "34",
+      "status": "Battery"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "25",
+      "status": "Back pains"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "41",
+      "driver_id": "arvid_lindblad",
+      "driver_name": "Arvid Lindblad",
+      "constructor_id": "rb",
+      "laps": "12",
+      "status": "Collision damage"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "Aston Martin Aramco-Honda",
+      "laps": "34",
+      "status_text": "Battery"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Aston Martin Aramco-Honda",
+      "laps": "25",
+      "status_text": "Back pains"
+    },
+    {
+      "pos": "RET",
+      "number": "41",
+      "driver": "Arvid Lindblad",
+      "constructor": "Racing Bulls-Red Bull Ford",
+      "laps": "12",
+      "status_text": "Collision damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:33:32Z"
+}

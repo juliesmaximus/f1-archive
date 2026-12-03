@@ -1,0 +1,85 @@
+{
+  "season": "2009",
+  "round": "3",
+  "race_name": "Chinese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 Timo Glock was issued a 5 place grid-penalty for changing a gearbox during Saturday practice."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "20",
+      "driver_id": "sutil",
+      "driver_name": "Adrian Sutil",
+      "constructor_id": "force_india",
+      "laps": "50",
+      "status": "Spun off"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "nakajima",
+      "driver_name": "Kazuki Nakajima",
+      "constructor_id": "williams",
+      "laps": "43",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "ferrari",
+      "laps": "20",
+      "status": "Electronics"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "toyota",
+      "laps": "18",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Kazuki Nakajima",
+      "constructor": "Williams-Toyota",
+      "laps": "43",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "laps": "20",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "laps": "18",
+      "status_text": "Collision damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2009_Chinese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:06:07Z"
+}

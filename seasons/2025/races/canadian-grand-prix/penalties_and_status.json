@@ -1,0 +1,172 @@
+{
+  "season": "2025",
+  "round": "10",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Isack Hadjar received a three-place grid penalty for impeding Carlos Sainz Jr. during Q1."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Yuki Tsunoda received a ten-place grid penalty for overtaking Oscar Piastri under red flag conditions during the third free practice session."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Liam Lawson and Pierre Gasly qualified 19th and 20th, respectively, but they were required to start the race from the pit lane as their cars were modified under parc fermé conditions and additional power unit elements were used."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Lando Norris was classified as he completed more than 90% of the race distance. He also received a five-second time penalty for causing a collision with Oscar Piastri . The penalty made no difference as he was classified in the last position."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "9",
+      "position_text": "9",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "haas",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "10",
+      "position_text": "10",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "williams",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "11",
+      "position_text": "11",
+      "number": "87",
+      "driver_id": "bearman",
+      "driver_name": "Oliver Bearman",
+      "constructor_id": "haas",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "12",
+      "position_text": "12",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "red_bull",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "13",
+      "position_text": "13",
+      "number": "43",
+      "driver_id": "colapinto",
+      "driver_name": "Franco Colapinto",
+      "constructor_id": "alpine",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "5",
+      "driver_id": "bortoleto",
+      "driver_name": "Gabriel Bortoleto",
+      "constructor_id": "sauber",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alpine",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "6",
+      "driver_id": "hadjar",
+      "driver_name": "Isack Hadjar",
+      "constructor_id": "rb",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "4",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "66",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "lawson",
+      "driver_name": "Liam Lawson",
+      "constructor_id": "rb",
+      "laps": "53",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "46",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Liam Lawson",
+      "constructor": "Racing Bulls-Honda RBPT",
+      "laps": "53",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Alexander Albon",
+      "constructor": "Williams-Mercedes",
+      "laps": "46",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2025_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:22:43Z"
+}

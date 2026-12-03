@@ -2,14 +2,588 @@
   "MRData": {
     "xmlns": "",
     "series": "f1",
-    "url": "https://api.jolpi.ca/ergast/f1/1966/6/qualifying.json",
+    "url": "https://en.wikipedia.org/wiki/1966_German_Grand_Prix",
     "limit": "30",
     "offset": "0",
-    "total": "0",
+    "total": "30",
+    "origin": "wikipedia",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1966_German_Grand_Prix",
+    "licence": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-02T18:04:21Z",
+    "grid_basis": "qualifying",
     "RaceTable": {
       "season": "1966",
       "round": "6",
-      "Races": []
+      "Races": [
+        {
+          "season": "1966",
+          "round": "6",
+          "url": "https://en.wikipedia.org/wiki/1966_German_Grand_Prix",
+          "raceName": "German Grand Prix",
+          "Circuit": {
+            "circuitId": "nurburgring",
+            "url": "https://en.wikipedia.org/wiki/N%C3%BCrburgring",
+            "circuitName": "Nürburgring",
+            "Location": {
+              "lat": "50.3356",
+              "long": "6.9475",
+              "locality": "Nürburg",
+              "country": "Germany"
+            }
+          },
+          "date": "1966-08-07",
+          "QualifyingResults": [
+            {
+              "number": "1",
+              "position": "1",
+              "Driver": {
+                "driverId": "clark",
+                "url": "http://en.wikipedia.org/wiki/Jim_Clark",
+                "givenName": "Jim",
+                "familyName": "Clark",
+                "dateOfBirth": "1936-03-04",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "lotus-climax",
+                "url": "https://en.wikipedia.org/wiki/Team_Lotus",
+                "name": "Lotus-Climax",
+                "nationality": "British"
+              },
+              "Q1": "8:16.5",
+              "gap": "—"
+            },
+            {
+              "number": "7",
+              "position": "2",
+              "Driver": {
+                "driverId": "surtees",
+                "url": "http://en.wikipedia.org/wiki/John_Surtees",
+                "givenName": "John",
+                "familyName": "Surtees",
+                "dateOfBirth": "1934-02-11",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "cooper-maserati",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper-Maserati",
+                "nationality": "British"
+              },
+              "Q1": "8:18.0",
+              "gap": "+1.5"
+            },
+            {
+              "number": "6",
+              "position": "3",
+              "Driver": {
+                "driverId": "stewart",
+                "url": "http://en.wikipedia.org/wiki/Jackie_Stewart",
+                "givenName": "Jackie",
+                "familyName": "Stewart",
+                "dateOfBirth": "1939-06-11",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "brm",
+                "url": "https://en.wikipedia.org/wiki/British_Racing_Motors",
+                "name": "BRM",
+                "nationality": "British"
+              },
+              "Q1": "8:18.8",
+              "gap": "+2.3"
+            },
+            {
+              "number": "11",
+              "position": "4",
+              "Driver": {
+                "driverId": "scarfiotti",
+                "url": "http://en.wikipedia.org/wiki/Ludovico_Scarfiotti",
+                "givenName": "Ludovico",
+                "familyName": "Scarfiotti",
+                "dateOfBirth": "1933-10-18",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "8:20.2",
+              "gap": "+3.7"
+            },
+            {
+              "number": "3",
+              "position": "5",
+              "Driver": {
+                "driverId": "jack_brabham",
+                "url": "http://en.wikipedia.org/wiki/Jack_Brabham",
+                "givenName": "Jack",
+                "familyName": "Brabham",
+                "dateOfBirth": "1926-04-02",
+                "nationality": "Australian"
+              },
+              "Constructor": {
+                "constructorId": "brabham-repco",
+                "url": "https://en.wikipedia.org/wiki/Brabham",
+                "name": "Brabham-Repco",
+                "nationality": "British"
+              },
+              "Q1": "8:20.8",
+              "gap": "+4.3"
+            },
+            {
+              "number": "9",
+              "position": "6",
+              "Driver": {
+                "driverId": "bandini",
+                "url": "http://en.wikipedia.org/wiki/Lorenzo_Bandini",
+                "givenName": "Lorenzo",
+                "familyName": "Bandini",
+                "dateOfBirth": "1935-12-21",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "8:21.1",
+              "gap": "+4.6"
+            },
+            {
+              "number": "10",
+              "position": "7",
+              "Driver": {
+                "driverId": "parkes",
+                "url": "http://en.wikipedia.org/wiki/Mike_Parkes",
+                "givenName": "Mike",
+                "familyName": "Parkes",
+                "dateOfBirth": "1931-09-24",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "8:21.7",
+              "gap": "+5.2"
+            },
+            {
+              "number": "12",
+              "position": "8",
+              "Driver": {
+                "driverId": "gurney",
+                "url": "http://en.wikipedia.org/wiki/Dan_Gurney",
+                "givenName": "Dan",
+                "familyName": "Gurney",
+                "dateOfBirth": "1931-04-13",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "eagle-climax",
+                "url": "https://en.wikipedia.org/wiki/All_American_Racers",
+                "name": "Eagle-Climax",
+                "nationality": "American"
+              },
+              "Q1": "8:22.8",
+              "gap": "+6.3"
+            },
+            {
+              "number": "8",
+              "position": "9",
+              "Driver": {
+                "driverId": "rindt",
+                "url": "http://en.wikipedia.org/wiki/Jochen_Rindt",
+                "givenName": "Jochen",
+                "familyName": "Rindt",
+                "dateOfBirth": "1942-04-18",
+                "nationality": "Austrian"
+              },
+              "Constructor": {
+                "constructorId": "cooper-maserati",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper-Maserati",
+                "nationality": "British"
+              },
+              "Q1": "8:27.7",
+              "gap": "+11.2"
+            },
+            {
+              "number": "5",
+              "position": "10",
+              "Driver": {
+                "driverId": "hill",
+                "url": "http://en.wikipedia.org/wiki/Graham_Hill",
+                "givenName": "Graham",
+                "familyName": "Hill",
+                "dateOfBirth": "1929-02-15",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "brm",
+                "url": "https://en.wikipedia.org/wiki/British_Racing_Motors",
+                "name": "BRM",
+                "nationality": "British"
+              },
+              "Q1": "8:28.6",
+              "gap": "+12.1"
+            },
+            {
+              "number": "14",
+              "position": "11",
+              "Driver": {
+                "driverId": "bondurant",
+                "url": "http://en.wikipedia.org/wiki/Bob_Bondurant",
+                "givenName": "Bob",
+                "familyName": "Bondurant",
+                "dateOfBirth": "1933-04-27",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "brm",
+                "url": "https://en.wikipedia.org/wiki/British_Racing_Motors",
+                "name": "BRM",
+                "nationality": "British"
+              },
+              "Q1": "8:33.0",
+              "gap": "+16.5"
+            },
+            {
+              "number": "17",
+              "position": "12",
+              "Driver": {
+                "driverId": "bonnier",
+                "url": "http://en.wikipedia.org/wiki/Joakim_Bonnier",
+                "givenName": "Jo",
+                "familyName": "Bonnier",
+                "dateOfBirth": "1930-01-31",
+                "nationality": "Swedish"
+              },
+              "Constructor": {
+                "constructorId": "cooper-maserati",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper-Maserati",
+                "nationality": "British"
+              },
+              "Q1": "8:35.2",
+              "gap": "+18.7"
+            },
+            {
+              "number": "15",
+              "position": "13",
+              "Driver": {
+                "driverId": "spence",
+                "url": "http://en.wikipedia.org/wiki/Mike_Spence",
+                "givenName": "Mike",
+                "familyName": "Spence",
+                "dateOfBirth": "1936-12-30",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "lotus-brm",
+                "url": "https://en.wikipedia.org/wiki/Team_Lotus",
+                "name": "Lotus-BRM",
+                "nationality": "British"
+              },
+              "Q1": "8:38.6",
+              "gap": "+22.1"
+            },
+            {
+              "number": "19",
+              "position": "14",
+              "Driver": {
+                "driverId": "anderson",
+                "url": "http://en.wikipedia.org/wiki/Bob_Anderson_(racing_driver)",
+                "givenName": "Bob",
+                "familyName": "Anderson",
+                "dateOfBirth": "1931-05-19",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "brabham-climax",
+                "url": "https://en.wikipedia.org/wiki/Brabham",
+                "name": "Brabham-Climax",
+                "nationality": "British"
+              },
+              "Q1": "8:42.5",
+              "gap": "+26.0"
+            },
+            {
+              "number": "4",
+              "position": "15",
+              "Driver": {
+                "driverId": "hulme",
+                "url": "http://en.wikipedia.org/wiki/Denny_Hulme",
+                "givenName": "Denny",
+                "familyName": "Hulme",
+                "dateOfBirth": "1936-06-18",
+                "nationality": "New Zealander"
+              },
+              "Constructor": {
+                "constructorId": "brabham-repco",
+                "url": "https://en.wikipedia.org/wiki/Brabham",
+                "name": "Brabham-Repco",
+                "nationality": "British"
+              },
+              "Q1": "8:49.3",
+              "gap": "+32.8"
+            },
+            {
+              "number": "27",
+              "position": "16",
+              "Driver": {
+                "driverId": "jacky_ickx",
+                "givenName": "Jacky",
+                "familyName": "Ickx"
+              },
+              "Constructor": {
+                "constructorId": "matra_ford",
+                "name": "Matra-Ford"
+              },
+              "Q1": "8:52.0",
+              "gap": "+35.5"
+            },
+            {
+              "number": "2",
+              "position": "17",
+              "Driver": {
+                "driverId": "arundell",
+                "url": "http://en.wikipedia.org/wiki/Peter_Arundell",
+                "givenName": "Peter",
+                "familyName": "Arundell",
+                "dateOfBirth": "1933-11-08",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "lotus-brm",
+                "url": "https://en.wikipedia.org/wiki/Team_Lotus",
+                "name": "Lotus-BRM",
+                "nationality": "British"
+              },
+              "Q1": "8:52.7",
+              "gap": "+36.2"
+            },
+            {
+              "number": "34",
+              "position": "18",
+              "Driver": {
+                "driverId": "jean_pierre_beltoise",
+                "givenName": "Jean-Pierre",
+                "familyName": "Beltoise"
+              },
+              "Constructor": {
+                "constructorId": "matra_ford",
+                "name": "Matra-Ford"
+              },
+              "Q1": "9:00.4",
+              "gap": "+43.9"
+            },
+            {
+              "number": "33",
+              "position": "19",
+              "Driver": {
+                "driverId": "jo_schlesser",
+                "givenName": "Jo",
+                "familyName": "Schlesser"
+              },
+              "Constructor": {
+                "constructorId": "matra_ford",
+                "name": "Matra-Ford"
+              },
+              "Q1": "9:01.5",
+              "gap": "+45.0"
+            },
+            {
+              "number": "31",
+              "position": "20",
+              "Driver": {
+                "driverId": "pedro_rodriguez",
+                "givenName": "Pedro",
+                "familyName": "Rodríguez"
+              },
+              "Constructor": {
+                "constructorId": "lotus_ford",
+                "name": "Lotus-Ford"
+              },
+              "Q1": "9:03.0",
+              "gap": "+46.5"
+            },
+            {
+              "number": "25",
+              "position": "21",
+              "Driver": {
+                "driverId": "kurt_ahrens_jr",
+                "givenName": "Kurt",
+                "familyName": "Ahrens Jr."
+              },
+              "Constructor": {
+                "constructorId": "brabham_ford",
+                "name": "Brabham-Ford"
+              },
+              "Q1": "9:04.7",
+              "gap": "+48.2"
+            },
+            {
+              "number": "28",
+              "position": "22",
+              "Driver": {
+                "driverId": "hans_herrmann",
+                "givenName": "Hans",
+                "familyName": "Herrmann"
+              },
+              "Constructor": {
+                "constructorId": "brabham_ford",
+                "name": "Brabham-Ford"
+              },
+              "Q1": "9:05.7",
+              "gap": "+49.2"
+            },
+            {
+              "number": "32",
+              "position": "23",
+              "Driver": {
+                "driverId": "piers_courage",
+                "givenName": "Piers",
+                "familyName": "Courage"
+              },
+              "Constructor": {
+                "constructorId": "lotus_ford",
+                "name": "Lotus-Ford"
+              },
+              "Q1": "9:06.0",
+              "gap": "+49.5"
+            },
+            {
+              "number": "29",
+              "position": "24",
+              "Driver": {
+                "driverId": "alan_rees",
+                "givenName": "Alan",
+                "familyName": "Rees"
+              },
+              "Constructor": {
+                "constructorId": "brabham_ford",
+                "name": "Brabham-Ford"
+              },
+              "Q1": "9:08.4",
+              "gap": "+51.9"
+            },
+            {
+              "number": "16",
+              "position": "25",
+              "Driver": {
+                "driverId": "taylor",
+                "url": "http://en.wikipedia.org/wiki/John_Taylor_(racer)",
+                "givenName": "John",
+                "familyName": "Taylor",
+                "dateOfBirth": "1933-03-23",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "brabham-brm",
+                "url": "https://en.wikipedia.org/wiki/Brabham",
+                "name": "Brabham-BRM",
+                "nationality": "British"
+              },
+              "Q1": "9:08.9",
+              "gap": "+52.4"
+            },
+            {
+              "number": "20",
+              "position": "26",
+              "Driver": {
+                "driverId": "lawrence",
+                "url": "http://en.wikipedia.org/wiki/Chris_Lawrence_(racing_driver)",
+                "givenName": "Chris",
+                "familyName": "Lawrence",
+                "dateOfBirth": "1933-07-27",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "cooper-ferrari",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper-Ferrari",
+                "nationality": "British"
+              },
+              "Q1": "9:10.9",
+              "gap": "+54.4"
+            },
+            {
+              "number": "26",
+              "position": "27",
+              "Driver": {
+                "driverId": "hubert_hahne",
+                "givenName": "Hubert",
+                "familyName": "Hahne"
+              },
+              "Constructor": {
+                "constructorId": "brm",
+                "url": "https://en.wikipedia.org/wiki/British_Racing_Motors",
+                "name": "BRM",
+                "nationality": "British"
+              },
+              "Q1": "9:17.0",
+              "gap": "+1:00.5"
+            },
+            {
+              "number": "35",
+              "position": "28",
+              "Driver": {
+                "driverId": "silvio_moser",
+                "givenName": "Silvio",
+                "familyName": "Moser"
+              },
+              "Constructor": {
+                "constructorId": "brabham_ford",
+                "name": "Brabham-Ford"
+              },
+              "Q1": "9:17.2",
+              "gap": "+1:00.7"
+            },
+            {
+              "number": "30",
+              "position": "29",
+              "Driver": {
+                "driverId": "gerhard_mitter",
+                "givenName": "Gerhard",
+                "familyName": "Mitter"
+              },
+              "Constructor": {
+                "constructorId": "lotus_ford",
+                "name": "Lotus-Ford"
+              },
+              "Q1": "9:32.2",
+              "gap": "+1:15.7"
+            },
+            {
+              "number": "18",
+              "position": "DNQ",
+              "Driver": {
+                "driverId": "ligier",
+                "url": "http://en.wikipedia.org/wiki/Guy_Ligier",
+                "givenName": "Guy",
+                "familyName": "Ligier",
+                "dateOfBirth": "1930-07-12",
+                "nationality": "French"
+              },
+              "Constructor": {
+                "constructorId": "cooper-maserati",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper-Maserati",
+                "nationality": "British"
+              },
+              "Q1": "No time",
+              "gap": "—"
+            }
+          ]
+        }
+      ]
     }
   }
 }

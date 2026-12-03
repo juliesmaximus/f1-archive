@@ -1,0 +1,104 @@
+{
+  "season": "2024",
+  "round": "17",
+  "race_name": "Azerbaijan Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Lewis Hamilton qualified seventh, but was required to start the race from the pit lane for replacing power unit elements without the approval of the technical delegate during parc fermé ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Zhou Guanyu was required to start the race from the back of the grid for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Esteban Ocon qualified 19th, but was required to start the race from the pit lane for replacing power unit elements without the approval of the technical delegate during parc fermé."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^d – Pierre Gasly initially qualified 13th, but was subsequently disqualified as his car exceeded the instantaneous fuel mass flow limit in Q2. He was permitted to race at the stewards' discretion."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "alpine",
+      "laps": "50",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "sauber",
+      "laps": "50",
+      "status": "Lapped"
+    },
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "11",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "red_bull",
+      "laps": "49",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "ferrari",
+      "laps": "49",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "19",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "45",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "rb",
+      "laps": "14",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Yuki Tsunoda",
+      "constructor": "RB-Honda RBPT",
+      "laps": "14",
+      "status_text": "Collision damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2024_Azerbaijan_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:21:20Z"
+}

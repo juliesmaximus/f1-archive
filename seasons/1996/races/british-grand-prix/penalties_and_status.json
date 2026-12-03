@@ -1,0 +1,190 @@
+{
+  "season": "1996",
+  "round": "10",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 Rosset was excluded after missing an FIA weight check. He was allowed to start at the back of the grid."
+    },
+    {
+      "session": "qualifying",
+      "driver": "Ricardo Rosset",
+      "number": "16",
+      "code": "EX",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "alesi",
+      "driver_name": "Jean Alesi",
+      "constructor_id": "benetton",
+      "laps": "44",
+      "status": "Brakes"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "panis",
+      "driver_name": "Olivier Panis",
+      "constructor_id": "ligier",
+      "laps": "40",
+      "status": "Handling"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "diniz",
+      "driver_name": "Pedro Diniz",
+      "constructor_id": "ligier",
+      "laps": "38",
+      "status": "Engine"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "damon_hill",
+      "driver_name": "Damon Hill",
+      "constructor_id": "williams",
+      "laps": "26",
+      "status": "Wheel"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "lamy",
+      "driver_name": "Pedro Lamy",
+      "constructor_id": "minardi",
+      "laps": "21",
+      "status": "Gearbox"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "rosset",
+      "driver_name": "Ricardo Rosset",
+      "constructor_id": "footwork",
+      "laps": "13",
+      "status": "Electrical"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "katayama",
+      "driver_name": "Ukyo Katayama",
+      "constructor_id": "tyrrell",
+      "laps": "12",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "irvine",
+      "driver_name": "Eddie Irvine",
+      "constructor_id": "ferrari",
+      "laps": "5",
+      "status": "Differential"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "michael_schumacher",
+      "driver_name": "Michael Schumacher",
+      "constructor_id": "ferrari",
+      "laps": "3",
+      "status": "Hydraulics"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Jean Alesi",
+      "constructor": "Benetton-Renault",
+      "laps": "44",
+      "status_text": "Wheel bearing"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Olivier Panis",
+      "constructor": "Ligier-Mugen-Honda",
+      "laps": "40",
+      "status_text": "Handling"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Pedro Diniz",
+      "constructor": "Ligier-Mugen-Honda",
+      "laps": "38",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Damon Hill",
+      "constructor": "Williams-Renault",
+      "laps": "26",
+      "status_text": "Wheel nut"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Pedro Lamy",
+      "constructor": "Minardi-Ford",
+      "laps": "21",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Ricardo Rosset",
+      "constructor": "Footwork-Hart",
+      "laps": "13",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Ukyo Katayama",
+      "constructor": "Tyrrell-Yamaha",
+      "laps": "12",
+      "status_text": "Timing belt"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Eddie Irvine",
+      "constructor": "Ferrari",
+      "laps": "5",
+      "status_text": "Differential"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "laps": "3",
+      "status_text": "Hydraulics"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1996_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:26:31Z"
+}

@@ -1,0 +1,292 @@
+{
+  "season": "1994",
+  "round": "16",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Paul Belmondo",
+      "number": "33",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Bertrand Gachot",
+      "number": "34",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "12",
+      "position_text": "12",
+      "number": "7",
+      "driver_id": "hakkinen",
+      "driver_name": "Mika Häkkinen",
+      "constructor_id": "mclaren",
+      "laps": "76",
+      "status": "Brakes"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "alboreto",
+      "driver_name": "Michele Alboreto",
+      "constructor_id": "minardi",
+      "laps": "69",
+      "status": "Suspension"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "blundell",
+      "driver_name": "Mark Blundell",
+      "constructor_id": "tyrrell",
+      "laps": "66",
+      "status": "Accident"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "deletraz",
+      "driver_name": "Jean-Denis Délétraz",
+      "constructor_id": "larrousse",
+      "laps": "56",
+      "status": "Gearbox"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "salo",
+      "driver_name": "Mika Salo",
+      "constructor_id": "team_lotus",
+      "laps": "49",
+      "status": "Electrical"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "31",
+      "driver_id": "brabham",
+      "driver_name": "David Brabham",
+      "constructor_id": "simtek",
+      "laps": "49",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "zanardi",
+      "driver_name": "Alessandro Zanardi",
+      "constructor_id": "team_lotus",
+      "laps": "40",
+      "status": "Throttle"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "0",
+      "driver_id": "damon_hill",
+      "driver_name": "Damon Hill",
+      "constructor_id": "williams",
+      "laps": "35",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "michael_schumacher",
+      "driver_name": "Michael Schumacher",
+      "constructor_id": "benetton",
+      "laps": "35",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "schiattarella",
+      "driver_name": "Domenico Schiattarella",
+      "constructor_id": "simtek",
+      "laps": "21",
+      "status": "Gearbox"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "katayama",
+      "driver_name": "Ukyo Katayama",
+      "constructor_id": "tyrrell",
+      "laps": "19",
+      "status": "Spun off"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "noda",
+      "driver_name": "Hideki Noda",
+      "constructor_id": "larrousse",
+      "laps": "18",
+      "status": "Oil leak"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "morbidelli",
+      "driver_name": "Gianni Morbidelli",
+      "constructor_id": "footwork",
+      "laps": "17",
+      "status": "Oil leak"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "irvine",
+      "driver_name": "Eddie Irvine",
+      "constructor_id": "jordan",
+      "laps": "15",
+      "status": "Spun off"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "herbert",
+      "driver_name": "Johnny Herbert",
+      "constructor_id": "benetton",
+      "laps": "13",
+      "status": "Gearbox"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Michele Alboreto",
+      "constructor": "Minardi-Ford",
+      "laps": "69",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Mark Blundell",
+      "constructor": "Tyrrell-Yamaha",
+      "laps": "66",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Jean-Denis Délétraz",
+      "constructor": "Larrousse-Ford",
+      "laps": "56",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Mika Salo",
+      "constructor": "Lotus-Mugen-Honda",
+      "laps": "49",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "31",
+      "driver": "David Brabham",
+      "constructor": "Simtek-Ford",
+      "laps": "49",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Alessandro Zanardi",
+      "constructor": "Lotus-Mugen-Honda",
+      "laps": "40",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "RET",
+      "number": "0",
+      "driver": "Damon Hill",
+      "constructor": "Williams-Renault",
+      "laps": "35",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Michael Schumacher",
+      "constructor": "Benetton-Ford",
+      "laps": "35",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "32",
+      "driver": "Domenico Schiattarella",
+      "constructor": "Simtek-Ford",
+      "laps": "21",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Ukyo Katayama",
+      "constructor": "Tyrrell-Yamaha",
+      "laps": "19",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Hideki Noda",
+      "constructor": "Larrousse-Ford",
+      "laps": "18",
+      "status_text": "Oil leak"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Gianni Morbidelli",
+      "constructor": "Footwork-Ford",
+      "laps": "17",
+      "status_text": "Oil leak"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Eddie Irvine",
+      "constructor": "Jordan-Hart",
+      "laps": "15",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Johnny Herbert",
+      "constructor": "Benetton-Ford",
+      "laps": "13",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1994_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:24:38Z"
+}

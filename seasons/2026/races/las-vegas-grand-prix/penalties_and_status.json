@@ -1,0 +1,125 @@
+{
+  "season": "2026",
+  "round": "21",
+  "race_name": "Las Vegas Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Kimi Antonelli received a five-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Oscar Piastri received a ten-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Carlos Sainz Jr. received a ten-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^d – Lance Stroll received a ten-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^e – Oliver Bearman received a 35-place grid penalty for exceeding his quota of power unit elements. He failed to set a time within the 107% requirement and was allowed to race at the stewards' discretion."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^a – Charles Leclerc finished sixth, but received a ten-second time penalty for causing a collision with Lewis Hamilton ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Liam Lawson started the race from the pit lane following repairs to a fuel leak. His place on the grid was left vacant."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^c – Isack Hadjar finished 14th on track, but received a post-race ten-second time penalty for a safety car infringement."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^e – Alexander Albon did not start the race due to brake issues. His place on the grid was left vacant."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "19",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "aston_martin",
+      "laps": "49",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "41",
+      "driver_id": "arvid_lindblad",
+      "driver_name": "Arvid Lindblad",
+      "constructor_id": "rb",
+      "laps": "19",
+      "status": "Retired"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "cadillac",
+      "laps": "17",
+      "status": "Retired"
+    },
+    {
+      "position": "22",
+      "position_text": "W",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Did not start"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "41",
+      "driver": "Arvid Lindblad",
+      "constructor": "Racing Bulls-Red Bull Ford",
+      "laps": "19",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Sergio Pérez",
+      "constructor": "Cadillac-Ferrari",
+      "laps": "17",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DNS",
+      "number": "23",
+      "driver": "Alexander Albon",
+      "constructor": "Atlassian Williams-Mercedes",
+      "laps": "0",
+      "status_text": "Brakes"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:24:17Z"
+}

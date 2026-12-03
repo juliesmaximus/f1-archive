@@ -1,0 +1,509 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2005_Brazilian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:02:18Z",
+  "wikidata_qid": "Q54428",
+  "infobox": {
+    "date": "25 September 2005 ( 2005-09-25 )",
+    "pole_position": {
+      "drivers": [
+        "Fernando Alonso"
+      ],
+      "time": "1:11.988"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Kimi Räikkönen"
+      ],
+      "time": "1:12.268",
+      "lap": "29",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Kimi Räikkönen"
+        ],
+        "time": "1:12.268",
+        "lap": "29"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "lap": "1:11.988",
+      "gap": "—",
+      "grid": "1"
+    },
+    {
+      "pos": "2",
+      "no": "10",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "McLaren-Mercedes",
+      "lap": "1:12.145",
+      "gap": "+0.157",
+      "grid": "2"
+    },
+    {
+      "pos": "3",
+      "no": "6",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Renault",
+      "lap": "1:12.558",
+      "gap": "+0.570",
+      "grid": "3"
+    },
+    {
+      "pos": "4",
+      "no": "3",
+      "driver": "Jenson Button",
+      "constructor": "BAR-Honda",
+      "lap": "1:12.696",
+      "gap": "+0.708",
+      "grid": "4"
+    },
+    {
+      "pos": "5",
+      "no": "9",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "lap": "1:12.781",
+      "gap": "+0.793",
+      "grid": "5"
+    },
+    {
+      "pos": "6",
+      "no": "15",
+      "driver": "Christian Klien",
+      "constructor": "Red Bull-Cosworth",
+      "lap": "1:12.889",
+      "gap": "+0.901",
+      "grid": "6"
+    },
+    {
+      "pos": "7",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "lap": "1:12.976",
+      "gap": "+0.988",
+      "grid": "7"
+    },
+    {
+      "pos": "8",
+      "no": "16",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "lap": "1:13.041",
+      "gap": "+1.053",
+      "grid": "17"
+    },
+    {
+      "pos": "9",
+      "no": "12",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "lap": "1:13.151",
+      "gap": "+1.163",
+      "grid": "8"
+    },
+    {
+      "pos": "10",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "lap": "1:13.183",
+      "gap": "+1.195",
+      "grid": "9"
+    },
+    {
+      "pos": "11",
+      "no": "17",
+      "driver": "Ralf Schumacher",
+      "constructor": "Toyota",
+      "lap": "1:13.285",
+      "gap": "+1.297",
+      "grid": "10"
+    },
+    {
+      "pos": "12",
+      "no": "11",
+      "driver": "Jacques Villeneuve",
+      "constructor": "Sauber-Petronas",
+      "lap": "1:13.372",
+      "gap": "+1.384",
+      "grid": "20"
+    },
+    {
+      "pos": "13",
+      "no": "18",
+      "driver": "Tiago Monteiro",
+      "constructor": "Jordan-Toyota",
+      "lap": "1:13.387",
+      "gap": "+1.399",
+      "grid": "11"
+    },
+    {
+      "pos": "14",
+      "no": "7",
+      "driver": "Mark Webber",
+      "constructor": "Williams-BMW",
+      "lap": "1:13.538",
+      "gap": "+1.550",
+      "grid": "12"
+    },
+    {
+      "pos": "15",
+      "no": "8",
+      "driver": "Antônio Pizzonia",
+      "constructor": "Williams-BMW",
+      "lap": "1:13.581",
+      "gap": "+1.593",
+      "grid": "13"
+    },
+    {
+      "pos": "16",
+      "no": "14",
+      "driver": "David Coulthard",
+      "constructor": "Red Bull-Cosworth",
+      "lap": "1:13.844",
+      "gap": "+1.856",
+      "grid": "14"
+    },
+    {
+      "pos": "17",
+      "no": "19",
+      "driver": "Narain Karthikeyan",
+      "constructor": "Jordan-Toyota",
+      "lap": "1:14.520",
+      "gap": "+2.532",
+      "grid": "15"
+    },
+    {
+      "pos": "18",
+      "no": "21",
+      "driver": "Christijan Albers",
+      "constructor": "Minardi-Cosworth",
+      "lap": "1:14.763",
+      "gap": "+2.775",
+      "grid": "16"
+    },
+    {
+      "pos": "19",
+      "no": "4",
+      "driver": "Takuma Sato",
+      "constructor": "BAR-Honda",
+      "lap": "No time",
+      "gap": "",
+      "grid": "19"
+    },
+    {
+      "pos": "20",
+      "no": "20",
+      "driver": "Robert Doornbos",
+      "constructor": "Minardi-Cosworth",
+      "lap": "No time",
+      "gap": "",
+      "grid": "18"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "10",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "M",
+      "laps": "71",
+      "time/retired": "1:29:20.574",
+      "grid": "2",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "9",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "M",
+      "laps": "71",
+      "time/retired": "+2.527",
+      "grid": "5",
+      "points": "8"
+    },
+    {
+      "pos": "3",
+      "no": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "tyre": "M",
+      "laps": "71",
+      "time/retired": "+24.840",
+      "grid": "1",
+      "points": "6"
+    },
+    {
+      "pos": "4",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "71",
+      "time/retired": "+35.668",
+      "grid": "7",
+      "points": "5"
+    },
+    {
+      "pos": "5",
+      "no": "6",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Renault",
+      "tyre": "M",
+      "laps": "71",
+      "time/retired": "+40.218",
+      "grid": "3",
+      "points": "4"
+    },
+    {
+      "pos": "6",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "71",
+      "time/retired": "+1:09.173",
+      "grid": "9",
+      "points": "3"
+    },
+    {
+      "pos": "7",
+      "no": "3",
+      "driver": "Jenson Button",
+      "constructor": "BAR-Honda",
+      "tyre": "M",
+      "laps": "70",
+      "time/retired": "+1 Lap",
+      "grid": "4",
+      "points": "2"
+    },
+    {
+      "pos": "8",
+      "no": "17",
+      "driver": "Ralf Schumacher",
+      "constructor": "Toyota",
+      "tyre": "M",
+      "laps": "70",
+      "time/retired": "+1 Lap",
+      "grid": "10",
+      "points": "1"
+    },
+    {
+      "pos": "9",
+      "no": "15",
+      "driver": "Christian Klien",
+      "constructor": "Red Bull-Cosworth",
+      "tyre": "M",
+      "laps": "70",
+      "time/retired": "+1 Lap",
+      "grid": "6",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "4",
+      "driver": "Takuma Sato",
+      "constructor": "BAR-Honda",
+      "tyre": "M",
+      "laps": "70",
+      "time/retired": "+1 Lap",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "12",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "tyre": "M",
+      "laps": "70",
+      "time/retired": "+1 Lap",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "11",
+      "driver": "Jacques Villeneuve",
+      "constructor": "Sauber-Petronas",
+      "tyre": "M",
+      "laps": "70",
+      "time/retired": "+1 Lap",
+      "grid": "PL",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "16",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "tyre": "M",
+      "laps": "69",
+      "time/retired": "Puncture",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "14",
+      "no": "21",
+      "driver": "Christijan Albers",
+      "constructor": "Minardi-Cosworth",
+      "tyre": "B",
+      "laps": "69",
+      "time/retired": "+2 Laps",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "15",
+      "no": "19",
+      "driver": "Narain Karthikeyan",
+      "constructor": "Jordan-Toyota",
+      "tyre": "B",
+      "laps": "68",
+      "time/retired": "+3 Laps",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "18",
+      "driver": "Tiago Monteiro",
+      "constructor": "Jordan-Toyota",
+      "tyre": "B",
+      "laps": "55",
+      "time/retired": "Driveshaft",
+      "grid": "PL",
+      "points": ""
+    },
+    {
+      "pos": "NC",
+      "no": "7",
+      "driver": "Mark Webber",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "45",
+      "time/retired": "+26 Laps",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "20",
+      "driver": "Robert Doornbos",
+      "constructor": "Minardi-Cosworth",
+      "tyre": "B",
+      "laps": "34",
+      "time/retired": "Engine",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "8",
+      "driver": "Antônio Pizzonia",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "14",
+      "driver": "David Coulthard",
+      "constructor": "Red Bull-Cosworth",
+      "tyre": "M",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "14",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Jarno Trulli and Takuma Sato received a 10-place grid penalty for engine changes."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Takuma Sato did not drive a qualifying lap because she was subject to a ten-place grid penalty given for the accident in the Belgian Grand Prix where he crashed into Michael Schumacher ."
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Tiago Monteiro",
+      "constructor": "Jordan-Toyota",
+      "laps": "55",
+      "status_text": "Driveshaft"
+    },
+    {
+      "pos": "NC",
+      "number": "7",
+      "driver": "Mark Webber",
+      "constructor": "Williams-BMW",
+      "laps": "45",
+      "status_text": "+26 Laps"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Robert Doornbos",
+      "constructor": "Minardi-Cosworth",
+      "laps": "34",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Antônio Pizzonia",
+      "constructor": "Williams-BMW",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "David Coulthard",
+      "constructor": "Red Bull-Cosworth",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "^1 – Jarno Trulli and Takuma Sato received a 10-place grid penalty for engine changes.",
+      "^2 – Jacques Villeneuve was dropped to the back of the grid for a breach of parc fermé rules.",
+      "^3 – Takuma Sato did not drive a qualifying lap because she was subject to a ten-place grid penalty given for the accident in the Belgian Grand Prix where he crashed into Michael Schumacher .",
+      "^4 – Robert Doornbos was left without time in after spinning at turn 12 and aborting the attempt.",
+      "↑ \"FORMULA 1 Grande Premio do Brasil 2005 – Qualifying\" . Formula1.com . Formula1.com Limited. Archived from the original on 24 August 2013 . Retrieved 27 December 2015 ."
+    ],
+    "race": [
+      "^5 – Tiago Monteiro and Jacques Villeneuve started the race from the pitlane.",
+      "↑ \"FORMULA 1 Grande Premio do Brasil 2005 – Race\" . Formula1.com . Formula1.com Limited. Archived from the original on 10 October 2014 . Retrieved 27 December 2015 ."
+    ]
+  }
+}

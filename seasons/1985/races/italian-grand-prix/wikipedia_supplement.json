@@ -1,0 +1,647 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1985_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:17:55Z",
+  "wikidata_qid": "Q362653",
+  "infobox": {
+    "date": "8 September 1985",
+    "pole_position": {
+      "drivers": [
+        "Ayrton Senna"
+      ],
+      "time": "1:25.084"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Nigel Mansell"
+      ],
+      "time": "1:28.283",
+      "lap": "38",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Nigel Mansell"
+        ],
+        "time": "1:28.283",
+        "lap": "38"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "12",
+      "driver": "Ayrton Senna",
+      "constructor": "Lotus-Renault",
+      "q1": "1:27.009",
+      "q2": "1:25.084",
+      "gap": "—"
+    },
+    {
+      "pos": "2",
+      "no": "6",
+      "driver": "Keke Rosberg",
+      "constructor": "Williams-Honda",
+      "q1": "1:26.161",
+      "q2": "1:25.230",
+      "gap": "+0.146"
+    },
+    {
+      "pos": "3",
+      "no": "5",
+      "driver": "Nigel Mansell",
+      "constructor": "Williams-Honda",
+      "q1": "1:26.960",
+      "q2": "1:25.486",
+      "gap": "+0.402"
+    },
+    {
+      "pos": "4",
+      "no": "7",
+      "driver": "Nelson Piquet",
+      "constructor": "Brabham-BMW",
+      "q1": "1:25.679",
+      "q2": "1:25.584",
+      "gap": "+0.500"
+    },
+    {
+      "pos": "5",
+      "no": "2",
+      "driver": "Alain Prost",
+      "constructor": "McLaren-TAG",
+      "q1": "1:27.576",
+      "q2": "1:25.790",
+      "gap": "+0.706"
+    },
+    {
+      "pos": "6",
+      "no": "11",
+      "driver": "Elio de Angelis",
+      "constructor": "Lotus-Renault",
+      "q1": "1:27.098",
+      "q2": "1:26.044",
+      "gap": "+0.960"
+    },
+    {
+      "pos": "7",
+      "no": "27",
+      "driver": "Michele Alboreto",
+      "constructor": "Ferrari",
+      "q1": "1:27.552",
+      "q2": "1:26.468",
+      "gap": "+1.384"
+    },
+    {
+      "pos": "8",
+      "no": "15",
+      "driver": "Patrick Tambay",
+      "constructor": "Renault",
+      "q1": "1:28.578",
+      "q2": "1:27.020",
+      "gap": "+1.936"
+    },
+    {
+      "pos": "9",
+      "no": "8",
+      "driver": "Marc Surer",
+      "constructor": "Brabham-BMW",
+      "q1": "1:27.799",
+      "q2": "1:27.153",
+      "gap": "+2.069"
+    },
+    {
+      "pos": "10",
+      "no": "28",
+      "driver": "Stefan Johansson",
+      "constructor": "Ferrari",
+      "q1": "1:29.001",
+      "q2": "1:27.473",
+      "gap": "+2.389"
+    },
+    {
+      "pos": "11",
+      "no": "17",
+      "driver": "Gerhard Berger",
+      "constructor": "Arrows-BMW",
+      "q1": "1:27.746",
+      "q2": "1:27.723",
+      "gap": "+2.639"
+    },
+    {
+      "pos": "12",
+      "no": "16",
+      "driver": "Derek Warwick",
+      "constructor": "Renault",
+      "q1": "1:28.119",
+      "q2": "1:28.112",
+      "gap": "+3.028"
+    },
+    {
+      "pos": "13",
+      "no": "22",
+      "driver": "Riccardo Patrese",
+      "constructor": "Alfa Romeo",
+      "q1": "1:29.068",
+      "q2": "1:28.340",
+      "gap": "+3.256"
+    },
+    {
+      "pos": "14",
+      "no": "18",
+      "driver": "Thierry Boutsen",
+      "constructor": "Arrows-BMW",
+      "q1": "1:28.369",
+      "q2": "1:28.760",
+      "gap": "+3.285"
+    },
+    {
+      "pos": "15",
+      "no": "19",
+      "driver": "Teo Fabi",
+      "constructor": "Toleman-Hart",
+      "q1": "1:29.050",
+      "q2": "1:28.386",
+      "gap": "+3.302"
+    },
+    {
+      "pos": "16",
+      "no": "1",
+      "driver": "Niki Lauda",
+      "constructor": "McLaren-TAG",
+      "q1": "1:28.472",
+      "q2": "1:28.949",
+      "gap": "+3.388"
+    },
+    {
+      "pos": "17",
+      "no": "23",
+      "driver": "Eddie Cheever",
+      "constructor": "Alfa Romeo",
+      "q1": "1:29.298",
+      "q2": "1:28.629",
+      "gap": "+3.545"
+    },
+    {
+      "pos": "18",
+      "no": "3",
+      "driver": "Martin Brundle",
+      "constructor": "Tyrrell-Renault",
+      "q1": "1:33.503",
+      "q2": "1:28.793",
+      "gap": "+3.709"
+    },
+    {
+      "pos": "19",
+      "no": "25",
+      "driver": "Philippe Streiff",
+      "constructor": "Ligier-Renault",
+      "q1": "1:31.727",
+      "q2": "1:29.839",
+      "gap": "+4.755"
+    },
+    {
+      "pos": "20",
+      "no": "26",
+      "driver": "Jacques Laffite",
+      "constructor": "Ligier-Renault",
+      "q1": "1:30.186",
+      "q2": "1:30.376",
+      "gap": "+5.102"
+    },
+    {
+      "pos": "21",
+      "no": "20",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Toleman-Hart",
+      "q1": "1:30.271",
+      "q2": "1:31.449",
+      "gap": "+5.187"
+    },
+    {
+      "pos": "22",
+      "no": "24",
+      "driver": "Huub Rothengatter",
+      "constructor": "Osella-Alfa Romeo",
+      "q1": "1:33.529",
+      "q2": "1:37.664",
+      "gap": "+8.445"
+    },
+    {
+      "pos": "23",
+      "no": "29",
+      "driver": "Pierluigi Martini",
+      "constructor": "Minardi-Motori Moderni",
+      "q1": "1:35.770",
+      "q2": "1:33.961",
+      "gap": "+8.877"
+    },
+    {
+      "pos": "24",
+      "no": "10",
+      "driver": "Kenny Acheson",
+      "constructor": "RAM-Hart",
+      "q1": "1:34.919",
+      "q2": "1:38.325",
+      "gap": "+9.835"
+    },
+    {
+      "pos": "25",
+      "no": "33",
+      "driver": "Alan Jones",
+      "constructor": "Lola-Hart",
+      "q1": "1:34.943",
+      "q2": "1:45.823",
+      "gap": "+9.859"
+    },
+    {
+      "pos": "26",
+      "no": "9",
+      "driver": "Philippe Alliot",
+      "constructor": "RAM-Hart",
+      "q1": "1:36.221",
+      "q2": "1:37.664",
+      "gap": "+11.137"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "2",
+      "driver": "Alain Prost",
+      "constructor": "McLaren-TAG",
+      "laps": "51",
+      "time/retired": "1:17:59.451",
+      "grid": "5",
+      "points": "9"
+    },
+    {
+      "pos": "2",
+      "no": "7",
+      "driver": "Nelson Piquet",
+      "constructor": "Brabham-BMW",
+      "laps": "51",
+      "time/retired": "+ 51.635",
+      "grid": "4",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "12",
+      "driver": "Ayrton Senna",
+      "constructor": "Lotus-Renault",
+      "laps": "51",
+      "time/retired": "+ 1:00.390",
+      "grid": "1",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "8",
+      "driver": "Marc Surer",
+      "constructor": "Brabham-BMW",
+      "laps": "51",
+      "time/retired": "+ 1:00.609",
+      "grid": "9",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "28",
+      "driver": "Stefan Johansson",
+      "constructor": "Ferrari",
+      "laps": "50",
+      "time/retired": "+ 1 Lap",
+      "grid": "10",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "11",
+      "driver": "Elio de Angelis",
+      "constructor": "Lotus-Renault",
+      "laps": "50",
+      "time/retired": "+ 1 Lap",
+      "grid": "6",
+      "points": "1"
+    },
+    {
+      "pos": "7",
+      "no": "15",
+      "driver": "Patrick Tambay",
+      "constructor": "Renault",
+      "laps": "50",
+      "time/retired": "+ 1 Lap",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "3",
+      "driver": "Martin Brundle",
+      "constructor": "Tyrrell-Renault",
+      "laps": "50",
+      "time/retired": "+ 1 Lap",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "18",
+      "driver": "Thierry Boutsen",
+      "constructor": "Arrows-BMW",
+      "laps": "50",
+      "time/retired": "+ 1 Lap",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "25",
+      "driver": "Philippe Streiff",
+      "constructor": "Ligier-Renault",
+      "laps": "49",
+      "time/retired": "+ 2 Laps",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "5",
+      "driver": "Nigel Mansell",
+      "constructor": "Williams-Honda",
+      "laps": "47",
+      "time/retired": "Engine",
+      "grid": "3",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "19",
+      "driver": "Teo Fabi",
+      "constructor": "Toleman-Hart",
+      "laps": "47",
+      "time/retired": "+ 4 Laps",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "27",
+      "driver": "Michele Alboreto",
+      "constructor": "Ferrari",
+      "laps": "45",
+      "time/retired": "Engine",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "6",
+      "driver": "Keke Rosberg",
+      "constructor": "Williams-Honda",
+      "laps": "44",
+      "time/retired": "Engine",
+      "grid": "2",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "26",
+      "driver": "Jacques Laffite",
+      "constructor": "Ligier-Renault",
+      "laps": "40",
+      "time/retired": "Engine",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "1",
+      "driver": "Niki Lauda",
+      "constructor": "McLaren-TAG",
+      "laps": "33",
+      "time/retired": "Transmission",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "22",
+      "driver": "Riccardo Patrese",
+      "constructor": "Alfa Romeo",
+      "laps": "31",
+      "time/retired": "Exhaust",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "24",
+      "driver": "Huub Rothengatter",
+      "constructor": "Osella-Alfa Romeo",
+      "laps": "26",
+      "time/retired": "Engine",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "9",
+      "driver": "Philippe Alliot",
+      "constructor": "RAM-Hart",
+      "laps": "19",
+      "time/retired": "Turbo",
+      "grid": "26",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "17",
+      "driver": "Gerhard Berger",
+      "constructor": "Arrows-BMW",
+      "laps": "13",
+      "time/retired": "Engine",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "16",
+      "driver": "Derek Warwick",
+      "constructor": "Renault",
+      "laps": "9",
+      "time/retired": "Transmission",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "33",
+      "driver": "Alan Jones",
+      "constructor": "Lola-Hart",
+      "laps": "6",
+      "time/retired": "Engine",
+      "grid": "25",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "23",
+      "driver": "Eddie Cheever",
+      "constructor": "Alfa Romeo",
+      "laps": "3",
+      "time/retired": "Engine",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "10",
+      "driver": "Kenny Acheson",
+      "constructor": "RAM-Hart",
+      "laps": "2",
+      "time/retired": "Clutch",
+      "grid": "24",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "29",
+      "driver": "Pierluigi Martini",
+      "constructor": "Minardi-Motori Moderni",
+      "laps": "0",
+      "time/retired": "Fuel Pump",
+      "grid": "23",
+      "points": ""
+    },
+    {
+      "pos": "DNS",
+      "no": "20",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Toleman-Hart",
+      "laps": "0",
+      "time/retired": "Non Starter",
+      "grid": "",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Keke Rosberg",
+      "constructor": "Williams-Honda",
+      "laps": "44",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Jacques Laffite",
+      "constructor": "Ligier-Renault",
+      "laps": "40",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Niki Lauda",
+      "constructor": "McLaren-TAG",
+      "laps": "33",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Riccardo Patrese",
+      "constructor": "Alfa Romeo",
+      "laps": "31",
+      "status_text": "Exhaust"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Huub Rothengatter",
+      "constructor": "Osella-Alfa Romeo",
+      "laps": "26",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Philippe Alliot",
+      "constructor": "RAM-Hart",
+      "laps": "19",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Gerhard Berger",
+      "constructor": "Arrows-BMW",
+      "laps": "13",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Derek Warwick",
+      "constructor": "Renault",
+      "laps": "9",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Alan Jones",
+      "constructor": "Lola-Hart",
+      "laps": "6",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Eddie Cheever",
+      "constructor": "Alfa Romeo",
+      "laps": "3",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Kenny Acheson",
+      "constructor": "RAM-Hart",
+      "laps": "2",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "29",
+      "driver": "Pierluigi Martini",
+      "constructor": "Minardi-Motori Moderni",
+      "laps": "0",
+      "status_text": "Fuel Pump"
+    },
+    {
+      "pos": "DNS",
+      "number": "20",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Toleman-Hart",
+      "laps": "0",
+      "status_text": "Non Starter"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [],
+    "race": []
+  }
+}

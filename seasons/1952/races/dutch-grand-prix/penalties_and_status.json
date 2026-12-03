@@ -1,0 +1,202 @@
+{
+  "season": "1952",
+  "round": "7",
+  "race_name": "Dutch Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "10",
+      "position_text": "R",
+      "number": "34",
+      "driver_id": "wharton",
+      "driver_name": "Ken Wharton",
+      "constructor_id": "frazer_nash",
+      "laps": "76",
+      "status": "Wheel bearing"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "36",
+      "driver_id": "moss",
+      "driver_name": "Stirling Moss",
+      "constructor_id": "era",
+      "laps": "73",
+      "status": "Engine"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "lof",
+      "driver_name": "Dries van der Lof",
+      "constructor_id": "hwm",
+      "laps": "70",
+      "status": "Not classified"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "downing",
+      "driver_name": "Ken Downing",
+      "constructor_id": "connaught",
+      "laps": "27",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "tornaco",
+      "driver_name": "Charles de Tornaco",
+      "constructor_id": "ferrari",
+      "laps": "19",
+      "status": "Engine"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "frere",
+      "driver_name": "Paul Frère",
+      "constructor_id": "simca",
+      "laps": "15",
+      "status": "Clutch"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "behra",
+      "driver_name": "Jean Behra",
+      "constructor_id": "gordini",
+      "laps": "10",
+      "status": "Electrical"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "flinterman",
+      "driver_name": "Jan Flinterman",
+      "constructor_id": "maserati",
+      "laps": "7",
+      "status": "Differential"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "bianco",
+      "driver_name": "Gino Bianco",
+      "constructor_id": "maserati",
+      "laps": "4",
+      "status": "Axle"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "34",
+      "driver": "Ken Wharton",
+      "constructor": "Frazer-Nash-Bristol",
+      "laps": "76",
+      "status_text": "Wheel bearing"
+    },
+    {
+      "pos": "RET",
+      "number": "36",
+      "driver": "Stirling Moss",
+      "constructor": "ERA",
+      "laps": "73",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "NC",
+      "number": "30",
+      "driver": "Dries van der Lof",
+      "constructor": "HWM-Alta",
+      "laps": "70",
+      "status_text": "Not Classified"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Ken Downing",
+      "constructor": "Connaught-Lea-Francis",
+      "laps": "27",
+      "status_text": "Oil pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Charles de Tornaco",
+      "constructor": "Ferrari",
+      "laps": "19",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Paul Frère",
+      "constructor": "Simca-Gordini-Gordini",
+      "laps": "15",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Jean Behra",
+      "constructor": "Gordini",
+      "laps": "10",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Jan Flinterman",
+      "constructor": "Maserati",
+      "laps": "7",
+      "status_text": "Differential"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Gino Bianco",
+      "constructor": "Maserati",
+      "laps": "4",
+      "status_text": "Axle"
+    }
+  ],
+  "shared_drives": [
+    {
+      "position": "9",
+      "car_number": "16",
+      "constructor": "Maserati",
+      "constructor_id": "maserati",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "landi",
+          "driver_name": "Chico Landi",
+          "points_awarded": 0.0,
+          "laps": "83",
+          "status": "+7 Laps"
+        },
+        {
+          "driver_id": "flinterman",
+          "driver_name": "Jan Flinterman",
+          "points_awarded": 0.0,
+          "laps": "83",
+          "status": "+7 Laps"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1952_Dutch_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:58:49Z"
+}

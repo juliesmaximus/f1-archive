@@ -1,0 +1,140 @@
+{
+  "season": "2026",
+  "round": "13",
+  "race_name": "Italian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Oscar Piastri received a three-place grid penalty for impeding Liam Lawson in Q2."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Kimi Antonelli received a 30-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Liam Lawson received a 35-place grid penalty for exceeding his quota of power unit elements. He was required to start the race from the pit lane as his car was modified under parc fermé conditions."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^d – Alexander Albon received a 20-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^e – Fernando Alonso qualified 21st, but was required to start the race from the pit lane as his car was modified under parc fermé conditions."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^a – Sergio Pérez received a five-second time penalty for failing to follow the race director's instructions. His final position was not affected by the penalty."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "haas",
+      "laps": "52",
+      "status": "Lapped"
+    },
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "52",
+      "status": "Lapped"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "11",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "cadillac",
+      "laps": "52",
+      "status": "Lapped"
+    },
+    {
+      "position": "19",
+      "position_text": "19",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "cadillac",
+      "laps": "51",
+      "status": "Lapped"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "26",
+      "status": "Retired"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "aston_martin",
+      "laps": "23",
+      "status": "Retired"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "ferrari",
+      "laps": "1",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Aston Martin Aramco-Honda",
+      "laps": "26",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "Aston Martin Aramco-Honda",
+      "laps": "23",
+      "status_text": "Mechanical"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Charles Leclerc",
+      "constructor": "Ferrari",
+      "laps": "1",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2026_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:24:11Z"
+}

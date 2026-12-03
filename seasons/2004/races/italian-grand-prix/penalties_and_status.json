@@ -1,0 +1,116 @@
+{
+  "season": "2004",
+  "round": "15",
+  "race_name": "Italian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Nick Heidfeld received a 10-place grid penalty for an engine change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Zsolt Baumgartner initially set a lap time in Q2 (1:24.808), but received a one-second time penalty for cutting the first chicane on his flying lap."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "renault",
+      "laps": "40",
+      "status": "Spun off"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "pantano",
+      "driver_name": "Giorgio Pantano",
+      "constructor_id": "jordan",
+      "laps": "33",
+      "status": "Accident"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "bruni",
+      "driver_name": "Gianmaria Bruni",
+      "constructor_id": "minardi",
+      "laps": "29",
+      "status": "Fire"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "mclaren",
+      "laps": "13",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "panis",
+      "driver_name": "Olivier Panis",
+      "constructor_id": "toyota",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "laps": "40",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Giorgio Pantano",
+      "constructor": "Jordan-Ford",
+      "laps": "33",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Gianmaria Bruni",
+      "constructor": "Minardi-Cosworth",
+      "laps": "29",
+      "status_text": "Fire"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "13",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Olivier Panis",
+      "constructor": "Toyota",
+      "laps": "0",
+      "status_text": "Spun off"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2004_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:01:47Z"
+}

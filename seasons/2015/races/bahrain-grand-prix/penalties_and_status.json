@@ -1,0 +1,80 @@
+{
+  "season": "2015",
+  "round": "4",
+  "race_name": "Bahrain Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Pastor Maldonado mistakenly lined up in 18th position on the starting grid. This pushed Will Stevens behind him one row down as well, while the 16th slot was left vacant. Maldonado received a 5-second penalty as a result."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – McLaren were unable to start Jenson Button 's car due to a problem with the Energy Recovery System , as a result of which it remained in the pit lane altogether."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "toro_rosso",
+      "laps": "34",
+      "status": "Electrical"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "toro_rosso",
+      "laps": "29",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "22",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "mclaren",
+      "laps": "0",
+      "status": "ERS"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Max Verstappen",
+      "constructor": "Toro Rosso-Renault",
+      "laps": "34",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Toro Rosso-Renault",
+      "laps": "29",
+      "status_text": "Wheel hub"
+    },
+    {
+      "pos": "DNS",
+      "number": "22",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Honda",
+      "laps": "0",
+      "status_text": "Power Unit"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2015_Bahrain_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:11:39Z"
+}

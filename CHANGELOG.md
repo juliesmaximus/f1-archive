@@ -10,3 +10,10 @@ All notable additions and modifications to existing repository files are recorde
   - Fixed `seasons/1977/races/german-grand-prix/results.json` (`MRData.total` 23→25 matching 25 Wikipedia race entries incl. Regazzoni and DSQ Hans Heyer).
   - Populated `seasons/2026/races/qatar-grand-prix/results.json` and `qualifying.json` from Wikipedia (`CC BY-SA 4.0`), added `seasons/2026/crosscheck.json`, updated `seasons/2026/calendar.md`, `seasons/2026/standings.md`, and R19–R22 `notes.md`.
   - Added `scripts/lib/http_client.py`, `scripts/repair_t1.py`, `.gitignore`, `data/known-exceptions.json`, `audit/gaps.json`, and `audit/2026-12-02-after-T1.txt`.
+
+## 2026-12-03
+- **T2 (`13:59 IST`)**:
+  - Updated `scripts/lib/http_client.py` (thread-safe per-host locking + UTF-8 URL percent-encoding) and added `scripts/lib/wiki_race_parser.py`, `scripts/fetch_parse_t2.py`.
+  - Generated `seasons/<year>/wikipedia_season.json` for all 77 seasons (`1950–2026`).
+  - Populated missing `qualifying.json` (`631` races) and `sprint.json` (`24` races in `2021–2025`), plus `sprint_qualifying.json`, `grid.json`, `fastest_lap.json`, `penalties_and_status.json`, `wikipedia_supplement.json`, and `wikidata_race.json` across all `1,171` completed races.
+  - Populated `audit/gaps.json` with read-only Jolpica pit-stop counts for all `311` missing 2011–2026 races, and generated `audit/2026-12-03-after-T2.txt`.

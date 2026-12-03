@@ -1,0 +1,607 @@
+{
+  "season": "1953",
+  "round": "2",
+  "race_name": "Indianapolis 500",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "9",
+      "position_text": "9",
+      "number": "98",
+      "driver_id": "bettenhausen",
+      "driver_name": "Tony Bettenhausen",
+      "constructor_id": "kuzma",
+      "laps": "196",
+      "status": "Accident"
+    },
+    {
+      "position": "9",
+      "position_text": "9",
+      "number": "98",
+      "driver_id": "stevenson",
+      "driver_name": "Chuck Stevenson",
+      "constructor_id": "kuzma",
+      "laps": "196",
+      "status": "Accident"
+    },
+    {
+      "position": "9",
+      "position_text": "9",
+      "number": "98",
+      "driver_id": "hartley",
+      "driver_name": "Gene Hartley",
+      "constructor_id": "kuzma",
+      "laps": "196",
+      "status": "Accident"
+    },
+    {
+      "position": "11",
+      "position_text": "11",
+      "number": "9",
+      "driver_id": "nalon",
+      "driver_name": "Duke Nalon",
+      "constructor_id": "kurtis_kraft",
+      "laps": "191",
+      "status": "Accident"
+    },
+    {
+      "position": "13",
+      "position_text": "13",
+      "number": "88",
+      "driver_id": "ayulo",
+      "driver_name": "Manny Ayulo",
+      "constructor_id": "kuzma",
+      "laps": "184",
+      "status": "Engine"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "49",
+      "driver_id": "rathmann",
+      "driver_name": "Jim Rathmann",
+      "constructor_id": "kurtis_kraft",
+      "laps": "177",
+      "status": "Magneto"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "49",
+      "driver_id": "holland",
+      "driver_name": "Bill Holland",
+      "constructor_id": "kurtis_kraft",
+      "laps": "177",
+      "status": "Magneto"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "92",
+      "driver_id": "ward",
+      "driver_name": "Rodger Ward",
+      "constructor_id": "kurtis_kraft",
+      "laps": "177",
+      "status": "Axle"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "92",
+      "driver_id": "linden",
+      "driver_name": "Andy Linden",
+      "constructor_id": "kurtis_kraft",
+      "laps": "177",
+      "status": "Axle"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "92",
+      "driver_id": "dinsmore",
+      "driver_name": "Duke Dinsmore",
+      "constructor_id": "kurtis_kraft",
+      "laps": "177",
+      "status": "Axle"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "teague",
+      "driver_name": "Marshall Teague",
+      "constructor_id": "kurtis_kraft",
+      "laps": "169",
+      "status": "Oil leak"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "62",
+      "driver_id": "thomson",
+      "driver_name": "Johnny Thomson",
+      "constructor_id": "kurtis_kraft",
+      "laps": "166",
+      "status": "Oil leak"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "62",
+      "driver_id": "holmes",
+      "driver_name": "Jackie Holmes",
+      "constructor_id": "kurtis_kraft",
+      "laps": "166",
+      "status": "Oil leak"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "62",
+      "driver_id": "webb",
+      "driver_name": "Travis Webb",
+      "constructor_id": "kurtis_kraft",
+      "laps": "166",
+      "status": "Oil leak"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "51",
+      "driver_id": "sweikert",
+      "driver_name": "Bob Sweikert",
+      "constructor_id": "kuzma",
+      "laps": "151",
+      "status": "Suspension"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "83",
+      "driver_id": "nazaruk",
+      "driver_name": "Mike Nazaruk",
+      "constructor_id": "turner",
+      "laps": "146",
+      "status": "Transmission"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "77",
+      "driver_id": "flaherty",
+      "driver_name": "Pat Flaherty",
+      "constructor_id": "kuzma",
+      "laps": "115",
+      "status": "Accident"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "hoyt",
+      "driver_name": "Jerry Hoyt",
+      "constructor_id": "kurtis_kraft",
+      "laps": "107",
+      "status": "Overheating"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "stevenson",
+      "driver_name": "Chuck Stevenson",
+      "constructor_id": "kurtis_kraft",
+      "laps": "107",
+      "status": "Overheating"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "linden",
+      "driver_name": "Andy Linden",
+      "constructor_id": "kurtis_kraft",
+      "laps": "107",
+      "status": "Overheating"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "darter",
+      "driver_name": "Duane Carter",
+      "constructor_id": "lesovsky",
+      "laps": "94",
+      "status": "Ignition"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "paul_russo",
+      "driver_name": "Paul Russo",
+      "constructor_id": "kurtis_kraft",
+      "laps": "89",
+      "status": "Magneto"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "parsons",
+      "driver_name": "Johnnie Parsons",
+      "constructor_id": "kurtis_kraft",
+      "laps": "86",
+      "status": "Engine"
+    },
+    {
+      "position": "27",
+      "position_text": "R",
+      "number": "38",
+      "driver_id": "freeland",
+      "driver_name": "Don Freeland",
+      "constructor_id": "watson",
+      "laps": "76",
+      "status": "Accident"
+    },
+    {
+      "position": "28",
+      "position_text": "R",
+      "number": "41",
+      "driver_id": "hartley",
+      "driver_name": "Gene Hartley",
+      "constructor_id": "kurtis_kraft",
+      "laps": "53",
+      "status": "Accident"
+    },
+    {
+      "position": "29",
+      "position_text": "R",
+      "number": "97",
+      "driver_id": "stevenson",
+      "driver_name": "Chuck Stevenson",
+      "constructor_id": "kuzma",
+      "laps": "42",
+      "status": "Fuel leak"
+    },
+    {
+      "position": "30",
+      "position_text": "R",
+      "number": "99",
+      "driver_id": "niday",
+      "driver_name": "Cal Niday",
+      "constructor_id": "kurtis_kraft",
+      "laps": "30",
+      "status": "Magneto"
+    },
+    {
+      "position": "31",
+      "position_text": "R",
+      "number": "29",
+      "driver_id": "bob_scott",
+      "driver_name": "Bob Scott",
+      "constructor_id": "bromme",
+      "laps": "14",
+      "status": "Oil leak"
+    },
+    {
+      "position": "32",
+      "position_text": "R",
+      "number": "56",
+      "driver_id": "thomson",
+      "driver_name": "Johnny Thomson",
+      "constructor_id": "del_roy",
+      "laps": "6",
+      "status": "Ignition"
+    },
+    {
+      "position": "33",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "linden",
+      "driver_name": "Andy Linden",
+      "constructor_id": "stevens",
+      "laps": "3",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [],
+  "shared_drives": [
+    {
+      "position": "3",
+      "car_number": "3",
+      "constructor": "Kurtis Kraft",
+      "constructor_id": "kurtis_kraft",
+      "total_points_car": 4.0,
+      "drivers": [
+        {
+          "driver_id": "darter",
+          "driver_name": "Duane Carter",
+          "points_awarded": 2.0,
+          "laps": "200",
+          "status": "Finished"
+        },
+        {
+          "driver_id": "hanks",
+          "driver_name": "Sam Hanks",
+          "points_awarded": 2.0,
+          "laps": "200",
+          "status": "Finished"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "4",
+      "car_number": "59",
+      "constructor": "Kurtis Kraft",
+      "constructor_id": "kurtis_kraft",
+      "total_points_car": 3.0,
+      "drivers": [
+        {
+          "driver_id": "agabashian",
+          "driver_name": "Fred Agabashian",
+          "points_awarded": 1.5,
+          "laps": "200",
+          "status": "Finished"
+        },
+        {
+          "driver_id": "paul_russo",
+          "driver_name": "Paul Russo",
+          "points_awarded": 1.5,
+          "laps": "200",
+          "status": "Finished"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "7",
+      "car_number": "2",
+      "constructor": "Kurtis Kraft",
+      "constructor_id": "kurtis_kraft",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "rathmann",
+          "driver_name": "Jim Rathmann",
+          "points_awarded": 0.0,
+          "laps": "200",
+          "status": "Finished"
+        },
+        {
+          "driver_id": "johnson",
+          "driver_name": "Eddie Johnson",
+          "points_awarded": 0.0,
+          "laps": "200",
+          "status": "Finished"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "9",
+      "car_number": "98",
+      "constructor": "Kuzma",
+      "constructor_id": "kuzma",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "bettenhausen",
+          "driver_name": "Tony Bettenhausen",
+          "points_awarded": 0.0,
+          "laps": "196",
+          "status": "Accident"
+        },
+        {
+          "driver_id": "stevenson",
+          "driver_name": "Chuck Stevenson",
+          "points_awarded": 0.0,
+          "laps": "196",
+          "status": "Accident"
+        },
+        {
+          "driver_id": "hartley",
+          "driver_name": "Gene Hartley",
+          "points_awarded": 0.0,
+          "laps": "196",
+          "status": "Accident"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "12",
+      "car_number": "73",
+      "constructor": "Kurtis Kraft",
+      "constructor_id": "kurtis_kraft",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "bob_scott",
+          "driver_name": "Bob Scott",
+          "points_awarded": 0.0,
+          "laps": "190",
+          "status": "+10 Laps"
+        },
+        {
+          "driver_id": "scarborough",
+          "driver_name": "Carl Scarborough",
+          "points_awarded": 0.0,
+          "laps": "190",
+          "status": "+10 Laps"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "15",
+      "car_number": "49",
+      "constructor": "Kurtis Kraft",
+      "constructor_id": "kurtis_kraft",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "rathmann",
+          "driver_name": "Jim Rathmann",
+          "points_awarded": 0.0,
+          "laps": "177",
+          "status": "Magneto"
+        },
+        {
+          "driver_id": "holland",
+          "driver_name": "Bill Holland",
+          "points_awarded": 0.0,
+          "laps": "177",
+          "status": "Magneto"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "16",
+      "car_number": "92",
+      "constructor": "Kurtis Kraft",
+      "constructor_id": "kurtis_kraft",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "ward",
+          "driver_name": "Rodger Ward",
+          "points_awarded": 0.0,
+          "laps": "177",
+          "status": "Axle"
+        },
+        {
+          "driver_id": "linden",
+          "driver_name": "Andy Linden",
+          "points_awarded": 0.0,
+          "laps": "177",
+          "status": "Axle"
+        },
+        {
+          "driver_id": "dinsmore",
+          "driver_name": "Duke Dinsmore",
+          "points_awarded": 0.0,
+          "laps": "177",
+          "status": "Axle"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "17",
+      "car_number": "23",
+      "constructor": "Kurtis Kraft",
+      "constructor_id": "kurtis_kraft",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "faulkner",
+          "driver_name": "Walt Faulkner",
+          "points_awarded": 0.0,
+          "laps": "176",
+          "status": "+24 Laps"
+        },
+        {
+          "driver_id": "mantz",
+          "driver_name": "Johnny Mantz",
+          "points_awarded": 0.0,
+          "laps": "176",
+          "status": "+24 Laps"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "R",
+      "car_number": "62",
+      "constructor": "Kurtis Kraft",
+      "constructor_id": "kurtis_kraft",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "thomson",
+          "driver_name": "Johnny Thomson",
+          "points_awarded": 0.0,
+          "laps": "166",
+          "status": "Oil leak"
+        },
+        {
+          "driver_id": "holmes",
+          "driver_name": "Jackie Holmes",
+          "points_awarded": 0.0,
+          "laps": "166",
+          "status": "Oil leak"
+        },
+        {
+          "driver_id": "webb",
+          "driver_name": "Travis Webb",
+          "points_awarded": 0.0,
+          "laps": "166",
+          "status": "Oil leak"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "R",
+      "car_number": "55",
+      "constructor": "Kurtis Kraft",
+      "constructor_id": "kurtis_kraft",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "hoyt",
+          "driver_name": "Jerry Hoyt",
+          "points_awarded": 0.0,
+          "laps": "107",
+          "status": "Overheating"
+        },
+        {
+          "driver_id": "stevenson",
+          "driver_name": "Chuck Stevenson",
+          "points_awarded": 0.0,
+          "laps": "107",
+          "status": "Overheating"
+        },
+        {
+          "driver_id": "linden",
+          "driver_name": "Andy Linden",
+          "points_awarded": 0.0,
+          "laps": "107",
+          "status": "Overheating"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "19",
+      "car_number": "62",
+      "constructor": "Kurtis Kraft-Offenhauser",
+      "drivers_raw": [
+        "Spider Webb",
+        "(Johnny Thomson Laps 113–157)",
+        "(Jackie Holmes Laps 158–166)"
+      ],
+      "points_raw": "",
+      "source": "Wikipedia"
+    },
+    {
+      "position": "23",
+      "car_number": "55",
+      "constructor": "Kurtis Kraft-Offenhauser",
+      "drivers_raw": [
+        "Jerry Hoyt",
+        "(Chuck Stevenson Laps 83–95)",
+        "(Andy Linden Laps 96–107)"
+      ],
+      "points_raw": "",
+      "source": "Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1953_Indianapolis_500",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:43:26Z"
+}

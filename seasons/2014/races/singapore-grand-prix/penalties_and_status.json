@@ -1,0 +1,116 @@
+{
+  "season": "2014",
+  "round": "14",
+  "race_name": "Singapore Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Jean-Éric Vergne had five seconds added to his race time for exceeding track limits."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Nico Rosberg started from pit lane due to electronic problems at the start of the formation lap."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "mclaren",
+      "laps": "52",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "99",
+      "driver_id": "sutil",
+      "driver_name": "Adrian Sutil",
+      "constructor_id": "sauber",
+      "laps": "40",
+      "status": "Water pressure"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "gutierrez",
+      "driver_name": "Esteban Gutiérrez",
+      "constructor_id": "sauber",
+      "laps": "17",
+      "status": "Electrical"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "rosberg",
+      "driver_name": "Nico Rosberg",
+      "constructor_id": "mercedes",
+      "laps": "13",
+      "status": "Electrical"
+    },
+    {
+      "position": "22",
+      "position_text": "W",
+      "number": "10",
+      "driver_id": "kobayashi",
+      "driver_name": "Kamui Kobayashi",
+      "constructor_id": "caterham",
+      "laps": "0",
+      "status": "Power Unit"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Mercedes",
+      "laps": "52",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "99",
+      "driver": "Adrian Sutil",
+      "constructor": "Sauber-Ferrari",
+      "laps": "40",
+      "status_text": "Water leak"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Esteban Gutiérrez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "17",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Nico Rosberg",
+      "constructor": "Mercedes",
+      "laps": "13",
+      "status_text": "Steering wheel"
+    },
+    {
+      "pos": "DNS",
+      "number": "10",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Caterham-Renault",
+      "laps": "0",
+      "status_text": "Oil pressure"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2014_Singapore_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:11:21Z"
+}

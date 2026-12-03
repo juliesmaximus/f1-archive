@@ -1,0 +1,49 @@
+{
+  "season": "2008",
+  "round": "8",
+  "race_name": "French Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Nico Rosberg and Lewis Hamilton each received a ten-place grid penalty after causing a collision with Kimi Räikkönen in the previous round, the Canadian Grand Prix ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Heikki Kovalainen received a five-place grid penalty for blocking Mark Webber in qualifying."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Rubens Barrichello received a five-place grid penalty for a gearbox change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "honda",
+      "laps": "16",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Jenson Button",
+      "constructor": "Honda",
+      "laps": "16",
+      "status_text": "Collision damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2008_French_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:05:19Z"
+}

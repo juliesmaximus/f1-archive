@@ -1,0 +1,243 @@
+{
+  "season": "2002",
+  "round": "5",
+  "race_name": "Spanish Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Eddie Irvine was dropped to the rear of the grid after a fuel analysis revealed that the fuel was not the same as that approved for use two weeks before the Grand Prix."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Minardi withdrew Mark Webber and Alex Yoong on the grounds of safety due to separate wing failures on their cars."
+    },
+    {
+      "session": "qualifying",
+      "driver": "Eddie Irvine",
+      "number": "16",
+      "code": "EX",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "10",
+      "position_text": "10",
+      "number": "14",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "renault",
+      "laps": "63",
+      "status": "Engine"
+    },
+    {
+      "position": "11",
+      "position_text": "11",
+      "number": "5",
+      "driver_id": "ralf_schumacher",
+      "driver_name": "Ralf Schumacher",
+      "constructor_id": "williams",
+      "laps": "63",
+      "status": "Engine"
+    },
+    {
+      "position": "12",
+      "position_text": "12",
+      "number": "15",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "renault",
+      "laps": "60",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "panis",
+      "driver_name": "Olivier Panis",
+      "constructor_id": "bar",
+      "laps": "43",
+      "status": "Exhaust"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "irvine",
+      "driver_name": "Eddie Irvine",
+      "constructor_id": "jaguar",
+      "laps": "41",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "bernoldi",
+      "driver_name": "Enrique Bernoldi",
+      "constructor_id": "arrows",
+      "laps": "40",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "sato",
+      "driver_name": "Takuma Sato",
+      "constructor_id": "jordan",
+      "laps": "10",
+      "status": "Spun off"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "fisichella",
+      "driver_name": "Giancarlo Fisichella",
+      "constructor_id": "jordan",
+      "laps": "5",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "mclaren",
+      "laps": "4",
+      "status": "Rear wing"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "rosa",
+      "driver_name": "Pedro de la Rosa",
+      "constructor_id": "jaguar",
+      "laps": "2",
+      "status": "Spun off"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "2",
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Gearbox"
+    },
+    {
+      "position": "21",
+      "position_text": "W",
+      "number": "22",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "minardi",
+      "laps": "0",
+      "status": "Safety"
+    },
+    {
+      "position": "22",
+      "position_text": "W",
+      "number": "23",
+      "driver_id": "yoong",
+      "driver_name": "Alex Yoong",
+      "constructor_id": "minardi",
+      "laps": "0",
+      "status": "Safety"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "laps": "43",
+      "status_text": "Exhaust"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "41",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Cosworth",
+      "laps": "40",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Takuma Sato",
+      "constructor": "Jordan-Honda",
+      "laps": "10",
+      "status_text": "Spin"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Jordan-Honda",
+      "laps": "5",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "4",
+      "status_text": "Rear wing"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "2",
+      "status_text": "Spin"
+    },
+    {
+      "pos": "DNS",
+      "number": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "laps": "0",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "WD",
+      "number": "23",
+      "driver": "Mark Webber",
+      "constructor": "Minardi-Asiatech",
+      "laps": "—",
+      "status_text": "Safety"
+    },
+    {
+      "pos": "WD",
+      "number": "22",
+      "driver": "Alex Yoong",
+      "constructor": "Minardi-Asiatech",
+      "laps": "—",
+      "status_text": "Safety"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2002_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:00:19Z"
+}

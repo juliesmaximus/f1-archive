@@ -1,0 +1,175 @@
+{
+  "season": "2021",
+  "round": "11",
+  "race_name": "Hungarian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"Formula 1 Rolex Magyar Nagydíj 2021 – Qualifying\" . Formula1.com . 31 July 2021 . Retrieved 31 July 2021 ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "1 2 3 \"Formula 1 Rolex Magyar Nagydíj 2021 – Starting Grid\" . Formula1.com . 31 July 2021 . Retrieved 31 July 2021 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 3 \"Formula 1 Rolex Magyar Nagydíj 2021 – Starting Grid\" . Formula1.com . 31 July 2021 . Retrieved 31 July 2021 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 \"Formula 1 Rolex Magyar Nagydíj 2021 – Race Result\" . Formula1.com . 1 August 2021 . Retrieved 1 August 2021 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"Formula 1 Rolex Magyar Nagydíj 2021 – Fastest Laps\" . Formula1.com . 1 August 2021 . Retrieved 1 August 2021 ."
+    },
+    {
+      "session": "race",
+      "driver": "Sebastian Vettel",
+      "number": "5",
+      "code": "DSQ",
+      "reason": "Fuel sample (+1.918)",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "mazepin",
+      "driver_name": "Nikita Mazepin",
+      "constructor_id": "haas",
+      "laps": "3",
+      "status": "Collision"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "2",
+      "status": "Collision"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "mercedes",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "red_bull",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "5",
+      "driver_id": "vettel",
+      "driver_name": "Sebastian Vettel",
+      "constructor_id": "aston_martin",
+      "laps": "70",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Nikita Mazepin",
+      "constructor": "Haas-Ferrari",
+      "laps": "3",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Lando Norris",
+      "constructor": "McLaren-Mercedes",
+      "laps": "2",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "77",
+      "driver": "Valtteri Bottas",
+      "constructor": "Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Sergio Pérez",
+      "constructor": "Red Bull Racing-Honda",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Charles Leclerc",
+      "constructor": "Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Aston Martin-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DSQ",
+      "number": "5",
+      "driver": "Sebastian Vettel",
+      "constructor": "Aston Martin-Mercedes",
+      "laps": "70",
+      "status_text": "Fuel sample (+1.918)"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2021_Hungarian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:17:55Z"
+}

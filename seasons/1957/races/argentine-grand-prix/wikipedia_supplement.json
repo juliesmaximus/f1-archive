@@ -1,0 +1,372 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1957_Argentine_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:00:17Z",
+  "wikidata_qid": "Q12452",
+  "infobox": {
+    "date": "13 January 1957",
+    "pole_position": {
+      "drivers": [
+        "Stirling Moss"
+      ],
+      "time": "1:42.6"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Stirling Moss"
+      ],
+      "time": "1:44.7",
+      "lap": null,
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Stirling Moss"
+        ],
+        "time": "1:44.7",
+        "lap": null
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "4",
+      "driver": "Stirling Moss",
+      "constructor": "Maserati",
+      "time": "1:42.6",
+      "gap": "—"
+    },
+    {
+      "pos": "2",
+      "no": "2",
+      "driver": "Juan Manuel Fangio",
+      "constructor": "Maserati",
+      "time": "1:43.7",
+      "gap": "+1.1"
+    },
+    {
+      "pos": "3",
+      "no": "6",
+      "driver": "Jean Behra",
+      "constructor": "Maserati",
+      "time": "1:44.0",
+      "gap": "+1.4"
+    },
+    {
+      "pos": "4",
+      "no": "14",
+      "driver": "Eugenio Castellotti",
+      "constructor": "Ferrari",
+      "time": "1:44.2",
+      "gap": "+1.6"
+    },
+    {
+      "pos": "5",
+      "no": "10",
+      "driver": "Peter Collins",
+      "constructor": "Ferrari",
+      "time": "1:44.6",
+      "gap": "+2.0"
+    },
+    {
+      "pos": "6",
+      "no": "12",
+      "driver": "Luigi Musso",
+      "constructor": "Ferrari",
+      "time": "1:44.8",
+      "gap": "+2.2"
+    },
+    {
+      "pos": "7",
+      "no": "16",
+      "driver": "Mike Hawthorn",
+      "constructor": "Ferrari",
+      "time": "1:44.8",
+      "gap": "+2.2"
+    },
+    {
+      "pos": "8",
+      "no": "8",
+      "driver": "Carlos Menditeguy",
+      "constructor": "Maserati",
+      "time": "1:45.1",
+      "gap": "+2.5"
+    },
+    {
+      "pos": "9",
+      "no": "22",
+      "driver": "Harry Schell",
+      "constructor": "Maserati",
+      "time": "1:46.4",
+      "gap": "+3.8"
+    },
+    {
+      "pos": "10",
+      "no": "20",
+      "driver": "José Froilán González",
+      "constructor": "Ferrari",
+      "time": "1:46.8",
+      "gap": "+4.2"
+    },
+    {
+      "pos": "11",
+      "no": "18",
+      "driver": "Cesare Perdisa",
+      "constructor": "Ferrari",
+      "time": "1:48.6",
+      "gap": "+6.0"
+    },
+    {
+      "pos": "12",
+      "no": "26",
+      "driver": "Alejandro de Tomaso",
+      "constructor": "Ferrari",
+      "time": "1:56.1",
+      "gap": "+13.5"
+    },
+    {
+      "pos": "13",
+      "no": "24",
+      "driver": "Jo Bonnier",
+      "constructor": "Maserati",
+      "time": "1:58.2",
+      "gap": "+15.6"
+    },
+    {
+      "pos": "14",
+      "no": "28",
+      "driver": "Luigi Piotti",
+      "constructor": "Maserati",
+      "time": "1:58.2",
+      "gap": "+15.6"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "2",
+      "driver": "Juan Manuel Fangio",
+      "constructor": "Maserati",
+      "laps": "100",
+      "time/retired": "3:00:55.9",
+      "grid": "2",
+      "points": "8"
+    },
+    {
+      "pos": "2",
+      "no": "6",
+      "driver": "Jean Behra",
+      "constructor": "Maserati",
+      "laps": "100",
+      "time/retired": "+18.3 secs",
+      "grid": "3",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "8",
+      "driver": "Carlos Menditeguy",
+      "constructor": "Maserati",
+      "laps": "99",
+      "time/retired": "+1 Lap",
+      "grid": "8",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "22",
+      "driver": "Harry Schell",
+      "constructor": "Maserati",
+      "laps": "98",
+      "time/retired": "+2 Laps",
+      "grid": "9",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "20",
+      "driver": "Alfonso de Portago / José Froilán González",
+      "driver_lines": [
+        "Alfonso de Portago",
+        "José Froilán González"
+      ],
+      "constructor": "Ferrari",
+      "laps": "98",
+      "time/retired": "+2 Laps",
+      "grid": "10",
+      "points": "1 / 1",
+      "points_lines": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "pos": "6",
+      "no": "18",
+      "driver": "Cesare Perdisa / Peter Collins / Wolfgang von Trips",
+      "driver_lines": [
+        "Cesare Perdisa",
+        "Peter Collins",
+        "Wolfgang von Trips"
+      ],
+      "constructor": "Ferrari",
+      "laps": "98",
+      "time/retired": "+2 Laps",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "7",
+      "no": "24",
+      "driver": "Jo Bonnier",
+      "constructor": "Maserati",
+      "laps": "95",
+      "time/retired": "+5 Laps",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "4",
+      "driver": "Stirling Moss",
+      "constructor": "Maserati",
+      "laps": "93",
+      "time/retired": "+7 Laps",
+      "grid": "1",
+      "points": "1"
+    },
+    {
+      "pos": "9",
+      "no": "26",
+      "driver": "Alejandro de Tomaso",
+      "constructor": "Ferrari",
+      "laps": "91",
+      "time/retired": "+9 Laps",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "28",
+      "driver": "Luigi Piotti",
+      "constructor": "Maserati",
+      "laps": "90",
+      "time/retired": "+10 Laps",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "14",
+      "driver": "Eugenio Castellotti",
+      "constructor": "Ferrari",
+      "laps": "75",
+      "time/retired": "Wheel",
+      "grid": "4",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "16",
+      "driver": "Mike Hawthorn",
+      "constructor": "Ferrari",
+      "laps": "35",
+      "time/retired": "Clutch",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "12",
+      "driver": "Luigi Musso",
+      "constructor": "Ferrari",
+      "laps": "31",
+      "time/retired": "Clutch",
+      "grid": "6",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "10",
+      "driver": "Peter Collins",
+      "constructor": "Ferrari",
+      "laps": "26",
+      "time/retired": "Clutch",
+      "grid": "5",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Eugenio Castellotti",
+      "constructor": "Ferrari",
+      "laps": "75",
+      "status_text": "Wheel"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Mike Hawthorn",
+      "constructor": "Ferrari",
+      "laps": "35",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Luigi Musso",
+      "constructor": "Ferrari",
+      "laps": "31",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Peter Collins",
+      "constructor": "Ferrari",
+      "laps": "26",
+      "status_text": "Clutch"
+    }
+  ],
+  "shared_drives_wiki": [
+    {
+      "pos": "5",
+      "number": "20",
+      "drivers": [
+        "Alfonso de Portago",
+        "José Froilán González"
+      ],
+      "constructor": "Ferrari",
+      "laps": "98",
+      "points_raw": "1 / 1"
+    },
+    {
+      "pos": "6",
+      "number": "18",
+      "drivers": [
+        "Cesare Perdisa",
+        "Peter Collins",
+        "Wolfgang von Trips"
+      ],
+      "constructor": "Ferrari",
+      "laps": "98",
+      "points_raw": ""
+    }
+  ],
+  "table_notes": {
+    "qualifying": [],
+    "race": [
+      "^1 – 1 point for fastest lap"
+    ]
+  }
+}

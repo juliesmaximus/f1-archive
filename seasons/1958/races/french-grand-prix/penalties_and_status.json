@@ -1,0 +1,241 @@
+{
+  "season": "1958",
+  "round": "6",
+  "race_name": "French Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "schell",
+      "driver_name": "Harry Schell",
+      "constructor_id": "brm",
+      "laps": "41",
+      "status": "Overheating"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "behra",
+      "driver_name": "Jean Behra",
+      "constructor_id": "brm",
+      "laps": "41",
+      "status": "Fuel pump"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "brooks",
+      "driver_name": "Tony Brooks",
+      "constructor_id": "vanwall",
+      "laps": "35",
+      "status": "Engine"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "lewis-evans",
+      "driver_name": "Stuart Lewis-Evans",
+      "constructor_id": "vanwall",
+      "laps": "35",
+      "status": "Engine"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "hill",
+      "driver_name": "Graham Hill",
+      "constructor_id": "team_lotus",
+      "laps": "33",
+      "status": "Overheating"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "40",
+      "driver_id": "godia",
+      "driver_name": "Paco Godia",
+      "constructor_id": "maserati",
+      "laps": "28",
+      "status": "Accident"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "trintignant",
+      "driver_name": "Maurice Trintignant",
+      "constructor_id": "brm",
+      "laps": "23",
+      "status": "Fuel pump"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "brooks",
+      "driver_name": "Tony Brooks",
+      "constructor_id": "vanwall",
+      "laps": "16",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "musso",
+      "driver_name": "Luigi Musso",
+      "constructor_id": "ferrari",
+      "laps": "9",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "shelby",
+      "driver_name": "Carroll Shelby",
+      "constructor_id": "maserati",
+      "laps": "9",
+      "status": "Engine"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "allison",
+      "driver_name": "Cliff Allison",
+      "constructor_id": "team_lotus",
+      "laps": "6",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Harry Schell",
+      "constructor": "BRM",
+      "laps": "41",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Jean Behra",
+      "constructor": "BRM",
+      "laps": "41",
+      "status_text": "Fuel Pump"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Stuart Lewis-Evans / Tony Brooks",
+      "constructor": "Vanwall",
+      "laps": "35",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Graham Hill",
+      "constructor": "Lotus-Climax",
+      "laps": "33",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "40",
+      "driver": "Paco Godia",
+      "constructor": "Maserati",
+      "laps": "28",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Maurice Trintignant",
+      "constructor": "BRM",
+      "laps": "23",
+      "status_text": "Fuel Pump"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Tony Brooks",
+      "constructor": "Vanwall",
+      "laps": "16",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Luigi Musso",
+      "constructor": "Ferrari",
+      "laps": "9",
+      "status_text": "Fatal Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Carroll Shelby",
+      "constructor": "Maserati",
+      "laps": "9",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Cliff Allison",
+      "constructor": "Lotus-Climax",
+      "laps": "6",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [
+    {
+      "position": "R",
+      "car_number": "12",
+      "constructor": "Vanwall",
+      "constructor_id": "vanwall",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "brooks",
+          "driver_name": "Tony Brooks",
+          "points_awarded": 0.0,
+          "laps": "35",
+          "status": "Engine"
+        },
+        {
+          "driver_id": "lewis-evans",
+          "driver_name": "Stuart Lewis-Evans",
+          "points_awarded": 0.0,
+          "laps": "35",
+          "status": "Engine"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "RET",
+      "car_number": "12",
+      "constructor": "Vanwall",
+      "drivers_raw": [
+        "Stuart Lewis-Evans",
+        "Tony Brooks"
+      ],
+      "points_raw": "",
+      "source": "Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1958_French_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:00:47Z"
+}

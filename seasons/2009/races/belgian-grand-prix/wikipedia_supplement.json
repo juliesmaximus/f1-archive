@@ -1,0 +1,497 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2009_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:05:58Z",
+  "wikidata_qid": "Q21000",
+  "infobox": {
+    "date": "30 August 2009",
+    "pole_position": {
+      "drivers": [
+        "Giancarlo Fisichella"
+      ],
+      "time": "1:46.308"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Sebastian Vettel"
+      ],
+      "time": "1:47.263",
+      "lap": "38",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Sebastian Vettel"
+        ],
+        "time": "1:47.263",
+        "lap": "38"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "21",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Force India-Mercedes",
+      "part 1": "1:45.102",
+      "part 2": "1:44.667",
+      "part 3": "1:46.308",
+      "grid": "1"
+    },
+    {
+      "pos": "2",
+      "no": "9",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "part 1": "1:45.140",
+      "part 2": "1:44.503",
+      "part 3": "1:46.395",
+      "grid": "2"
+    },
+    {
+      "pos": "3",
+      "no": "6",
+      "driver": "Nick Heidfeld",
+      "constructor": "BMW Sauber",
+      "part 1": "1:45.566",
+      "part 2": "1:44.709",
+      "part 3": "1:46.500",
+      "grid": "3"
+    },
+    {
+      "pos": "4",
+      "no": "23",
+      "driver": "Rubens Barrichello",
+      "constructor": "Brawn-Mercedes",
+      "part 1": "1:45.237",
+      "part 2": "1:44.834",
+      "part 3": "1:46.513",
+      "grid": "4"
+    },
+    {
+      "pos": "5",
+      "no": "5",
+      "driver": "Robert Kubica",
+      "constructor": "BMW Sauber",
+      "part 1": "1:45.655",
+      "part 2": "1:44.557",
+      "part 3": "1:46.586",
+      "grid": "5"
+    },
+    {
+      "pos": "6",
+      "no": "4‡",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "part 1": "1:45.579",
+      "part 2": "1:44.953",
+      "part 3": "1:46.633",
+      "grid": "6"
+    },
+    {
+      "pos": "7",
+      "no": "10",
+      "driver": "Timo Glock",
+      "constructor": "Toyota",
+      "part 1": "1:45.450",
+      "part 2": "1:44.877",
+      "part 3": "1:46.677",
+      "grid": "7"
+    },
+    {
+      "pos": "8",
+      "no": "15",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull-Renault",
+      "part 1": "1:45.372",
+      "part 2": "1:44.592",
+      "part 3": "1:46.761",
+      "grid": "8"
+    },
+    {
+      "pos": "9",
+      "no": "14",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "part 1": "1:45.350",
+      "part 2": "1:44.924",
+      "part 3": "1:46.788",
+      "grid": "9"
+    },
+    {
+      "pos": "10",
+      "no": "16",
+      "driver": "Nico Rosberg",
+      "constructor": "Williams-Toyota",
+      "part 1": "1:45.486",
+      "part 2": "1:45.047",
+      "part 3": "1:47.362",
+      "grid": "10"
+    },
+    {
+      "pos": "11",
+      "no": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "part 1": "1:45.239",
+      "part 2": "1:45.119",
+      "part 3": "",
+      "grid": "11"
+    },
+    {
+      "pos": "12",
+      "no": "1‡",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "part 1": "1:45.767",
+      "part 2": "1:45.122",
+      "part 3": "",
+      "grid": "12"
+    },
+    {
+      "pos": "13",
+      "no": "7",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "part 1": "1:45.707",
+      "part 2": "1:45.136",
+      "part 3": "",
+      "grid": "13"
+    },
+    {
+      "pos": "14",
+      "no": "22",
+      "driver": "Jenson Button",
+      "constructor": "Brawn-Mercedes",
+      "part 1": "1:45.761",
+      "part 2": "1:45.251",
+      "part 3": "",
+      "grid": "14"
+    },
+    {
+      "pos": "15",
+      "no": "2‡",
+      "driver": "Heikki Kovalainen",
+      "constructor": "McLaren-Mercedes",
+      "part 1": "1:45.705",
+      "part 2": "1:45.259",
+      "part 3": "",
+      "grid": "15"
+    },
+    {
+      "pos": "16",
+      "no": "12",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "part 1": "1:45.951",
+      "part 2": "",
+      "part 3": "",
+      "grid": "16"
+    },
+    {
+      "pos": "17",
+      "no": "11",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "part 1": "1:46.302",
+      "part 2": "",
+      "part 3": "",
+      "grid": "17"
+    },
+    {
+      "pos": "18",
+      "no": "17",
+      "driver": "Kazuki Nakajima",
+      "constructor": "Williams-Toyota",
+      "part 1": "1:46.307",
+      "part 2": "",
+      "part 3": "",
+      "grid": "18"
+    },
+    {
+      "pos": "19",
+      "no": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Renault",
+      "part 1": "1:46.359",
+      "part 2": "",
+      "part 3": "",
+      "grid": "19"
+    },
+    {
+      "pos": "20",
+      "no": "3‡",
+      "driver": "Luca Badoer",
+      "constructor": "Ferrari",
+      "part 1": "1:46.957",
+      "part 2": "",
+      "part 3": "",
+      "grid": "20"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "4‡",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "laps": "44",
+      "time/retired": "1:23:50.995",
+      "grid": "6",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "21",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Force India-Mercedes",
+      "laps": "44",
+      "time/retired": "+0.939",
+      "grid": "1",
+      "points": "8"
+    },
+    {
+      "pos": "3",
+      "no": "15",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull-Renault",
+      "laps": "44",
+      "time/retired": "+3.875",
+      "grid": "8",
+      "points": "6"
+    },
+    {
+      "pos": "4",
+      "no": "5",
+      "driver": "Robert Kubica",
+      "constructor": "BMW Sauber",
+      "laps": "44",
+      "time/retired": "+9.966",
+      "grid": "5",
+      "points": "5"
+    },
+    {
+      "pos": "5",
+      "no": "6",
+      "driver": "Nick Heidfeld",
+      "constructor": "BMW Sauber",
+      "laps": "44",
+      "time/retired": "+11.276",
+      "grid": "3",
+      "points": "4"
+    },
+    {
+      "pos": "6",
+      "no": "2‡",
+      "driver": "Heikki Kovalainen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "44",
+      "time/retired": "+32.763",
+      "grid": "15",
+      "points": "3"
+    },
+    {
+      "pos": "7",
+      "no": "23",
+      "driver": "Rubens Barrichello",
+      "constructor": "Brawn-Mercedes",
+      "laps": "44",
+      "time/retired": "+35.461",
+      "grid": "4",
+      "points": "2"
+    },
+    {
+      "pos": "8",
+      "no": "16",
+      "driver": "Nico Rosberg",
+      "constructor": "Williams-Toyota",
+      "laps": "44",
+      "time/retired": "+36.208",
+      "grid": "10",
+      "points": "1"
+    },
+    {
+      "pos": "9",
+      "no": "14",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "laps": "44",
+      "time/retired": "+36.959",
+      "grid": "9",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "10",
+      "driver": "Timo Glock",
+      "constructor": "Toyota",
+      "laps": "44",
+      "time/retired": "+41.490",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "laps": "44",
+      "time/retired": "+42.636",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "12",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "44",
+      "time/retired": "+46.106",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "17",
+      "driver": "Kazuki Nakajima",
+      "constructor": "Williams-Toyota",
+      "laps": "44",
+      "time/retired": "+54.241",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "14",
+      "no": "3‡",
+      "driver": "Luca Badoer",
+      "constructor": "Ferrari",
+      "laps": "44",
+      "time/retired": "+1:42.177",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "7",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "laps": "26",
+      "time/retired": "Wheel",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "9",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "laps": "21",
+      "time/retired": "Brakes",
+      "grid": "2",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "1‡",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "22",
+      "driver": "Jenson Button",
+      "constructor": "Brawn-Mercedes",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "11",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Renault",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "19",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "laps": "26",
+      "status_text": "Wheel"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "laps": "21",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "1‡",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Jenson Button",
+      "constructor": "Brawn-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Renault",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [],
+    "race": []
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "season": "2004",
+  "round": "9",
+  "race_name": "United States Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Montoya was disqualified from the Grand Prix for changing cars after the formation lap had started."
+    },
+    {
+      "session": "race",
+      "driver": "Juan Pablo Montoya",
+      "number": "3",
+      "code": "DSQ",
+      "reason": "Illegal car change",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "10",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "jaguar",
+      "laps": "60",
+      "status": "Engine"
+    },
+    {
+      "position": "11",
+      "position_text": "D",
+      "number": "3",
+      "driver_id": "montoya",
+      "driver_name": "Juan Pablo Montoya",
+      "constructor_id": "williams",
+      "laps": "57",
+      "status": "Disqualified"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "heidfeld",
+      "driver_name": "Nick Heidfeld",
+      "constructor_id": "jordan",
+      "laps": "43",
+      "status": "Engine"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "bar",
+      "laps": "26",
+      "status": "Gearbox"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "matta",
+      "driver_name": "Cristiano da Matta",
+      "constructor_id": "toyota",
+      "laps": "17",
+      "status": "Gearbox"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "ralf_schumacher",
+      "driver_name": "Ralf Schumacher",
+      "constructor_id": "williams",
+      "laps": "9",
+      "status": "Tyre"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "renault",
+      "laps": "8",
+      "status": "Tyre"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "klien",
+      "driver_name": "Christian Klien",
+      "constructor_id": "jaguar",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "sauber",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "pantano",
+      "driver_name": "Giorgio Pantano",
+      "constructor_id": "jordan",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "bruni",
+      "driver_name": "Gianmaria Bruni",
+      "constructor_id": "minardi",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Mark Webber",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "60",
+      "status_text": "Oil leak"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Nick Heidfeld",
+      "constructor": "Jordan-Ford",
+      "laps": "43",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Jenson Button",
+      "constructor": "BAR-Honda",
+      "laps": "26",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Cristiano da Matta",
+      "constructor": "Toyota",
+      "laps": "17",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "laps": "9",
+      "status_text": "Puncture/Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "laps": "8",
+      "status_text": "Puncture"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Christian Klien",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Giorgio Pantano",
+      "constructor": "Jordan-Ford",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Gianmaria Bruni",
+      "constructor": "Minardi-Cosworth",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DSQ",
+      "number": "3",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "laps": "57",
+      "status_text": "Illegal car change"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2004_United_States_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:02:06Z"
+}

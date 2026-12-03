@@ -1,0 +1,336 @@
+{
+  "season": "1984",
+  "round": "14",
+  "race_name": "Italian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "* Neither Gartner nor Berger were eligible for points, as they were driving the respective \"second entries\" of Osella and ATS and both teams had officially entered only one car for the entire championship."
+    },
+    {
+      "session": "qualifying",
+      "driver": "Pierluigi Martini",
+      "number": "20",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "7",
+      "position_text": "7",
+      "number": "24",
+      "driver_id": "ghinzani",
+      "driver_name": "Piercarlo Ghinzani",
+      "constructor_id": "osella",
+      "laps": "48",
+      "status": "Out of fuel"
+    },
+    {
+      "position": "9",
+      "position_text": "9",
+      "number": "23",
+      "driver_id": "cheever",
+      "driver_name": "Eddie Cheever",
+      "constructor_id": "alfa",
+      "laps": "45",
+      "status": "Out of fuel"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "tambay",
+      "driver_name": "Patrick Tambay",
+      "constructor_id": "renault",
+      "laps": "43",
+      "status": "Throttle"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "fabi",
+      "driver_name": "Teo Fabi",
+      "constructor_id": "brabham",
+      "laps": "43",
+      "status": "Engine"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "surer",
+      "driver_name": "Marc Surer",
+      "constructor_id": "arrows",
+      "laps": "43",
+      "status": "Engine"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "warwick",
+      "driver_name": "Derek Warwick",
+      "constructor_id": "renault",
+      "laps": "31",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "palmer",
+      "driver_name": "Jonathan Palmer",
+      "constructor_id": "ram",
+      "laps": "20",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "piquet",
+      "driver_name": "Nelson Piquet",
+      "constructor_id": "brabham",
+      "laps": "15",
+      "status": "Engine"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "angelis",
+      "driver_name": "Elio de Angelis",
+      "constructor_id": "team_lotus",
+      "laps": "14",
+      "status": "Gearbox"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "mansell",
+      "driver_name": "Nigel Mansell",
+      "constructor_id": "team_lotus",
+      "laps": "13",
+      "status": "Spun off"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "laffite",
+      "driver_name": "Jacques Laffite",
+      "constructor_id": "williams",
+      "laps": "10",
+      "status": "Turbo"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "keke_rosberg",
+      "driver_name": "Keke Rosberg",
+      "constructor_id": "williams",
+      "laps": "8",
+      "status": "Turbo"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "cesaris",
+      "driver_name": "Andrea de Cesaris",
+      "constructor_id": "ligier",
+      "laps": "7",
+      "status": "Engine"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "hesnault",
+      "driver_name": "François Hesnault",
+      "constructor_id": "ligier",
+      "laps": "7",
+      "status": "Spun off"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "alliot",
+      "driver_name": "Philippe Alliot",
+      "constructor_id": "ram",
+      "laps": "6",
+      "status": "Electrical"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "arnoux",
+      "driver_name": "René Arnoux",
+      "constructor_id": "ferrari",
+      "laps": "5",
+      "status": "Gearbox"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "prost",
+      "driver_name": "Alain Prost",
+      "constructor_id": "mclaren",
+      "laps": "3",
+      "status": "Engine"
+    },
+    {
+      "position": "26",
+      "position_text": "W",
+      "number": "14",
+      "driver_id": "manfred_winkelhock",
+      "driver_name": "Manfred Winkelhock",
+      "constructor_id": "ats",
+      "laps": "0",
+      "status": "Withdrew"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Patrick Tambay",
+      "constructor": "Renault",
+      "laps": "43",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Teo Fabi",
+      "constructor": "Brabham-BMW",
+      "laps": "43",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Marc Surer",
+      "constructor": "Arrows-BMW",
+      "laps": "43",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Derek Warwick",
+      "constructor": "Renault",
+      "laps": "31",
+      "status_text": "Oil pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Jonathan Palmer",
+      "constructor": "RAM-Hart",
+      "laps": "20",
+      "status_text": "Oil pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Nelson Piquet",
+      "constructor": "Brabham-BMW",
+      "laps": "15",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Elio de Angelis",
+      "constructor": "Lotus-Renault",
+      "laps": "14",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Nigel Mansell",
+      "constructor": "Lotus-Renault",
+      "laps": "13",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Jacques Laffite",
+      "constructor": "Williams-Honda",
+      "laps": "10",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Keke Rosberg",
+      "constructor": "Williams-Honda",
+      "laps": "8",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Ligier-Renault",
+      "laps": "7",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "François Hesnault",
+      "constructor": "Ligier-Renault",
+      "laps": "7",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Philippe Alliot",
+      "constructor": "RAM-Hart",
+      "laps": "6",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "René Arnoux",
+      "constructor": "Ferrari",
+      "laps": "5",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Alain Prost",
+      "constructor": "McLaren-TAG",
+      "laps": "3",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNS",
+      "number": "14",
+      "driver": "Manfred Winkelhock",
+      "constructor": "ATS-BMW",
+      "laps": "0",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1984_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:17:07Z"
+}

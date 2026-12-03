@@ -1,0 +1,153 @@
+{
+  "season": "2025",
+  "round": "6",
+  "race_name": "Miami Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "sprint_qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Yuki Tsunoda qualified 18th, but was required to start the sprint from the pit lane as his car was modified under parc fermé conditions."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Alexander Albon finished fifth and would have moved up to fourth with Max Verstappen 's penalty, but received a five-second time penalty for a safety car infringement."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Liam Lawson finished eighth, but received a five-second time penalty for causing a collision with Fernando Alonso ."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Oliver Bearman finished ninth, but received a five-second time penalty for an unsafe release."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Max Verstappen finished fourth, but received a ten-second time penalty for an unsafe release."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Pierre Gasly qualified 18th, but was required to start the race from the pit lane as his car was modified under parc fermé conditions."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Yuki Tsunoda received a five-second time penalty for speeding in the pit lane. His final position was not affected by the penalty."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "sauber",
+      "laps": "56",
+      "status": "Lapped"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "aston_martin",
+      "laps": "56",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "56",
+      "status": "Lapped"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "lawson",
+      "driver_name": "Liam Lawson",
+      "constructor_id": "rb",
+      "laps": "36",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "bortoleto",
+      "driver_name": "Gabriel Bortoleto",
+      "constructor_id": "sauber",
+      "laps": "30",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "87",
+      "driver_id": "bearman",
+      "driver_name": "Oliver Bearman",
+      "constructor_id": "haas",
+      "laps": "27",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "doohan",
+      "driver_name": "Jack Doohan",
+      "constructor_id": "alpine",
+      "laps": "0",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Liam Lawson",
+      "constructor": "Racing Bulls-Honda RBPT",
+      "laps": "36",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Gabriel Bortoleto",
+      "constructor": "Kick Sauber-Ferrari",
+      "laps": "30",
+      "status_text": "Fuel system"
+    },
+    {
+      "pos": "RET",
+      "number": "87",
+      "driver": "Oliver Bearman",
+      "constructor": "Haas-Ferrari",
+      "laps": "27",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Jack Doohan",
+      "constructor": "Alpine-Renault",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2025_Miami_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:23:09Z"
+}

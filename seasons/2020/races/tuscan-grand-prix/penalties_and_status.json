@@ -1,0 +1,170 @@
+{
+  "season": "2020",
+  "round": "9",
+  "race_name": "Tuscan Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Sergio Pérez received a one-place grid penalty for causing a collision with Kimi Räikkönen during the second practice session."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Kimi Räikkönen finished eighth on the track, but received a five-second time penalty for crossing the pit entry line."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "racing_point",
+      "laps": "42",
+      "status": "Puncture"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "renault",
+      "laps": "7",
+      "status": "Brakes"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "latifi",
+      "driver_name": "Nicholas Latifi",
+      "constructor_id": "williams",
+      "laps": "6",
+      "status": "Collision"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "haas",
+      "laps": "5",
+      "status": "Collision"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "99",
+      "driver_id": "giovinazzi",
+      "driver_name": "Antonio Giovinazzi",
+      "constructor_id": "alfa",
+      "laps": "5",
+      "status": "Collision"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "mclaren",
+      "laps": "5",
+      "status": "Collision"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "red_bull",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alphatauri",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Racing Point-BWT Mercedes",
+      "laps": "42",
+      "status_text": "Tyre/Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "31",
+      "driver": "Esteban Ocon",
+      "constructor": "Renault",
+      "laps": "7",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Nicholas Latifi",
+      "constructor": "Williams-Mercedes",
+      "laps": "6",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Kevin Magnussen",
+      "constructor": "Haas-Ferrari",
+      "laps": "5",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "99",
+      "driver": "Antonio Giovinazzi",
+      "constructor": "Alfa Romeo Racing-Ferrari",
+      "laps": "5",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "McLaren-Renault",
+      "laps": "5",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Max Verstappen",
+      "constructor": "Red Bull Racing-Honda",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Pierre Gasly",
+      "constructor": "AlphaTauri-Honda",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2020_Tuscan_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:17:30Z"
+}

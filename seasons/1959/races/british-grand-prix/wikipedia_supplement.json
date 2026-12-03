@@ -1,0 +1,772 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1959_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:01:06Z",
+  "wikidata_qid": "Q306249",
+  "infobox": {
+    "date": "18 July 1959",
+    "pole_position": {
+      "drivers": [
+        "Jack Brabham"
+      ],
+      "time": "1:58.0"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Stirling Moss (lap 69)",
+        "Bruce McLaren (lap 75)"
+      ],
+      "time": "1:57.0",
+      "lap": null,
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Stirling Moss (lap 69)",
+          "Bruce McLaren (lap 75)"
+        ],
+        "time": "1:57.0",
+        "lap": null
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "12",
+      "driver": "Jack Brabham",
+      "constructor": "Cooper-Climax",
+      "time": "1:58.0",
+      "gap": "—"
+    },
+    {
+      "pos": "2",
+      "no": "2",
+      "driver": "Roy Salvadori",
+      "constructor": "Aston Martin",
+      "time": "1:58.0",
+      "gap": "+0.0"
+    },
+    {
+      "pos": "3",
+      "no": "8",
+      "driver": "Harry Schell",
+      "constructor": "BRM",
+      "time": "1:59.2",
+      "gap": "+1.2"
+    },
+    {
+      "pos": "4",
+      "no": "18",
+      "driver": "Maurice Trintignant",
+      "constructor": "Cooper-Climax",
+      "time": "1:59.2",
+      "gap": "+1.2"
+    },
+    {
+      "pos": "5",
+      "no": "14",
+      "driver": "Masten Gregory",
+      "constructor": "Cooper-Climax",
+      "time": "1:59.4",
+      "gap": "+1.4"
+    },
+    {
+      "pos": "6",
+      "no": "4",
+      "driver": "Carroll Shelby",
+      "constructor": "Aston Martin",
+      "time": "1:59.6",
+      "gap": "+1.6"
+    },
+    {
+      "pos": "7",
+      "no": "6",
+      "driver": "Stirling Moss",
+      "constructor": "BRM",
+      "time": "1:59.6",
+      "gap": "+1.6"
+    },
+    {
+      "pos": "8",
+      "no": "16",
+      "driver": "Bruce McLaren",
+      "constructor": "Cooper-Climax",
+      "time": "1:59.6",
+      "gap": "+1.6"
+    },
+    {
+      "pos": "9",
+      "no": "28",
+      "driver": "Graham Hill",
+      "constructor": "Lotus-Climax",
+      "time": "2:00.0",
+      "gap": "+2.0"
+    },
+    {
+      "pos": "10",
+      "no": "10",
+      "driver": "Jo Bonnier",
+      "constructor": "BRM",
+      "time": "2:00.0",
+      "gap": "+2.0"
+    },
+    {
+      "pos": "11",
+      "no": "42",
+      "driver": "Ron Flockhart",
+      "constructor": "BRM",
+      "time": "2:00.2",
+      "gap": "+2.2"
+    },
+    {
+      "pos": "12",
+      "no": "30",
+      "driver": "Alan Stacey",
+      "constructor": "Lotus-Climax",
+      "time": "2:02.8",
+      "gap": "+4.8"
+    },
+    {
+      "pos": "13",
+      "no": "22",
+      "driver": "Ian Burgess",
+      "constructor": "Cooper-Maserati",
+      "time": "2:03.0",
+      "gap": "+5.0"
+    },
+    {
+      "pos": "14",
+      "no": "36",
+      "driver": "Brian Naylor",
+      "constructor": "JBW-Maserati",
+      "time": "2:03.0",
+      "gap": "+5.0"
+    },
+    {
+      "pos": "15",
+      "no": "38",
+      "driver": "Jack Fairman",
+      "constructor": "Cooper-Climax",
+      "time": "2:04.2",
+      "gap": "+6.2"
+    },
+    {
+      "pos": "16",
+      "no": "48",
+      "driver": "Chris Bristow",
+      "constructor": "Cooper-Borgward",
+      "time": "2:04.4",
+      "gap": "+6.4"
+    },
+    {
+      "pos": "17",
+      "no": "20",
+      "driver": "Tony Brooks",
+      "constructor": "Vanwall",
+      "time": "2:04.6",
+      "gap": "+6.6"
+    },
+    {
+      "pos": "18",
+      "no": "46",
+      "driver": "Ivor Bueb",
+      "constructor": "Cooper-Borgward",
+      "time": "2:04.8",
+      "gap": "+6.8"
+    },
+    {
+      "pos": "19",
+      "no": "24",
+      "driver": "Hans Herrmann",
+      "constructor": "Cooper-Maserati",
+      "time": "2:05.6",
+      "gap": "+7.6"
+    },
+    {
+      "pos": "20",
+      "no": "40",
+      "driver": "Fritz d'Orey",
+      "constructor": "Maserati",
+      "time": "2:05.6",
+      "gap": "+7.6"
+    },
+    {
+      "pos": "21",
+      "no": "58",
+      "driver": "Henry Taylor",
+      "constructor": "Cooper-Climax",
+      "time": "2:05.6",
+      "gap": "+7.6"
+    },
+    {
+      "pos": "22",
+      "no": "64",
+      "driver": "David Piper",
+      "constructor": "Lotus-Climax",
+      "time": "2:06.0",
+      "gap": "+8.0"
+    },
+    {
+      "pos": "23",
+      "no": "52",
+      "driver": "Peter Ashdown",
+      "constructor": "Cooper-Climax",
+      "time": "2:06.2",
+      "gap": "+8.2"
+    },
+    {
+      "pos": "24",
+      "no": "50",
+      "driver": "Mike Taylor",
+      "constructor": "Cooper-Climax",
+      "time": "2:07.0",
+      "gap": "+9.0"
+    },
+    {
+      "pos": "DNQ",
+      "no": "56",
+      "driver": "Bill Moss",
+      "constructor": "Cooper-Climax",
+      "time": "2:07.2",
+      "gap": "+9.2"
+    },
+    {
+      "pos": "DNQ",
+      "no": "60",
+      "driver": "Mike Parkes",
+      "constructor": "Fry-Climax",
+      "time": "2:07.6",
+      "gap": "+9.6"
+    },
+    {
+      "pos": "DNQ",
+      "no": "44",
+      "driver": "Trevor Taylor",
+      "constructor": "Cooper-Climax",
+      "time": "2:08.2",
+      "gap": "+10.2"
+    },
+    {
+      "pos": "DNQ",
+      "no": "54",
+      "driver": "Keith Greene",
+      "constructor": "Cooper-Climax",
+      "time": "2:09.8",
+      "gap": "+11.6"
+    },
+    {
+      "pos": "DNQ",
+      "no": "62",
+      "driver": "Dennis Taylor",
+      "constructor": "Lotus-Climax",
+      "time": "",
+      "gap": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "66",
+      "driver": "Tim Parnell",
+      "constructor": "Cooper-Climax",
+      "time": "",
+      "gap": ""
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "12",
+      "driver": "Jack Brabham",
+      "constructor": "Cooper-Climax",
+      "laps": "75",
+      "time/retired": "2:30:11.6",
+      "grid": "1",
+      "points": "8"
+    },
+    {
+      "pos": "2",
+      "no": "6",
+      "driver": "Stirling Moss",
+      "constructor": "BRM",
+      "laps": "75",
+      "time/retired": "+ 22.2",
+      "grid": "7",
+      "points": "6.5"
+    },
+    {
+      "pos": "3",
+      "no": "16",
+      "driver": "Bruce McLaren",
+      "constructor": "Cooper-Climax",
+      "laps": "75",
+      "time/retired": "+ 22.4",
+      "grid": "8",
+      "points": "4.5"
+    },
+    {
+      "pos": "4",
+      "no": "8",
+      "driver": "Harry Schell",
+      "constructor": "BRM",
+      "laps": "74",
+      "time/retired": "+ 1 Lap",
+      "grid": "3",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "18",
+      "driver": "Maurice Trintignant",
+      "constructor": "Cooper-Climax",
+      "laps": "74",
+      "time/retired": "+ 1 Lap",
+      "grid": "4",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "2",
+      "driver": "Roy Salvadori",
+      "constructor": "Aston Martin",
+      "laps": "74",
+      "time/retired": "+ 1 Lap",
+      "grid": "2",
+      "points": ""
+    },
+    {
+      "pos": "7",
+      "no": "14",
+      "driver": "Masten Gregory",
+      "constructor": "Cooper-Climax",
+      "laps": "73",
+      "time/retired": "+ 2 Laps",
+      "grid": "5",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "30",
+      "driver": "Alan Stacey",
+      "constructor": "Lotus-Climax",
+      "laps": "71",
+      "time/retired": "+ 4 Laps",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "28",
+      "driver": "Graham Hill",
+      "constructor": "Lotus-Climax",
+      "laps": "70",
+      "time/retired": "+ 5 Laps",
+      "grid": "9",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "48",
+      "driver": "Chris Bristow",
+      "constructor": "Cooper-Borgward",
+      "laps": "70",
+      "time/retired": "+ 5 Laps",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "58",
+      "driver": "Henry Taylor",
+      "constructor": "Cooper-Climax",
+      "laps": "69",
+      "time/retired": "+ 6 Laps",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "52",
+      "driver": "Peter Ashdown",
+      "constructor": "Cooper-Climax",
+      "laps": "69",
+      "time/retired": "+ 6 Laps",
+      "grid": "23",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "46",
+      "driver": "Ivor Bueb",
+      "constructor": "Cooper-Borgward",
+      "laps": "69",
+      "time/retired": "+ 6 Laps",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "4",
+      "driver": "Carroll Shelby",
+      "constructor": "Aston Martin",
+      "laps": "69",
+      "time/retired": "Ignition",
+      "grid": "6",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "40",
+      "driver": "Fritz d'Orey",
+      "constructor": "Maserati",
+      "laps": "57",
+      "time/retired": "Accident",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "42",
+      "driver": "Ron Flockhart",
+      "constructor": "BRM",
+      "laps": "53",
+      "time/retired": "Spun Off",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "38",
+      "driver": "Jack Fairman",
+      "constructor": "Cooper-Climax",
+      "laps": "39",
+      "time/retired": "Gearbox",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "10",
+      "driver": "Jo Bonnier",
+      "constructor": "BRM",
+      "laps": "37",
+      "time/retired": "Brakes",
+      "grid": "10",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "22",
+      "driver": "Ian Burgess",
+      "constructor": "Cooper-Maserati",
+      "laps": "31",
+      "time/retired": "Transmission",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "24",
+      "driver": "Hans Herrmann",
+      "constructor": "Cooper-Maserati",
+      "laps": "21",
+      "time/retired": "Gearbox",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "64",
+      "driver": "David Piper",
+      "constructor": "Lotus-Climax",
+      "laps": "19",
+      "time/retired": "Overheating",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "36",
+      "driver": "Brian Naylor",
+      "constructor": "JBW-Maserati",
+      "laps": "18",
+      "time/retired": "Transmission",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "50",
+      "driver": "Mike Taylor",
+      "constructor": "Cooper-Climax",
+      "laps": "17",
+      "time/retired": "Transmission",
+      "grid": "24",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "20",
+      "driver": "Tony Brooks",
+      "constructor": "Vanwall",
+      "laps": "13",
+      "time/retired": "Ignition",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "54",
+      "driver": "Keith Greene",
+      "constructor": "Cooper-Climax",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "56",
+      "driver": "Bill Moss",
+      "constructor": "Cooper-Climax",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "60",
+      "driver": "Mike Parkes",
+      "constructor": "Fry-Climax",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "62",
+      "driver": "Dennis Taylor",
+      "constructor": "Lotus-Climax",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "44",
+      "driver": "Trevor Taylor",
+      "constructor": "Cooper-Climax",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "66",
+      "driver": "Tim Parnell",
+      "constructor": "Cooper-Climax",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "qualifying",
+      "driver": "Bill Moss",
+      "number": "56",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Mike Parkes",
+      "number": "60",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Trevor Taylor",
+      "number": "44",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Keith Greene",
+      "number": "54",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Dennis Taylor",
+      "number": "62",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Tim Parnell",
+      "number": "66",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Carroll Shelby",
+      "constructor": "Aston Martin",
+      "laps": "69",
+      "status_text": "Ignition"
+    },
+    {
+      "pos": "RET",
+      "number": "40",
+      "driver": "Fritz d'Orey",
+      "constructor": "Maserati",
+      "laps": "57",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "42",
+      "driver": "Ron Flockhart",
+      "constructor": "BRM",
+      "laps": "53",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "38",
+      "driver": "Jack Fairman",
+      "constructor": "Cooper-Climax",
+      "laps": "39",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Jo Bonnier",
+      "constructor": "BRM",
+      "laps": "37",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Ian Burgess",
+      "constructor": "Cooper-Maserati",
+      "laps": "31",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Hans Herrmann",
+      "constructor": "Cooper-Maserati",
+      "laps": "21",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "64",
+      "driver": "David Piper",
+      "constructor": "Lotus-Climax",
+      "laps": "19",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "36",
+      "driver": "Brian Naylor",
+      "constructor": "JBW-Maserati",
+      "laps": "18",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "50",
+      "driver": "Mike Taylor",
+      "constructor": "Cooper-Climax",
+      "laps": "17",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Tony Brooks",
+      "constructor": "Vanwall",
+      "laps": "13",
+      "status_text": "Ignition"
+    },
+    {
+      "pos": "DNQ",
+      "number": "54",
+      "driver": "Keith Greene",
+      "constructor": "Cooper-Climax",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "56",
+      "driver": "Bill Moss",
+      "constructor": "Cooper-Climax",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "60",
+      "driver": "Mike Parkes",
+      "constructor": "Fry-Climax",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "62",
+      "driver": "Dennis Taylor",
+      "constructor": "Lotus-Climax",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "44",
+      "driver": "Trevor Taylor",
+      "constructor": "Cooper-Climax",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "66",
+      "driver": "Tim Parnell",
+      "constructor": "Cooper-Climax",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [],
+    "race": [
+      "^1 – Includes 0.5 points for shared fastest lap"
+    ]
+  }
+}

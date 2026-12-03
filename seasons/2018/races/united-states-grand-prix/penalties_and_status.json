@@ -1,0 +1,170 @@
+{
+  "season": "2018",
+  "round": "18",
+  "race_name": "United States Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Sebastian Vettel received a three-place grid penalty for failing to slow sufficiently during a red flag period in Free Practice 1."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Pierre Gasly received a 35-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Brendon Hartley received a 40-place grid penalty: 35 places for exceeding his quota of power unit elements and 5 places for an unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^d – Max Verstappen received a five-place grid penalty for an unscheduled gearbox change."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Esteban Ocon originally finished eighth, but was disqualified for exceeding fuel flow limits on lap 1."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Kevin Magnussen originally finished ninth, but was disqualified for consuming more than 105 kg of fuel during the race."
+    },
+    {
+      "session": "race",
+      "driver": "Esteban Ocon",
+      "number": "31",
+      "code": "DSQ",
+      "reason": "Fuel",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Kevin Magnussen",
+      "number": "20",
+      "code": "DSQ",
+      "reason": "Fuel",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "sauber",
+      "laps": "31",
+      "status": "Collision damage"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "red_bull",
+      "laps": "8",
+      "status": "Battery"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "haas",
+      "laps": "2",
+      "status": "Collision damage"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "1",
+      "status": "Collision"
+    },
+    {
+      "position": "19",
+      "position_text": "D",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "force_india",
+      "laps": "56",
+      "status": "Disqualified"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "haas",
+      "laps": "56",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Charles Leclerc",
+      "constructor": "Sauber-Ferrari",
+      "laps": "31",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Red Bull Racing-TAG Heuer",
+      "laps": "8",
+      "status_text": "Battery"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Haas-Ferrari",
+      "laps": "2",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "McLaren-Renault",
+      "laps": "1",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DSQ",
+      "number": "31",
+      "driver": "Esteban Ocon",
+      "constructor": "Racing Point Force India-Mercedes",
+      "laps": "56",
+      "status_text": "Fuel"
+    },
+    {
+      "pos": "DSQ",
+      "number": "20",
+      "driver": "Kevin Magnussen",
+      "constructor": "Haas-Ferrari",
+      "laps": "56",
+      "status_text": "Fuel"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2018_United_States_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:15:34Z"
+}

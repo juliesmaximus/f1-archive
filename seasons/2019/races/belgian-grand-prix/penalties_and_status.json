@@ -1,0 +1,92 @@
+{
+  "season": "2019",
+  "round": "13",
+  "race_name": "Belgian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Daniel Ricciardo and Nico Hülkenberg both received a five-place grid penalty for exceeding their quota for power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Lance Stroll , Alexander Albon , Antonio Giovinazzi and Daniil Kvyat are required to start from the back of the grid for exceeding their quota for power unit components. Kvyat and Giovinazzi also both received an additional five-place grid penalty for an unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Carlos Sainz Jr. had a 15-place grid penalty for exceeding his quota for power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^d – Robert Kubica failed to set a Q1 time within the 107% requirement. He raced at the stewards' discretion. He started the race from the pit lane for changing power unit components and his rear wing under parc fermé conditions and received an additional 5 place grid penalty for an unscheduled gearbox change. The penalty made no difference as he started from the pit lane."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "11",
+      "position_text": "11",
+      "number": "4",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "43",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "99",
+      "driver_id": "giovinazzi",
+      "driver_name": "Antonio Giovinazzi",
+      "constructor_id": "alfa",
+      "laps": "42",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "mclaren",
+      "laps": "1",
+      "status": "Power loss"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "red_bull",
+      "laps": "0",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "McLaren-Renault",
+      "laps": "1",
+      "status_text": "Power loss"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Max Verstappen",
+      "constructor": "Red Bull Racing-Honda",
+      "laps": "0",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2019_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:15:52Z"
+}

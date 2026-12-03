@@ -1,0 +1,141 @@
+{
+  "season": "2018",
+  "round": "9",
+  "race_name": "Austrian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Sebastian Vettel received a three-place grid penalty for impeding Carlos Sainz Jr. in Q2."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Charles Leclerc received a five-place grid penalty for an unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Fernando Alonso required to start from the pit lane for changing to a new specification of front wing assembly and a new MGU-K."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^d – Brendon Hartley received a 35-place grid penalty for exceeding his quota of power unit components."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Lance Stroll originally finished 13th, but had 10 seconds added to his race time for ignoring blue flags."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "2",
+      "driver_id": "vandoorne",
+      "driver_name": "Stoffel Vandoorne",
+      "constructor_id": "mclaren",
+      "laps": "65",
+      "status": "Collision damage"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "44",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mercedes",
+      "laps": "62",
+      "status": "Fuel pressure"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "brendon_hartley",
+      "driver_name": "Brendon Hartley",
+      "constructor_id": "toro_rosso",
+      "laps": "54",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "red_bull",
+      "laps": "53",
+      "status": "Exhaust"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "mercedes",
+      "laps": "13",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "renault",
+      "laps": "11",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "44",
+      "driver": "Lewis Hamilton",
+      "constructor": "Mercedes",
+      "laps": "62",
+      "status_text": "Fuel pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Brendon Hartley",
+      "constructor": "Scuderia Toro Rosso-Honda",
+      "laps": "54",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Red Bull Racing-TAG Heuer",
+      "laps": "53",
+      "status_text": "Exhaust"
+    },
+    {
+      "pos": "RET",
+      "number": "77",
+      "driver": "Valtteri Bottas",
+      "constructor": "Mercedes",
+      "laps": "13",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Renault",
+      "laps": "11",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2018_Austrian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:14:39Z"
+}

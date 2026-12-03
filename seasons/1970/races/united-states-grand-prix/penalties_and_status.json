@@ -1,0 +1,241 @@
+{
+  "season": "1970",
+  "round": "12",
+  "race_name": "United States Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Peter Westbury",
+      "number": "32",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Pete Lovely",
+      "number": "28",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Andrea de Adamich",
+      "number": "10",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "stewart",
+      "driver_name": "Jackie Stewart",
+      "constructor_id": "tyrrell",
+      "laps": "82",
+      "status": "Oil leak"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "hill",
+      "driver_name": "Graham Hill",
+      "constructor_id": "team_lotus",
+      "laps": "72",
+      "status": "Clutch"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "cevert",
+      "driver_name": "François Cevert",
+      "constructor_id": "march",
+      "laps": "62",
+      "status": "Wheel"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "schenken",
+      "driver_name": "Tim Schenken",
+      "constructor_id": "tomaso",
+      "laps": "61",
+      "status": "Suspension"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "bonnier",
+      "driver_name": "Jo Bonnier",
+      "constructor_id": "mclaren-ford",
+      "laps": "50",
+      "status": "Water pipe"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "beltoise",
+      "driver_name": "Jean-Pierre Beltoise",
+      "constructor_id": "matra",
+      "laps": "27",
+      "status": "Handling"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "31",
+      "driver_id": "hutchison",
+      "driver_name": "Gus Hutchison",
+      "constructor_id": "brabham",
+      "laps": "21",
+      "status": "Fuel leak"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "oliver",
+      "driver_name": "Jackie Oliver",
+      "constructor_id": "brm",
+      "laps": "14",
+      "status": "Engine"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "eaton",
+      "driver_name": "George Eaton",
+      "constructor_id": "brm",
+      "laps": "10",
+      "status": "Engine"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "surtees",
+      "driver_name": "John Surtees",
+      "constructor_id": "surtees",
+      "laps": "6",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Jackie Stewart",
+      "constructor": "Tyrrell-Ford",
+      "laps": "82",
+      "status_text": "Oil Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Graham Hill",
+      "constructor": "Lotus-Ford",
+      "laps": "72",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "François Cevert",
+      "constructor": "March-Ford",
+      "laps": "62",
+      "status_text": "Wheel"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Tim Schenken",
+      "constructor": "De Tomaso-Ford",
+      "laps": "61",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Jo Bonnier",
+      "constructor": "McLaren-Ford",
+      "laps": "50",
+      "status_text": "Water Pipe"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Jean-Pierre Beltoise",
+      "constructor": "Matra",
+      "laps": "27",
+      "status_text": "Handling"
+    },
+    {
+      "pos": "RET",
+      "number": "31",
+      "driver": "Gus Hutchison",
+      "constructor": "Brabham-Ford",
+      "laps": "21",
+      "status_text": "Fuel Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Jackie Oliver",
+      "constructor": "BRM",
+      "laps": "14",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "George Eaton",
+      "constructor": "BRM",
+      "laps": "10",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "John Surtees",
+      "constructor": "Surtees-Ford",
+      "laps": "6",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNQ",
+      "number": "32",
+      "driver": "Peter Westbury",
+      "constructor": "BRM",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "28",
+      "driver": "Pete Lovely",
+      "constructor": "Lotus-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "10",
+      "driver": "Andrea de Adamich",
+      "constructor": "McLaren-Alfa Romeo",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1970_United_States_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:06:57Z"
+}

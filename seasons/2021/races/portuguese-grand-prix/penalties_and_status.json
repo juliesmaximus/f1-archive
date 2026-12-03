@@ -1,0 +1,44 @@
+{
+  "season": "2021",
+  "round": "3",
+  "race_name": "Portuguese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Includes one point for fastest lap. Max Verstappen 's fastest lap of 1:19.849 on lap 66 was deleted by the stewards for exceeding track limits."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Nikita Mazepin received a five-second time penalty for ignoring blue flags. The penalty made no difference as he was classified in the last position."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "alfa",
+      "laps": "1",
+      "status": "Collision damage"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Alfa Romeo Racing-Ferrari",
+      "laps": "1",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2021_Portuguese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:18:07Z"
+}

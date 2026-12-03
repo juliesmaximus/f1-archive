@@ -1,0 +1,131 @@
+{
+  "season": "2017",
+  "round": "18",
+  "race_name": "Mexican Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Daniel Ricciardo received a 20-place grid penalty for exceeding his quota of power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Brendon Hartley received a 20-place grid penalty for exceeding his quota of power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Fernando Alonso received a 20-place grid penalty for exceeding his quota of power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Stoffel Vandoorne received a 35-place grid penalty for exceeding his quota of power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Pierre Gasly failed to set a time within the 107% requirement, but received permission from the stewards to start the race; he also received a 20-place grid penalty for exceeding his quota of power unit components."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "renault",
+      "laps": "59",
+      "status": "Engine"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "ericsson",
+      "driver_name": "Marcus Ericsson",
+      "constructor_id": "sauber",
+      "laps": "55",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "brendon_hartley",
+      "driver_name": "Brendon Hartley",
+      "constructor_id": "toro_rosso",
+      "laps": "30",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "renault",
+      "laps": "24",
+      "status": "Electrical"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "red_bull",
+      "laps": "5",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Renault",
+      "laps": "59",
+      "status_text": "Steering"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Marcus Ericsson",
+      "constructor": "Sauber-Ferrari",
+      "laps": "55",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Brendon Hartley",
+      "constructor": "Toro Rosso",
+      "laps": "30",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Renault",
+      "laps": "24",
+      "status_text": "Power Unit"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Red Bull Racing-TAG Heuer",
+      "laps": "5",
+      "status_text": "Turbo"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2017_Mexican_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:14:15Z"
+}

@@ -1,0 +1,157 @@
+{
+  "season": "2017",
+  "round": "1",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Daniel Ricciardo and Lance Stroll received five-place grid penalties for unscheduled gearbox changes."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "1 2 \"2017 Formula 1 Rolex Australian Grand Prix – Qualifying\" . Formula1.com . Formula One World Championship Ltd. 25 March 2017 . Retrieved 25 March 2017 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Daniel Ricciardo started the race from pit lane after his car stopped on the way to the grid and could not be restarted in time for the formation lap."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "50",
+      "status": "Vibrations"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "haas",
+      "laps": "46",
+      "status": "Suspension"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "williams",
+      "laps": "40",
+      "status": "Brakes"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "red_bull",
+      "laps": "25",
+      "status": "Power Unit"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "ericsson",
+      "driver_name": "Marcus Ericsson",
+      "constructor_id": "sauber",
+      "laps": "21",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "jolyon_palmer",
+      "driver_name": "Jolyon Palmer",
+      "constructor_id": "renault",
+      "laps": "15",
+      "status": "Brakes"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "haas",
+      "laps": "13",
+      "status": "Water leak"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "McLaren-Honda",
+      "laps": "50",
+      "status_text": "Broken floor"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Kevin Magnussen",
+      "constructor": "Haas-Ferrari",
+      "laps": "46",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Williams-Mercedes",
+      "laps": "40",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Red Bull Racing-TAG Heuer",
+      "laps": "25",
+      "status_text": "Fuel cell"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Marcus Ericsson",
+      "constructor": "Sauber-Ferrari",
+      "laps": "21",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Jolyon Palmer",
+      "constructor": "Renault",
+      "laps": "15",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Haas-Ferrari",
+      "laps": "13",
+      "status_text": "Water leak"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2017_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:13:36Z"
+}

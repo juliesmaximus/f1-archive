@@ -1,0 +1,59 @@
+{
+  "season": "2019",
+  "round": "6",
+  "race_name": "Monaco Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Pierre Gasly and Antonio Giovinazzi each received three-place grid penalties for impeding other drivers during qualifying."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Max Verstappen finished second, but received a 5-second penalty for an unsafe pit-stop release."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Romain Grosjean finished 9th, but received a 5-second penalty for crossing the pit exit line."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Kevin Magnussen finished 12th, but received a 5-second penalty for leaving the track and gaining an advantage."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Lance Stroll received a 5-second penalty for leaving the track and gaining an advantage."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "ferrari",
+      "laps": "16",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Charles Leclerc",
+      "constructor": "Ferrari",
+      "laps": "16",
+      "status_text": "Accident damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2019_Monaco_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:16:27Z"
+}

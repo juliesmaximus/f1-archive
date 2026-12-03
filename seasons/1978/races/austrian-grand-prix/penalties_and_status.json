@@ -1,0 +1,386 @@
+{
+  "season": "1978",
+  "round": "12",
+  "race_name": "Austrian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Derek Daly",
+      "number": "22",
+      "code": "DSQ",
+      "reason": "Push start",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Carlos Reutemann",
+      "number": "11",
+      "code": "DSQ",
+      "reason": "Push start",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "10",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "regazzoni",
+      "driver_name": "Clay Regazzoni",
+      "constructor_id": "shadow",
+      "laps": "50",
+      "status": "+7 Laps"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "keke_rosberg",
+      "driver_name": "Keke Rosberg",
+      "constructor_id": "wolf",
+      "laps": "49",
+      "status": "+7 Laps"
+    },
+    {
+      "position": "12",
+      "position_text": "D",
+      "number": "22",
+      "driver_id": "daly",
+      "driver_name": "Derek Daly",
+      "constructor_id": "ensign",
+      "laps": "43",
+      "status": "Disqualified"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "tambay",
+      "driver_name": "Patrick Tambay",
+      "constructor_id": "mclaren",
+      "laps": "40",
+      "status": "Accident"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "stuck",
+      "driver_name": "Hans-Joachim Stuck",
+      "constructor_id": "shadow",
+      "laps": "33",
+      "status": "Accident"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "jabouille",
+      "driver_name": "Jean-Pierre Jabouille",
+      "constructor_id": "renault",
+      "laps": "31",
+      "status": "Gearbox"
+    },
+    {
+      "position": "16",
+      "position_text": "D",
+      "number": "11",
+      "driver_id": "reutemann",
+      "driver_name": "Carlos Reutemann",
+      "constructor_id": "ferrari",
+      "laps": "27",
+      "status": "Disqualified"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "lauda",
+      "driver_name": "Niki Lauda",
+      "constructor_id": "brabham",
+      "laps": "28",
+      "status": "Accident"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "pironi",
+      "driver_name": "Didier Pironi",
+      "constructor_id": "tyrrell",
+      "laps": "20",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "hunt",
+      "driver_name": "James Hunt",
+      "constructor_id": "mclaren",
+      "laps": "8",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "jones",
+      "driver_name": "Alan Jones",
+      "constructor_id": "williams",
+      "laps": "7",
+      "status": "Accident"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "35",
+      "driver_id": "patrese",
+      "driver_name": "Riccardo Patrese",
+      "constructor_id": "arrows",
+      "laps": "6",
+      "status": "Accident"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "ertl",
+      "driver_name": "Harald Ertl",
+      "constructor_id": "ensign",
+      "laps": "6",
+      "status": "Accident"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "rebaque",
+      "driver_name": "Hector Rebaque",
+      "constructor_id": "team_lotus",
+      "laps": "1",
+      "status": "Accident"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "29",
+      "driver_id": "piquet",
+      "driver_name": "Nelson Piquet",
+      "constructor_id": "mclaren",
+      "laps": "2",
+      "status": "Accident"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "scheckter",
+      "driver_name": "Jody Scheckter",
+      "constructor_id": "wolf",
+      "laps": "3",
+      "status": "Accident"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "mario_andretti",
+      "driver_name": "Mario Andretti",
+      "constructor_id": "team_lotus",
+      "laps": "0",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "NC",
+      "number": "17",
+      "driver": "Clay Regazzoni",
+      "constructor": "Shadow-Ford",
+      "laps": "50",
+      "status_text": "+4 Laps"
+    },
+    {
+      "pos": "NC",
+      "number": "32",
+      "driver": "Keke Rosberg",
+      "constructor": "Wolf-Ford",
+      "laps": "49",
+      "status_text": "+5 Laps"
+    },
+    {
+      "pos": "DSQ",
+      "number": "22",
+      "driver": "Derek Daly",
+      "constructor": "Ensign-Ford",
+      "laps": "41",
+      "status_text": "Push start"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Patrick Tambay",
+      "constructor": "McLaren-Ford",
+      "laps": "40",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Hans-Joachim Stuck",
+      "constructor": "Shadow-Ford",
+      "laps": "33",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Jean-Pierre Jabouille",
+      "constructor": "Renault",
+      "laps": "31",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "DSQ",
+      "number": "11",
+      "driver": "Carlos Reutemann",
+      "constructor": "Ferrari",
+      "laps": "28",
+      "status_text": "Push start"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Niki Lauda",
+      "constructor": "Brabham-Alfa Romeo",
+      "laps": "27",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Didier Pironi",
+      "constructor": "Tyrrell-Ford",
+      "laps": "20",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "James Hunt",
+      "constructor": "McLaren-Ford",
+      "laps": "7",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Alan Jones",
+      "constructor": "Williams-Ford",
+      "laps": "7",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "35",
+      "driver": "Riccardo Patrese",
+      "constructor": "Arrows-Ford",
+      "laps": "7",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Harald Ertl",
+      "constructor": "Ensign-Ford",
+      "laps": "7",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Héctor Rebaque",
+      "constructor": "Lotus-Ford",
+      "laps": "4",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "29",
+      "driver": "Nelson Piquet",
+      "constructor": "McLaren-Ford",
+      "laps": "4",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Jody Scheckter",
+      "constructor": "Wolf-Ford",
+      "laps": "3",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Mario Andretti",
+      "constructor": "Lotus-Ford",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DNQ",
+      "number": "37",
+      "driver": "Arturo Merzario",
+      "constructor": "Merzario-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "9",
+      "driver": "Jochen Mass",
+      "constructor": "ATS-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "18",
+      "driver": "Rupert Keegan",
+      "constructor": "Surtees-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "10",
+      "driver": "Hans Binder",
+      "constructor": "ATS-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "36",
+      "driver": "Rolf Stommelen",
+      "constructor": "Arrows-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "PO",
+      "number": "18",
+      "driver": "Brian Henton",
+      "constructor": "Surtees-Ford",
+      "laps": "",
+      "status_text": "Keegan's car"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1978_Austrian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:11:59Z"
+}

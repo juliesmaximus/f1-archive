@@ -1,0 +1,90 @@
+{
+  "season": "2015",
+  "round": "3",
+  "race_name": "Chinese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Jenson Button originally finished thirteenth, but received a five-second post-race time penalty for causing a collision with Pastor Maldonado ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Roberto Merhi received a five-second post-race time penalty for failing to stay above the required lap time under the safety car."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "toro_rosso",
+      "laps": "52",
+      "status": "Transmission"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "13",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "lotus_f1",
+      "laps": "49",
+      "status": "Brakes"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "kvyat",
+      "driver_name": "Daniil Kvyat",
+      "constructor_id": "red_bull",
+      "laps": "15",
+      "status": "Power Unit"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "force_india",
+      "laps": "9",
+      "status": "Gearbox"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "13",
+      "driver": "Pastor Maldonado",
+      "constructor": "Lotus-Mercedes",
+      "laps": "49",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Daniil Kvyat",
+      "constructor": "Red Bull Racing-Renault",
+      "laps": "15",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Force India-Mercedes",
+      "laps": "9",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2015_Chinese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:11:55Z"
+}

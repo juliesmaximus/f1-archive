@@ -1,0 +1,248 @@
+{
+  "season": "1972",
+  "round": "11",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Niki Lauda",
+      "number": "26",
+      "code": "DSQ",
+      "reason": "Received outside assistance",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Ronnie Peterson",
+      "number": "25",
+      "code": "DSQ",
+      "reason": "Push start after collision",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "9",
+      "position_text": "9",
+      "number": "29",
+      "driver_id": "pace",
+      "driver_name": "Carlos Pace",
+      "constructor_id": "march",
+      "laps": "78",
+      "status": "Out of fuel"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "wisell",
+      "driver_name": "Reine Wisell",
+      "constructor_id": "team_lotus",
+      "laps": "65",
+      "status": "Engine"
+    },
+    {
+      "position": "15",
+      "position_text": "D",
+      "number": "26",
+      "driver_id": "lauda",
+      "driver_name": "Niki Lauda",
+      "constructor_id": "march",
+      "laps": "64",
+      "status": "Disqualified"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "peterson",
+      "driver_name": "Ronnie Peterson",
+      "constructor_id": "march",
+      "laps": "61",
+      "status": "Collision"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "beuttler",
+      "driver_name": "Mike Beuttler",
+      "constructor_id": "march",
+      "laps": "59",
+      "status": "Not classified"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "cevert",
+      "driver_name": "François Cevert",
+      "constructor_id": "tyrrell",
+      "laps": "51",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "gethin",
+      "driver_name": "Peter Gethin",
+      "constructor_id": "brm",
+      "laps": "25",
+      "status": "Suspension"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "barber",
+      "driver_name": "Skip Barber",
+      "constructor_id": "march",
+      "laps": "24",
+      "status": "Not classified"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "beltoise",
+      "driver_name": "Jean-Pierre Beltoise",
+      "constructor_id": "brm",
+      "laps": "21",
+      "status": "Oil leak"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "brack",
+      "driver_name": "Bill Brack",
+      "constructor_id": "brm",
+      "laps": "20",
+      "status": "Spun off"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "wilson_fittipaldi",
+      "driver_name": "Wilson Fittipaldi",
+      "constructor_id": "brabham",
+      "laps": "5",
+      "status": "Gearbox"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "adamich",
+      "driver_name": "Andrea de Adamich",
+      "constructor_id": "surtees",
+      "laps": "2",
+      "status": "Gearbox"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Reine Wisell",
+      "constructor": "Lotus-Ford",
+      "laps": "65",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DSQ",
+      "number": "26",
+      "driver": "Niki Lauda",
+      "constructor": "March-Ford",
+      "laps": "64",
+      "status_text": "Received outside assistance"
+    },
+    {
+      "pos": "DSQ",
+      "number": "25",
+      "driver": "Ronnie Peterson",
+      "constructor": "March-Ford",
+      "laps": "61",
+      "status_text": "Push start after collision"
+    },
+    {
+      "pos": "NC",
+      "number": "27",
+      "driver": "Mike Beuttler",
+      "constructor": "March-Ford",
+      "laps": "59",
+      "status_text": "+ 21 laps"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "François Cevert",
+      "constructor": "Tyrrell-Ford",
+      "laps": "51",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Peter Gethin",
+      "constructor": "BRM",
+      "laps": "25",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "NC",
+      "number": "33",
+      "driver": "Skip Barber",
+      "constructor": "March-Ford",
+      "laps": "24",
+      "status_text": "+ 56 laps"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Jean-Pierre Beltoise",
+      "constructor": "BRM",
+      "laps": "21",
+      "status_text": "Oil leak"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Bill Brack",
+      "constructor": "BRM",
+      "laps": "20",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Wilson Fittipaldi",
+      "constructor": "Brabham-Ford",
+      "laps": "5",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Andrea de Adamich",
+      "constructor": "Surtees-Ford",
+      "laps": "2",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "DNS",
+      "number": "31",
+      "driver": "Derek Bell",
+      "constructor": "Tecno",
+      "laps": "",
+      "status_text": "Practice accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1972_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:07:45Z"
+}

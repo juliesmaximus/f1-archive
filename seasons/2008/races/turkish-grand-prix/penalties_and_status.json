@@ -1,0 +1,75 @@
+{
+  "season": "2008",
+  "round": "5",
+  "race_name": "Turkish Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Giancarlo Fisichella got a three place grid penalty for exiting the pitlane whilst the red lights were still on during Friday's first practice session."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "bourdais",
+      "driver_name": "Sébastien Bourdais",
+      "constructor_id": "toro_rosso",
+      "laps": "24",
+      "status": "Suspension"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "nakajima",
+      "driver_name": "Kazuki Nakajima",
+      "constructor_id": "williams",
+      "laps": "1",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "fisichella",
+      "driver_name": "Giancarlo Fisichella",
+      "constructor_id": "force_india",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Sébastien Bourdais",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "24",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Kazuki Nakajima",
+      "constructor": "Williams-Toyota",
+      "laps": "1",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Force India-Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2008_Turkish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:05:46Z"
+}

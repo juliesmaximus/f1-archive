@@ -1,0 +1,220 @@
+{
+  "season": "1988",
+  "round": "9",
+  "race_name": "German Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Luis Pérez-Sala",
+      "number": "24",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Stefan Johansson",
+      "number": "26",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Julian Bailey",
+      "number": "4",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Pierluigi Martini",
+      "number": "23",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "19",
+      "number": "29",
+      "driver_id": "dalmas",
+      "driver_name": "Yannick Dalmas",
+      "constructor_id": "larrousse",
+      "laps": "39",
+      "status": "Clutch"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "streiff",
+      "driver_name": "Philippe Streiff",
+      "constructor_id": "ags",
+      "laps": "38",
+      "status": "Throttle"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "patrese",
+      "driver_name": "Riccardo Patrese",
+      "constructor_id": "williams",
+      "laps": "34",
+      "status": "Spun off"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "larini",
+      "driver_name": "Nicola Larini",
+      "constructor_id": "osella",
+      "laps": "27",
+      "status": "Engine"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "mansell",
+      "driver_name": "Nigel Mansell",
+      "constructor_id": "williams",
+      "laps": "16",
+      "status": "Spun off"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "modena",
+      "driver_name": "Stefano Modena",
+      "constructor_id": "eurobrun",
+      "laps": "15",
+      "status": "Engine"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "alliot",
+      "driver_name": "Philippe Alliot",
+      "constructor_id": "larrousse",
+      "laps": "8",
+      "status": "Spun off"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "piquet",
+      "driver_name": "Nelson Piquet",
+      "constructor_id": "team_lotus",
+      "laps": "1",
+      "status": "Spun off"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Philippe Streiff",
+      "constructor": "AGS-Ford",
+      "laps": "38",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Riccardo Patrese",
+      "constructor": "Williams-Judd",
+      "laps": "34",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Nicola Larini",
+      "constructor": "Osella",
+      "laps": "27",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Nigel Mansell",
+      "constructor": "Williams-Judd",
+      "laps": "16",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Stefano Modena",
+      "constructor": "EuroBrun-Ford",
+      "laps": "15",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Philippe Alliot",
+      "constructor": "Lola-Ford",
+      "laps": "8",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Nelson Piquet",
+      "constructor": "Lotus-Honda",
+      "laps": "1",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "DNQ",
+      "number": "24",
+      "driver": "Luis Pérez-Sala",
+      "constructor": "Minardi-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "26",
+      "driver": "Stefan Johansson",
+      "constructor": "Ligier-Judd",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "4",
+      "driver": "Julian Bailey",
+      "constructor": "Tyrrell-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "23",
+      "driver": "Pierluigi Martini",
+      "constructor": "Minardi-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "31",
+      "driver": "Gabriele Tarquini",
+      "constructor": "Coloni-Ford",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1988_German_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:20:10Z"
+}

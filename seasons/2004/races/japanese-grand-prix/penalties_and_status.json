@@ -1,0 +1,93 @@
+{
+  "season": "2004",
+  "round": "17",
+  "race_name": "Japanese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Zsolt Baumgartner received a 10-place grid penalty for an engine change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "baumgartner",
+      "driver_name": "Zsolt Baumgartner",
+      "constructor_id": "minardi",
+      "laps": "41",
+      "status": "Spun off"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "coulthard",
+      "driver_name": "David Coulthard",
+      "constructor_id": "mclaren",
+      "laps": "38",
+      "status": "Collision"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "constructor_id": "ferrari",
+      "laps": "38",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "jaguar",
+      "laps": "20",
+      "status": "Overheating"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Zsolt Baumgartner",
+      "constructor": "Minardi-Cosworth",
+      "laps": "41",
+      "status_text": "Spin"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "laps": "38",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "laps": "38",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Mark Webber",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "20",
+      "status_text": "Overheating"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2004_Japanese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:01:50Z"
+}

@@ -1,0 +1,222 @@
+{
+  "season": "1959",
+  "round": "4",
+  "race_name": "French Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Stirling Moss",
+      "number": "2",
+      "code": "DSQ",
+      "reason": "Push start",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "12",
+      "position_text": "D",
+      "number": "2",
+      "driver_id": "moss",
+      "driver_name": "Stirling Moss",
+      "constructor_id": "brm",
+      "laps": "42",
+      "status": "Disqualified"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "behra",
+      "driver_name": "Jean Behra",
+      "constructor_id": "ferrari",
+      "laps": "31",
+      "status": "Engine"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "salvadori",
+      "driver_name": "Roy Salvadori",
+      "constructor_id": "cooper-maserati",
+      "laps": "20",
+      "status": "Engine"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "gurney",
+      "driver_name": "Dan Gurney",
+      "constructor_id": "ferrari",
+      "laps": "19",
+      "status": "Radiator"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "34",
+      "driver_id": "ireland",
+      "driver_name": "Innes Ireland",
+      "constructor_id": "team_lotus",
+      "laps": "14",
+      "status": "Wheel"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "burgess",
+      "driver_name": "Ian Burgess",
+      "constructor_id": "cooper-maserati",
+      "laps": "13",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "gregory",
+      "driver_name": "Masten Gregory",
+      "constructor_id": "cooper-climax",
+      "laps": "8",
+      "status": "Physical"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "hill",
+      "driver_name": "Graham Hill",
+      "constructor_id": "team_lotus",
+      "laps": "7",
+      "status": "Radiator"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "davis",
+      "driver_name": "Colin Davis",
+      "constructor_id": "cooper-maserati",
+      "laps": "7",
+      "status": "Oil leak"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "bonnier",
+      "driver_name": "Jo Bonnier",
+      "constructor_id": "brm",
+      "laps": "6",
+      "status": "Engine"
+    },
+    {
+      "position": "22",
+      "position_text": "W",
+      "number": "36",
+      "driver_id": "fontes",
+      "driver_name": "Azdrubal Fontes",
+      "constructor_id": "maserati",
+      "laps": "0",
+      "status": "Withdrew"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "DSQ",
+      "number": "2",
+      "driver": "Stirling Moss",
+      "constructor": "BRM",
+      "laps": "42",
+      "status_text": "Push start"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Jean Behra",
+      "constructor": "Ferrari",
+      "laps": "31",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Roy Salvadori",
+      "constructor": "Cooper-Maserati",
+      "laps": "20",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Dan Gurney",
+      "constructor": "Ferrari",
+      "laps": "19",
+      "status_text": "Radiator"
+    },
+    {
+      "pos": "RET",
+      "number": "34",
+      "driver": "Innes Ireland",
+      "constructor": "Lotus-Climax",
+      "laps": "14",
+      "status_text": "Wheel"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Ian Burgess",
+      "constructor": "Cooper-Maserati",
+      "laps": "13",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Masten Gregory",
+      "constructor": "Cooper-Climax",
+      "laps": "8",
+      "status_text": "Physical"
+    },
+    {
+      "pos": "RET",
+      "number": "32",
+      "driver": "Graham Hill",
+      "constructor": "Lotus-Climax",
+      "laps": "7",
+      "status_text": "Radiator"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Colin Davis",
+      "constructor": "Cooper-Maserati",
+      "laps": "7",
+      "status_text": "Oil Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Jo Bonnier",
+      "constructor": "BRM",
+      "laps": "6",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNS",
+      "number": "36",
+      "driver": "Asdrúbal Fontes Bayardo",
+      "constructor": "Maserati",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1959_French_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:01:12Z"
+}

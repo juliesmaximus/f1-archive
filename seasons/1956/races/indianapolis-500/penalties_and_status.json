@@ -1,0 +1,200 @@
+{
+  "season": "1956",
+  "round": "3",
+  "race_name": "Indianapolis 500",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "rathmann",
+      "driver_name": "Jim Rathmann",
+      "constructor_id": "kurtis_kraft",
+      "laps": "175",
+      "status": "Engine"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "34",
+      "driver_id": "tolan",
+      "driver_name": "Johnnie Tolan",
+      "constructor_id": "kurtis_kraft",
+      "laps": "173",
+      "status": "Engine"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "99",
+      "driver_id": "bettenhausen",
+      "driver_name": "Tony Bettenhausen",
+      "constructor_id": "kurtis_kraft",
+      "laps": "160",
+      "status": "Accident"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "elisian",
+      "driver_name": "Ed Elisian",
+      "constructor_id": "kurtis_kraft",
+      "laps": "160",
+      "status": "Brakes"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "russo",
+      "driver_name": "Eddie Russo",
+      "constructor_id": "kurtis_kraft",
+      "laps": "160",
+      "status": "Brakes"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "48",
+      "driver_id": "daywalt",
+      "driver_name": "Jimmy Daywalt",
+      "constructor_id": "kurtis_kraft",
+      "laps": "134",
+      "status": "Accident"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "54",
+      "driver_id": "turner",
+      "driver_name": "Jack Turner",
+      "constructor_id": "kurtis_kraft",
+      "laps": "131",
+      "status": "Engine"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "89",
+      "driver_id": "andrews",
+      "driver_name": "Keith Andrews",
+      "constructor_id": "kurtis_kraft",
+      "laps": "94",
+      "status": "Transmission"
+    },
+    {
+      "position": "27",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "linden",
+      "driver_name": "Andy Linden",
+      "constructor_id": "kurtis_kraft",
+      "laps": "90",
+      "status": "Oil leak"
+    },
+    {
+      "position": "28",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "herman",
+      "driver_name": "Al Herman",
+      "constructor_id": "kurtis_kraft",
+      "laps": "74",
+      "status": "Accident"
+    },
+    {
+      "position": "29",
+      "position_text": "R",
+      "number": "49",
+      "driver_id": "ray_crawford",
+      "driver_name": "Ray Crawford",
+      "constructor_id": "kurtis_kraft",
+      "laps": "49",
+      "status": "Accident"
+    },
+    {
+      "position": "30",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "boyd",
+      "driver_name": "Johnny Boyd",
+      "constructor_id": "kurtis_kraft",
+      "laps": "35",
+      "status": "Oil leak"
+    },
+    {
+      "position": "31",
+      "position_text": "R",
+      "number": "53",
+      "driver_id": "ruttman",
+      "driver_name": "Troy Ruttman",
+      "constructor_id": "kurtis_kraft",
+      "laps": "22",
+      "status": "Spun off"
+    },
+    {
+      "position": "32",
+      "position_text": "R",
+      "number": "88",
+      "driver_id": "thomson",
+      "driver_name": "Johnny Thomson",
+      "constructor_id": "kuzma",
+      "laps": "22",
+      "status": "Spun off"
+    },
+    {
+      "position": "33",
+      "position_text": "R",
+      "number": "29",
+      "driver_id": "paul_russo",
+      "driver_name": "Paul Russo",
+      "constructor_id": "kurtis_kraft",
+      "laps": "21",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [],
+  "shared_drives": [
+    {
+      "position": "R",
+      "car_number": "10",
+      "constructor": "Kurtis Kraft",
+      "constructor_id": "kurtis_kraft",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "elisian",
+          "driver_name": "Ed Elisian",
+          "points_awarded": 0.0,
+          "laps": "160",
+          "status": "Brakes"
+        },
+        {
+          "driver_id": "russo",
+          "driver_name": "Eddie Russo",
+          "points_awarded": 0.0,
+          "laps": "160",
+          "status": "Brakes"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "23",
+      "car_number": "10",
+      "constructor": "Kurtis Kraft-Offenhauser",
+      "drivers_raw": [
+        "Ed Elisian",
+        "(Eddie Russo Laps 124–160)"
+      ],
+      "points_raw": "",
+      "source": "Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1956_Indianapolis_500",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:43:46Z"
+}

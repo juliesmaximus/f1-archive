@@ -1,0 +1,108 @@
+{
+  "season": "2009",
+  "round": "13",
+  "race_name": "Italian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 - Jaime Alguersuari was given a five-place grid penalty for a gearbox change prior to qualifying, but ultimately this did not affect his position, as he qualified in 20th place."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 - Sébastien Buemi followed the safety car to the pit lane on the final lap and therefore he was not considered to have finished the race. He was classified as he had driven 90% of the winner's race distance."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "12",
+      "position_text": "12",
+      "number": "1",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mclaren",
+      "laps": "52",
+      "status": "Accident"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "liuzzi",
+      "driver_name": "Vitantonio Liuzzi",
+      "constructor_id": "force_india",
+      "laps": "22",
+      "status": "Transmission"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "alguersuari",
+      "driver_name": "Jaime Alguersuari",
+      "constructor_id": "toro_rosso",
+      "laps": "19",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "kubica",
+      "driver_name": "Robert Kubica",
+      "constructor_id": "bmw_sauber",
+      "laps": "15",
+      "status": "Oil leak"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "red_bull",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Vitantonio Liuzzi",
+      "constructor": "Force India-Mercedes",
+      "laps": "22",
+      "status_text": "Driveshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "19",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Robert Kubica",
+      "constructor": "BMW Sauber",
+      "laps": "15",
+      "status_text": "Oil leak"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2009_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:06:20Z"
+}

@@ -1,0 +1,314 @@
+{
+  "season": "1992",
+  "round": "1",
+  "race_name": "South African Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Alex Caffi",
+      "number": "34",
+      "code": "EX",
+      "reason": "",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Enrico Bertaggia",
+      "number": "35",
+      "code": "EX",
+      "reason": "",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "grouillard",
+      "driver_name": "Olivier Grouillard",
+      "constructor_id": "tyrrell",
+      "laps": "62",
+      "status": "Engine"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "boutsen",
+      "driver_name": "Thierry Boutsen",
+      "constructor_id": "ligier",
+      "laps": "60",
+      "status": "Fuel system"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "martini",
+      "driver_name": "Pierluigi Martini",
+      "constructor_id": "dallara",
+      "laps": "56",
+      "status": "Clutch"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "morbidelli",
+      "driver_name": "Gianni Morbidelli",
+      "constructor_id": "minardi",
+      "laps": "55",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "lehto",
+      "driver_name": "Jyrki Järvilehto",
+      "constructor_id": "dallara",
+      "laps": "46",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "fittipaldi",
+      "driver_name": "Christian Fittipaldi",
+      "constructor_id": "minardi",
+      "laps": "43",
+      "status": "Alternator"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "cesaris",
+      "driver_name": "Andrea de Cesaris",
+      "constructor_id": "tyrrell",
+      "laps": "41",
+      "status": "Engine"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "alesi",
+      "driver_name": "Jean Alesi",
+      "constructor_id": "ferrari",
+      "laps": "40",
+      "status": "Engine"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "capelli",
+      "driver_name": "Ivan Capelli",
+      "constructor_id": "ferrari",
+      "laps": "28",
+      "status": "Engine"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "tarquini",
+      "driver_name": "Gabriele Tarquini",
+      "constructor_id": "fondmetal",
+      "laps": "23",
+      "status": "Engine"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "wendlinger",
+      "driver_name": "Karl Wendlinger",
+      "constructor_id": "march",
+      "laps": "13",
+      "status": "Overheating"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "29",
+      "driver_id": "gachot",
+      "driver_name": "Bertrand Gachot",
+      "constructor_id": "larrousse",
+      "laps": "8",
+      "status": "Steering"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "brundle",
+      "driver_name": "Martin Brundle",
+      "constructor_id": "benetton",
+      "laps": "1",
+      "status": "Clutch"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Olivier Grouillard",
+      "constructor": "Tyrrell-Ilmor",
+      "laps": "62",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Thierry Boutsen",
+      "constructor": "Ligier-Renault",
+      "laps": "60",
+      "status_text": "Fuel system"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Pierluigi Martini",
+      "constructor": "Dallara-Ferrari",
+      "laps": "56",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Gianni Morbidelli",
+      "constructor": "Minardi-Lamborghini",
+      "laps": "55",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "JJ Lehto",
+      "constructor": "Dallara-Ferrari",
+      "laps": "44",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Christian Fittipaldi",
+      "constructor": "Minardi-Lamborghini",
+      "laps": "43",
+      "status_text": "Alternator"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Tyrrell-Ilmor",
+      "laps": "41",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Jean Alesi",
+      "constructor": "Ferrari",
+      "laps": "40",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Ivan Capelli",
+      "constructor": "Ferrari",
+      "laps": "28",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Gabriele Tarquini",
+      "constructor": "Fondmetal-Ford",
+      "laps": "23",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Karl Wendlinger",
+      "constructor": "March-Ilmor",
+      "laps": "13",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "29",
+      "driver": "Bertrand Gachot",
+      "constructor": "Venturi-Lamborghini",
+      "laps": "8",
+      "status_text": "Steering"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Martin Brundle",
+      "constructor": "Benetton-Ford",
+      "laps": "1",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "DNQ",
+      "number": "17",
+      "driver": "Paul Belmondo",
+      "constructor": "March-Ilmor",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "14",
+      "driver": "Andrea Chiesa",
+      "constructor": "Fondmetal-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "32",
+      "driver": "Stefano Modena",
+      "constructor": "Jordan-Yamaha",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "8",
+      "driver": "Giovanna Amati",
+      "constructor": "Brabham-Judd",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "EX",
+      "number": "34",
+      "driver": "Alex Caffi",
+      "constructor": "Andrea Moda-Judd",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "EX",
+      "number": "35",
+      "driver": "Enrico Bertaggia",
+      "constructor": "Andrea Moda-Judd",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1992_South_African_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:23:44Z"
+}

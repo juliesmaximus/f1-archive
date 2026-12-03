@@ -1,0 +1,85 @@
+{
+  "season": "2015",
+  "round": "7",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Max Verstappen received a five-place grid penalty for causing an avoidable collision during the previous race and a ten-place grid penalty for exceeding the allowed internal combustion engine allocation."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Sebastian Vettel received a five-place grid penalty for overtaking under red flags during the third free practice session."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Jenson Button received permission from the stewards to start the race despite not setting a qualifying time. He later received ten- and five-place grid penalties for exceeding the allowed allocation of two of his power unit components."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "98",
+      "driver_id": "merhi",
+      "driver_name": "Roberto Merhi",
+      "constructor_id": "manor",
+      "laps": "57",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "mclaren",
+      "laps": "54",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "44",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "98",
+      "driver": "Roberto Merhi",
+      "constructor": "Marussia-Ferrari",
+      "laps": "57",
+      "status_text": "Driveshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Honda",
+      "laps": "54",
+      "status_text": "Exhaust"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "McLaren-Honda",
+      "laps": "44",
+      "status_text": "Exhaust"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2015_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:11:52Z"
+}

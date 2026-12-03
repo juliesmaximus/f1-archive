@@ -1,0 +1,157 @@
+{
+  "season": "2025",
+  "round": "22",
+  "race_name": "Las Vegas Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Yuki Tsunoda qualified 19th, but was required to start the race from the pit lane for exceeding his quota of power unit elements and replacing them under parc fermé conditions."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Kimi Antonelli finished fourth, but received a five-second time penalty for moving prior to the start signal. He was initially dropped to fifth in the provisional classification, but gained two positions following the disqualifications of Lando Norris and Oscar Piastri ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Lando Norris and Oscar Piastri finished second and fourth, respectively, but were disqualified for excessive plank wear."
+    },
+    {
+      "session": "race",
+      "driver": "Lando Norris",
+      "number": "4",
+      "code": "DSQ",
+      "reason": "Plank wear",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Oscar Piastri",
+      "number": "81",
+      "code": "DSQ",
+      "reason": "Plank wear",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "30",
+      "driver_id": "lawson",
+      "driver_name": "Liam Lawson",
+      "constructor_id": "rb",
+      "laps": "49",
+      "status": "Lapped"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "43",
+      "driver_id": "colapinto",
+      "driver_name": "Franco Colapinto",
+      "constructor_id": "alpine",
+      "laps": "49",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "35",
+      "status": "Retired"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "bortoleto",
+      "driver_name": "Gabriel Bortoleto",
+      "constructor_id": "sauber",
+      "laps": "2",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "0",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "D",
+      "number": "4",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "constructor_id": "mclaren",
+      "laps": "50",
+      "status": "Disqualified"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "81",
+      "driver_id": "piastri",
+      "driver_name": "Oscar Piastri",
+      "constructor_id": "mclaren",
+      "laps": "50",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Alexander Albon",
+      "constructor": "Williams-Mercedes",
+      "laps": "35",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Gabriel Bortoleto",
+      "constructor": "Kick Sauber-Ferrari",
+      "laps": "2",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Aston Martin Aramco-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DSQ",
+      "number": "4",
+      "driver": "Lando Norris",
+      "constructor": "McLaren-Mercedes",
+      "laps": "50",
+      "status_text": "Plank wear"
+    },
+    {
+      "pos": "DSQ",
+      "number": "81",
+      "driver": "Oscar Piastri",
+      "constructor": "McLaren-Mercedes",
+      "laps": "50",
+      "status_text": "Plank wear"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2025_Las_Vegas_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:23:03Z"
+}

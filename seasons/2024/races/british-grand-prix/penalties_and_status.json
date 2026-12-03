@@ -1,0 +1,122 @@
+{
+  "season": "2024",
+  "round": "12",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Sergio Pérez qualified 19th, but was required to start the race from the pit lane for replacing power unit elements without the approval of the technical delegate during parc fermé ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Pierre Gasly was required to start the race from the back of the grid for exceeding his quota of power unit elements. He gained a position as Sergio Pérez started the race from the pit lane."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "13",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "rb",
+      "laps": "51",
+      "status": "Lapped"
+    },
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "ferrari",
+      "laps": "51",
+      "status": "Lapped"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "sauber",
+      "laps": "51",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "alpine",
+      "laps": "50",
+      "status": "Lapped"
+    },
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "11",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "red_bull",
+      "laps": "50",
+      "status": "Lapped"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "24",
+      "driver_id": "zhou",
+      "driver_name": "Guanyu Zhou",
+      "constructor_id": "sauber",
+      "laps": "50",
+      "status": "Lapped"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "63",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "constructor_id": "mercedes",
+      "laps": "33",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "10",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "constructor_id": "alpine",
+      "laps": "0",
+      "status": "Did not start"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "63",
+      "driver": "George Russell",
+      "constructor": "Mercedes",
+      "laps": "33",
+      "status_text": "Water leak"
+    },
+    {
+      "pos": "DNS",
+      "number": "10",
+      "driver": "Pierre Gasly",
+      "constructor": "Alpine-Renault",
+      "laps": "0",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2024_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:21:30Z"
+}

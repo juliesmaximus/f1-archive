@@ -1,0 +1,121 @@
+{
+  "season": "2018",
+  "round": "14",
+  "race_name": "Italian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Nico Hülkenberg received a 40-place grid penalty: 10 places for causing a collision at previous round and 30 places for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Daniel Ricciardo received a 30-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Marcus Ericsson received a 10-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Max Verstappen originally finished third, but received a 5-second time penalty for causing a collision with Valtteri Bottas ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Romain Grosjean originally finished sixth, but was disqualified for a technical infringement with the floor of his car."
+    },
+    {
+      "session": "race",
+      "driver": "Romain Grosjean",
+      "number": "8",
+      "code": "DSQ",
+      "reason": "Illegal floor",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "red_bull",
+      "laps": "23",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "9",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "brendon_hartley",
+      "driver_name": "Brendon Hartley",
+      "constructor_id": "toro_rosso",
+      "laps": "0",
+      "status": "Brakes"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "haas",
+      "laps": "53",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Red Bull Racing-TAG Heuer",
+      "laps": "23",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "McLaren-Renault",
+      "laps": "9",
+      "status_text": "Electrics"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Brendon Hartley",
+      "constructor": "Scuderia Toro Rosso-Honda",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DSQ",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Haas-Ferrari",
+      "laps": "53",
+      "status_text": "Illegal floor"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2018_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:15:13Z"
+}

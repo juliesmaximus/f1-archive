@@ -1,0 +1,113 @@
+{
+  "season": "2013",
+  "round": "2",
+  "race_name": "Malaysian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Kimi Räikkönen incurred a three-place grid penalty for blocking Nico Rosberg while qualifying."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "5",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "mclaren",
+      "laps": "53",
+      "status": "Withdrew"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "19",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "toro_rosso",
+      "laps": "51",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "williams",
+      "laps": "45",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "sutil",
+      "driver_name": "Adrian Sutil",
+      "constructor_id": "force_india",
+      "laps": "27",
+      "status": "Wheel nut"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "resta",
+      "driver_name": "Paul di Resta",
+      "constructor_id": "force_india",
+      "laps": "22",
+      "status": "Wheel nut"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "ferrari",
+      "laps": "1",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Pastor Maldonado",
+      "constructor": "Williams-Renault",
+      "laps": "45",
+      "status_text": "KERS failure"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "laps": "27",
+      "status_text": "Wheel nut"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Paul di Resta",
+      "constructor": "Force India-Mercedes",
+      "laps": "22",
+      "status_text": "Wheel nut"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Fernando Alonso",
+      "constructor": "Ferrari",
+      "laps": "1",
+      "status_text": "Collision damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2013_Malaysian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:10:20Z"
+}

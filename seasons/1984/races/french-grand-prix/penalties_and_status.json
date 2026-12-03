@@ -1,0 +1,271 @@
+{
+  "season": "1984",
+  "round": "5",
+  "race_name": "French Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "* François Hesnault qualified 14th with a time of 1:05.850 in the first qualifying session. However, Ligier withdrew his entry in order for their #1 driver Andrea de Cesaris to start, after the Italian's Friday time was disallowed due to an empty on-board fire extinguisher in his JS23 and he could not post a quick time in the wet final session."
+    },
+    {
+      "session": "race",
+      "driver": "Martin Brundle",
+      "number": "3",
+      "code": "DSQ",
+      "reason": "Disqualified",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Stefan Bellof",
+      "number": "4",
+      "code": "DSQ",
+      "reason": "Disqualified",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "D",
+      "number": "3",
+      "driver_id": "brundle",
+      "driver_name": "Martin Brundle",
+      "constructor_id": "tyrrell",
+      "laps": "76",
+      "status": "Disqualified"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "baldi",
+      "driver_name": "Mauro Baldi",
+      "constructor_id": "spirit",
+      "laps": "61",
+      "status": "Engine"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "warwick",
+      "driver_name": "Derek Warwick",
+      "constructor_id": "renault",
+      "laps": "53",
+      "status": "Accident"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "surer",
+      "driver_name": "Marc Surer",
+      "constructor_id": "arrows",
+      "laps": "51",
+      "status": "Accident"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "cheever",
+      "driver_name": "Eddie Cheever",
+      "constructor_id": "alfa",
+      "laps": "51",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "senna",
+      "driver_name": "Ayrton Senna",
+      "constructor_id": "toleman",
+      "laps": "35",
+      "status": "Turbo"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "alboreto",
+      "driver_name": "Michele Alboreto",
+      "constructor_id": "ferrari",
+      "laps": "33",
+      "status": "Engine"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "cecotto",
+      "driver_name": "Johnny Cecotto",
+      "constructor_id": "toleman",
+      "laps": "22",
+      "status": "Turbo"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "patrese",
+      "driver_name": "Riccardo Patrese",
+      "constructor_id": "alfa",
+      "laps": "15",
+      "status": "Engine"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "piquet",
+      "driver_name": "Nelson Piquet",
+      "constructor_id": "brabham",
+      "laps": "11",
+      "status": "Turbo"
+    },
+    {
+      "position": "24",
+      "position_text": "D",
+      "number": "4",
+      "driver_id": "bellof",
+      "driver_name": "Stefan Bellof",
+      "constructor_id": "tyrrell",
+      "laps": "11",
+      "status": "Disqualified"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "manfred_winkelhock",
+      "driver_name": "Manfred Winkelhock",
+      "constructor_id": "ats",
+      "laps": "5",
+      "status": "Clutch"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "alliot",
+      "driver_name": "Philippe Alliot",
+      "constructor_id": "ram",
+      "laps": "4",
+      "status": "Electrical"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "DSQ",
+      "number": "3",
+      "driver": "Martin Brundle",
+      "constructor": "Tyrrell-Ford",
+      "laps": "76",
+      "status_text": "Disqualified"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Mauro Baldi",
+      "constructor": "Spirit-Hart",
+      "laps": "61",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Derek Warwick",
+      "constructor": "Renault",
+      "laps": "53",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Marc Surer",
+      "constructor": "Arrows-Ford",
+      "laps": "51",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Eddie Cheever",
+      "constructor": "Alfa Romeo",
+      "laps": "51",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Ayrton Senna",
+      "constructor": "Toleman-Hart",
+      "laps": "35",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Michele Alboreto",
+      "constructor": "Ferrari",
+      "laps": "33",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Johnny Cecotto",
+      "constructor": "Toleman-Hart",
+      "laps": "22",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Riccardo Patrese",
+      "constructor": "Alfa Romeo",
+      "laps": "15",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Nelson Piquet",
+      "constructor": "Brabham-BMW",
+      "laps": "11",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "DSQ",
+      "number": "4",
+      "driver": "Stefan Bellof",
+      "constructor": "Tyrrell-Ford",
+      "laps": "11",
+      "status_text": "Disqualified"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Manfred Winkelhock",
+      "constructor": "ATS-BMW",
+      "laps": "5",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Philippe Alliot",
+      "constructor": "RAM-Hart",
+      "laps": "4",
+      "status_text": "Electrical"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1984_French_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:17:01Z"
+}

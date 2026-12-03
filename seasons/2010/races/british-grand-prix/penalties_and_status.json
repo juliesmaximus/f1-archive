@@ -1,0 +1,87 @@
+{
+  "season": "2010",
+  "round": "10",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "alguersuari",
+      "driver_name": "Jaime Alguersuari",
+      "constructor_id": "toro_rosso",
+      "laps": "44",
+      "status": "Brakes"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "rosa",
+      "driver_name": "Pedro de la Rosa",
+      "constructor_id": "sauber",
+      "laps": "29",
+      "status": "Collision"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "kubica",
+      "driver_name": "Robert Kubica",
+      "constructor_id": "renault",
+      "laps": "19",
+      "status": "Driveshaft"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "grassi",
+      "driver_name": "Lucas di Grassi",
+      "constructor_id": "virgin",
+      "laps": "9",
+      "status": "Hydraulics"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "44",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Pedro de la Rosa",
+      "constructor": "BMW Sauber-Ferrari",
+      "laps": "29",
+      "status_text": "Rear wing"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Robert Kubica",
+      "constructor": "Renault",
+      "laps": "19",
+      "status_text": "Driveshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Lucas di Grassi",
+      "constructor": "Virgin-Cosworth",
+      "laps": "9",
+      "status_text": "Hydraulics"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2010_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:06:57Z"
+}

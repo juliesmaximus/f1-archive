@@ -1,0 +1,62 @@
+{
+  "season": "2014",
+  "round": "16",
+  "race_name": "Russian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Kevin Magnussen , Nico Hülkenberg and Max Chilton all received five-place grid penalties for changing their gearboxes."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 — Pastor Maldonado received a five-place grid penalty to complete the penalty he received for exceeding his quota of five engine components for the season at the Japanese Grand Prix . He then received a further five-place penalty after qualifying for a gearbox change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "kobayashi",
+      "driver_name": "Kamui Kobayashi",
+      "constructor_id": "caterham",
+      "laps": "21",
+      "status": "Brakes"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "chilton",
+      "driver_name": "Max Chilton",
+      "constructor_id": "marussia",
+      "laps": "9",
+      "status": "Suspension"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Caterham-Renault",
+      "laps": "21",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Max Chilton",
+      "constructor": "Marussia-Ferrari",
+      "laps": "9",
+      "status_text": "Suspension"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2014_Russian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:11:19Z"
+}

@@ -1,0 +1,155 @@
+{
+  "season": "1967",
+  "round": "8",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Tom Jones",
+      "number": "41",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "race",
+      "driver": "Eppie Wietzes",
+      "number": "5",
+      "code": "DSQ",
+      "reason": "Outside Assistance",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "clark",
+      "driver_name": "Jim Clark",
+      "constructor_id": "lotus-ford",
+      "laps": "69",
+      "status": "Ignition"
+    },
+    {
+      "position": "13",
+      "position_text": "D",
+      "number": "5",
+      "driver_id": "wietzes",
+      "driver_name": "Eppie Wietzes",
+      "constructor_id": "lotus-ford",
+      "laps": "69",
+      "status": "Disqualified"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "stewart",
+      "driver_name": "Jackie Stewart",
+      "constructor_id": "brm",
+      "laps": "65",
+      "status": "Throttle"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "pease",
+      "driver_name": "Al Pease",
+      "constructor_id": "eagle-climax",
+      "laps": "47",
+      "status": "Not classified"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "irwin",
+      "driver_name": "Chris Irwin",
+      "constructor_id": "brm",
+      "laps": "18",
+      "status": "Spun off"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "71",
+      "driver_id": "rindt",
+      "driver_name": "Jochen Rindt",
+      "constructor_id": "cooper-maserati",
+      "laps": "4",
+      "status": "Ignition"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Jim Clark",
+      "constructor": "Lotus-Ford",
+      "laps": "69",
+      "status_text": "Ignition"
+    },
+    {
+      "pos": "DSQ",
+      "number": "5",
+      "driver": "Eppie Wietzes",
+      "constructor": "Lotus-Ford",
+      "laps": "69",
+      "status_text": "Outside Assistance"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Jackie Stewart",
+      "constructor": "BRM",
+      "laps": "65",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "NC",
+      "number": "11",
+      "driver": "Al Pease",
+      "constructor": "Eagle-Climax",
+      "laps": "47",
+      "status_text": "+ 43 Laps"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Chris Irwin",
+      "constructor": "BRM",
+      "laps": "18",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "71",
+      "driver": "Jochen Rindt",
+      "constructor": "Cooper-Maserati",
+      "laps": "4",
+      "status_text": "Ignition"
+    },
+    {
+      "pos": "DNS",
+      "number": "14",
+      "driver": "Jo Siffert",
+      "constructor": "Cooper-Maserati",
+      "laps": "",
+      "status_text": "Ignition"
+    },
+    {
+      "pos": "DNQ",
+      "number": "41",
+      "driver": "Tom Jones",
+      "constructor": "Cooper-Climax",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1967_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:04:42Z"
+}

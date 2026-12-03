@@ -1,0 +1,587 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1972_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:07:45Z",
+  "wikidata_qid": "Q65370",
+  "infobox": {
+    "date": "September 24, 1972",
+    "pole_position": {
+      "drivers": [
+        "Peter Revson"
+      ],
+      "time": "1:13.6"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Jackie Stewart"
+      ],
+      "time": "1:15.7",
+      "lap": null,
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Jackie Stewart"
+        ],
+        "time": "1:15.7",
+        "lap": null
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "19",
+      "driver": "Peter Revson",
+      "constructor": "McLaren–Ford",
+      "time/gap": "1:13.6"
+    },
+    {
+      "pos": "2",
+      "no": "18",
+      "driver": "Denny Hulme",
+      "constructor": "McLaren–Ford",
+      "time/gap": "+0.3"
+    },
+    {
+      "pos": "3",
+      "no": "25",
+      "driver": "Ronnie Peterson",
+      "constructor": "March–Ford",
+      "time/gap": "+0.4"
+    },
+    {
+      "pos": "4",
+      "no": "5",
+      "driver": "Emerson Fittipaldi",
+      "constructor": "Lotus–Ford",
+      "time/gap": "+0.8"
+    },
+    {
+      "pos": "5",
+      "no": "1",
+      "driver": "Jackie Stewart",
+      "constructor": "Tyrrell–Ford",
+      "time/gap": "+0.8"
+    },
+    {
+      "pos": "6",
+      "no": "2",
+      "driver": "François Cevert",
+      "constructor": "Tyrrell–Ford",
+      "time/gap": "+0.9"
+    },
+    {
+      "pos": "7",
+      "no": "11",
+      "driver": "Clay Regazzoni",
+      "constructor": "Ferrari",
+      "time/gap": "+0.9"
+    },
+    {
+      "pos": "8",
+      "no": "10",
+      "driver": "Jacky Ickx",
+      "constructor": "Ferrari",
+      "time/gap": "+1.1"
+    },
+    {
+      "pos": "9",
+      "no": "8",
+      "driver": "Carlos Reutemann",
+      "constructor": "Brabham–Ford",
+      "time/gap": "+1.3"
+    },
+    {
+      "pos": "10",
+      "no": "4",
+      "driver": "Chris Amon",
+      "constructor": "Matra",
+      "time/gap": "+1.8"
+    },
+    {
+      "pos": "11",
+      "no": "9",
+      "driver": "Wilson Fittipaldi",
+      "constructor": "Brabham–Ford",
+      "time/gap": "+2.0"
+    },
+    {
+      "pos": "12",
+      "no": "16",
+      "driver": "Peter Gethin",
+      "constructor": "BRM",
+      "time/gap": "+2.1"
+    },
+    {
+      "pos": "13",
+      "no": "22",
+      "driver": "Tim Schenken",
+      "constructor": "Surtees–Ford",
+      "time/gap": "+2.1"
+    },
+    {
+      "pos": "14",
+      "no": "15",
+      "driver": "Howden Ganley",
+      "constructor": "BRM",
+      "time/gap": "+2.1"
+    },
+    {
+      "pos": "15",
+      "no": "23",
+      "driver": "Andrea de Adamich",
+      "constructor": "Surtees–Ford",
+      "time/gap": "+2.3"
+    },
+    {
+      "pos": "16",
+      "no": "6",
+      "driver": "Reine Wisell",
+      "constructor": "Lotus–Ford",
+      "time/gap": "+2.4"
+    },
+    {
+      "pos": "17",
+      "no": "7",
+      "driver": "Graham Hill",
+      "constructor": "Brabham–Ford",
+      "time/gap": "+2.6"
+    },
+    {
+      "pos": "18",
+      "no": "29",
+      "driver": "Carlos Pace",
+      "constructor": "March–Ford",
+      "time/gap": "+2.8"
+    },
+    {
+      "pos": "19",
+      "no": "26",
+      "driver": "Niki Lauda",
+      "constructor": "March–Ford",
+      "time/gap": "+3.2"
+    },
+    {
+      "pos": "20",
+      "no": "14",
+      "driver": "Jean-Pierre Beltoise",
+      "constructor": "BRM",
+      "time/gap": "+3.2"
+    },
+    {
+      "pos": "21",
+      "no": "28",
+      "driver": "Henri Pescarolo",
+      "constructor": "March–Ford",
+      "time/gap": "+3.4"
+    },
+    {
+      "pos": "22",
+      "no": "33",
+      "driver": "Skip Barber",
+      "constructor": "March–Ford",
+      "time/gap": "+3.5"
+    },
+    {
+      "pos": "23",
+      "no": "17",
+      "driver": "Bill Brack",
+      "constructor": "BRM",
+      "time/gap": "+4.3"
+    },
+    {
+      "pos": "24",
+      "no": "27",
+      "driver": "Mike Beuttler",
+      "constructor": "March–Ford",
+      "time/gap": "+4.8"
+    },
+    {
+      "pos": "25",
+      "no": "31",
+      "driver": "Derek Bell",
+      "constructor": "Tecno",
+      "time/gap": "+5.0"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "1",
+      "driver": "Jackie Stewart",
+      "constructor": "Tyrrell-Ford",
+      "laps": "80",
+      "time/retired": "1:43:16.9",
+      "grid": "5",
+      "points": "9"
+    },
+    {
+      "pos": "2",
+      "no": "19",
+      "driver": "Peter Revson",
+      "constructor": "McLaren-Ford",
+      "laps": "80",
+      "time/retired": "+ 48.2",
+      "grid": "1",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "18",
+      "driver": "Denny Hulme",
+      "constructor": "McLaren-Ford",
+      "laps": "80",
+      "time/retired": "+ 54.6",
+      "grid": "2",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "8",
+      "driver": "Carlos Reutemann",
+      "constructor": "Brabham-Ford",
+      "laps": "80",
+      "time/retired": "+ 1:00.7",
+      "grid": "9",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "11",
+      "driver": "Clay Regazzoni",
+      "constructor": "Ferrari",
+      "laps": "80",
+      "time/retired": "+ 1:07.0",
+      "grid": "7",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "4",
+      "driver": "Chris Amon",
+      "constructor": "Matra",
+      "laps": "79",
+      "time/retired": "+ 1 lap",
+      "grid": "10",
+      "points": "1"
+    },
+    {
+      "pos": "7",
+      "no": "22",
+      "driver": "Tim Schenken",
+      "constructor": "Surtees-Ford",
+      "laps": "79",
+      "time/retired": "+ 1 lap",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "7",
+      "driver": "Graham Hill",
+      "constructor": "Brabham-Ford",
+      "laps": "79",
+      "time/retired": "+ 1 lap",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "29",
+      "driver": "Carlos Pace",
+      "constructor": "March-Ford",
+      "laps": "78",
+      "time/retired": "Out of fuel",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "15",
+      "driver": "Howden Ganley",
+      "constructor": "BRM",
+      "laps": "78",
+      "time/retired": "+ 2 laps",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "5",
+      "driver": "Emerson Fittipaldi",
+      "constructor": "Lotus-Ford",
+      "laps": "78",
+      "time/retired": "+ 2 laps",
+      "grid": "4",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "10",
+      "driver": "Jacky Ickx",
+      "constructor": "Ferrari",
+      "laps": "76",
+      "time/retired": "+ 4 laps",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "28",
+      "driver": "Henri Pescarolo",
+      "constructor": "March-Ford",
+      "laps": "73",
+      "time/retired": "+ 7 laps",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "6",
+      "driver": "Reine Wisell",
+      "constructor": "Lotus-Ford",
+      "laps": "65",
+      "time/retired": "Engine",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "DSQ",
+      "no": "26",
+      "driver": "Niki Lauda",
+      "constructor": "March-Ford",
+      "laps": "64",
+      "time/retired": "Received outside assistance",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "DSQ",
+      "no": "25",
+      "driver": "Ronnie Peterson",
+      "constructor": "March-Ford",
+      "laps": "61",
+      "time/retired": "Push start after collision",
+      "grid": "3",
+      "points": ""
+    },
+    {
+      "pos": "NC",
+      "no": "27",
+      "driver": "Mike Beuttler",
+      "constructor": "March-Ford",
+      "laps": "59",
+      "time/retired": "+ 21 laps",
+      "grid": "24",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "2",
+      "driver": "François Cevert",
+      "constructor": "Tyrrell-Ford",
+      "laps": "51",
+      "time/retired": "Gearbox",
+      "grid": "6",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "16",
+      "driver": "Peter Gethin",
+      "constructor": "BRM",
+      "laps": "25",
+      "time/retired": "Suspension",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "NC",
+      "no": "33",
+      "driver": "Skip Barber",
+      "constructor": "March-Ford",
+      "laps": "24",
+      "time/retired": "+ 56 laps",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "14",
+      "driver": "Jean-Pierre Beltoise",
+      "constructor": "BRM",
+      "laps": "21",
+      "time/retired": "Oil leak",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "17",
+      "driver": "Bill Brack",
+      "constructor": "BRM",
+      "laps": "20",
+      "time/retired": "Spun off",
+      "grid": "23",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "9",
+      "driver": "Wilson Fittipaldi",
+      "constructor": "Brabham-Ford",
+      "laps": "5",
+      "time/retired": "Gearbox",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "23",
+      "driver": "Andrea de Adamich",
+      "constructor": "Surtees-Ford",
+      "laps": "2",
+      "time/retired": "Gearbox",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "DNS",
+      "no": "31",
+      "driver": "Derek Bell",
+      "constructor": "Tecno",
+      "laps": "",
+      "time/retired": "Practice accident",
+      "grid": "25",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "race",
+      "driver": "Niki Lauda",
+      "number": "26",
+      "code": "DSQ",
+      "reason": "Received outside assistance",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Ronnie Peterson",
+      "number": "25",
+      "code": "DSQ",
+      "reason": "Push start after collision",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Reine Wisell",
+      "constructor": "Lotus-Ford",
+      "laps": "65",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DSQ",
+      "number": "26",
+      "driver": "Niki Lauda",
+      "constructor": "March-Ford",
+      "laps": "64",
+      "status_text": "Received outside assistance"
+    },
+    {
+      "pos": "DSQ",
+      "number": "25",
+      "driver": "Ronnie Peterson",
+      "constructor": "March-Ford",
+      "laps": "61",
+      "status_text": "Push start after collision"
+    },
+    {
+      "pos": "NC",
+      "number": "27",
+      "driver": "Mike Beuttler",
+      "constructor": "March-Ford",
+      "laps": "59",
+      "status_text": "+ 21 laps"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "François Cevert",
+      "constructor": "Tyrrell-Ford",
+      "laps": "51",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Peter Gethin",
+      "constructor": "BRM",
+      "laps": "25",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "NC",
+      "number": "33",
+      "driver": "Skip Barber",
+      "constructor": "March-Ford",
+      "laps": "24",
+      "status_text": "+ 56 laps"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Jean-Pierre Beltoise",
+      "constructor": "BRM",
+      "laps": "21",
+      "status_text": "Oil leak"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Bill Brack",
+      "constructor": "BRM",
+      "laps": "20",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Wilson Fittipaldi",
+      "constructor": "Brabham-Ford",
+      "laps": "5",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Andrea de Adamich",
+      "constructor": "Surtees-Ford",
+      "laps": "2",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "DNS",
+      "number": "31",
+      "driver": "Derek Bell",
+      "constructor": "Tecno",
+      "laps": "",
+      "status_text": "Practice accident"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [],
+    "race": []
+  }
+}

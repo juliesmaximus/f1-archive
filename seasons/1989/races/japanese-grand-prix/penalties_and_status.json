@@ -1,0 +1,421 @@
+{
+  "season": "1989",
+  "round": "15",
+  "race_name": "Japanese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Ayrton Senna originally finished 1st, but was disqualified for rejoining the track illegally following his collision with Alain Prost ."
+    },
+    {
+      "session": "race",
+      "driver": "Ayrton Senna",
+      "number": "1",
+      "code": "DSQ",
+      "reason": "Rejoined Track Illegally",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "11",
+      "position_text": "D",
+      "number": "1",
+      "driver_id": "senna",
+      "driver_name": "Ayrton Senna",
+      "constructor_id": "mclaren",
+      "laps": "53",
+      "status": "Disqualified"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "prost",
+      "driver_name": "Alain Prost",
+      "constructor_id": "mclaren",
+      "laps": "46",
+      "status": "Collision"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "modena",
+      "driver_name": "Stefano Modena",
+      "constructor_id": "brabham",
+      "laps": "46",
+      "status": "Engine"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "mansell",
+      "driver_name": "Nigel Mansell",
+      "constructor_id": "ferrari",
+      "laps": "43",
+      "status": "Engine"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "satoru_nakajima",
+      "driver_name": "Satoru Nakajima",
+      "constructor_id": "team_lotus",
+      "laps": "41",
+      "status": "Engine"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "alesi",
+      "driver_name": "Jean Alesi",
+      "constructor_id": "tyrrell",
+      "laps": "37",
+      "status": "Gearbox"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "alliot",
+      "driver_name": "Philippe Alliot",
+      "constructor_id": "larrousse",
+      "laps": "36",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "berger",
+      "driver_name": "Gerhard Berger",
+      "constructor_id": "ferrari",
+      "laps": "34",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "pirro",
+      "driver_name": "Emanuele Pirro",
+      "constructor_id": "benetton",
+      "laps": "33",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "grouillard",
+      "driver_name": "Olivier Grouillard",
+      "constructor_id": "ligier",
+      "laps": "31",
+      "status": "Engine"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "capelli",
+      "driver_name": "Ivan Capelli",
+      "constructor_id": "march",
+      "laps": "27",
+      "status": "Suspension"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "larini",
+      "driver_name": "Nicola Larini",
+      "constructor_id": "osella",
+      "laps": "21",
+      "status": "Brakes"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "palmer",
+      "driver_name": "Jonathan Palmer",
+      "constructor_id": "tyrrell",
+      "laps": "20",
+      "status": "Fuel leak"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "34",
+      "driver_id": "schneider",
+      "driver_name": "Bernd Schneider",
+      "constructor_id": "zakspeed",
+      "laps": "1",
+      "status": "Gearbox"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "sala",
+      "driver_name": "Luis Pérez-Sala",
+      "constructor_id": "minardi",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "barilla",
+      "driver_name": "Paolo Barilla",
+      "constructor_id": "minardi",
+      "laps": "0",
+      "status": "Clutch"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Alain Prost",
+      "constructor": "McLaren-Honda",
+      "laps": "47",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Stefano Modena",
+      "constructor": "Brabham-Judd",
+      "laps": "46",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Nigel Mansell",
+      "constructor": "Ferrari",
+      "laps": "43",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Satoru Nakajima",
+      "constructor": "Lotus-Judd",
+      "laps": "41",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Jean Alesi",
+      "constructor": "Tyrrell-Ford",
+      "laps": "37",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Philippe Alliot",
+      "constructor": "Lola-Lamborghini",
+      "laps": "36",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Gerhard Berger",
+      "constructor": "Ferrari",
+      "laps": "34",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Emanuele Pirro",
+      "constructor": "Benetton-Ford",
+      "laps": "33",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Olivier Grouillard",
+      "constructor": "Ligier-Ford",
+      "laps": "31",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Ivan Capelli",
+      "constructor": "March-Judd",
+      "laps": "27",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Nicola Larini",
+      "constructor": "Osella-Ford",
+      "laps": "21",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Jonathan Palmer",
+      "constructor": "Tyrrell-Ford",
+      "laps": "20",
+      "status_text": "Fuel Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "34",
+      "driver": "Bernd Schneider",
+      "constructor": "Zakspeed-Yamaha",
+      "laps": "1",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Luis Pérez-Sala",
+      "constructor": "Minardi-Ford",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Paolo Barilla",
+      "constructor": "Minardi-Ford",
+      "laps": "0",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "DSQ",
+      "number": "1",
+      "driver": "Ayrton Senna",
+      "constructor": "McLaren-Honda",
+      "laps": "53",
+      "status_text": "Rejoined Track Illegally"
+    },
+    {
+      "pos": "DNQ",
+      "number": "25",
+      "driver": "René Arnoux",
+      "constructor": "Ligier–Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "29",
+      "driver": "Michele Alboreto",
+      "constructor": "Lola–Lamborghini",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "38",
+      "driver": "Pierre-Henri Raphanel",
+      "constructor": "Rial–Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "39",
+      "driver": "Bertrand Gachot",
+      "constructor": "Rial–Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "18",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Osella–Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "31",
+      "driver": "Roberto Moreno",
+      "constructor": "Coloni–Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "36",
+      "driver": "Stefan Johansson",
+      "constructor": "Onyx–Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "35",
+      "driver": "Aguri Suzuki",
+      "constructor": "Zakspeed–Yamaha",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "33",
+      "driver": "Oscar Larrauri",
+      "constructor": "EuroBrun–Judd",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "37",
+      "driver": "JJ Lehto",
+      "constructor": "Onyx–Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "40",
+      "driver": "Gabriele Tarquini",
+      "constructor": "AGS–Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "41",
+      "driver": "Yannick Dalmas",
+      "constructor": "AGS–Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNPQ",
+      "number": "32",
+      "driver": "Enrico Bertaggia",
+      "constructor": "Coloni–Ford",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1989_Japanese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:21:01Z"
+}

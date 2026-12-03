@@ -1,0 +1,131 @@
+{
+  "season": "2012",
+  "round": "14",
+  "race_name": "Singapore Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Bruno Senna and Pedro de la Rosa received five-place grid penalties for unscheduled gearbox changes."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Mark Webber originally finished in tenth place, but had twenty seconds added to his time after he cut a corner in order to pass Kamui Kobayashi."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 — Charles Pic had twenty seconds added to his race time after he was spotted overtaking another car while red flags were being shown in the final free practice session."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "19",
+      "driver_id": "bruno_senna",
+      "driver_name": "Bruno Senna",
+      "constructor_id": "williams",
+      "laps": "57",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "vergne",
+      "driver_name": "Jean-Éric Vergne",
+      "constructor_id": "toro_rosso",
+      "laps": "38",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "michael_schumacher",
+      "driver_name": "Michael Schumacher",
+      "constructor_id": "mercedes",
+      "laps": "38",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "williams",
+      "laps": "36",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "karthikeyan",
+      "driver_name": "Narain Karthikeyan",
+      "constructor_id": "hrt",
+      "laps": "30",
+      "status": "Accident"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mclaren",
+      "laps": "22",
+      "status": "Gearbox"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Jean-Éric Vergne",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "38",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Michael Schumacher",
+      "constructor": "Mercedes",
+      "laps": "38",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Pastor Maldonado",
+      "constructor": "Williams-Renault",
+      "laps": "36",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Narain Karthikeyan",
+      "constructor": "HRT-Cosworth",
+      "laps": "30",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "22",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2012_Singapore_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:09:28Z"
+}

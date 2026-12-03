@@ -1,0 +1,313 @@
+{
+  "season": "1983",
+  "round": "10",
+  "race_name": "German Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Kenny Acheson",
+      "number": "17",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Corrado Fabi",
+      "number": "31",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Manfred Winkelhock",
+      "number": "9",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "race",
+      "driver": "Niki Lauda",
+      "number": "8",
+      "code": "DSQ",
+      "reason": "Reversed in pits",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "13",
+      "number": "5",
+      "driver_id": "piquet",
+      "driver_name": "Nelson Piquet",
+      "constructor_id": "brabham",
+      "laps": "42",
+      "status": "Heat shield fire"
+    },
+    {
+      "position": "14",
+      "position_text": "D",
+      "number": "8",
+      "driver_id": "lauda",
+      "driver_name": "Niki Lauda",
+      "constructor_id": "mclaren",
+      "laps": "44",
+      "status": "Disqualified"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "cheever",
+      "driver_name": "Eddie Cheever",
+      "constructor_id": "renault",
+      "laps": "38",
+      "status": "Fuel system"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "ghinzani",
+      "driver_name": "Piercarlo Ghinzani",
+      "constructor_id": "osella",
+      "laps": "34",
+      "status": "Oil leak"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "boesel",
+      "driver_name": "Raul Boesel",
+      "constructor_id": "ligier",
+      "laps": "27",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "baldi",
+      "driver_name": "Mauro Baldi",
+      "constructor_id": "alfa",
+      "laps": "24",
+      "status": "Turbo"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "36",
+      "driver_id": "giacomelli",
+      "driver_name": "Bruno Giacomelli",
+      "constructor_id": "toleman",
+      "laps": "19",
+      "status": "Turbo"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "35",
+      "driver_id": "warwick",
+      "driver_name": "Derek Warwick",
+      "constructor_id": "toleman",
+      "laps": "17",
+      "status": "Engine"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "40",
+      "driver_id": "johansson",
+      "driver_name": "Stefan Johansson",
+      "constructor_id": "spirit",
+      "laps": "11",
+      "status": "Engine"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "tambay",
+      "driver_name": "Patrick Tambay",
+      "constructor_id": "ferrari",
+      "laps": "11",
+      "status": "Engine"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "angelis",
+      "driver_name": "Elio de Angelis",
+      "constructor_id": "team_lotus",
+      "laps": "10",
+      "status": "Engine"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "alboreto",
+      "driver_name": "Michele Alboreto",
+      "constructor_id": "tyrrell",
+      "laps": "4",
+      "status": "Fuel pump"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "mansell",
+      "driver_name": "Nigel Mansell",
+      "constructor_id": "team_lotus",
+      "laps": "1",
+      "status": "Engine"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "guerrero",
+      "driver_name": "Roberto Guerrero",
+      "constructor_id": "theodore",
+      "laps": "0",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "DSQ",
+      "number": "8",
+      "driver": "Niki Lauda",
+      "constructor": "McLaren-Ford",
+      "laps": "44",
+      "status_text": "Reversed in pits"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Eddie Cheever",
+      "constructor": "Renault",
+      "laps": "38",
+      "status_text": "Fuel system"
+    },
+    {
+      "pos": "RET",
+      "number": "32",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Osella-Alfa Romeo",
+      "laps": "34",
+      "status_text": "Oil leak"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Raul Boesel",
+      "constructor": "Ligier-Ford",
+      "laps": "27",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Mauro Baldi",
+      "constructor": "Alfa Romeo",
+      "laps": "24",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "36",
+      "driver": "Bruno Giacomelli",
+      "constructor": "Toleman-Hart",
+      "laps": "19",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "35",
+      "driver": "Derek Warwick",
+      "constructor": "Toleman-Hart",
+      "laps": "17",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "40",
+      "driver": "Stefan Johansson",
+      "constructor": "Spirit-Honda",
+      "laps": "11",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Patrick Tambay",
+      "constructor": "Ferrari",
+      "laps": "11",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Elio de Angelis",
+      "constructor": "Lotus-Renault",
+      "laps": "10",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Michele Alboreto",
+      "constructor": "Tyrrell-Ford",
+      "laps": "4",
+      "status_text": "Fuel pump"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Nigel Mansell",
+      "constructor": "Lotus-Renault",
+      "laps": "1",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Roberto Guerrero",
+      "constructor": "Theodore-Ford",
+      "laps": "0",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNQ",
+      "number": "17",
+      "driver": "Kenny Acheson",
+      "constructor": "RAM-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "31",
+      "driver": "Corrado Fabi",
+      "constructor": "Osella-Alfa Romeo",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "9",
+      "driver": "Manfred Winkelhock",
+      "constructor": "ATS-BMW",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1983_German_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:16:14Z"
+}

@@ -1,0 +1,105 @@
+{
+  "season": "2005",
+  "round": "1",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Michael Schumacher and Takuma Sato did not get time in Q2 after, having already received a 10-place grid penalty for an engine change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Felipe Massa did not get a time in Q2 with no time in the first session, there was no point setting one in the second."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^6 – Michael Schumacher and Takuma Sato received a 10-place grid penalty for engine changes."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "bar",
+      "laps": "56",
+      "status": "+1 Lap"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "sato",
+      "driver_name": "Takuma Sato",
+      "constructor_id": "bar",
+      "laps": "55",
+      "status": "+2 Laps"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "michael_schumacher",
+      "driver_name": "Michael Schumacher",
+      "constructor_id": "ferrari",
+      "laps": "42",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "heidfeld",
+      "driver_name": "Nick Heidfeld",
+      "constructor_id": "williams",
+      "laps": "42",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "albers",
+      "driver_name": "Christijan Albers",
+      "constructor_id": "minardi",
+      "laps": "16",
+      "status": "Gearbox"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "laps": "42",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Nick Heidfeld",
+      "constructor": "Williams-BMW",
+      "laps": "42",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Christijan Albers",
+      "constructor": "Minardi-Cosworth",
+      "laps": "16",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2005_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:02:09Z"
+}

@@ -1,0 +1,62 @@
+{
+  "season": "2014",
+  "round": "5",
+  "race_name": "Spanish Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Sebastian Vettel was given a five place grid penalty for an unscheduled gearbox change after qualifying."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Jean-Éric Vergne was given a ten place grid penalty for an unsafe pit lane release in the second practice session."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "kobayashi",
+      "driver_name": "Kamui Kobayashi",
+      "constructor_id": "caterham",
+      "laps": "34",
+      "status": "Brakes"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "vergne",
+      "driver_name": "Jean-Éric Vergne",
+      "constructor_id": "toro_rosso",
+      "laps": "24",
+      "status": "Exhaust"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Caterham-Renault",
+      "laps": "34",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Jean-Éric Vergne",
+      "constructor": "Toro Rosso-Renault",
+      "laps": "24",
+      "status_text": "Exhaust"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2014_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:11:25Z"
+}

@@ -1,0 +1,103 @@
+{
+  "season": "2017",
+  "round": "7",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Pascal Wehrlein penalised five grid places for an unscheduled gearbox change and required to start from the pit lane for changing to a new specification of rear wing assembly."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "66",
+      "status": "Power Unit"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "kvyat",
+      "driver_name": "Daniil Kvyat",
+      "constructor_id": "toro_rosso",
+      "laps": "54",
+      "status": "Power Unit"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "red_bull",
+      "laps": "10",
+      "status": "Electrical"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "toro_rosso",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Daniil Kvyat",
+      "constructor": "Toro Rosso",
+      "laps": "54",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Max Verstappen",
+      "constructor": "Red Bull Racing-TAG Heuer",
+      "laps": "10",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Felipe Massa",
+      "constructor": "Williams-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Toro Rosso",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2017_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:13:57Z"
+}

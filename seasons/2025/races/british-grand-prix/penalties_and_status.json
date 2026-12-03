@@ -1,0 +1,136 @@
+{
+  "season": "2025",
+  "round": "12",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Kimi Antonelli received a three-place grid penalty for causing a collision with Max Verstappen at the preceding Austrian Grand Prix ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Oliver Bearman received a ten-place grid penalty for a red flag infringement during the third free practice session."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Franco Colapinto qualified 20th, but was required to start the race from the pit lane for exceeding his quota of power unit elements and replacing them under parc fermé conditions."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Franco Colapinto did not start the race due to a gearbox issue. He was required to start from the pit lane."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "red_bull",
+      "laps": "51",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "antonelli",
+      "driver_name": "Andrea Kimi Antonelli",
+      "constructor_id": "mercedes",
+      "laps": "23",
+      "status": "Retired"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "hadjar",
+      "driver_name": "Isack Hadjar",
+      "constructor_id": "rb",
+      "laps": "17",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "bortoleto",
+      "driver_name": "Gabriel Bortoleto",
+      "constructor_id": "sauber",
+      "laps": "3",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "lawson",
+      "driver_name": "Liam Lawson",
+      "constructor_id": "rb",
+      "laps": "0",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "43",
+      "driver_id": "colapinto",
+      "driver_name": "Franco Colapinto",
+      "constructor_id": "alpine",
+      "laps": "0",
+      "status": "Did not start"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Kimi Antonelli",
+      "constructor": "Mercedes",
+      "laps": "23",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Isack Hadjar",
+      "constructor": "Racing Bulls-Honda RBPT",
+      "laps": "17",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Gabriel Bortoleto",
+      "constructor": "Kick Sauber-Ferrari",
+      "laps": "3",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Liam Lawson",
+      "constructor": "Racing Bulls-Honda RBPT",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DNS",
+      "number": "43",
+      "driver": "Franco Colapinto",
+      "constructor": "Alpine-Renault",
+      "laps": "0",
+      "status_text": "Transmission"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2025_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:22:39Z"
+}

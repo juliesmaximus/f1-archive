@@ -1,0 +1,82 @@
+{
+  "season": "2013",
+  "round": "8",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Paul di Resta was excluded from qualifying and sent to the back of the grid because he and his car were found to be under the minimum weight limit of 640 kg (1,410 lb) ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 — Giedo van der Garde was imposed a five-place grid penalty for causing an accident with Nico Hülkenberg at the preceding Canadian Grand Prix . He later incurred a second five-place grid penalty because the Caterham team had changed his gearbox ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "19",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "lotus_f1",
+      "laps": "51",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "20",
+      "number": "6",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "mclaren",
+      "laps": "46",
+      "status": "Wheel"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "vettel",
+      "driver_name": "Sebastian Vettel",
+      "constructor_id": "red_bull",
+      "laps": "41",
+      "status": "Gearbox"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "vergne",
+      "driver_name": "Jean-Éric Vergne",
+      "constructor_id": "toro_rosso",
+      "laps": "35",
+      "status": "Tyre"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull-Renault",
+      "laps": "41",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Jean-Éric Vergne",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "35",
+      "status_text": "Puncture Damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2013_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:09:52Z"
+}

@@ -1,0 +1,227 @@
+{
+  "season": "2006",
+  "round": "12",
+  "race_name": "German Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Jarno Trulli , Christijan Albers and Sakon Yamamoto received a 10-place grid penalty for engine changes."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Sakon Yamamoto started the race from the pit lane after changing the chassis of his Super Aguri after qualifying."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Christijan Albers and Tiago Monteiro originally finished 13th and 14th respectively were disqualified for having illegally flexing rear wings."
+    },
+    {
+      "session": "race",
+      "driver": "Christijan Albers",
+      "number": "19",
+      "code": "DSQ",
+      "reason": "Illegal rear wing (+1 lap)",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Tiago Monteiro",
+      "number": "18",
+      "code": "DSQ",
+      "reason": "Illegal rear wing (+2 laps)",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "williams",
+      "laps": "59",
+      "status": "Water leak"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "sato",
+      "driver_name": "Takuma Sato",
+      "constructor_id": "super_aguri",
+      "laps": "38",
+      "status": "Gearbox"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "villeneuve",
+      "driver_name": "Jacques Villeneuve",
+      "constructor_id": "bmw_sauber",
+      "laps": "30",
+      "status": "Accident"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "constructor_id": "honda",
+      "laps": "18",
+      "status": "Engine"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "heidfeld",
+      "driver_name": "Nick Heidfeld",
+      "constructor_id": "bmw_sauber",
+      "laps": "9",
+      "status": "Brakes"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "rosa",
+      "driver_name": "Pedro de la Rosa",
+      "constructor_id": "mclaren",
+      "laps": "2",
+      "status": "Fuel pump"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "yamamoto",
+      "driver_name": "Sakon Yamamoto",
+      "constructor_id": "super_aguri",
+      "laps": "1",
+      "status": "Driveshaft"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "rosberg",
+      "driver_name": "Nico Rosberg",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Accident"
+    },
+    {
+      "position": "21",
+      "position_text": "D",
+      "number": "19",
+      "driver_id": "albers",
+      "driver_name": "Christijan Albers",
+      "constructor_id": "mf1",
+      "laps": "66",
+      "status": "Disqualified"
+    },
+    {
+      "position": "22",
+      "position_text": "D",
+      "number": "18",
+      "driver_id": "monteiro",
+      "driver_name": "Tiago Monteiro",
+      "constructor_id": "mf1",
+      "laps": "66",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Mark Webber",
+      "constructor": "Williams-Cosworth",
+      "laps": "59",
+      "status_text": "Water Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Takuma Sato",
+      "constructor": "Super Aguri-Honda",
+      "laps": "38",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BMW Sauber",
+      "laps": "30",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Rubens Barrichello",
+      "constructor": "Honda",
+      "laps": "18",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Nick Heidfeld",
+      "constructor": "BMW Sauber",
+      "laps": "9",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Pedro de la Rosa",
+      "constructor": "McLaren-Mercedes",
+      "laps": "2",
+      "status_text": "Fuel Pump"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Sakon Yamamoto",
+      "constructor": "Super Aguri-Honda",
+      "laps": "1",
+      "status_text": "Driveshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Nico Rosberg",
+      "constructor": "Williams-Cosworth",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DSQ",
+      "number": "19",
+      "driver": "Christijan Albers",
+      "constructor": "MF1-Toyota",
+      "laps": "66",
+      "status_text": "Illegal rear wing (+1 lap)"
+    },
+    {
+      "pos": "DSQ",
+      "number": "18",
+      "driver": "Tiago Monteiro",
+      "constructor": "MF1-Toyota",
+      "laps": "65",
+      "status_text": "Illegal rear wing (+2 laps)"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2006_German_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:03:32Z"
+}

@@ -1,0 +1,380 @@
+{
+  "season": "1952",
+  "round": "6",
+  "race_name": "German Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Felice Bonetto",
+      "number": "105",
+      "code": "DSQ",
+      "reason": "Push start",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "107",
+      "driver_id": "manzon",
+      "driver_name": "Robert Manzon",
+      "constructor_id": "gordini",
+      "laps": "8",
+      "status": "Accident"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "123",
+      "driver_id": "heeks",
+      "driver_name": "Willi Heeks",
+      "constructor_id": "afm",
+      "laps": "7",
+      "status": "Retired"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "120",
+      "driver_id": "gaze",
+      "driver_name": "Tony Gaze",
+      "constructor_id": "hwm",
+      "laps": "6",
+      "status": "Gearbox"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "126",
+      "driver_id": "brudes",
+      "driver_name": "Adolf Brudes",
+      "constructor_id": "veritas",
+      "laps": "5",
+      "status": "Engine"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "110",
+      "driver_id": "balsa",
+      "driver_name": "Marcel Balsa",
+      "constructor_id": "bmw",
+      "laps": "5",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "130",
+      "driver_id": "bechem",
+      "driver_name": "Günther Bechem",
+      "constructor_id": "bmw",
+      "laps": "5",
+      "status": "Ignition"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "116",
+      "driver_id": "cantoni",
+      "driver_name": "Eitel Cantoni",
+      "constructor_id": "maserati",
+      "laps": "4",
+      "status": "Axle"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "136",
+      "driver_id": "krause",
+      "driver_name": "Rudolf Krause",
+      "constructor_id": "bmw",
+      "laps": "3",
+      "status": "Retired"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "118",
+      "driver_id": "schoeller",
+      "driver_name": "Rudolf Schoeller",
+      "constructor_id": "ferrari",
+      "laps": "3",
+      "status": "Suspension"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "114",
+      "driver_id": "aston",
+      "driver_name": "Bill Aston",
+      "constructor_id": "butterworth",
+      "laps": "2",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "109",
+      "driver_id": "trintignant",
+      "driver_name": "Maurice Trintignant",
+      "constructor_id": "gordini",
+      "laps": "1",
+      "status": "Accident"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "127",
+      "driver_id": "pietsch",
+      "driver_name": "Paul Pietsch",
+      "constructor_id": "veritas",
+      "laps": "1",
+      "status": "Gearbox"
+    },
+    {
+      "position": "25",
+      "position_text": "D",
+      "number": "105",
+      "driver_id": "bonetto",
+      "driver_name": "Felice Bonetto",
+      "constructor_id": "maserati",
+      "laps": "1",
+      "status": "Disqualified"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "112",
+      "driver_id": "frere",
+      "driver_name": "Paul Frère",
+      "constructor_id": "hwm",
+      "laps": "1",
+      "status": "Gearbox"
+    },
+    {
+      "position": "27",
+      "position_text": "R",
+      "number": "122",
+      "driver_id": "helfrich",
+      "driver_name": "Theo Helfrich",
+      "constructor_id": "veritas",
+      "laps": "1",
+      "status": "Retired"
+    },
+    {
+      "position": "28",
+      "position_text": "R",
+      "number": "129",
+      "driver_id": "peters",
+      "driver_name": "Josef Peters",
+      "constructor_id": "veritas",
+      "laps": "1",
+      "status": "Retired"
+    },
+    {
+      "position": "29",
+      "position_text": "R",
+      "number": "104",
+      "driver_id": "carini",
+      "driver_name": "Piero Carini",
+      "constructor_id": "ferrari",
+      "laps": "1",
+      "status": "Brakes"
+    },
+    {
+      "position": "30",
+      "position_text": "R",
+      "number": "115",
+      "driver_id": "bianco",
+      "driver_name": "Gino Bianco",
+      "constructor_id": "maserati",
+      "laps": "0",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "107",
+      "driver": "Robert Manzon",
+      "constructor": "Gordini",
+      "laps": "8",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "123",
+      "driver": "Willi Heeks",
+      "constructor": "AFM-BMW",
+      "laps": "7",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "120",
+      "driver": "Tony Gaze",
+      "constructor": "HWM-Alta",
+      "laps": "6",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "126",
+      "driver": "Adolf Brudes",
+      "constructor": "Veritas-BMW",
+      "laps": "5",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "110",
+      "driver": "Marcel Balsa",
+      "constructor": "Balsa-BMW",
+      "laps": "5",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "130",
+      "driver": "Günther Bechem",
+      "constructor": "Nacke-BMW",
+      "laps": "5",
+      "status_text": "Ignition"
+    },
+    {
+      "pos": "RET",
+      "number": "116",
+      "driver": "Eitel Cantoni",
+      "constructor": "Maserati",
+      "laps": "4",
+      "status_text": "Axle"
+    },
+    {
+      "pos": "RET",
+      "number": "136",
+      "driver": "Rudolf Krause",
+      "constructor": "Reif-BMW",
+      "laps": "3",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "118",
+      "driver": "Rudolf Schoeller",
+      "constructor": "Ferrari",
+      "laps": "3",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "114",
+      "driver": "Bill Aston",
+      "constructor": "Aston Butterworth",
+      "laps": "2",
+      "status_text": "Oil pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "109",
+      "driver": "Maurice Trintignant",
+      "constructor": "Gordini",
+      "laps": "1",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "127",
+      "driver": "Paul Pietsch",
+      "constructor": "Veritas",
+      "laps": "1",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "DSQ",
+      "number": "105",
+      "driver": "Felice Bonetto",
+      "constructor": "Maserati",
+      "laps": "1",
+      "status_text": "Push start"
+    },
+    {
+      "pos": "RET",
+      "number": "112",
+      "driver": "Paul Frère",
+      "constructor": "HWM-Alta",
+      "laps": "1",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "122",
+      "driver": "Theo Helfrich",
+      "constructor": "Veritas-BMW",
+      "laps": "1",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "129",
+      "driver": "Josef Peters",
+      "constructor": "Veritas-BMW",
+      "laps": "1",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "104",
+      "driver": "Piero Carini",
+      "constructor": "Ferrari",
+      "laps": "1",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "115",
+      "driver": "Gino Bianco",
+      "constructor": "Maserati",
+      "laps": "0",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNS",
+      "number": "133",
+      "driver": "Willi Krakau",
+      "constructor": "AFM-BMW",
+      "laps": "0",
+      "status_text": "Non starter"
+    },
+    {
+      "pos": "DNS",
+      "number": "131",
+      "driver": "Ludwig Fischer",
+      "constructor": "AFM-BMW",
+      "laps": "0",
+      "status_text": "Non starter"
+    },
+    {
+      "pos": "DNS",
+      "number": "134",
+      "driver": "Harry Merkel",
+      "constructor": "Krakau-BMW",
+      "laps": "0",
+      "status_text": "Non starter"
+    },
+    {
+      "pos": "DNS",
+      "number": "111",
+      "driver": "Peter Collins",
+      "constructor": "HWM-Alta",
+      "laps": "0",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1952_German_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:58:54Z"
+}

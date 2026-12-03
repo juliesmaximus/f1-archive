@@ -1,0 +1,146 @@
+{
+  "season": "2018",
+  "round": "10",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Sergey Sirotkin was required to start from the pit lane after changing his rear wing."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Lance Stroll failed to set a lap time during qualifying. He was allowed to race at the stewards' discretion. He was required to start from the pit lane after changing his rear wing."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Brendon Hartley did not take part in qualifying after crashing in FP3. He was allowed to race at the stewards' discretion. He was required to start from the pit lane after changing his chassis."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"Formula 1 2018 Rolex British Grand Prix – Qualifying\" . Formula1.com . Formula One World Championship Limited. 7 July 2018 . Retrieved 7 July 2018 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Pierre Gasly originally finished 10th, but received a 5-second penalty for causing a collision with Sergio Pérez ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"Formula 1 2018 Rolex British Grand Prix – Race Result\" . Formula1.com . Formula One World Championship Limited. 8 July 2018 . Retrieved 8 July 2018 ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "red_bull",
+      "laps": "46",
+      "status": "Brakes"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "haas",
+      "laps": "37",
+      "status": "Collision"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "renault",
+      "laps": "37",
+      "status": "Collision"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "ericsson",
+      "driver_name": "Marcus Ericsson",
+      "constructor_id": "sauber",
+      "laps": "31",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "sauber",
+      "laps": "18",
+      "status": "Tyre"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "brendon_hartley",
+      "driver_name": "Brendon Hartley",
+      "constructor_id": "toro_rosso",
+      "laps": "1",
+      "status": "Power Unit"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Haas-Ferrari",
+      "laps": "37",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Renault",
+      "laps": "37",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Marcus Ericsson",
+      "constructor": "Sauber-Ferrari",
+      "laps": "31",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Charles Leclerc",
+      "constructor": "Sauber-Ferrari",
+      "laps": "18",
+      "status_text": "Wheel"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Brendon Hartley",
+      "constructor": "Scuderia Toro Rosso-Honda",
+      "laps": "1",
+      "status_text": "PU connector"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2018_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:14:55Z"
+}

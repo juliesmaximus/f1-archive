@@ -1,0 +1,105 @@
+{
+  "season": "2024",
+  "round": "14",
+  "race_name": "Belgian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Max Verstappen received a ten-place grid penalty for exceeding his quota of internal combustion engine components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Yuki Tsunoda was required to start the race from the back of the grid for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Zhou Guanyu received a three-place grid penalty for impeding Max Verstappen in Q1. He gained a position as per Yuki Tsunoda's penalty."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"Formula 1 Rolex Belgian Grand Prix 2024 – Qualifying\" . Formula 1 . 27 July 2024 . Retrieved 26 July 2024 ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "1 2 3 4 5 \"Formula 1 Rolex Belgian Grand Prix 2024 – Starting Grid\" . Formula 1 . 26 July 2024 . Retrieved 26 July 2024 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – George Russell finished first, but was disqualified as his car was found to be underweight."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 3 4 5 \"Formula 1 Rolex Belgian Grand Prix 2024 – Starting Grid\" . Formula 1 . 26 July 2024 . Retrieved 26 July 2024 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"Formula 1 Rolex Belgian Grand Prix 2024 – Race Result\" . Formula 1 . 28 July 2024 . Retrieved 28 July 2024 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 \"Formula 1 Rolex Belgian Grand Prix 2024 – Fastest Laps\" . Formula 1 . 28 July 2024 . Retrieved 28 July 2024 ."
+    },
+    {
+      "session": "race",
+      "driver": "George Russell",
+      "number": "63",
+      "code": "DSQ",
+      "reason": "Underweight car",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "zhou",
+      "driver_name": "Guanyu Zhou",
+      "constructor_id": "sauber",
+      "laps": "5",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "20",
+      "number": "63",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "constructor_id": "mercedes",
+      "laps": "44",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Zhou Guanyu",
+      "constructor": "Kick Sauber-Ferrari",
+      "laps": "5",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "DSQ",
+      "number": "63",
+      "driver": "George Russell",
+      "constructor": "Mercedes",
+      "laps": "44",
+      "status_text": "Underweight car"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2024_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:21:26Z"
+}

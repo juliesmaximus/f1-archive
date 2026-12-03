@@ -1,0 +1,75 @@
+{
+  "season": "2013",
+  "round": "15",
+  "race_name": "Japanese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "Notes: ^1 — Adrian Sutil received a five-place grid penalty for a gearbox change. However, he chose to be demoted two-five places for causing a deliberate accident at the previous race . ^2 — Charles Pic and Jules Bianchi received ten-place grid penalties for receiving three reprimands over the season. However, due to Sutil's grid penalty Pic and Bianchi were promoted to 20th and 21st respectively."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mercedes",
+      "laps": "7",
+      "status": "Puncture"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "garde",
+      "driver_name": "Giedo van der Garde",
+      "constructor_id": "caterham",
+      "laps": "0",
+      "status": "Accident"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "jules_bianchi",
+      "driver_name": "Jules Bianchi",
+      "constructor_id": "marussia",
+      "laps": "0",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Lewis Hamilton",
+      "constructor": "Mercedes",
+      "laps": "7",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Giedo van der Garde",
+      "constructor": "Caterham-Renault",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Jules Bianchi",
+      "constructor": "Marussia-Cosworth",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2013_Japanese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:10:14Z"
+}

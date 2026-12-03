@@ -1,0 +1,162 @@
+{
+  "season": "2016",
+  "round": "6",
+  "race_name": "Monaco Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Kimi Räikkönen received a five-place grid penalty for an unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Felipe Nasr and Max Verstappen failed to set a time within 107% of the fastest lap during Q1. They had to apply to the stewards for permission to start the race. Both opted to start the race from the pit lane. Verstappen started in front, as he had set a time in qualifying, ahead of Nasr, who did not set a time."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Valtteri Bottas originally finished 11th, but received a ten-second time penalty after the race for causing a collision with Esteban Gutiérrez ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Pascal Wehrlein received a ten-second time penalty for ignoring blue flags, and another ten-second time penalty for speeding under the virtual safety car."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "ericsson",
+      "driver_name": "Marcus Ericsson",
+      "constructor_id": "sauber",
+      "laps": "51",
+      "status": "Collision"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "nasr",
+      "driver_name": "Felipe Nasr",
+      "constructor_id": "sauber",
+      "laps": "48",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "red_bull",
+      "laps": "34",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "renault",
+      "laps": "32",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "kvyat",
+      "driver_name": "Daniil Kvyat",
+      "constructor_id": "toro_rosso",
+      "laps": "18",
+      "status": "Accident"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "ferrari",
+      "laps": "10",
+      "status": "Accident"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "jolyon_palmer",
+      "driver_name": "Jolyon Palmer",
+      "constructor_id": "renault",
+      "laps": "7",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Marcus Ericsson",
+      "constructor": "Sauber-Ferrari",
+      "laps": "51",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Felipe Nasr",
+      "constructor": "Sauber-Ferrari",
+      "laps": "48",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Max Verstappen",
+      "constructor": "Red Bull Racing-TAG Heuer",
+      "laps": "34",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Kevin Magnussen",
+      "constructor": "Renault",
+      "laps": "32",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Daniil Kvyat",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "18",
+      "status_text": "Collision/Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "laps": "10",
+      "status_text": "Accident damage"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Jolyon Palmer",
+      "constructor": "Renault",
+      "laps": "7",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2016_Monaco_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:13:17Z"
+}

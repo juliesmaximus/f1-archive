@@ -1,0 +1,149 @@
+{
+  "season": "2024",
+  "round": "21",
+  "race_name": "São Paulo Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "sprint_qualifying",
+      "source": "wikipedia_footnote",
+      "note": "1 2 3 Fernando Alonso , Lance Stroll and Zhou Guanyu qualified 16th, 19th and 20th, respectively, but were required to start the sprint from the pit lane as their cars were modified under parc fermé conditions."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "↑ Max Verstappen finished third on track, but received a post-sprint five-second time penalty for a virtual safety car infringement."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "↑ Max Verstappen received a five-place grid penalty for a sixth internal combustion engine."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "↑ Carlos Sainz Jr. qualified 14th, but was required to start the race from the pit lane for replacing power unit elements and gearbox without the approval of the technical delegate during parc fermé ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "↑ Oscar Piastri finished seventh, but received a ten-second time penalty for causing a collision with Liam Lawson ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "↑ Alexander Albon did not start the race as his car was not repaired in time following a heavy crash in qualifying. His place on the grid was left vacant."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "↑ Nico Hülkenberg was disqualified after receiving assistance from marshals to rejoin the track after a spin at turn 1."
+    },
+    {
+      "session": "race",
+      "driver": "Nico Hülkenberg",
+      "number": "27",
+      "code": "DSQ",
+      "reason": "Outside assistance",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "ferrari",
+      "laps": "38",
+      "status": "Retired"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "43",
+      "driver_id": "colapinto",
+      "driver_name": "Franco Colapinto",
+      "constructor_id": "williams",
+      "laps": "30",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "W",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Did not start"
+    },
+    {
+      "position": "19",
+      "position_text": "W",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "0",
+      "status": "Did not start"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "haas",
+      "laps": "0",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Ferrari",
+      "laps": "38",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "43",
+      "driver": "Franco Colapinto",
+      "constructor": "Williams-Mercedes",
+      "laps": "30",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DNS",
+      "number": "23",
+      "driver": "Alexander Albon",
+      "constructor": "Williams-Mercedes",
+      "laps": "0",
+      "status_text": "Car damaged"
+    },
+    {
+      "pos": "DNS",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Aston Martin Aramco-Mercedes",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DSQ",
+      "number": "27",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Haas-Ferrari",
+      "laps": "30",
+      "status_text": "Outside assistance"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2024_S%C3%A3o_Paulo_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:22:06Z"
+}

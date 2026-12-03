@@ -1,0 +1,113 @@
+{
+  "season": "2015",
+  "round": "17",
+  "race_name": "Mexican Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Kimi Räikkönen received a ten- and four five-place grid penalties for exceeding the allowed allocation of four of his power unit components, as well as a five-place grid penalty for an unauthorized gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Fernando Alonso received a ten-place grid penalty for an engine change and a five-place grid penalty for an unauthorized gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Jenson Button did not set a lap time during Q1. He received permission from the stewards to start the race. Additionally, he received a total of 70 places (three ten- and eight five-place) of grid penalties for exceeding the allowed allocation of five of his power unit components, unscheduled engine and gearbox changes."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"2015 Mexican Grand Prix – Official Starting Grid\" . FIA.com . Fédération Internationale de l'Automobile . 1 November 2015. Archived from the original on 1 November 2015."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"2015 Mexican Grand Prix Race – Preliminary Classification\" . FIA.com . Fédération Internationale de l'Automobile . 1 November 2015. Archived from the original on 1 November 2015."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "nasr",
+      "driver_name": "Felipe Nasr",
+      "constructor_id": "sauber",
+      "laps": "57",
+      "status": "Brakes"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "vettel",
+      "driver_name": "Sebastian Vettel",
+      "constructor_id": "ferrari",
+      "laps": "50",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "ferrari",
+      "laps": "21",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "1",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Felipe Nasr",
+      "constructor": "Sauber-Ferrari",
+      "laps": "57",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Sebastian Vettel",
+      "constructor": "Ferrari",
+      "laps": "50",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "laps": "21",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "McLaren-Honda",
+      "laps": "1",
+      "status_text": "Power unit"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2015_Mexican_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:12:11Z"
+}

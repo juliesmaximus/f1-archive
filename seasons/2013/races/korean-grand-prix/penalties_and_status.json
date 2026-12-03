@@ -1,0 +1,67 @@
+{
+  "season": "2013",
+  "round": "14",
+  "race_name": "Korean Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "Notes: ^1 – Mark Webber received a ten-place grid penalty after receiving his 3rd reprimand of the season, for hitching a ride back to the pits on Fernando Alonso's Ferrari at the previous race . ^2 – Jules Bianchi received a three-place grid penalty and a reprimand after impeding Paul di Resta while on an out-lap."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "20",
+      "number": "15",
+      "driver_id": "sutil",
+      "driver_name": "Adrian Sutil",
+      "constructor_id": "force_india",
+      "laps": "50",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "red_bull",
+      "laps": "36",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "resta",
+      "driver_name": "Paul di Resta",
+      "constructor_id": "force_india",
+      "laps": "24",
+      "status": "Spun off"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "laps": "36",
+      "status_text": "Collision/Fire"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Paul di Resta",
+      "constructor": "Force India-Mercedes",
+      "laps": "24",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2013_Korean_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:10:18Z"
+}

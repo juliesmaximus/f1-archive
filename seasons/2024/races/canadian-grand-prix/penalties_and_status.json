@@ -1,0 +1,131 @@
+{
+  "season": "2024",
+  "round": "9",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Valtteri Bottas qualified 17th, but was required to start the race from the pit lane as his car was modified during parc fermé conditions."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Esteban Ocon received a five-place grid penalty for causing a collision with his teammate Pierre Gasly at the previous round."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^d – Zhou Guanyu qualified 20th, but was required to start the race from the pit lane as his car was modified during parc fermé conditions."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "24",
+      "driver_id": "zhou",
+      "driver_name": "Guanyu Zhou",
+      "constructor_id": "sauber",
+      "laps": "69",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "ferrari",
+      "laps": "52",
+      "status": "Retired"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "52",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "red_bull",
+      "laps": "51",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "ferrari",
+      "laps": "40",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "sargeant",
+      "driver_name": "Logan Sargeant",
+      "constructor_id": "williams",
+      "laps": "23",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Ferrari",
+      "laps": "52",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Alexander Albon",
+      "constructor": "Williams-Mercedes",
+      "laps": "52",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Sergio Pérez",
+      "constructor": "Red Bull Racing-Honda RBPT",
+      "laps": "51",
+      "status_text": "Accident damage"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Charles Leclerc",
+      "constructor": "Ferrari",
+      "laps": "40",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Logan Sargeant",
+      "constructor": "Williams-Mercedes",
+      "laps": "23",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2024_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:21:32Z"
+}

@@ -1,0 +1,121 @@
+{
+  "season": "2004",
+  "round": "7",
+  "race_name": "European Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Mark Webber initially set a lap time of (1:30.797), but received a one-second time penalty for ignoring yellow flags in practice."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Zsolt Baumgartner , David Coulthard , Giancarlo Fisichella and Gianmaria Bruni received a 10-place grid penalty for engine changes."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Giancarlo Fisichella did not set a time in the second section to save fuel and tyres."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "sato",
+      "driver_name": "Takuma Sato",
+      "constructor_id": "bar",
+      "laps": "47",
+      "status": "Engine"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "coulthard",
+      "driver_name": "David Coulthard",
+      "constructor_id": "mclaren",
+      "laps": "25",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "mclaren",
+      "laps": "9",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "ralf_schumacher",
+      "driver_name": "Ralf Schumacher",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "matta",
+      "driver_name": "Cristiano da Matta",
+      "constructor_id": "toyota",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Takuma Sato",
+      "constructor": "BAR-Honda",
+      "laps": "47",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "laps": "25",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "9",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Cristiano da Matta",
+      "constructor": "Toyota",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2004_European_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:01:37Z"
+}

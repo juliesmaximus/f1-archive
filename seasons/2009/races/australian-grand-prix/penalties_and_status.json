@@ -1,0 +1,164 @@
+{
+  "season": "2009",
+  "round": "1",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Both Toyotas were demoted to the back of the grid for running illegal rear wings and opted to start from the pit lane."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Lewis Hamilton was given a five-place grid penalty for gearbox change."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Lewis Hamilton and McLaren were disqualified from the Grand Prix after the stewards found that they had provided deceptive information about the circumstances under which Jarno Trulli passed Hamilton under the safety car."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Jarno Trulli was issued a 25-second penalty for overtaking Hamilton under the safety car, but was later reinstated back into third, after Hamilton was disqualified for misleading the stewards."
+    },
+    {
+      "session": "race",
+      "driver": "Lewis Hamilton",
+      "number": "1‡",
+      "code": "DSQ",
+      "reason": "Misled stewards post-race",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "13",
+      "number": "15",
+      "driver_id": "vettel",
+      "driver_name": "Sebastian Vettel",
+      "constructor_id": "red_bull",
+      "laps": "56",
+      "status": "Collision"
+    },
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "5",
+      "driver_id": "kubica",
+      "driver_name": "Robert Kubica",
+      "constructor_id": "bmw_sauber",
+      "laps": "55",
+      "status": "Collision"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "4",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "ferrari",
+      "laps": "55",
+      "status": "Differential"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "ferrari",
+      "laps": "45",
+      "status": "Suspension"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "piquet_jr",
+      "driver_name": "Nelson Piquet Jr.",
+      "constructor_id": "renault",
+      "laps": "24",
+      "status": "Spun off"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "nakajima",
+      "driver_name": "Kazuki Nakajima",
+      "constructor_id": "williams",
+      "laps": "17",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "kovalainen",
+      "driver_name": "Heikki Kovalainen",
+      "constructor_id": "mclaren",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "1",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mclaren",
+      "laps": "58",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "3‡",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "laps": "45",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "8‡",
+      "driver": "Nelson Piquet Jr.",
+      "constructor": "Renault",
+      "laps": "24",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Kazuki Nakajima",
+      "constructor": "Williams-Toyota",
+      "laps": "17",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "2‡",
+      "driver": "Heikki Kovalainen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "0",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "DSQ",
+      "number": "1‡",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "58",
+      "status_text": "Misled stewards post-race"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2009_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:05:52Z"
+}

@@ -1,0 +1,258 @@
+{
+  "season": "1969",
+  "round": "9",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Al Pease",
+      "number": "69",
+      "code": "DSQ",
+      "reason": "Driving Too Slowly",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "8",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "brack",
+      "driver_name": "Bill Brack",
+      "constructor_id": "brm",
+      "laps": "80",
+      "status": "Not classified"
+    },
+    {
+      "position": "9",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "hill",
+      "driver_name": "Graham Hill",
+      "constructor_id": "lotus-ford",
+      "laps": "42",
+      "status": "Engine"
+    },
+    {
+      "position": "10",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "siffert",
+      "driver_name": "Jo Siffert",
+      "constructor_id": "lotus-ford",
+      "laps": "40",
+      "status": "Halfshaft"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "miles",
+      "driver_name": "John Miles",
+      "constructor_id": "lotus-ford",
+      "laps": "40",
+      "status": "Gearbox"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "rodriguez",
+      "driver_name": "Pedro Rodríguez",
+      "constructor_id": "ferrari",
+      "laps": "37",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "stewart",
+      "driver_name": "Jackie Stewart",
+      "constructor_id": "matra-ford",
+      "laps": "32",
+      "status": "Collision"
+    },
+    {
+      "position": "14",
+      "position_text": "D",
+      "number": "69",
+      "driver_id": "pease",
+      "driver_name": "Al Pease",
+      "constructor_id": "eagle-climax",
+      "laps": "22",
+      "status": "Disqualified"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "surtees",
+      "driver_name": "John Surtees",
+      "constructor_id": "brm",
+      "laps": "15",
+      "status": "Engine"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "courage",
+      "driver_name": "Piers Courage",
+      "constructor_id": "brabham-ford",
+      "laps": "13",
+      "status": "Fuel leak"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "cordts",
+      "driver_name": "John Cordts",
+      "constructor_id": "brabham-climax",
+      "laps": "10",
+      "status": "Oil leak"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "hulme",
+      "driver_name": "Denny Hulme",
+      "constructor_id": "mclaren-ford",
+      "laps": "9",
+      "status": "Distributor"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "oliver",
+      "driver_name": "Jackie Oliver",
+      "constructor_id": "brm",
+      "laps": "2",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "moser",
+      "driver_name": "Silvio Moser",
+      "constructor_id": "brabham-ford",
+      "laps": "0",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "NC",
+      "number": "16",
+      "driver": "Bill Brack",
+      "constructor": "BRM",
+      "laps": "80",
+      "status_text": "+ 10 Laps"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Graham Hill",
+      "constructor": "Lotus-Ford",
+      "laps": "42",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Jo Siffert",
+      "constructor": "Lotus-Ford",
+      "laps": "40",
+      "status_text": "Halfshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "John Miles",
+      "constructor": "Lotus-Ford",
+      "laps": "40",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Pedro Rodríguez",
+      "constructor": "Ferrari",
+      "laps": "37",
+      "status_text": "Oil Pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Jackie Stewart",
+      "constructor": "Matra-Ford",
+      "laps": "32",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DSQ",
+      "number": "69",
+      "driver": "Al Pease",
+      "constructor": "Eagle-Climax",
+      "laps": "22",
+      "status_text": "Driving Too Slowly"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "John Surtees",
+      "constructor": "BRM",
+      "laps": "15",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Piers Courage",
+      "constructor": "Brabham-Ford",
+      "laps": "13",
+      "status_text": "Fuel Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "John Cordts",
+      "constructor": "Brabham-Climax",
+      "laps": "10",
+      "status_text": "Oil Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Denny Hulme",
+      "constructor": "McLaren-Ford",
+      "laps": "9",
+      "status_text": "Distributor"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Jackie Oliver",
+      "constructor": "BRM",
+      "laps": "2",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Silvio Moser",
+      "constructor": "Brabham-Ford",
+      "laps": "0",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1969_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:05:50Z"
+}

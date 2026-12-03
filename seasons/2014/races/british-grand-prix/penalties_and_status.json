@@ -1,0 +1,128 @@
+{
+  "season": "2014",
+  "round": "9",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Max Chilton was given a five-place grid penalty for unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Esteban Gutiérrez was given a ten-place grid penalty for an unsafe release at the previous round in Austria."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Pastor Maldonado was excluded from the results for violating the rules by not having enough fuel, and he was moved to the back of the grid."
+    },
+    {
+      "session": "qualifying",
+      "driver": "Pastor Maldonado",
+      "number": "13",
+      "code": "EX",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "rosberg",
+      "driver_name": "Nico Rosberg",
+      "constructor_id": "mercedes",
+      "laps": "28",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "ericsson",
+      "driver_name": "Marcus Ericsson",
+      "constructor_id": "caterham",
+      "laps": "11",
+      "status": "Suspension"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "gutierrez",
+      "driver_name": "Esteban Gutiérrez",
+      "constructor_id": "sauber",
+      "laps": "9",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Nico Rosberg",
+      "constructor": "Mercedes",
+      "laps": "28",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Marcus Ericsson",
+      "constructor": "Caterham-Renault",
+      "laps": "11",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Esteban Gutiérrez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "9",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Felipe Massa",
+      "constructor": "Williams-Mercedes",
+      "laps": "0",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "laps": "0",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2014_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:10:51Z"
+}

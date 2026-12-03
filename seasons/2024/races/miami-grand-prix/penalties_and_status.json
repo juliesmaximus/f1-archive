@@ -1,0 +1,74 @@
+{
+  "season": "2024",
+  "round": "6",
+  "race_name": "Miami Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "sprint_qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Valtteri Bottas received a three-place grid penalty for the sprint for impeding Oscar Piastri in SQ1."
+    },
+    {
+      "session": "sprint_qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Alexander Albon qualified 20th, but was required to start the sprint from the pit lane as his car was modified during parc fermé conditions."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^a – Lewis Hamilton finished eighth, but received a drive-through penalty converted into a twenty-second time penalty for speeding in the pit lane."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^b – Kevin Magnussen finished tenth, but received three ten-second time penalties and one five-second time penalty. The first three for leaving the track and gaining an advantage and the other for exceeding track limits."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Daniel Ricciardo received a three-place grid penalty for the main race for overtaking Nico Hülkenberg under safety car conditions at the previous round."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^a – Carlos Sainz Jr. finished fourth on track, but received a post-race five-second time penalty for causing a collision with Oscar Piastri ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Lance Stroll finished 13th, but received a ten-second time penalty for leaving the track and gaining an advantage."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^c – Kevin Magnussen finished 18th, but received a ten-second time penalty for causing a collision with Logan Sargeant . He also received a post-race drive-through penalty converted into a twenty-second time penalty for not changing tyres while entering the pit lane during safety car conditions."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "sargeant",
+      "driver_name": "Logan Sargeant",
+      "constructor_id": "williams",
+      "laps": "27",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Logan Sargeant",
+      "constructor": "Williams-Mercedes",
+      "laps": "27",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2024_Miami_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:21:56Z"
+}

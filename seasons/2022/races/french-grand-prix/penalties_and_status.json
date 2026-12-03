@@ -1,0 +1,98 @@
+{
+  "season": "2022",
+  "round": "12",
+  "race_name": "French Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Carlos Sainz Jr. and Kevin Magnussen were required to start the race from the back of the grid for exceeding their quota of power unit elements."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Zhou Guanyu was classified as he completed more than 90% of the race distance. He also received a five-second time penalty for causing a collision with Mick Schumacher . His final position was not affected by the penalty."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "latifi",
+      "driver_name": "Nicholas Latifi",
+      "constructor_id": "williams",
+      "laps": "40",
+      "status": "Collision damage"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "haas",
+      "laps": "37",
+      "status": "Collision damage"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "ferrari",
+      "laps": "17",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "alphatauri",
+      "laps": "17",
+      "status": "Undertray"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Nicholas Latifi",
+      "constructor": "Williams-Mercedes",
+      "laps": "40",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Kevin Magnussen",
+      "constructor": "Haas-Ferrari",
+      "laps": "37",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Charles Leclerc",
+      "constructor": "Ferrari",
+      "laps": "17",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Yuki Tsunoda",
+      "constructor": "AlphaTauri-RBPT",
+      "laps": "17",
+      "status_text": "Undertray"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2022_French_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:19:03Z"
+}

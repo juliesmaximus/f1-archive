@@ -1,0 +1,80 @@
+{
+  "season": "2025",
+  "round": "4",
+  "race_name": "Bahrain Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – George Russell and Kimi Antonelli both received a one-place grid penalty for entering the fast lane in the pit lane before a re-start time was confirmed."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Jack Doohan received a five-second time penalty for exceeding track limits. This initially dropped him to 15th in the provisional classification, but was promoted one place following Nico Hülkenberg 's disqualification."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Liam Lawson received a five-second time penalty for causing a collision with Lance Stroll and a ten-second time penalty for causing a collision with Nico Hülkenberg . This initially dropped him to 17th in the provisional classification, but was promoted one place following Nico Hülkenberg 's disqualification."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Nico Hülkenberg was provisionally classified in 13th, but was disqualified for excessive plank wear."
+    },
+    {
+      "session": "race",
+      "driver": "Nico Hülkenberg",
+      "number": "27",
+      "code": "DSQ",
+      "reason": "Plank wear",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "williams",
+      "laps": "45",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "sauber",
+      "laps": "0",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Williams-Mercedes",
+      "laps": "45",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "DSQ",
+      "number": "27",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Kick Sauber-Ferrari",
+      "laps": "57",
+      "status_text": "Plank wear"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2025_Bahrain_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:22:34Z"
+}

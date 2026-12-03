@@ -2,14 +2,668 @@
   "MRData": {
     "xmlns": "",
     "series": "f1",
-    "url": "https://api.jolpi.ca/ergast/f1/1952/2/qualifying.json",
-    "limit": "30",
+    "url": "https://en.wikipedia.org/wiki/1952_Indianapolis_500",
+    "limit": "33",
     "offset": "0",
-    "total": "0",
+    "total": "33",
+    "origin": "wikipedia",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1952_Indianapolis_500",
+    "licence": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-02T17:43:18Z",
+    "grid_basis": "qualifying",
     "RaceTable": {
       "season": "1952",
       "round": "2",
-      "Races": []
+      "Races": [
+        {
+          "season": "1952",
+          "round": "2",
+          "url": "https://en.wikipedia.org/wiki/1952_Indianapolis_500",
+          "raceName": "Indianapolis 500",
+          "Circuit": {
+            "circuitId": "indianapolis",
+            "url": "https://en.wikipedia.org/wiki/Indianapolis_Motor_Speedway",
+            "circuitName": "Indianapolis Motor Speedway",
+            "Location": {
+              "lat": "39.795",
+              "long": "-86.2347",
+              "locality": "Indianapolis",
+              "country": "USA"
+            }
+          },
+          "date": "1952-05-30",
+          "QualifyingResults": [
+            {
+              "number": "98",
+              "position": "18",
+              "Driver": {
+                "driverId": "ruttman",
+                "url": "http://en.wikipedia.org/wiki/Troy_Ruttman",
+                "givenName": "Troy",
+                "familyName": "Ruttman",
+                "dateOfBirth": "1930-03-11",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kuzma",
+                "url": "https://en.wikipedia.org/wiki/Eddie_Kuzma",
+                "name": "Kuzma",
+                "nationality": "American"
+              },
+              "Q1": "135.36"
+            },
+            {
+              "number": "59",
+              "position": "7",
+              "Driver": {
+                "driverId": "rathmann",
+                "url": "http://en.wikipedia.org/wiki/Jim_Rathmann",
+                "givenName": "Jim",
+                "familyName": "Rathmann",
+                "dateOfBirth": "1928-07-16",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "136.34"
+            },
+            {
+              "number": "18",
+              "position": "14",
+              "Driver": {
+                "driverId": "hanks",
+                "url": "http://en.wikipedia.org/wiki/Sam_Hanks",
+                "givenName": "Sam",
+                "familyName": "Hanks",
+                "dateOfBirth": "1914-07-13",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "135.73"
+            },
+            {
+              "number": "1",
+              "position": "16",
+              "Driver": {
+                "driverId": "darter",
+                "url": "http://en.wikipedia.org/wiki/Duane_Carter",
+                "givenName": "Duane",
+                "familyName": "Carter",
+                "dateOfBirth": "1913-05-05",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "lesovsky",
+                "url": "https://en.wikipedia.org/wiki/Lesovsky",
+                "name": "Lesovsky",
+                "nationality": "American"
+              },
+              "Q1": "135.52"
+            },
+            {
+              "number": "33",
+              "position": "26",
+              "Driver": {
+                "driverId": "cross",
+                "url": "http://en.wikipedia.org/wiki/Art_Cross",
+                "givenName": "Art",
+                "familyName": "Cross",
+                "dateOfBirth": "1918-01-24",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "134.28"
+            },
+            {
+              "number": "77",
+              "position": "27",
+              "Driver": {
+                "driverId": "bryan",
+                "url": "http://en.wikipedia.org/wiki/Jimmy_Bryan",
+                "givenName": "Jimmy",
+                "familyName": "Bryan",
+                "dateOfBirth": "1926-01-28",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "134.14"
+            },
+            {
+              "number": "37",
+              "position": "29",
+              "Driver": {
+                "driverId": "reece",
+                "url": "http://en.wikipedia.org/wiki/Jimmy_Reece",
+                "givenName": "Jimmy",
+                "familyName": "Reece",
+                "dateOfBirth": "1929-11-17",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "133.99"
+            },
+            {
+              "number": "54",
+              "position": "15",
+              "Driver": {
+                "driverId": "george_connor",
+                "url": "http://en.wikipedia.org/wiki/George_Connor_(driver)",
+                "givenName": "George",
+                "familyName": "Connor",
+                "dateOfBirth": "1906-08-16",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "135.60"
+            },
+            {
+              "number": "22",
+              "position": "6",
+              "Driver": {
+                "driverId": "griffith",
+                "url": "http://en.wikipedia.org/wiki/Cliff_Griffith",
+                "givenName": "Cliff",
+                "familyName": "Griffith",
+                "dateOfBirth": "1916-02-06",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "136.61"
+            },
+            {
+              "number": "5",
+              "position": "19",
+              "Driver": {
+                "driverId": "parsons",
+                "url": "http://en.wikipedia.org/wiki/Johnnie_Parsons",
+                "givenName": "Johnnie",
+                "familyName": "Parsons",
+                "dateOfBirth": "1918-07-04",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "135.32"
+            },
+            {
+              "number": "4",
+              "position": "5",
+              "Driver": {
+                "driverId": "mcgrath",
+                "url": "http://en.wikipedia.org/wiki/Jack_McGrath_(racing_driver)",
+                "givenName": "Jack",
+                "familyName": "McGrath",
+                "dateOfBirth": "1919-10-08",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "136.66"
+            },
+            {
+              "number": "29",
+              "position": "33",
+              "Driver": {
+                "driverId": "rigsby",
+                "url": "http://en.wikipedia.org/wiki/Jim_Rigsby",
+                "givenName": "Jim",
+                "familyName": "Rigsby",
+                "dateOfBirth": "1923-06-06",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "watson",
+                "url": "https://en.wikipedia.org/wiki/A._J._Watson",
+                "name": "Watson",
+                "nationality": "American"
+              },
+              "Q1": "133.90"
+            },
+            {
+              "number": "14",
+              "position": "22",
+              "Driver": {
+                "driverId": "james",
+                "url": "http://en.wikipedia.org/wiki/Joe_James_(racing_driver)",
+                "givenName": "Joe",
+                "familyName": "James",
+                "dateOfBirth": "1925-05-23",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "134.95"
+            },
+            {
+              "number": "7",
+              "position": "20",
+              "Driver": {
+                "driverId": "schindler",
+                "url": "http://en.wikipedia.org/wiki/Bill_Schindler",
+                "givenName": "Bill",
+                "familyName": "Schindler",
+                "dateOfBirth": "1909-03-06",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "stevens",
+                "url": "https://en.wikipedia.org/wiki/Myron_Stevens",
+                "name": "Stevens",
+                "nationality": "American"
+              },
+              "Q1": "134.98"
+            },
+            {
+              "number": "65",
+              "position": "13",
+              "Driver": {
+                "driverId": "fonder",
+                "url": "http://en.wikipedia.org/wiki/George_Fonder",
+                "givenName": "George",
+                "familyName": "Fonder",
+                "dateOfBirth": "1917-06-22",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "sherman",
+                "url": "https://en.wikipedia.org/wiki/Roy_Sherman",
+                "name": "Sherman",
+                "nationality": "American"
+              },
+              "Q1": "135.94"
+            },
+            {
+              "number": "81",
+              "position": "30",
+              "Driver": {
+                "driverId": "johnson",
+                "url": "http://en.wikipedia.org/wiki/Eddie_Johnson_(auto_racer)",
+                "givenName": "Eddie",
+                "familyName": "Johnson",
+                "dateOfBirth": "1919-02-10",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "trevis",
+                "url": "https://en.wikipedia.org/wiki/Trevis",
+                "name": "Trevis",
+                "nationality": "American"
+              },
+              "Q1": "133.97"
+            },
+            {
+              "number": "26",
+              "position": "2",
+              "Driver": {
+                "driverId": "vukovich",
+                "url": "http://en.wikipedia.org/wiki/Bill_Vukovich",
+                "givenName": "Bill",
+                "familyName": "Vukovich",
+                "dateOfBirth": "1918-12-13",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "138.21"
+            },
+            {
+              "number": "16",
+              "position": "9",
+              "Driver": {
+                "driverId": "stevenson",
+                "url": "http://en.wikipedia.org/wiki/Chuck_Stevenson",
+                "givenName": "Chuck",
+                "familyName": "Stevenson",
+                "dateOfBirth": "1919-10-15",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "136.14"
+            },
+            {
+              "number": "2",
+              "position": "11",
+              "Driver": {
+                "driverId": "banks",
+                "url": "http://en.wikipedia.org/wiki/Henry_Banks",
+                "givenName": "Henry",
+                "familyName": "Banks",
+                "dateOfBirth": "1913-06-14",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "lesovsky",
+                "url": "https://en.wikipedia.org/wiki/Lesovsky",
+                "name": "Lesovsky",
+                "nationality": "American"
+              },
+              "Q1": "135.96"
+            },
+            {
+              "number": "8",
+              "position": "10",
+              "Driver": {
+                "driverId": "ayulo",
+                "url": "http://en.wikipedia.org/wiki/Manny_Ayulo",
+                "givenName": "Manny",
+                "familyName": "Ayulo",
+                "dateOfBirth": "1921-10-20",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "lesovsky",
+                "url": "https://en.wikipedia.org/wiki/Lesovsky",
+                "name": "Lesovsky",
+                "nationality": "American"
+              },
+              "Q1": "135.98"
+            },
+            {
+              "number": "31",
+              "position": "32",
+              "Driver": {
+                "driverId": "mcdowell",
+                "url": "http://en.wikipedia.org/wiki/Johnny_McDowell",
+                "givenName": "Johnny",
+                "familyName": "McDowell",
+                "dateOfBirth": "1915-01-29",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "133.93"
+            },
+            {
+              "number": "48",
+              "position": "12",
+              "Driver": {
+                "driverId": "webb",
+                "url": "http://en.wikipedia.org/wiki/Travis_Webb",
+                "givenName": "Travis",
+                "familyName": "Webb",
+                "dateOfBirth": "1910-10-08",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "bromme",
+                "url": "https://en.wikipedia.org/wiki/Bromme",
+                "name": "Bromme",
+                "nationality": "American"
+              },
+              "Q1": "135.96"
+            },
+            {
+              "number": "34",
+              "position": "28",
+              "Driver": {
+                "driverId": "ward",
+                "url": "http://en.wikipedia.org/wiki/Rodger_Ward",
+                "givenName": "Rodger",
+                "familyName": "Ward",
+                "dateOfBirth": "1921-01-10",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "134.13"
+            },
+            {
+              "number": "27",
+              "position": "17",
+              "Driver": {
+                "driverId": "bettenhausen",
+                "url": "http://en.wikipedia.org/wiki/Tony_Bettenhausen",
+                "givenName": "Tony",
+                "familyName": "Bettenhausen",
+                "dateOfBirth": "1916-09-12",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "deidt",
+                "url": "https://en.wikipedia.org/wiki/Emil_Diedt",
+                "name": "Deidt",
+                "nationality": "American"
+              },
+              "Q1": "135.38"
+            },
+            {
+              "number": "36",
+              "position": "8",
+              "Driver": {
+                "driverId": "nalon",
+                "url": "http://en.wikipedia.org/wiki/Duke_Nalon",
+                "givenName": "Duke",
+                "familyName": "Nalon",
+                "dateOfBirth": "1913-03-02",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "136.18"
+            },
+            {
+              "number": "73",
+              "position": "21",
+              "Driver": {
+                "driverId": "sweikert",
+                "url": "http://en.wikipedia.org/wiki/Bob_Sweikert",
+                "givenName": "Bob",
+                "familyName": "Sweikert",
+                "dateOfBirth": "1926-05-20",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "134.98"
+            },
+            {
+              "number": "28",
+              "position": "3",
+              "Driver": {
+                "driverId": "agabashian",
+                "url": "http://en.wikipedia.org/wiki/Fred_Agabashian",
+                "givenName": "Fred",
+                "familyName": "Agabashian",
+                "dateOfBirth": "1913-08-21",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "138.01"
+            },
+            {
+              "number": "67",
+              "position": "24",
+              "Driver": {
+                "driverId": "hartley",
+                "url": "http://en.wikipedia.org/wiki/Gene_Hartley",
+                "givenName": "Gene",
+                "familyName": "Hartley",
+                "dateOfBirth": "1926-01-28",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "134.34"
+            },
+            {
+              "number": "93",
+              "position": "31",
+              "Driver": {
+                "driverId": "bob_scott",
+                "url": "http://en.wikipedia.org/wiki/Bob_Scott_(auto_racer)",
+                "givenName": "Bob",
+                "familyName": "Scott",
+                "dateOfBirth": "1928-10-04",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "133.95"
+            },
+            {
+              "number": "21",
+              "position": "1",
+              "Driver": {
+                "driverId": "miller",
+                "url": "http://en.wikipedia.org/wiki/Chet_Miller",
+                "givenName": "Chet",
+                "familyName": "Miller",
+                "dateOfBirth": "1902-07-19",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "139.03"
+            },
+            {
+              "number": "12",
+              "position": "25",
+              "Driver": {
+                "driverId": "ascari",
+                "url": "http://en.wikipedia.org/wiki/Alberto_Ascari",
+                "givenName": "Alberto",
+                "familyName": "Ascari",
+                "dateOfBirth": "1918-07-13",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "134.30"
+            },
+            {
+              "number": "55",
+              "position": "23",
+              "Driver": {
+                "driverId": "ball",
+                "url": "http://en.wikipedia.org/wiki/Bobby_Ball_(auto_racer)",
+                "givenName": "Bobby",
+                "familyName": "Ball",
+                "dateOfBirth": "1925-08-26",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "stevens",
+                "url": "https://en.wikipedia.org/wiki/Myron_Stevens",
+                "name": "Stevens",
+                "nationality": "American"
+              },
+              "Q1": "134.72"
+            },
+            {
+              "number": "9",
+              "position": "4",
+              "Driver": {
+                "driverId": "linden",
+                "url": "http://en.wikipedia.org/wiki/Andy_Linden_(racing_driver)",
+                "givenName": "Andy",
+                "familyName": "Linden",
+                "dateOfBirth": "1922-04-05",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "kurtis_kraft",
+                "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+                "name": "Kurtis Kraft",
+                "nationality": "American"
+              },
+              "Q1": "137.00"
+            }
+          ]
+        }
+      ]
     }
   }
 }

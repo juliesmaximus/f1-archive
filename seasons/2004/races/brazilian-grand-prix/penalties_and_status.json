@@ -1,0 +1,75 @@
+{
+  "season": "2004",
+  "round": "18",
+  "race_name": "Brazilian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Michael Schumacher , Zsolt Baumgartner and Gianmaria Bruni received a 10-place grid penalty for engine changes."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "jaguar",
+      "laps": "23",
+      "status": "Collision"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "heidfeld",
+      "driver_name": "Nick Heidfeld",
+      "constructor_id": "jordan",
+      "laps": "15",
+      "status": "Clutch"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "bar",
+      "laps": "3",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Mark Webber",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "23",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Nick Heidfeld",
+      "constructor": "Jordan-Ford",
+      "laps": "15",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Jenson Button",
+      "constructor": "BAR-Honda",
+      "laps": "3",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2004_Brazilian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:01:23Z"
+}

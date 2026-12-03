@@ -1,0 +1,59 @@
+{
+  "season": "2022",
+  "round": "20",
+  "race_name": "Mexico City Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Kevin Magnussen received a five-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Lance Stroll received a three-place grid penalty for causing a collision with Fernando Alonso at the previous round."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Daniel Ricciardo received a ten-second time penalty for causing a collision with Yuki Tsunoda . His final position was not affected by the penalty. [ failed verification ]"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "19",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "alpine",
+      "laps": "63",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "alphatauri",
+      "laps": "50",
+      "status": "Collision damage"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Yuki Tsunoda",
+      "constructor": "AlphaTauri-RBPT",
+      "laps": "50",
+      "status_text": "Collision damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2022_Mexico_City_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:19:15Z"
+}

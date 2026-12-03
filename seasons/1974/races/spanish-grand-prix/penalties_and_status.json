@@ -1,0 +1,278 @@
+{
+  "season": "1974",
+  "round": "4",
+  "race_name": "Spanish Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Guy Edwards",
+      "number": "27",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Tom Belsø",
+      "number": "21",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "23",
+      "driver_id": "schenken",
+      "driver_name": "Tim Schenken",
+      "constructor_id": "trojan",
+      "laps": "76",
+      "status": "Spun off"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "jarier",
+      "driver_name": "Jean-Pierre Jarier",
+      "constructor_id": "shadow",
+      "laps": "73",
+      "status": "Not classified"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "hill",
+      "driver_name": "Graham Hill",
+      "constructor_id": "lola",
+      "laps": "43",
+      "status": "Engine"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "merzario",
+      "driver_name": "Arturo Merzario",
+      "constructor_id": "iso_marlboro",
+      "laps": "37",
+      "status": "Accident"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "mass",
+      "driver_name": "Jochen Mass",
+      "constructor_id": "surtees",
+      "laps": "35",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "37",
+      "driver_id": "migault",
+      "driver_name": "François Migault",
+      "constructor_id": "brm",
+      "laps": "27",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "ickx",
+      "driver_name": "Jacky Ickx",
+      "constructor_id": "team_lotus",
+      "laps": "26",
+      "status": "Brakes"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "peterson",
+      "driver_name": "Ronnie Peterson",
+      "constructor_id": "team_lotus",
+      "laps": "23",
+      "status": "Engine"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "amon",
+      "driver_name": "Chris Amon",
+      "constructor_id": "amon",
+      "laps": "22",
+      "status": "Brakes"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "opel",
+      "driver_name": "Rikky von Opel",
+      "constructor_id": "brabham",
+      "laps": "14",
+      "status": "Oil leak"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "reutemann",
+      "driver_name": "Carlos Reutemann",
+      "constructor_id": "brabham",
+      "laps": "12",
+      "status": "Spun off"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "beltoise",
+      "driver_name": "Jean-Pierre Beltoise",
+      "constructor_id": "brm",
+      "laps": "2",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "NC",
+      "number": "17",
+      "driver": "Jean-Pierre Jarier",
+      "constructor": "Shadow-Ford",
+      "laps": "73",
+      "status_text": "+ 11 Laps"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Graham Hill",
+      "constructor": "Lola-Ford",
+      "laps": "43",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Arturo Merzario",
+      "constructor": "Iso-Marlboro-Ford",
+      "laps": "37",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Jochen Mass",
+      "constructor": "Surtees-Ford",
+      "laps": "35",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "37",
+      "driver": "François Migault",
+      "constructor": "BRM",
+      "laps": "27",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Jacky Ickx",
+      "constructor": "Lotus-Ford",
+      "laps": "26",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Ronnie Peterson",
+      "constructor": "Lotus-Ford",
+      "laps": "23",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Chris Amon",
+      "constructor": "Amon-Ford",
+      "laps": "22",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Rikky von Opel",
+      "constructor": "Brabham-Ford",
+      "laps": "14",
+      "status_text": "Oil Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Carlos Reutemann",
+      "constructor": "Brabham-Ford",
+      "laps": "12",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Jean-Pierre Beltoise",
+      "constructor": "BRM",
+      "laps": "2",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNS",
+      "number": "10",
+      "driver": "Vittorio Brambilla",
+      "constructor": "March-Ford",
+      "laps": "",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DNQ",
+      "number": "27",
+      "driver": "Guy Edwards",
+      "constructor": "Lola-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "21",
+      "driver": "Tom Belsø",
+      "constructor": "Iso-Marlboro-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "WD",
+      "number": "25",
+      "driver": "Silvio Moser",
+      "constructor": "Brabham-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "WD",
+      "number": "29",
+      "driver": "Jorge de Bagration",
+      "constructor": "Surtees-Ford",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1974_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:09:29Z"
+}

@@ -1,0 +1,72 @@
+{
+  "season": "2022",
+  "round": "18",
+  "race_name": "Japanese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Pierre Gasly qualified 17th, but he was required to start the race from the pit lane due to modifications to a rear wing assembly, front wing ballast and the setup of the suspension."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Nicholas Latifi received a five-place grid penalty for causing a collision with Zhou Guanyu at the previous round. He gained a position as Gasly was required to start the race from the pit lane."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Charles Leclerc finished second, but he received a five-second time penalty for leaving the track and gaining an advantage."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^c – Pierre Gasly finished 17th, but he received a drive-through penalty (converted to a 20-second time penalty post-race) for speeding under red flag conditions. [ failed verification ]"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Accident"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Hydraulics"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Ferrari",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Alexander Albon",
+      "constructor": "Williams-Mercedes",
+      "laps": "0",
+      "status_text": "Collision damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2022_Japanese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:19:11Z"
+}

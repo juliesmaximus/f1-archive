@@ -1,0 +1,85 @@
+{
+  "season": "2025",
+  "round": "9",
+  "race_name": "Spanish Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Lance Stroll qualified 14th, but withdrew after experiencing pain in his hand and wrist. Drivers who qualified behind him gained a grid position."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Yuki Tsunoda qualified 20th, but was required to start the race from the pit lane as his car was modified under parc fermé conditions."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Max Verstappen finished fifth, but received a ten-second time penalty for causing a collision with George Russell ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Oliver Bearman finished 13th, but received a ten-second time penalty for leaving the track and gaining an advantage."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Lance Stroll withdrew after experiencing pain in his hand and wrist. Drivers who qualified behind him gained a grid position."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "antonelli",
+      "driver_name": "Andrea Kimi Antonelli",
+      "constructor_id": "mercedes",
+      "laps": "53",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "27",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Kimi Antonelli",
+      "constructor": "Mercedes",
+      "laps": "53",
+      "status_text": "Oil pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Alexander Albon",
+      "constructor": "Williams-Mercedes",
+      "laps": "27",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "WD",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Aston Martin Aramco-Mercedes",
+      "laps": "0",
+      "status_text": "Driver injury"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2025_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:23:29Z"
+}

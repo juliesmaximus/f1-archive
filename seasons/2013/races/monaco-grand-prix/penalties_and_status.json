@@ -1,0 +1,139 @@
+{
+  "season": "2013",
+  "round": "6",
+  "race_name": "Monaco Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Max Chilton was given a five-place grid penalty for an unscheduled gearbox change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "6",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "mclaren",
+      "laps": "72",
+      "status": "Suspension"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "lotus_f1",
+      "laps": "63",
+      "status": "Collision"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "toro_rosso",
+      "laps": "61",
+      "status": "Collision"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "jules_bianchi",
+      "driver_name": "Jules Bianchi",
+      "constructor_id": "marussia",
+      "laps": "58",
+      "status": "Brakes"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "williams",
+      "laps": "44",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "ferrari",
+      "laps": "28",
+      "status": "Accident"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "pic",
+      "driver_name": "Charles Pic",
+      "constructor_id": "caterham",
+      "laps": "7",
+      "status": "Gearbox"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Lotus-Renault",
+      "laps": "63",
+      "status_text": "Collision Damage"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "61",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Jules Bianchi",
+      "constructor": "Marussia-Cosworth",
+      "laps": "58",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Pastor Maldonado",
+      "constructor": "Williams-Renault",
+      "laps": "44",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "laps": "28",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Charles Pic",
+      "constructor": "Caterham-Renault",
+      "laps": "7",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2013_Monaco_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:10:24Z"
+}

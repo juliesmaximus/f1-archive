@@ -1,0 +1,62 @@
+{
+  "season": "2012",
+  "round": "19",
+  "race_name": "United States Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Romain Grosjean received a five-place grid penalty for a gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 — Felipe Massa received a five-place grid penalty for a gearbox change when Ferrari broke the FIA seal on his gearbox in order to maximise Fernando Alonso's grid position."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "red_bull",
+      "laps": "16",
+      "status": "Alternator"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "vergne",
+      "driver_name": "Jean-Éric Vergne",
+      "constructor_id": "toro_rosso",
+      "laps": "14",
+      "status": "Suspension"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "laps": "16",
+      "status_text": "Alternator"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Jean-Éric Vergne",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "14",
+      "status_text": "Suspension"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2012_United_States_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:09:35Z"
+}

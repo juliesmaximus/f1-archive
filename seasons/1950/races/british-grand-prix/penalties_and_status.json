@@ -1,0 +1,273 @@
+{
+  "season": "1950",
+  "round": "1",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "fangio",
+      "driver_name": "Juan Fangio",
+      "constructor_id": "alfa",
+      "laps": "62",
+      "status": "Oil leak"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "kelly",
+      "driver_name": "Joe Kelly",
+      "constructor_id": "alta",
+      "laps": "57",
+      "status": "Not classified"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "bira",
+      "driver_name": "Prince Bira",
+      "constructor_id": "maserati",
+      "laps": "49",
+      "status": "Out of fuel"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "murray",
+      "driver_name": "David Murray",
+      "constructor_id": "maserati",
+      "laps": "44",
+      "status": "Engine"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "crossley",
+      "driver_name": "Geoff Crossley",
+      "constructor_id": "alta",
+      "laps": "43",
+      "status": "Transmission"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "graffenried",
+      "driver_name": "Toulo de Graffenried",
+      "constructor_id": "maserati",
+      "laps": "36",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "chiron",
+      "driver_name": "Louis Chiron",
+      "constructor_id": "maserati",
+      "laps": "26",
+      "status": "Clutch"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "martin",
+      "driver_name": "Eugène Martin",
+      "constructor_id": "lago",
+      "laps": "8",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "rolt",
+      "driver_name": "Tony Rolt",
+      "constructor_id": "era",
+      "laps": "5",
+      "status": "Gearbox"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "peter_walker",
+      "driver_name": "Peter Walker",
+      "constructor_id": "era",
+      "laps": "5",
+      "status": "Gearbox"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "leslie_johnson",
+      "driver_name": "Leslie Johnson",
+      "constructor_id": "era",
+      "laps": "2",
+      "status": "Supercharger"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Juan Manuel Fangio",
+      "constructor": "Alfa Romeo",
+      "laps": "62",
+      "status_text": "Oil pipe"
+    },
+    {
+      "pos": "NC",
+      "number": "23",
+      "driver": "Joe Kelly",
+      "constructor": "Alta",
+      "laps": "57",
+      "status_text": "Not classified"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Prince Bira",
+      "constructor": "Maserati",
+      "laps": "49",
+      "status_text": "Out of fuel"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "David Murray",
+      "constructor": "Maserati",
+      "laps": "44",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Geoffrey Crossley",
+      "constructor": "Alta",
+      "laps": "43",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Toulo de Graffenried",
+      "constructor": "Maserati",
+      "laps": "36",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Louis Chiron",
+      "constructor": "Maserati",
+      "laps": "24",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Eugène Martin",
+      "constructor": "Talbot-Lago-Talbot",
+      "laps": "8",
+      "status_text": "Oil pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Peter Walker",
+      "constructor": "ERA",
+      "laps": "5",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Tony Rolt",
+      "constructor": "ERA",
+      "laps": "5",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Leslie Johnson",
+      "constructor": "ERA",
+      "laps": "2",
+      "status_text": "Compressor"
+    }
+  ],
+  "shared_drives": [
+    {
+      "position": "10",
+      "car_number": "10",
+      "constructor": "Maserati",
+      "constructor_id": "maserati",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "fry",
+          "driver_name": "Joe Fry",
+          "points_awarded": 0.0,
+          "laps": "64",
+          "status": "+6 Laps"
+        },
+        {
+          "driver_id": "shawe_taylor",
+          "driver_name": "Brian Shawe Taylor",
+          "points_awarded": 0.0,
+          "laps": "64",
+          "status": "+6 Laps"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "R",
+      "car_number": "9",
+      "constructor": "ERA",
+      "constructor_id": "era",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "rolt",
+          "driver_name": "Tony Rolt",
+          "points_awarded": 0.0,
+          "laps": "5",
+          "status": "Gearbox"
+        },
+        {
+          "driver_id": "peter_walker",
+          "driver_name": "Peter Walker",
+          "points_awarded": 0.0,
+          "laps": "5",
+          "status": "Gearbox"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "RET",
+      "car_number": "9",
+      "constructor": "ERA",
+      "drivers_raw": [
+        "Peter Walker",
+        "Tony Rolt"
+      ],
+      "points_raw": " / ",
+      "source": "Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1950_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:48:21Z"
+}

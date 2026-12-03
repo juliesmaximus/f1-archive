@@ -1,0 +1,591 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2012_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:09:32Z",
+  "wikidata_qid": "Q173004",
+  "infobox": {
+    "date": "13 May 2012",
+    "pole_position": {
+      "drivers": [
+        "Pastor Maldonado"
+      ],
+      "time": "1:22.285"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Romain Grosjean"
+      ],
+      "time": "1:26.250",
+      "lap": "53",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Romain Grosjean"
+        ],
+        "time": "1:26.250",
+        "lap": "53"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "18",
+      "driver": "Pastor Maldonado",
+      "constructor": "Williams-Renault",
+      "q1": "1:23.380",
+      "q2": "1:22.105",
+      "q3": "1:22.285",
+      "grid": "1"
+    },
+    {
+      "pos": "2",
+      "no": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Ferrari",
+      "q1": "1:23.276",
+      "q2": "1:22.862",
+      "q3": "1:22.302",
+      "grid": "2"
+    },
+    {
+      "pos": "3",
+      "no": "10",
+      "driver": "Romain Grosjean",
+      "constructor": "Lotus-Renault",
+      "q1": "1:23.248",
+      "q2": "1:22.667",
+      "q3": "1:22.424",
+      "grid": "3"
+    },
+    {
+      "pos": "4",
+      "no": "9",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Lotus-Renault",
+      "q1": "1:23.406",
+      "q2": "1:22.856",
+      "q3": "1:22.487",
+      "grid": "4"
+    },
+    {
+      "pos": "5",
+      "no": "15",
+      "driver": "Sergio Pérez",
+      "constructor": "Sauber-Ferrari",
+      "q1": "1:24.261",
+      "q2": "1:22.773",
+      "q3": "1:22.533",
+      "grid": "5"
+    },
+    {
+      "pos": "6",
+      "no": "8",
+      "driver": "Nico Rosberg",
+      "constructor": "Mercedes",
+      "q1": "1:23.370",
+      "q2": "1:22.882",
+      "q3": "1:23.005",
+      "grid": "6"
+    },
+    {
+      "pos": "7",
+      "no": "1",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull-Renault",
+      "q1": "1:23.850",
+      "q2": "1:22.884",
+      "q3": "No Time",
+      "grid": "7"
+    },
+    {
+      "pos": "8",
+      "no": "7",
+      "driver": "Michael Schumacher",
+      "constructor": "Mercedes",
+      "q1": "1:23.757",
+      "q2": "1:22.904",
+      "q3": "No Time",
+      "grid": "8"
+    },
+    {
+      "pos": "9",
+      "no": "14",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Sauber-Ferrari",
+      "q1": "1:23.386",
+      "q2": "1:22.897",
+      "q3": "No Time",
+      "grid": "9"
+    },
+    {
+      "pos": "10",
+      "no": "3",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Mercedes",
+      "q1": "1:23.510",
+      "q2": "1:22.944",
+      "q3": "N/A",
+      "grid": "10"
+    },
+    {
+      "pos": "11",
+      "no": "2",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "q1": "1:23.592",
+      "q2": "1:22.977",
+      "q3": "N/A",
+      "grid": "11"
+    },
+    {
+      "pos": "12",
+      "no": "11",
+      "driver": "Paul di Resta",
+      "constructor": "Force India-Mercedes",
+      "q1": "1:23.852",
+      "q2": "1:23.125",
+      "q3": "N/A",
+      "grid": "12"
+    },
+    {
+      "pos": "13",
+      "no": "12",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Force India-Mercedes",
+      "q1": "1:23.720",
+      "q2": "1:23.177",
+      "q3": "N/A",
+      "grid": "13"
+    },
+    {
+      "pos": "14",
+      "no": "17",
+      "driver": "Jean-Éric Vergne",
+      "constructor": "Toro Rosso-Ferrari",
+      "q1": "1:24.362",
+      "q2": "1:23.265",
+      "q3": "N/A",
+      "grid": "14"
+    },
+    {
+      "pos": "15",
+      "no": "16",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Toro Rosso-Ferrari",
+      "q1": "1:23.906",
+      "q2": "1:23.442",
+      "q3": "N/A",
+      "grid": "15"
+    },
+    {
+      "pos": "16",
+      "no": "6",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "q1": "1:23.886",
+      "q2": "1:23.444",
+      "q3": "N/A",
+      "grid": "16"
+    },
+    {
+      "pos": "17",
+      "no": "19",
+      "driver": "Bruno Senna",
+      "constructor": "Williams-Renault",
+      "q1": "1:24.981",
+      "q2": "N/A",
+      "q3": "N/A",
+      "grid": "17"
+    },
+    {
+      "pos": "18",
+      "no": "21",
+      "driver": "Vitaly Petrov",
+      "constructor": "Caterham-Renault",
+      "q1": "1:25.277",
+      "q2": "N/A",
+      "q3": "N/A",
+      "grid": "18"
+    },
+    {
+      "pos": "19",
+      "no": "20",
+      "driver": "Heikki Kovalainen",
+      "constructor": "Caterham-Renault",
+      "q1": "1:25.507",
+      "q2": "N/A",
+      "q3": "N/A",
+      "grid": "19"
+    },
+    {
+      "pos": "20",
+      "no": "25",
+      "driver": "Charles Pic",
+      "constructor": "Marussia-Cosworth",
+      "q1": "1:26.582",
+      "q2": "N/A",
+      "q3": "N/A",
+      "grid": "20"
+    },
+    {
+      "pos": "21",
+      "no": "24",
+      "driver": "Timo Glock",
+      "constructor": "Marussia-Cosworth",
+      "q1": "1:27.032",
+      "q2": "N/A",
+      "q3": "N/A",
+      "grid": "21"
+    },
+    {
+      "pos": "22",
+      "no": "22",
+      "driver": "Pedro de la Rosa",
+      "constructor": "HRT-Cosworth",
+      "q1": "1:27.555",
+      "q2": "N/A",
+      "q3": "N/A",
+      "grid": "22"
+    },
+    {
+      "pos": "EX",
+      "no": "4",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "q1": "1:22.583",
+      "q2": "1:22.465",
+      "q3": "1:21.707",
+      "grid": "24"
+    },
+    {
+      "pos": "—",
+      "no": "23",
+      "driver": "Narain Karthikeyan",
+      "constructor": "HRT-Cosworth",
+      "q1": "1:31.122",
+      "q2": "N/A",
+      "q3": "N/A",
+      "grid": "23"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "18",
+      "driver": "Pastor Maldonado",
+      "constructor": "Williams-Renault",
+      "laps": "66",
+      "time/retired": "1:39:09.145",
+      "grid": "1",
+      "points": "25"
+    },
+    {
+      "pos": "2",
+      "no": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Ferrari",
+      "laps": "66",
+      "time/retired": "+3.195",
+      "grid": "2",
+      "points": "18"
+    },
+    {
+      "pos": "3",
+      "no": "9",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Lotus-Renault",
+      "laps": "66",
+      "time/retired": "+3.884",
+      "grid": "4",
+      "points": "15"
+    },
+    {
+      "pos": "4",
+      "no": "10",
+      "driver": "Romain Grosjean",
+      "constructor": "Lotus-Renault",
+      "laps": "66",
+      "time/retired": "+14.799",
+      "grid": "3",
+      "points": "12"
+    },
+    {
+      "pos": "5",
+      "no": "14",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Sauber-Ferrari",
+      "laps": "66",
+      "time/retired": "+1:04.641",
+      "grid": "9",
+      "points": "10"
+    },
+    {
+      "pos": "6",
+      "no": "1",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull-Renault",
+      "laps": "66",
+      "time/retired": "+1:07.576",
+      "grid": "7",
+      "points": "8"
+    },
+    {
+      "pos": "7",
+      "no": "8",
+      "driver": "Nico Rosberg",
+      "constructor": "Mercedes",
+      "laps": "66",
+      "time/retired": "+1:17.919",
+      "grid": "6",
+      "points": "6"
+    },
+    {
+      "pos": "8",
+      "no": "4",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "66",
+      "time/retired": "+1:18.140",
+      "grid": "24",
+      "points": "4"
+    },
+    {
+      "pos": "9",
+      "no": "3",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Mercedes",
+      "laps": "66",
+      "time/retired": "+1:25.246",
+      "grid": "10",
+      "points": "2"
+    },
+    {
+      "pos": "10",
+      "no": "12",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Force India-Mercedes",
+      "laps": "65",
+      "time/retired": "+1 lap",
+      "grid": "13",
+      "points": "1"
+    },
+    {
+      "pos": "11",
+      "no": "2",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "laps": "65",
+      "time/retired": "+1 lap",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "17",
+      "driver": "Jean-Éric Vergne",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "65",
+      "time/retired": "+1 lap",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "16",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "65",
+      "time/retired": "+1 lap",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "14",
+      "no": "11",
+      "driver": "Paul di Resta",
+      "constructor": "Force India-Mercedes",
+      "laps": "65",
+      "time/retired": "+1 lap",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "15",
+      "no": "6",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "laps": "65",
+      "time/retired": "+1 lap",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "16",
+      "no": "20",
+      "driver": "Heikki Kovalainen",
+      "constructor": "Caterham-Renault",
+      "laps": "65",
+      "time/retired": "+1 lap",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "17",
+      "no": "21",
+      "driver": "Vitaly Petrov",
+      "constructor": "Caterham-Renault",
+      "laps": "65",
+      "time/retired": "+1 lap",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "18",
+      "no": "24",
+      "driver": "Timo Glock",
+      "constructor": "Marussia-Cosworth",
+      "laps": "64",
+      "time/retired": "+2 laps",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "19",
+      "no": "22",
+      "driver": "Pedro de la Rosa",
+      "constructor": "HRT-Cosworth",
+      "laps": "63",
+      "time/retired": "+3 laps",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "15",
+      "driver": "Sergio Pérez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "37",
+      "time/retired": "Transmission",
+      "grid": "5",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "25",
+      "driver": "Charles Pic",
+      "constructor": "Marussia-Cosworth",
+      "laps": "35",
+      "time/retired": "Halfshaft",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "23",
+      "driver": "Narain Karthikeyan",
+      "constructor": "HRT-Cosworth",
+      "laps": "22",
+      "time/retired": "Wheel",
+      "grid": "23",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "19",
+      "driver": "Bruno Senna",
+      "constructor": "Williams-Renault",
+      "laps": "12",
+      "time/retired": "Collision damage",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "7",
+      "driver": "Michael Schumacher",
+      "constructor": "Mercedes",
+      "laps": "12",
+      "time/retired": "Collision",
+      "grid": "8",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Lewis Hamilton was excluded from qualifying and demoted to the back of the grid for breaking refuelling regulations by failing to provide the FIA with enough fuel for analysis."
+    },
+    {
+      "session": "qualifying",
+      "driver": "Lewis Hamilton",
+      "number": "4",
+      "code": "EX",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Sergio Pérez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "37",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Charles Pic",
+      "constructor": "Marussia-Cosworth",
+      "laps": "35",
+      "status_text": "Halfshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Narain Karthikeyan",
+      "constructor": "HRT-Cosworth",
+      "laps": "22",
+      "status_text": "Wheel"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Bruno Senna",
+      "constructor": "Williams-Renault",
+      "laps": "12",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Michael Schumacher",
+      "constructor": "Mercedes",
+      "laps": "12",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "^1 – Lewis Hamilton was excluded from qualifying and demoted to the back of the grid for breaking refuelling regulations by failing to provide the FIA with enough fuel for analysis.",
+      "^2 – Narain Karthikeyan failed to set a lap time within 107 per cent of the fastest lap time in the first session. He was allowed to start the race at the discretion of the stewards.",
+      "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 Hughes, Mark (17 May 2012). \"Report: Spanish GP: Maldonado Rips Up The Form Book\" (PDF) . Autosport . 208 (7): 28– 41. Archived (PDF) from the original on 23 March 2020 . Retrieved 23 March 2020 .",
+      "1 2 3 4 \"2012 Spanish Grand Prix results\" . ESPN . Archived from the original on 19 June 2012 . Retrieved 29 July 2021 ."
+    ],
+    "race": [
+      "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 Hughes, Mark (17 May 2012). \"Report: Spanish GP: Maldonado Rips Up The Form Book\" (PDF) . Autosport . 208 (7): 28– 41. Archived (PDF) from the original on 23 March 2020 . Retrieved 23 March 2020 .",
+      "1 2 3 4 \"2012 Spanish Grand Prix results\" . ESPN . Archived from the original on 19 June 2012 . Retrieved 29 July 2021 .",
+      "1 2 3 \"2012 Santander Grand Prix of Spain\" . Racing-Reference. Archived from the original on 2 August 2021 . Retrieved 2 August 2021 ."
+    ]
+  }
+}

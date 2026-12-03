@@ -1,0 +1,108 @@
+{
+  "season": "2010",
+  "round": "13",
+  "race_name": "Belgian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Nico Rosberg received a five-place grid penalty for a gearbox change before qualifying."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Sébastien Buemi was imposed a three-place grid penalty for blocking another driver during the second qualifying session."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Timo Glock earned a five-place grid penalty for illegally blocking another car in the first qualifying session."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^7 – Jaime Alguersuari received a 20-second time penalty for being deemed to have illegally cut the Bus Stop chicane to pass another driver."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "ferrari",
+      "laps": "37",
+      "status": "Accident"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "mclaren",
+      "laps": "15",
+      "status": "Collision"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "bruno_senna",
+      "driver_name": "Bruno Senna",
+      "constructor_id": "hrt",
+      "laps": "5",
+      "status": "Retired"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Fernando Alonso",
+      "constructor": "Ferrari",
+      "laps": "37",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Mercedes",
+      "laps": "15",
+      "status_text": "Collision Damage"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Bruno Senna",
+      "constructor": "HRT-Cosworth",
+      "laps": "5",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Rubens Barrichello",
+      "constructor": "Williams-Cosworth",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2010_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:06:51Z"
+}

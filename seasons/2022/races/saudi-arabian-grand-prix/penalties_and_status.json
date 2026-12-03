@@ -1,0 +1,144 @@
+{
+  "season": "2022",
+  "round": "2",
+  "race_name": "Saudi Arabian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Daniel Ricciardo received a three-place grid penalty for impeding Esteban Ocon during Q2."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Alexander Albon was classified as he completed more than 90% of the race distance."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "23",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "constructor_id": "williams",
+      "laps": "47",
+      "status": "Collision damage"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "alfa",
+      "laps": "36",
+      "status": "Cooling system"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "alpine",
+      "laps": "35",
+      "status": "Water pump"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "mclaren",
+      "laps": "35",
+      "status": "Gearbox"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "latifi",
+      "driver_name": "Nicholas Latifi",
+      "constructor_id": "williams",
+      "laps": "14",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "alphatauri",
+      "laps": "0",
+      "status": "Power Unit"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "47",
+      "driver_id": "mick_schumacher",
+      "driver_name": "Mick Schumacher",
+      "constructor_id": "haas",
+      "laps": "0",
+      "status": "Withdrew"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "77",
+      "driver": "Valtteri Bottas",
+      "constructor": "Alfa Romeo-Ferrari",
+      "laps": "36",
+      "status_text": "Cooling system"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "Alpine-Renault",
+      "laps": "35",
+      "status_text": "Water pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "McLaren-Mercedes",
+      "laps": "35",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Nicholas Latifi",
+      "constructor": "Williams-Mercedes",
+      "laps": "14",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DNS",
+      "number": "22",
+      "driver": "Yuki Tsunoda",
+      "constructor": "AlphaTauri-RBPT",
+      "laps": "0",
+      "status_text": "Power unit"
+    },
+    {
+      "pos": "WD",
+      "number": "47",
+      "driver": "Mick Schumacher",
+      "constructor": "Haas-Ferrari",
+      "laps": "0",
+      "status_text": "Qualifying accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2022_Saudi_Arabian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:19:54Z"
+}

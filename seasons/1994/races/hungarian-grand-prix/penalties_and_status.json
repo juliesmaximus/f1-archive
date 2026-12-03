@@ -1,0 +1,276 @@
+{
+  "season": "1994",
+  "round": "10",
+  "race_name": "Hungarian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Bertrand Gachot",
+      "number": "34",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Paul Belmondo",
+      "number": "33",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "4",
+      "position_text": "4",
+      "number": "8",
+      "driver_id": "brundle",
+      "driver_name": "Martin Brundle",
+      "constructor_id": "mclaren",
+      "laps": "76",
+      "status": "Electrical"
+    },
+    {
+      "position": "12",
+      "position_text": "12",
+      "number": "28",
+      "driver_id": "berger",
+      "driver_name": "Gerhard Berger",
+      "constructor_id": "ferrari",
+      "laps": "72",
+      "status": "Engine"
+    },
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "9",
+      "driver_id": "fittipaldi",
+      "driver_name": "Christian Fittipaldi",
+      "constructor_id": "footwork",
+      "laps": "69",
+      "status": "Transmission"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "coulthard",
+      "driver_name": "David Coulthard",
+      "constructor_id": "williams",
+      "laps": "59",
+      "status": "Spun off"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "27",
+      "driver_id": "alesi",
+      "driver_name": "Jean Alesi",
+      "constructor_id": "ferrari",
+      "laps": "58",
+      "status": "Gearbox"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "martini",
+      "driver_name": "Pierluigi Martini",
+      "constructor_id": "minardi",
+      "laps": "58",
+      "status": "Spun off"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "frentzen",
+      "driver_name": "Heinz-Harald Frentzen",
+      "constructor_id": "sauber",
+      "laps": "39",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "herbert",
+      "driver_name": "Johnny Herbert",
+      "constructor_id": "team_lotus",
+      "laps": "34",
+      "status": "Electrical"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "29",
+      "driver_id": "cesaris",
+      "driver_name": "Andrea de Cesaris",
+      "constructor_id": "sauber",
+      "laps": "30",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "morbidelli",
+      "driver_name": "Gianni Morbidelli",
+      "constructor_id": "footwork",
+      "laps": "30",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "alliot",
+      "driver_name": "Philippe Alliot",
+      "constructor_id": "mclaren",
+      "laps": "21",
+      "status": "Water leak"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "gounon",
+      "driver_name": "Jean-Marc Gounon",
+      "constructor_id": "simtek",
+      "laps": "9",
+      "status": "Handling"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "katayama",
+      "driver_name": "Ukyo Katayama",
+      "constructor_id": "tyrrell",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "irvine",
+      "driver_name": "Eddie Irvine",
+      "constructor_id": "jordan",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "26",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "constructor_id": "jordan",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "David Coulthard",
+      "constructor": "Williams-Renault",
+      "laps": "59",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Jean Alesi",
+      "constructor": "Ferrari",
+      "laps": "58",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Pierluigi Martini",
+      "constructor": "Minardi-Ford",
+      "laps": "58",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Sauber-Mercedes",
+      "laps": "39",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Johnny Herbert",
+      "constructor": "Lotus-Mugen-Honda",
+      "laps": "34",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "29",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Sauber-Mercedes",
+      "laps": "30",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Gianni Morbidelli",
+      "constructor": "Footwork-Ford",
+      "laps": "30",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Philippe Alliot",
+      "constructor": "McLaren-Peugeot",
+      "laps": "21",
+      "status_text": "Water Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "32",
+      "driver": "Jean-Marc Gounon",
+      "constructor": "Simtek-Ford",
+      "laps": "9",
+      "status_text": "Handling"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Ukyo Katayama",
+      "constructor": "Tyrrell-Yamaha",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Eddie Irvine",
+      "constructor": "Jordan-Hart",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Rubens Barrichello",
+      "constructor": "Jordan-Hart",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1994_Hungarian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:25:02Z"
+}

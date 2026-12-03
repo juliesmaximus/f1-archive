@@ -1,0 +1,509 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1997_European_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:27:28Z",
+  "wikidata_qid": "Q220996",
+  "infobox": {
+    "date": "26 October 1997",
+    "pole_position": {
+      "drivers": [
+        "Jacques Villeneuve"
+      ],
+      "time": "1:21.072"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Heinz-Harald Frentzen"
+      ],
+      "time": "1:23.135",
+      "lap": "30",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Heinz-Harald Frentzen"
+        ],
+        "time": "1:23.135",
+        "lap": "30"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "3",
+      "driver": "Jacques Villeneuve",
+      "constructor": "Williams-Renault",
+      "time": "1:21.072",
+      "gap": ""
+    },
+    {
+      "pos": "2",
+      "no": "5",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "time": "1:21.072",
+      "gap": "+0.000"
+    },
+    {
+      "pos": "3",
+      "no": "4",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Williams-Renault",
+      "time": "1:21.072",
+      "gap": "+0.000"
+    },
+    {
+      "pos": "4",
+      "no": "1",
+      "driver": "Damon Hill",
+      "constructor": "Arrows-Yamaha",
+      "time": "1:21.130",
+      "gap": "+0.058"
+    },
+    {
+      "pos": "5",
+      "no": "9",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "time": "1:21.369",
+      "gap": "+0.297"
+    },
+    {
+      "pos": "6",
+      "no": "10",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "time": "1:21.476",
+      "gap": "+0.404"
+    },
+    {
+      "pos": "7",
+      "no": "6",
+      "driver": "Eddie Irvine",
+      "constructor": "Ferrari",
+      "time": "1:21.610",
+      "gap": "+0.538"
+    },
+    {
+      "pos": "8",
+      "no": "8",
+      "driver": "Gerhard Berger",
+      "constructor": "Benetton-Renault",
+      "time": "1:21.656",
+      "gap": "+0.584"
+    },
+    {
+      "pos": "9",
+      "no": "14",
+      "driver": "Olivier Panis",
+      "constructor": "Prost-Mugen-Honda",
+      "time": "1:21.735",
+      "gap": "+0.663"
+    },
+    {
+      "pos": "10",
+      "no": "7",
+      "driver": "Jean Alesi",
+      "constructor": "Benetton-Renault",
+      "time": "1:22.011",
+      "gap": "+0.939"
+    },
+    {
+      "pos": "11",
+      "no": "23",
+      "driver": "Jan Magnussen",
+      "constructor": "Stewart-Ford",
+      "time": "1:22.167",
+      "gap": "+1.095"
+    },
+    {
+      "pos": "12",
+      "no": "22",
+      "driver": "Rubens Barrichello",
+      "constructor": "Stewart-Ford",
+      "time": "1:22.222",
+      "gap": "+1.150"
+    },
+    {
+      "pos": "13",
+      "no": "2",
+      "driver": "Pedro Diniz",
+      "constructor": "Arrows-Yamaha",
+      "time": "1:22.234",
+      "gap": "+1.162"
+    },
+    {
+      "pos": "14",
+      "no": "16",
+      "driver": "Johnny Herbert",
+      "constructor": "Sauber-Petronas",
+      "time": "1:22.263",
+      "gap": "+1.191"
+    },
+    {
+      "pos": "15",
+      "no": "15",
+      "driver": "Shinji Nakano",
+      "constructor": "Prost-Mugen-Honda",
+      "time": "1:22.351",
+      "gap": "+1.279"
+    },
+    {
+      "pos": "16",
+      "no": "11",
+      "driver": "Ralf Schumacher",
+      "constructor": "Jordan-Peugeot",
+      "time": "1:22.740",
+      "gap": "+1.668"
+    },
+    {
+      "pos": "17",
+      "no": "12",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Jordan-Peugeot",
+      "time": "1:22.804",
+      "gap": "+1.732"
+    },
+    {
+      "pos": "18",
+      "no": "17",
+      "driver": "Norberto Fontana",
+      "constructor": "Sauber-Petronas",
+      "time": "1:23.281",
+      "gap": "+2.209"
+    },
+    {
+      "pos": "19",
+      "no": "20",
+      "driver": "Ukyo Katayama",
+      "constructor": "Minardi-Hart",
+      "time": "1:23.409",
+      "gap": "+2.337"
+    },
+    {
+      "pos": "20",
+      "no": "21",
+      "driver": "Tarso Marques",
+      "constructor": "Minardi-Hart",
+      "time": "1:23.854",
+      "gap": "+2.782"
+    },
+    {
+      "pos": "21",
+      "no": "19",
+      "driver": "Mika Salo",
+      "constructor": "Tyrrell-Ford",
+      "time": "1:24.222",
+      "gap": "+3.150"
+    },
+    {
+      "pos": "22",
+      "no": "18",
+      "driver": "Jos Verstappen",
+      "constructor": "Tyrrell-Ford",
+      "time": "1:24.301",
+      "gap": "+3.229"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "9",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "G",
+      "laps": "69",
+      "time/retired": "1:38:57.771",
+      "grid": "5",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "10",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "G",
+      "laps": "69",
+      "time/retired": "+1.654",
+      "grid": "6",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "3",
+      "driver": "Jacques Villeneuve",
+      "constructor": "Williams-Renault",
+      "tyre": "G",
+      "laps": "69",
+      "time/retired": "+1.803",
+      "grid": "1",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "8",
+      "driver": "Gerhard Berger",
+      "constructor": "Benetton-Renault",
+      "tyre": "G",
+      "laps": "69",
+      "time/retired": "+1.919",
+      "grid": "8",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "6",
+      "driver": "Eddie Irvine",
+      "constructor": "Ferrari",
+      "tyre": "G",
+      "laps": "69",
+      "time/retired": "+3.789",
+      "grid": "7",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "4",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Williams-Renault",
+      "tyre": "G",
+      "laps": "69",
+      "time/retired": "+4.537",
+      "grid": "3",
+      "points": "1"
+    },
+    {
+      "pos": "7",
+      "no": "14",
+      "driver": "Olivier Panis",
+      "constructor": "Prost-Mugen-Honda",
+      "tyre": "B",
+      "laps": "69",
+      "time/retired": "+1:07.145",
+      "grid": "9",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "16",
+      "driver": "Johnny Herbert",
+      "constructor": "Sauber-Petronas",
+      "tyre": "G",
+      "laps": "69",
+      "time/retired": "+1:12.961",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "23",
+      "driver": "Jan Magnussen",
+      "constructor": "Stewart-Ford",
+      "tyre": "B",
+      "laps": "69",
+      "time/retired": "+1:17.487",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "15",
+      "driver": "Shinji Nakano",
+      "constructor": "Prost-Mugen-Honda",
+      "tyre": "B",
+      "laps": "69",
+      "time/retired": "+1:18.215",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "12",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Jordan-Peugeot",
+      "tyre": "G",
+      "laps": "68",
+      "time/retired": "+1 lap",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "19",
+      "driver": "Mika Salo",
+      "constructor": "Tyrrell-Ford",
+      "tyre": "G",
+      "laps": "68",
+      "time/retired": "+1 lap",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "7",
+      "driver": "Jean Alesi",
+      "constructor": "Benetton-Renault",
+      "tyre": "G",
+      "laps": "68",
+      "time/retired": "+1 lap",
+      "grid": "10",
+      "points": ""
+    },
+    {
+      "pos": "14",
+      "no": "17",
+      "driver": "Norberto Fontana",
+      "constructor": "Sauber-Petronas",
+      "tyre": "G",
+      "laps": "68",
+      "time/retired": "+1 lap",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "15",
+      "no": "21",
+      "driver": "Tarso Marques",
+      "constructor": "Minardi-Hart",
+      "tyre": "B",
+      "laps": "68",
+      "time/retired": "+1 lap",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "16",
+      "no": "18",
+      "driver": "Jos Verstappen",
+      "constructor": "Tyrrell-Ford",
+      "tyre": "G",
+      "laps": "68",
+      "time/retired": "+1 lap",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "17",
+      "no": "20",
+      "driver": "Ukyo Katayama",
+      "constructor": "Minardi-Hart",
+      "tyre": "B",
+      "laps": "68",
+      "time/retired": "+1 lap",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "5",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "tyre": "G",
+      "laps": "47",
+      "time/retired": "Collision",
+      "grid": "2",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "1",
+      "driver": "Damon Hill",
+      "constructor": "Arrows-Yamaha",
+      "tyre": "B",
+      "laps": "47",
+      "time/retired": "Gearbox",
+      "grid": "4",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "11",
+      "driver": "Ralf Schumacher",
+      "constructor": "Jordan-Peugeot",
+      "tyre": "G",
+      "laps": "44",
+      "time/retired": "Water leak",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "22",
+      "driver": "Rubens Barrichello",
+      "constructor": "Stewart-Ford",
+      "tyre": "B",
+      "laps": "30",
+      "time/retired": "Gearbox",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "2",
+      "driver": "Pedro Diniz",
+      "constructor": "Arrows-Yamaha",
+      "tyre": "B",
+      "laps": "11",
+      "time/retired": "Spun off",
+      "grid": "13",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "laps": "47",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Damon Hill",
+      "constructor": "Arrows-Yamaha",
+      "laps": "47",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Ralf Schumacher",
+      "constructor": "Jordan-Peugeot",
+      "laps": "44",
+      "status_text": "Water leak"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Rubens Barrichello",
+      "constructor": "Stewart-Ford",
+      "laps": "30",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Pedro Diniz",
+      "constructor": "Arrows-Yamaha",
+      "laps": "11",
+      "status_text": "Spun off"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [],
+    "race": [
+      "↑ \"1997 European Grand Prix – Race Results & History – GP Archive\" . Formula1.com . 26 October 1997 . Retrieved 27 November 2021 ."
+    ]
+  }
+}

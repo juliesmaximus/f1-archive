@@ -1,0 +1,90 @@
+{
+  "season": "2024",
+  "round": "5",
+  "race_name": "Chinese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^a – Fernando Alonso was classified as he completed more than 90% of the sprint distance. He also received a post-sprint ten-second time penalty for causing a collision with Carlos Sainz Jr. The penalty made no difference as he was already classified in the last position."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Logan Sargeant qualified 20th, but was required to start the race from the pit lane as his car was modified during parc fermé conditions."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Kevin Magnussen finished 15th, but received a ten-second time penalty for causing a collision with Yuki Tsunoda ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^c – Logan Sargeant received a ten-second time penalty for overtaking Nico Hülkenberg under safety car conditions. His final position was not affected by the penalty as he was classified last."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "rb",
+      "laps": "33",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "rb",
+      "laps": "26",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "sauber",
+      "laps": "19",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "RB-Honda RBPT",
+      "laps": "33",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Yuki Tsunoda",
+      "constructor": "RB-Honda RBPT",
+      "laps": "26",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "77",
+      "driver": "Valtteri Bottas",
+      "constructor": "Kick Sauber-Ferrari",
+      "laps": "19",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2024_Chinese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:49:24Z"
+}

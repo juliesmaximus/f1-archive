@@ -1,0 +1,62 @@
+{
+  "season": "2021",
+  "round": "20",
+  "race_name": "Qatar Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Max Verstappen received a five-place grid penalty for failing to respect a double waved yellow flag in Q3."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Valtteri Bottas received a three-place grid penalty for failing to respect a single waved yellow flag in Q3."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "latifi",
+      "driver_name": "Nicholas Latifi",
+      "constructor_id": "williams",
+      "laps": "50",
+      "status": "Puncture"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "mercedes",
+      "laps": "48",
+      "status": "Damage"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Nicholas Latifi",
+      "constructor": "Williams-Mercedes",
+      "laps": "50",
+      "status_text": "Puncture"
+    },
+    {
+      "pos": "RET",
+      "number": "77",
+      "driver": "Valtteri Bottas",
+      "constructor": "Mercedes",
+      "laps": "48",
+      "status_text": "Puncture damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2021_Qatar_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:18:10Z"
+}

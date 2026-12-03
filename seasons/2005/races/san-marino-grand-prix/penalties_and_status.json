@@ -1,0 +1,173 @@
+{
+  "season": "2005",
+  "round": "4",
+  "race_name": "San Marino Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Felipe Massa , Patrick Friesacher and Christijan Albers received a 10-place grid penalty for engine changes."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Post-race, Ralf Schumacher was penalised 25 seconds for being released unsafely into the path of Nick Heidfeld from his second pitstop; Toyota withdrew their initial appeal before the hearing."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Also post-race, Jenson Button 's car was found to be 4.99 kg (11 lb) underweight; stewards initially accepted BAR's explanation as a fuel system anomaly on April 25. However, on May 5, an FIA court of appeal disqualified both BAR cars and banned them from the next two races for \"highly regrettable negligence and lack of transparency\", noting that BAR's fuel system effectively \"used fuel as ballast\", illegal under current Formula One regulations ."
+    },
+    {
+      "session": "race",
+      "driver": "Jenson Button",
+      "number": "3",
+      "code": "DSQ",
+      "reason": "Fuel/Underweight (+10.481)",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Takuma Sato",
+      "number": "4",
+      "code": "DSQ",
+      "reason": "Fuel (+34.783)",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "albers",
+      "driver_name": "Christijan Albers",
+      "constructor_id": "minardi",
+      "laps": "20",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "constructor_id": "ferrari",
+      "laps": "18",
+      "status": "Electrical"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "mclaren",
+      "laps": "9",
+      "status": "Driveshaft"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "friesacher",
+      "driver_name": "Patrick Friesacher",
+      "constructor_id": "minardi",
+      "laps": "8",
+      "status": "Clutch"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "fisichella",
+      "driver_name": "Giancarlo Fisichella",
+      "constructor_id": "renault",
+      "laps": "5",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "D",
+      "number": "3",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "bar",
+      "laps": "62",
+      "status": "Disqualified"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "4",
+      "driver_id": "sato",
+      "driver_name": "Takuma Sato",
+      "constructor_id": "bar",
+      "laps": "62",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Christijan Albers",
+      "constructor": "Minardi-Cosworth",
+      "laps": "20",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "laps": "18",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "9",
+      "status_text": "Driveshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Patrick Friesacher",
+      "constructor": "Minardi-Cosworth",
+      "laps": "8",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Renault",
+      "laps": "5",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DSQ",
+      "number": "3",
+      "driver": "Jenson Button",
+      "constructor": "BAR-Honda",
+      "laps": "62",
+      "status_text": "Fuel/Underweight (+10.481)"
+    },
+    {
+      "pos": "DSQ",
+      "number": "4",
+      "driver": "Takuma Sato",
+      "constructor": "BAR-Honda",
+      "laps": "62",
+      "status_text": "Fuel (+34.783)"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2005_San_Marino_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:02:54Z"
+}

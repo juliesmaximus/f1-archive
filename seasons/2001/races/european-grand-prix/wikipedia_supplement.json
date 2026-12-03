@@ -1,0 +1,572 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2001_European_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T07:59:00Z",
+  "wikidata_qid": "Q221010",
+  "infobox": {
+    "date": "24 June 2001",
+    "pole_position": {
+      "drivers": [
+        "Michael Schumacher"
+      ],
+      "time": "1:14.960"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Juan Pablo Montoya"
+      ],
+      "time": "1:18.354",
+      "lap": "27",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Juan Pablo Montoya"
+        ],
+        "time": "1:18.354",
+        "lap": "27"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "lap": "1:14.960",
+      "gap": "—",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "1",
+      "": ""
+    },
+    {
+      "pos": "2",
+      "no": "5",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "lap": "1:15.226",
+      "gap": "+0.266",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "2",
+      "": ""
+    },
+    {
+      "pos": "3",
+      "no": "6",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "lap": "1:15.490",
+      "gap": "+0.530",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "3",
+      "": ""
+    },
+    {
+      "pos": "4",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "lap": "1:15.622",
+      "gap": "+0.662",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "4",
+      "": ""
+    },
+    {
+      "pos": "5",
+      "no": "4",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "lap": "1:15.717",
+      "gap": "+0.757",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "5",
+      "": ""
+    },
+    {
+      "pos": "6",
+      "no": "3",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "lap": "1:15.776",
+      "gap": "+0.816",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "6",
+      "": ""
+    },
+    {
+      "pos": "7",
+      "no": "12",
+      "driver": "Jarno Trulli",
+      "constructor": "Jordan-Honda",
+      "lap": "1:16.138",
+      "gap": "+1.178",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "7",
+      "": ""
+    },
+    {
+      "pos": "8",
+      "no": "11",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Jordan-Honda",
+      "lap": "1:16.376",
+      "gap": "+1.416",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "8",
+      "": ""
+    },
+    {
+      "pos": "9",
+      "no": "17",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Sauber-Petronas",
+      "lap": "1:16.402",
+      "gap": "+1.442",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "9",
+      "": ""
+    },
+    {
+      "pos": "10",
+      "no": "16",
+      "driver": "Nick Heidfeld",
+      "constructor": "Sauber-Petronas",
+      "lap": "1:16.438",
+      "gap": "+1.478",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "10",
+      "": ""
+    },
+    {
+      "pos": "11",
+      "no": "10",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "lap": "1:16.439",
+      "gap": "+1.479",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "11",
+      "": ""
+    },
+    {
+      "pos": "12",
+      "no": "18",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "lap": "1:16.588",
+      "gap": "+1.628",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "12",
+      "": ""
+    },
+    {
+      "pos": "13",
+      "no": "9",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "lap": "1:16.872",
+      "gap": "+1.912",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "13",
+      "": ""
+    },
+    {
+      "pos": "14",
+      "no": "22",
+      "driver": "Jean Alesi",
+      "constructor": "Prost-Acer",
+      "lap": "1:17.251",
+      "gap": "+2.291",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "14",
+      "": ""
+    },
+    {
+      "pos": "15",
+      "no": "7",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Benetton-Renault",
+      "lap": "1:17.378",
+      "gap": "+2.418",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "15",
+      "": ""
+    },
+    {
+      "pos": "16",
+      "no": "19",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Jaguar-Cosworth",
+      "lap": "1:17.627",
+      "gap": "+2.667",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "16",
+      "": ""
+    },
+    {
+      "pos": "17",
+      "no": "23",
+      "driver": "Luciano Burti",
+      "constructor": "Prost-Acer",
+      "lap": "1:18.113",
+      "gap": "+3.153",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "17",
+      "": ""
+    },
+    {
+      "pos": "18",
+      "no": "15",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Asiatech",
+      "lap": "1:18.151",
+      "gap": "+3.191",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "18",
+      "": ""
+    },
+    {
+      "pos": "19",
+      "no": "14",
+      "driver": "Jos Verstappen",
+      "constructor": "Arrows-Asiatech",
+      "lap": "1:18.262",
+      "gap": "+3.302",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "19",
+      "": ""
+    },
+    {
+      "pos": "20",
+      "no": "8",
+      "driver": "Jenson Button",
+      "constructor": "Benetton-Renault",
+      "lap": "1:18.626",
+      "gap": "+3.666",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "20",
+      "": ""
+    },
+    {
+      "pos": "21",
+      "no": "21",
+      "driver": "Fernando Alonso",
+      "constructor": "Minardi-European",
+      "lap": "1:18.630",
+      "gap": "+3.670",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "21",
+      "": ""
+    },
+    {
+      "pos": "22",
+      "no": "20",
+      "driver": "Tarso Marques",
+      "constructor": "Minardi-European",
+      "lap": "1:18.689",
+      "gap": "+3.729",
+      "mw-parser-output tooltip-dotted{border-bottom:1px dotted;cursor:help}grid": "22",
+      "": ""
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "67",
+      "time/retired": "1:29:42.724",
+      "grid": "1",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "6",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "67",
+      "time/retired": "+4.127",
+      "grid": "3",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "4",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "B",
+      "laps": "67",
+      "time/retired": "+24.993",
+      "grid": "5",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "5",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "67",
+      "time/retired": "+33.345",
+      "grid": "2",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "67",
+      "time/retired": "+45.495",
+      "grid": "4",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "3",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "B",
+      "laps": "67",
+      "time/retired": "+1:04.868",
+      "grid": "6",
+      "points": "1"
+    },
+    {
+      "pos": "7",
+      "no": "18",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "tyre": "M",
+      "laps": "67",
+      "time/retired": "+1:06.198",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "19",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Jaguar-Cosworth",
+      "tyre": "M",
+      "laps": "66",
+      "time/retired": "+1 Lap",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "10",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "tyre": "B",
+      "laps": "66",
+      "time/retired": "+1 Lap",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "17",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Sauber-Petronas",
+      "tyre": "B",
+      "laps": "66",
+      "time/retired": "+1 Lap",
+      "grid": "9",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "7",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Benetton-Renault",
+      "tyre": "M",
+      "laps": "66",
+      "time/retired": "+1 Lap",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "23",
+      "driver": "Luciano Burti",
+      "constructor": "Prost-Acer",
+      "tyre": "M",
+      "laps": "65",
+      "time/retired": "+2 Laps",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "8",
+      "driver": "Jenson Button",
+      "constructor": "Benetton-Renault",
+      "tyre": "M",
+      "laps": "65",
+      "time/retired": "+2 Laps",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "14",
+      "no": "21",
+      "driver": "Fernando Alonso",
+      "constructor": "Minardi-European",
+      "tyre": "M",
+      "laps": "65",
+      "time/retired": "+2 Laps",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "15",
+      "no": "22",
+      "driver": "Jean Alesi",
+      "constructor": "Prost-Acer",
+      "tyre": "M",
+      "laps": "64",
+      "time/retired": "Spun off",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "14",
+      "driver": "Jos Verstappen",
+      "constructor": "Arrows-Asiatech",
+      "tyre": "B",
+      "laps": "58",
+      "time/retired": "Engine",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "16",
+      "driver": "Nick Heidfeld",
+      "constructor": "Sauber-Petronas",
+      "tyre": "B",
+      "laps": "54",
+      "time/retired": "Driveshaft",
+      "grid": "10",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "11",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Jordan-Honda",
+      "tyre": "B",
+      "laps": "48",
+      "time/retired": "Traction control",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "12",
+      "driver": "Jarno Trulli",
+      "constructor": "Jordan-Honda",
+      "tyre": "B",
+      "laps": "44",
+      "time/retired": "Transmission",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "15",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Asiatech",
+      "tyre": "B",
+      "laps": "29",
+      "time/retired": "Gearbox",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "9",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "tyre": "B",
+      "laps": "23",
+      "time/retired": "Electrical",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "20",
+      "driver": "Tarso Marques",
+      "constructor": "Minardi-European",
+      "tyre": "M",
+      "laps": "7",
+      "time/retired": "Electrical",
+      "grid": "22",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Jos Verstappen",
+      "constructor": "Arrows-Asiatech",
+      "laps": "58",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Nick Heidfeld",
+      "constructor": "Sauber-Petronas",
+      "laps": "54",
+      "status_text": "Driveshaft"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Jordan-Honda",
+      "laps": "48",
+      "status_text": "Traction control"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Jarno Trulli",
+      "constructor": "Jordan-Honda",
+      "laps": "44",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Asiatech",
+      "laps": "29",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "laps": "23",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Tarso Marques",
+      "constructor": "Minardi-European",
+      "laps": "7",
+      "status_text": "Electrical"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "1 2 3 4 \"2001 European Grand Prix\" . Motor Sport . Archived from the original on 7 October 2024 . Retrieved 4 October 2024 . \"2001 European Grand Prix results\" . ESPN . Archived from the original on 20 July 2014 . Retrieved 4 October 2024 .",
+      "↑ \"Europe 2001 – Qualification\" . StatsF1. Archived from the original on 9 December 2018 . Retrieved 3 December 2024 ."
+    ],
+    "race": [
+      "1 2 3 4 \"2001 European Grand Prix\" . Motor Sport . Archived from the original on 7 October 2024 . Retrieved 4 October 2024 . \"2001 European Grand Prix results\" . ESPN . Archived from the original on 20 July 2014 . Retrieved 4 October 2024 ."
+    ]
+  }
+}

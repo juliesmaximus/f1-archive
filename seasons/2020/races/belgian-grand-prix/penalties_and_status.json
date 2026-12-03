@@ -1,0 +1,100 @@
+{
+  "season": "2020",
+  "round": "7",
+  "race_name": "Belgian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"Formula 1 Rolex Belgian Grand Prix 2020 – Qualifying\" . Formula1.com . Formula One Administration. 29 August 2020 . Retrieved 29 August 2020 ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "1 2 \"Formula 1 Rolex Belgian Grand Prix 2020 – Starting Grid\" . Formula1.com . 30 August 2020 . Retrieved 31 August 2020 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 \"Formula 1 Rolex Belgian Grand Prix 2020 – Starting Grid\" . Formula1.com . 30 August 2020 . Retrieved 31 August 2020 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 Smith, Luke (30 August 2020). \"Sainz to miss F1 Belgian GP after late exhaust failure\" . Autosport.com . Retrieved 30 August 2020 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 3 \"Formula 1 Rolex Belgian Grand Prix 2020 – Race Result\" . Formula1.com . Formula One Administration. 30 August 2020 . Retrieved 30 August 2020 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 \"Formula 1 Rolex Belgian Grand Prix 2020 – Fastest Laps\" . Formula1.com . 30 August 2020 . Retrieved 31 August 2020 ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "99",
+      "driver_id": "giovinazzi",
+      "driver_name": "Antonio Giovinazzi",
+      "constructor_id": "alfa",
+      "laps": "9",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "63",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "constructor_id": "williams",
+      "laps": "9",
+      "status": "Debris"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "mclaren",
+      "laps": "0",
+      "status": "Exhaust"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "99",
+      "driver": "Antonio Giovinazzi",
+      "constructor": "Alfa Romeo Racing-Ferrari",
+      "laps": "9",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "63",
+      "driver": "George Russell",
+      "constructor": "Williams-Mercedes",
+      "laps": "9",
+      "status_text": "Debris/Collision"
+    },
+    {
+      "pos": "DNS",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "McLaren-Renault",
+      "laps": "0",
+      "status_text": "Power unit/Exhaust"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2020_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:16:54Z"
+}

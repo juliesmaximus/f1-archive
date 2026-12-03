@@ -2,14 +2,475 @@
   "MRData": {
     "xmlns": "",
     "series": "f1",
-    "url": "https://api.jolpi.ca/ergast/f1/1952/1/qualifying.json",
-    "limit": "30",
+    "url": "https://en.wikipedia.org/wiki/1952_Swiss_Grand_Prix",
+    "limit": "22",
     "offset": "0",
-    "total": "0",
+    "total": "22",
+    "origin": "wikipedia",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1952_Swiss_Grand_Prix",
+    "licence": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-02T17:59:00Z",
+    "grid_basis": "qualifying",
     "RaceTable": {
       "season": "1952",
       "round": "1",
-      "Races": []
+      "Races": [
+        {
+          "season": "1952",
+          "round": "1",
+          "url": "https://en.wikipedia.org/wiki/1952_Swiss_Grand_Prix",
+          "raceName": "Swiss Grand Prix",
+          "Circuit": {
+            "circuitId": "bremgarten",
+            "url": "https://en.wikipedia.org/wiki/Circuit_Bremgarten",
+            "circuitName": "Circuit Bremgarten",
+            "Location": {
+              "lat": "46.9589",
+              "long": "7.40194",
+              "locality": "Bern",
+              "country": "Switzerland"
+            }
+          },
+          "date": "1952-05-18",
+          "QualifyingResults": [
+            {
+              "number": "28",
+              "position": "1",
+              "Driver": {
+                "driverId": "farina",
+                "url": "http://en.wikipedia.org/wiki/Nino_Farina",
+                "givenName": "Nino",
+                "familyName": "Farina",
+                "dateOfBirth": "1906-10-30",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "2:47.5",
+              "gap": "–"
+            },
+            {
+              "number": "30",
+              "position": "2",
+              "Driver": {
+                "driverId": "taruffi",
+                "url": "http://en.wikipedia.org/wiki/Piero_Taruffi",
+                "givenName": "Piero",
+                "familyName": "Taruffi",
+                "dateOfBirth": "1906-10-12",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "2:50.1",
+              "gap": "+ 2.6"
+            },
+            {
+              "number": "8",
+              "position": "3",
+              "Driver": {
+                "driverId": "manzon",
+                "url": "http://en.wikipedia.org/wiki/Robert_Manzon",
+                "givenName": "Robert",
+                "familyName": "Manzon",
+                "dateOfBirth": "1917-04-12",
+                "nationality": "French"
+              },
+              "Constructor": {
+                "constructorId": "gordini",
+                "url": "https://en.wikipedia.org/wiki/Gordini",
+                "name": "Gordini",
+                "nationality": "French"
+              },
+              "Q1": "2:52.1",
+              "gap": "+ 4.6"
+            },
+            {
+              "number": "32",
+              "position": "4",
+              "Driver": {
+                "driverId": "simon",
+                "url": "http://en.wikipedia.org/wiki/Andr%C3%A9_Simon_(racing_driver)",
+                "givenName": "André",
+                "familyName": "Simon",
+                "dateOfBirth": "1920-01-05",
+                "nationality": "French"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "2:52.4",
+              "gap": "+ 4.9"
+            },
+            {
+              "number": "42",
+              "position": "5",
+              "Driver": {
+                "driverId": "fischer",
+                "url": "http://en.wikipedia.org/wiki/Rudi_Fischer",
+                "givenName": "Rudi",
+                "familyName": "Fischer",
+                "dateOfBirth": "1912-04-19",
+                "nationality": "Swiss"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "2:53.3",
+              "gap": "+ 5.8"
+            },
+            {
+              "number": "18",
+              "position": "6",
+              "Driver": {
+                "driverId": "collins",
+                "url": "http://en.wikipedia.org/wiki/Peter_Collins_(racing_driver)",
+                "givenName": "Peter",
+                "familyName": "Collins",
+                "dateOfBirth": "1931-11-06",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "hwm",
+                "url": "https://en.wikipedia.org/wiki/Hersham_and_Walton_Motors",
+                "name": "HWM",
+                "nationality": "British"
+              },
+              "Q1": "2:55.9",
+              "gap": "+ 8.4"
+            },
+            {
+              "number": "6",
+              "position": "7",
+              "Driver": {
+                "driverId": "behra",
+                "url": "http://en.wikipedia.org/wiki/Jean_Behra",
+                "givenName": "Jean",
+                "familyName": "Behra",
+                "dateOfBirth": "1921-02-16",
+                "nationality": "French"
+              },
+              "Constructor": {
+                "constructorId": "gordini",
+                "url": "https://en.wikipedia.org/wiki/Gordini",
+                "name": "Gordini",
+                "nationality": "French"
+              },
+              "Q1": "2:55.9",
+              "gap": "+ 8.4"
+            },
+            {
+              "number": "38",
+              "position": "8",
+              "Driver": {
+                "driverId": "graffenried",
+                "url": "http://en.wikipedia.org/wiki/Toulo_de_Graffenried",
+                "givenName": "Toulo",
+                "familyName": "de Graffenried",
+                "dateOfBirth": "1914-05-18",
+                "nationality": "Swiss"
+              },
+              "Constructor": {
+                "constructorId": "maserati",
+                "url": "https://en.wikipedia.org/wiki/Maserati",
+                "name": "Maserati",
+                "nationality": "Italian"
+              },
+              "Q1": "2:56.4",
+              "gap": "+ 8.9"
+            },
+            {
+              "number": "46",
+              "position": "9",
+              "Driver": {
+                "driverId": "moss",
+                "url": "http://en.wikipedia.org/wiki/Stirling_Moss",
+                "givenName": "Stirling",
+                "familyName": "Moss",
+                "dateOfBirth": "1929-09-17",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "hwm",
+                "url": "https://en.wikipedia.org/wiki/Hersham_and_Walton_Motors",
+                "name": "HWM",
+                "nationality": "British"
+              },
+              "Q1": "2:56.4",
+              "gap": "+ 8.9"
+            },
+            {
+              "number": "16",
+              "position": "10",
+              "Driver": {
+                "driverId": "abecassis",
+                "url": "http://en.wikipedia.org/wiki/George_Abecassis",
+                "givenName": "George",
+                "familyName": "Abecassis",
+                "dateOfBirth": "1913-03-21",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "hwm",
+                "url": "https://en.wikipedia.org/wiki/Hersham_and_Walton_Motors",
+                "name": "HWM",
+                "nationality": "British"
+              },
+              "Q1": "2:56.9",
+              "gap": "+ 9.4"
+            },
+            {
+              "number": "10",
+              "position": "11",
+              "Driver": {
+                "driverId": "bira",
+                "url": "http://en.wikipedia.org/wiki/Prince_Bira",
+                "givenName": "Prince",
+                "familyName": "Bira",
+                "dateOfBirth": "1914-07-15",
+                "nationality": "Thai"
+              },
+              "Constructor": {
+                "constructorId": "simca",
+                "url": "https://en.wikipedia.org/wiki/Simca",
+                "name": "Simca",
+                "nationality": "French"
+              },
+              "Q1": "2:59.3",
+              "gap": "+ 11.8"
+            },
+            {
+              "number": "20",
+              "position": "12",
+              "Driver": {
+                "driverId": "macklin",
+                "url": "http://en.wikipedia.org/wiki/Lance_Macklin",
+                "givenName": "Lance",
+                "familyName": "Macklin",
+                "dateOfBirth": "1919-09-02",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "hwm",
+                "url": "https://en.wikipedia.org/wiki/Hersham_and_Walton_Motors",
+                "name": "HWM",
+                "nationality": "British"
+              },
+              "Q1": "3:00.2",
+              "gap": "+ 12.7"
+            },
+            {
+              "number": "22",
+              "position": "13",
+              "Driver": {
+                "driverId": "wharton",
+                "url": "http://en.wikipedia.org/wiki/Ken_Wharton",
+                "givenName": "Ken",
+                "familyName": "Wharton",
+                "dateOfBirth": "1916-03-21",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "frazer_nash",
+                "url": "https://en.wikipedia.org/wiki/Frazer_Nash",
+                "name": "Frazer Nash",
+                "nationality": "British"
+              },
+              "Q1": "3:00.9",
+              "gap": "+ 13.4"
+            },
+            {
+              "number": "2",
+              "position": "14",
+              "Driver": {
+                "driverId": "hans_stuck",
+                "givenName": "Hans",
+                "familyName": "Stuck"
+              },
+              "Constructor": {
+                "constructorId": "afm",
+                "url": "https://en.wikipedia.org/wiki/Alex_von_Falkenhausen_Motorenbau",
+                "name": "AFM",
+                "nationality": "German"
+              },
+              "Q1": "3:01.7",
+              "gap": "+ 14.2"
+            },
+            {
+              "number": "26",
+              "position": "15",
+              "Driver": {
+                "driverId": "alan_brown",
+                "url": "http://en.wikipedia.org/wiki/Alan_Brown_(racing_driver)",
+                "givenName": "Alan",
+                "familyName": "Brown",
+                "dateOfBirth": "1919-11-20",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "cooper",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper",
+                "nationality": "British"
+              },
+              "Q1": "3:02.5",
+              "gap": "+ 15.0"
+            },
+            {
+              "number": "4",
+              "position": "16",
+              "Driver": {
+                "driverId": "ulmen",
+                "url": "http://en.wikipedia.org/wiki/Toni_Ulmen",
+                "givenName": "Toni",
+                "familyName": "Ulmen",
+                "dateOfBirth": "1906-01-25",
+                "nationality": "German"
+              },
+              "Constructor": {
+                "constructorId": "veritas",
+                "url": "https://en.wikipedia.org/wiki/Veritas_(automobile)",
+                "name": "Veritas",
+                "nationality": "German"
+              },
+              "Q1": "3:05.6",
+              "gap": "+ 18.1"
+            },
+            {
+              "number": "24",
+              "position": "17",
+              "Driver": {
+                "driverId": "brandon",
+                "url": "http://en.wikipedia.org/wiki/Eric_Brandon",
+                "givenName": "Eric",
+                "familyName": "Brandon",
+                "dateOfBirth": "1920-07-18",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "cooper",
+                "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+                "name": "Cooper",
+                "nationality": "British"
+              },
+              "Q1": "3:05.8",
+              "gap": "+ 18.3"
+            },
+            {
+              "number": "40",
+              "position": "18",
+              "Driver": {
+                "driverId": "schell",
+                "url": "http://en.wikipedia.org/wiki/Harry_Schell",
+                "givenName": "Harry",
+                "familyName": "Schell",
+                "dateOfBirth": "1921-06-29",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "maserati",
+                "url": "https://en.wikipedia.org/wiki/Maserati",
+                "name": "Maserati",
+                "nationality": "Italian"
+              },
+              "Q1": "3:07.6",
+              "gap": "+ 20.1"
+            },
+            {
+              "number": "44",
+              "position": "19",
+              "Driver": {
+                "driverId": "hirt",
+                "url": "http://en.wikipedia.org/wiki/Peter_Hirt",
+                "givenName": "Peter",
+                "familyName": "Hirt",
+                "dateOfBirth": "1910-03-30",
+                "nationality": "Swiss"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "3:10.2",
+              "gap": "+ 22.7"
+            },
+            {
+              "number": "12",
+              "position": "20",
+              "Driver": {
+                "driverId": "rosier",
+                "url": "http://en.wikipedia.org/wiki/Louis_Rosier",
+                "givenName": "Louis",
+                "familyName": "Rosier",
+                "dateOfBirth": "1905-11-05",
+                "nationality": "French"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "No time",
+              "gap": "–"
+            },
+            {
+              "number": "50",
+              "position": "21",
+              "Driver": {
+                "driverId": "terra",
+                "url": "http://en.wikipedia.org/wiki/Max_de_Terra",
+                "givenName": "Max",
+                "familyName": "de Terra",
+                "dateOfBirth": "1918-10-06",
+                "nationality": "Swiss"
+              },
+              "Constructor": {
+                "constructorId": "simca",
+                "url": "https://en.wikipedia.org/wiki/Simca",
+                "name": "Simca",
+                "nationality": "French"
+              },
+              "Q1": "No time",
+              "gap": "–"
+            },
+            {
+              "number": "14",
+              "position": "22",
+              "Driver": {
+                "driverId": "maurice_trintignant",
+                "givenName": "Maurice",
+                "familyName": "Trintignant"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "No time",
+              "gap": "–"
+            }
+          ]
+        }
+      ]
     }
   }
 }

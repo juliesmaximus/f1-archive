@@ -1,0 +1,573 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2001_Malaysian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T07:59:18Z",
+  "wikidata_qid": "Q172945",
+  "infobox": {
+    "date": "18 March 2001",
+    "pole_position": {
+      "drivers": [
+        "Michael Schumacher"
+      ],
+      "time": "1:35.220"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Mika Häkkinen"
+      ],
+      "time": "1:40.962",
+      "lap": "48",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Mika Häkkinen"
+        ],
+        "time": "1:40.962",
+        "lap": "48"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "lap": "1:35.220",
+      "gap": "—",
+      "grid": "1"
+    },
+    {
+      "pos": "2",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "lap": "1:35.319",
+      "gap": "+0.099",
+      "grid": "2"
+    },
+    {
+      "pos": "3",
+      "no": "5",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "lap": "1:35.511",
+      "gap": "+0.291",
+      "grid": "3"
+    },
+    {
+      "pos": "4",
+      "no": "3",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "lap": "1:36.040",
+      "gap": "+0.820",
+      "grid": "4"
+    },
+    {
+      "pos": "5",
+      "no": "12",
+      "driver": "Jarno Trulli",
+      "constructor": "Jordan-Honda",
+      "lap": "1:36.180",
+      "gap": "+0.960",
+      "grid": "5"
+    },
+    {
+      "pos": "6",
+      "no": "6",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "lap": "1:36.218",
+      "gap": "+0.998",
+      "grid": "6"
+    },
+    {
+      "pos": "7",
+      "no": "10",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "lap": "1:36.397",
+      "gap": "+1.177",
+      "grid": "7"
+    },
+    {
+      "pos": "8",
+      "no": "4",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "lap": "1:36.417",
+      "gap": "+1.197",
+      "grid": "8"
+    },
+    {
+      "pos": "9",
+      "no": "11",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Jordan-Honda",
+      "lap": "1:36.578",
+      "gap": "+1.358",
+      "grid": "9"
+    },
+    {
+      "pos": "10",
+      "no": "9",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "lap": "1:36.681",
+      "gap": "+1.461",
+      "grid": "10"
+    },
+    {
+      "pos": "11",
+      "no": "16",
+      "driver": "Nick Heidfeld",
+      "constructor": "Sauber-Petronas",
+      "lap": "1:36.913",
+      "gap": "+1.693",
+      "grid": "11"
+    },
+    {
+      "pos": "12",
+      "no": "18",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "lap": "1:37.140",
+      "gap": "+1.920",
+      "grid": "12"
+    },
+    {
+      "pos": "13",
+      "no": "22",
+      "driver": "Jean Alesi",
+      "constructor": "Prost-Acer",
+      "lap": "1:37.406",
+      "gap": "+2.186",
+      "grid": "13"
+    },
+    {
+      "pos": "14",
+      "no": "17",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Sauber-Petronas",
+      "lap": "1:37.728",
+      "gap": "+2.508",
+      "grid": "14"
+    },
+    {
+      "pos": "15",
+      "no": "19",
+      "driver": "Luciano Burti",
+      "constructor": "Jaguar-Cosworth",
+      "lap": "1:38.035",
+      "gap": "+2.815",
+      "grid": "15"
+    },
+    {
+      "pos": "16",
+      "no": "7",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Benetton-Renault",
+      "lap": "1:38.086",
+      "gap": "+2.866",
+      "grid": "16"
+    },
+    {
+      "pos": "17",
+      "no": "8",
+      "driver": "Jenson Button",
+      "constructor": "Benetton-Renault",
+      "lap": "1:38.258",
+      "gap": "+3.038",
+      "grid": "17"
+    },
+    {
+      "pos": "18",
+      "no": "14",
+      "driver": "Jos Verstappen",
+      "constructor": "Arrows-Asiatech",
+      "lap": "1:38.509",
+      "gap": "+3.289",
+      "grid": "18"
+    },
+    {
+      "pos": "EX",
+      "no": "15",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Asiatech",
+      "lap": "1:38.708",
+      "gap": "+3.488",
+      "grid": "22"
+    },
+    {
+      "pos": "19",
+      "no": "23",
+      "driver": "Gastón Mazzacane",
+      "constructor": "Prost-Acer",
+      "lap": "1:39.006",
+      "gap": "+3.786",
+      "grid": "19"
+    },
+    {
+      "pos": "20",
+      "no": "20",
+      "driver": "Tarso Marques",
+      "constructor": "Minardi-European",
+      "lap": "1:39.714",
+      "gap": "+4.494",
+      "grid": "20"
+    },
+    {
+      "pos": "21",
+      "no": "21",
+      "driver": "Fernando Alonso",
+      "constructor": "Minardi-European",
+      "lap": "1:40.249",
+      "gap": "+5.029",
+      "grid": "21"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "55",
+      "time/retired": "1:47:34.801",
+      "grid": "1",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "55",
+      "time/retired": "+ 23.660",
+      "grid": "2",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "4",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "B",
+      "laps": "55",
+      "time/retired": "+ 28.555",
+      "grid": "8",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "11",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Jordan-Honda",
+      "tyre": "B",
+      "laps": "55",
+      "time/retired": "+ 46.543",
+      "grid": "9",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "5",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "55",
+      "time/retired": "+ 48.233",
+      "grid": "3",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "3",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "B",
+      "laps": "55",
+      "time/retired": "+ 48.606",
+      "grid": "4",
+      "points": "1"
+    },
+    {
+      "pos": "7",
+      "no": "14",
+      "driver": "Jos Verstappen",
+      "constructor": "Arrows-Asiatech",
+      "tyre": "B",
+      "laps": "55",
+      "time/retired": "+ 1:21.560",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "12",
+      "driver": "Jarno Trulli",
+      "constructor": "Jordan-Honda",
+      "tyre": "B",
+      "laps": "54",
+      "time/retired": "+ 1 Lap",
+      "grid": "5",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "22",
+      "driver": "Jean Alesi",
+      "constructor": "Prost-Acer",
+      "tyre": "M",
+      "laps": "54",
+      "time/retired": "+ 1 Lap",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "19",
+      "driver": "Luciano Burti",
+      "constructor": "Jaguar-Cosworth",
+      "tyre": "M",
+      "laps": "54",
+      "time/retired": "+ 1 Lap",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "8",
+      "driver": "Jenson Button",
+      "constructor": "Benetton-Renault",
+      "tyre": "M",
+      "laps": "53",
+      "time/retired": "+ 2 Laps",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "23",
+      "driver": "Gastón Mazzacane",
+      "constructor": "Prost-Acer",
+      "tyre": "M",
+      "laps": "53",
+      "time/retired": "+ 2 Laps",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "21",
+      "driver": "Fernando Alonso",
+      "constructor": "Minardi-European",
+      "tyre": "M",
+      "laps": "52",
+      "time/retired": "+ 3 Laps",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "14",
+      "no": "20",
+      "driver": "Tarso Marques",
+      "constructor": "Minardi-European",
+      "tyre": "M",
+      "laps": "51",
+      "time/retired": "+ 4 Laps",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "7",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Benetton-Renault",
+      "tyre": "M",
+      "laps": "31",
+      "time/retired": "Fuel pressure",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "10",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "tyre": "B",
+      "laps": "3",
+      "time/retired": "Spun off",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "16",
+      "driver": "Nick Heidfeld",
+      "constructor": "Sauber-Petronas",
+      "tyre": "B",
+      "laps": "3",
+      "time/retired": "Spun off",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "15",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Asiatech",
+      "tyre": "B",
+      "laps": "3",
+      "time/retired": "Spun off",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "6",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "3",
+      "time/retired": "Spun off",
+      "grid": "PL",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "18",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "tyre": "M",
+      "laps": "3",
+      "time/retired": "Water leak",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "9",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "tyre": "B",
+      "laps": "1",
+      "time/retired": "Engine/Spun off",
+      "grid": "10",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "17",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Sauber-Petronas",
+      "tyre": "B",
+      "laps": "0",
+      "time/retired": "Driveshaft",
+      "grid": "14",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Juan Pablo Montoya started the race from the pit lane ."
+    },
+    {
+      "session": "qualifying",
+      "driver": "Enrique Bernoldi",
+      "number": "15",
+      "code": "EX",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Benetton-Renault",
+      "laps": "31",
+      "status_text": "Fuel pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "laps": "3",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Nick Heidfeld",
+      "constructor": "Sauber-Petronas",
+      "laps": "3",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Asiatech",
+      "laps": "3",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "laps": "3",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "3",
+      "status_text": "Water leak"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "laps": "1",
+      "status_text": "Engine/Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Sauber-Petronas",
+      "laps": "0",
+      "status_text": "Driveshaft"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "^1 – Enrique Bernoldi 's fastest time (1:38.708) was cancelled due to incorrect car dimensions.",
+      "1 2 \"Malaysia 2001 – Qualifications\" . StatsF1. Archived from the original on 14 November 2018 . Retrieved 14 November 2018 .",
+      "1 2 \"2001 Malaysian Grand Prix results\" . ESPN . Archived from the original on 13 January 2016 . Retrieved 10 March 2016 ."
+    ],
+    "race": [
+      "^2 – Juan Pablo Montoya started the race from the pit lane .",
+      "1 2 \"2001 Malaysian Grand Prix results\" . ESPN . Archived from the original on 13 January 2016 . Retrieved 10 March 2016 ."
+    ]
+  }
+}

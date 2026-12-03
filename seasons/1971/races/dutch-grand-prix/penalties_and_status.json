@@ -1,0 +1,246 @@
+{
+  "season": "1971",
+  "round": "4",
+  "race_name": "Dutch Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "driver": "Rolf Stommelen",
+      "number": "29",
+      "code": "DSQ",
+      "reason": "Disqualified",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Reine Wisell",
+      "number": "14",
+      "code": "DSQ",
+      "reason": "Disqualified",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "31",
+      "driver_id": "pescarolo",
+      "driver_name": "Henri Pescarolo",
+      "constructor_id": "march-ford",
+      "laps": "62",
+      "status": "Not classified"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "barber",
+      "driver_name": "Skip Barber",
+      "constructor_id": "march-ford",
+      "laps": "60",
+      "status": "Not classified"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "gethin",
+      "driver_name": "Peter Gethin",
+      "constructor_id": "mclaren",
+      "laps": "60",
+      "status": "Not classified"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "roig",
+      "driver_name": "Alex Soler-Roig",
+      "constructor_id": "march-ford",
+      "laps": "57",
+      "status": "Engine"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "schenken",
+      "driver_name": "Tim Schenken",
+      "constructor_id": "brabham",
+      "laps": "39",
+      "status": "Suspension"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "cevert",
+      "driver_name": "François Cevert",
+      "constructor_id": "tyrrell",
+      "laps": "29",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "D",
+      "number": "29",
+      "driver_id": "stommelen",
+      "driver_name": "Rolf Stommelen",
+      "constructor_id": "surtees",
+      "laps": "19",
+      "status": "Disqualified"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "14",
+      "driver_id": "wisell",
+      "driver_name": "Reine Wisell",
+      "constructor_id": "lotus-ford",
+      "laps": "17",
+      "status": "Disqualified"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "mario_andretti",
+      "driver_name": "Mario Andretti",
+      "constructor_id": "ferrari",
+      "laps": "5",
+      "status": "Fuel pump"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "walker",
+      "driver_name": "David Walker",
+      "constructor_id": "lotus-pw",
+      "laps": "5",
+      "status": "Accident"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "amon",
+      "driver_name": "Chris Amon",
+      "constructor_id": "matra",
+      "laps": "2",
+      "status": "Spun off"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "NC",
+      "number": "31",
+      "driver": "Henri Pescarolo",
+      "constructor": "March-Ford",
+      "laps": "62",
+      "status_text": "+ 8 laps"
+    },
+    {
+      "pos": "NC",
+      "number": "22",
+      "driver": "Skip Barber",
+      "constructor": "March-Ford",
+      "laps": "60",
+      "status_text": "+ 10 laps"
+    },
+    {
+      "pos": "NC",
+      "number": "28",
+      "driver": "Peter Gethin",
+      "constructor": "McLaren-Ford",
+      "laps": "60",
+      "status_text": "+ 10 laps"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Alex Soler-Roig",
+      "constructor": "March-Ford",
+      "laps": "57",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Tim Schenken",
+      "constructor": "Brabham-Ford",
+      "laps": "39",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "François Cevert",
+      "constructor": "Tyrrell-Ford",
+      "laps": "29",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DSQ",
+      "number": "29",
+      "driver": "Rolf Stommelen",
+      "constructor": "Surtees-Ford",
+      "laps": "19",
+      "status_text": "Disqualified"
+    },
+    {
+      "pos": "DSQ",
+      "number": "14",
+      "driver": "Reine Wisell",
+      "constructor": "Lotus-Ford",
+      "laps": "17",
+      "status_text": "Disqualified"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Nanni Galli",
+      "constructor": "March-Alfa Romeo",
+      "laps": "7",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Mario Andretti",
+      "constructor": "Ferrari",
+      "laps": "5",
+      "status_text": "Fuel pump"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Dave Walker",
+      "constructor": "Lotus-Pratt & Whitney",
+      "laps": "5",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Chris Amon",
+      "constructor": "Matra",
+      "laps": "2",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "DNS",
+      "number": "12",
+      "driver": "Dave Charlton",
+      "constructor": "Lotus-Ford",
+      "laps": "-",
+      "status_text": "Car crashed in practice by Walker"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1971_Dutch_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:07:09Z"
+}

@@ -1,0 +1,62 @@
+{
+  "season": "2025",
+  "round": "7",
+  "race_name": "Emilia Romagna Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Franco Colapinto qualified 15th, but received a one-place grid penalty for entering the fast lane in the pit lane before a re-start time was confirmed in Q1."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Yuki Tsunoda failed to set a time during qualifying. He was permitted to race at the stewards' discretion, but was required to start from the pit lane as his car was rebuilt by using several components of different specification under parc fermé conditions."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "antonelli",
+      "driver_name": "Andrea Kimi Antonelli",
+      "constructor_id": "mercedes",
+      "laps": "44",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "31",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "constructor_id": "haas",
+      "laps": "27",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Kimi Antonelli",
+      "constructor": "Mercedes",
+      "laps": "44",
+      "status_text": "Throttle"
+    },
+    {
+      "pos": "RET",
+      "number": "31",
+      "driver": "Esteban Ocon",
+      "constructor": "Haas-Ferrari",
+      "laps": "27",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2025_Emilia_Romagna_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:22:52Z"
+}

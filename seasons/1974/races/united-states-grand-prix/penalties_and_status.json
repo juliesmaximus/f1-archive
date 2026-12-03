@@ -1,0 +1,331 @@
+{
+  "season": "1974",
+  "round": "15",
+  "race_name": "United States Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 — Schenken had illegally started at the back of the grid after failing to qualify."
+    },
+    {
+      "session": "race",
+      "driver": "Tim Schenken",
+      "number": "31",
+      "code": "DSQ",
+      "reason": "Entered Race Illegally",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Mario Andretti",
+      "number": "55",
+      "code": "DSQ",
+      "reason": "Push Start",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "peterson",
+      "driver_name": "Ronnie Peterson",
+      "constructor_id": "team_lotus",
+      "laps": "52",
+      "status": "Fuel system"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "wilds",
+      "driver_name": "Mike Wilds",
+      "constructor_id": "ensign",
+      "laps": "50",
+      "status": "Not classified"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "pryce",
+      "driver_name": "Tom Pryce",
+      "constructor_id": "shadow",
+      "laps": "47",
+      "status": "Not classified"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "scheckter",
+      "driver_name": "Jody Scheckter",
+      "constructor_id": "tyrrell",
+      "laps": "44",
+      "status": "Fuel system"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "merzario",
+      "driver_name": "Arturo Merzario",
+      "constructor_id": "iso_marlboro",
+      "laps": "43",
+      "status": "Electrical"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "lauda",
+      "driver_name": "Niki Lauda",
+      "constructor_id": "ferrari",
+      "laps": "38",
+      "status": "Suspension"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "laffite",
+      "driver_name": "Jacques Laffite",
+      "constructor_id": "iso_marlboro",
+      "laps": "31",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "66",
+      "driver_id": "donohue",
+      "driver_name": "Mark Donohue",
+      "constructor_id": "penske",
+      "laps": "27",
+      "status": "Suspension"
+    },
+    {
+      "position": "21",
+      "position_text": "W",
+      "number": "18",
+      "driver_id": "dolhem",
+      "driver_name": "José Dolhem",
+      "constructor_id": "surtees",
+      "laps": "25",
+      "status": "Withdrew"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "brambilla",
+      "driver_name": "Vittorio Brambilla",
+      "constructor_id": "march",
+      "laps": "21",
+      "status": "Fuel system"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "koinigg",
+      "driver_name": "Helmuth Koinigg",
+      "constructor_id": "surtees",
+      "laps": "9",
+      "status": "Fatal accident"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "ickx",
+      "driver_name": "Jacky Ickx",
+      "constructor_id": "team_lotus",
+      "laps": "7",
+      "status": "Suspension"
+    },
+    {
+      "position": "25",
+      "position_text": "D",
+      "number": "31",
+      "driver_id": "schenken",
+      "driver_name": "Tim Schenken",
+      "constructor_id": "team_lotus",
+      "laps": "6",
+      "status": "Disqualified"
+    },
+    {
+      "position": "26",
+      "position_text": "D",
+      "number": "55",
+      "driver_id": "mario_andretti",
+      "driver_name": "Mario Andretti",
+      "constructor_id": "parnelli",
+      "laps": "4",
+      "status": "Disqualified"
+    },
+    {
+      "position": "27",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "hulme",
+      "driver_name": "Denny Hulme",
+      "constructor_id": "mclaren",
+      "laps": "4",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Ronnie Peterson",
+      "constructor": "Lotus-Ford",
+      "laps": "52",
+      "status_text": "Fuel System"
+    },
+    {
+      "pos": "NC",
+      "number": "22",
+      "driver": "Mike Wilds",
+      "constructor": "Ensign-Ford",
+      "laps": "50",
+      "status_text": "+ 9 Laps"
+    },
+    {
+      "pos": "NC",
+      "number": "16",
+      "driver": "Tom Pryce",
+      "constructor": "Shadow-Ford",
+      "laps": "47",
+      "status_text": "+ 12 Laps"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Jody Scheckter",
+      "constructor": "Tyrrell-Ford",
+      "laps": "44",
+      "status_text": "Fuel System"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Arturo Merzario",
+      "constructor": "Iso-Marlboro-Ford",
+      "laps": "43",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Niki Lauda",
+      "constructor": "Ferrari",
+      "laps": "38",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Jacques Laffite",
+      "constructor": "Iso-Marlboro-Ford",
+      "laps": "31",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "66",
+      "driver": "Mark Donohue",
+      "constructor": "Penske-Ford",
+      "laps": "27",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "WD",
+      "number": "18",
+      "driver": "José Dolhem",
+      "constructor": "Surtees-Ford",
+      "laps": "25",
+      "status_text": "Withdrew"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Vittorio Brambilla",
+      "constructor": "March-Ford",
+      "laps": "21",
+      "status_text": "Fuel System"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Helmut Koinigg",
+      "constructor": "Surtees-Ford",
+      "laps": "9",
+      "status_text": "Fatal Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Jacky Ickx",
+      "constructor": "Lotus-Ford",
+      "laps": "7",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "DSQ",
+      "number": "31",
+      "driver": "Tim Schenken",
+      "constructor": "Lotus-Ford",
+      "laps": "6",
+      "status_text": "Entered Race Illegally"
+    },
+    {
+      "pos": "DSQ",
+      "number": "55",
+      "driver": "Mario Andretti",
+      "constructor": "Parnelli-Ford",
+      "laps": "4",
+      "status_text": "Push Start"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Denny Hulme",
+      "constructor": "McLaren-Ford",
+      "laps": "4",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "DNQ",
+      "number": "9",
+      "driver": "Hans Joachim Stuck",
+      "constructor": "March-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "42",
+      "driver": "Ian Ashley",
+      "constructor": "Brabham-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "14",
+      "driver": "Jean-Pierre Beltoise",
+      "constructor": "BRM",
+      "laps": "",
+      "status_text": "Practice Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1974_United_States_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:09:34Z"
+}

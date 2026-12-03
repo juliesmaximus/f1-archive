@@ -1,0 +1,364 @@
+{
+  "season": "1970",
+  "round": "10",
+  "race_name": "Italian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Jo Bonnier",
+      "number": "38",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Emerson Fittipaldi",
+      "number": "26",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Nanni Galli",
+      "number": "36",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Silvio Moser",
+      "number": "56",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "9",
+      "position_text": "R",
+      "number": "32",
+      "driver_id": "gethin",
+      "driver_name": "Peter Gethin",
+      "constructor_id": "mclaren-ford",
+      "laps": "60",
+      "status": "Not classified"
+    },
+    {
+      "position": "10",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "oliver",
+      "driver_name": "Jackie Oliver",
+      "constructor_id": "brm",
+      "laps": "36",
+      "status": "Engine"
+    },
+    {
+      "position": "11",
+      "position_text": "R",
+      "number": "52",
+      "driver_id": "peterson",
+      "driver_name": "Ronnie Peterson",
+      "constructor_id": "march",
+      "laps": "35",
+      "status": "Engine"
+    },
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "44",
+      "driver_id": "jack_brabham",
+      "driver_name": "Jack Brabham",
+      "constructor_id": "brabham",
+      "laps": "31",
+      "status": "Accident"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "ickx",
+      "driver_name": "Jacky Ickx",
+      "constructor_id": "ferrari",
+      "laps": "25",
+      "status": "Clutch"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "eaton",
+      "driver_name": "George Eaton",
+      "constructor_id": "brm",
+      "laps": "21",
+      "status": "Overheating"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "54",
+      "driver_id": "schenken",
+      "driver_name": "Tim Schenken",
+      "constructor_id": "tomaso",
+      "laps": "17",
+      "status": "Engine"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "giunti",
+      "driver_name": "Ignazio Giunti",
+      "constructor_id": "ferrari",
+      "laps": "14",
+      "status": "Fuel system"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "42",
+      "driver_id": "pescarolo",
+      "driver_name": "Henri Pescarolo",
+      "constructor_id": "matra",
+      "laps": "14",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "rodriguez",
+      "driver_name": "Pedro Rodríguez",
+      "constructor_id": "brm",
+      "laps": "12",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "50",
+      "driver_id": "siffert",
+      "driver_name": "Jo Siffert",
+      "constructor_id": "march",
+      "laps": "3",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "surtees",
+      "driver_name": "John Surtees",
+      "constructor_id": "surtees",
+      "laps": "0",
+      "status": "Electrical"
+    },
+    {
+      "position": "21",
+      "position_text": "W",
+      "number": "28",
+      "driver_id": "hill",
+      "driver_name": "Graham Hill",
+      "constructor_id": "team_lotus",
+      "laps": "0",
+      "status": "Withdrew"
+    },
+    {
+      "position": "22",
+      "position_text": "W",
+      "number": "24",
+      "driver_id": "miles",
+      "driver_name": "John Miles",
+      "constructor_id": "team_lotus",
+      "laps": "0",
+      "status": "Withdrew"
+    },
+    {
+      "position": "23",
+      "position_text": "W",
+      "number": "22",
+      "driver_id": "rindt",
+      "driver_name": "Jochen Rindt",
+      "constructor_id": "team_lotus",
+      "laps": "0",
+      "status": "Fatal accident"
+    },
+    {
+      "position": "25",
+      "position_text": "W",
+      "number": "26",
+      "driver_id": "emerson_fittipaldi",
+      "driver_name": "Emerson Fittipaldi",
+      "constructor_id": "team_lotus",
+      "laps": "0",
+      "status": "Withdrew"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "NC",
+      "number": "32",
+      "driver": "Peter Gethin",
+      "constructor": "McLaren-Ford",
+      "laps": "60",
+      "status_text": "+ 8 Laps"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Jackie Oliver",
+      "constructor": "BRM",
+      "laps": "36",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "52",
+      "driver": "Ronnie Peterson",
+      "constructor": "March-Ford",
+      "laps": "35",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "44",
+      "driver": "Jack Brabham",
+      "constructor": "Brabham-Ford",
+      "laps": "31",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Jacky Ickx",
+      "constructor": "Ferrari",
+      "laps": "25",
+      "status_text": "Clutch"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "George Eaton",
+      "constructor": "BRM",
+      "laps": "21",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "54",
+      "driver": "Tim Schenken",
+      "constructor": "De Tomaso-Ford",
+      "laps": "17",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Ignazio Giunti",
+      "constructor": "Ferrari",
+      "laps": "14",
+      "status_text": "Fuel system"
+    },
+    {
+      "pos": "RET",
+      "number": "42",
+      "driver": "Henri Pescarolo",
+      "constructor": "Matra",
+      "laps": "14",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Pedro Rodríguez",
+      "constructor": "BRM",
+      "laps": "12",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "50",
+      "driver": "Jo Siffert",
+      "constructor": "March-Ford",
+      "laps": "3",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "John Surtees",
+      "constructor": "Surtees-Ford",
+      "laps": "0",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "DNS",
+      "number": "16",
+      "driver": "Jackie Stewart",
+      "constructor": "Tyrrell-Ford",
+      "laps": "",
+      "status_text": "Practice only"
+    },
+    {
+      "pos": "DNS",
+      "number": "28",
+      "driver": "Graham Hill",
+      "constructor": "Lotus-Ford",
+      "laps": "",
+      "status_text": "Withdrew (Teammate's fatal accident)"
+    },
+    {
+      "pos": "DNS",
+      "number": "24",
+      "driver": "John Miles",
+      "constructor": "Lotus-Ford",
+      "laps": "",
+      "status_text": "Withdrew (Teammate's fatal accident)"
+    },
+    {
+      "pos": "DNS",
+      "number": "22",
+      "driver": "Jochen Rindt",
+      "constructor": "Lotus-Ford",
+      "laps": "",
+      "status_text": "Fatal accident in qualifying"
+    },
+    {
+      "pos": "DNQ",
+      "number": "38",
+      "driver": "Jo Bonnier",
+      "constructor": "McLaren-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNS",
+      "number": "26",
+      "driver": "Emerson Fittipaldi",
+      "constructor": "Lotus-Ford",
+      "laps": "",
+      "status_text": "Withdrew (Teammate's fatal accident)"
+    },
+    {
+      "pos": "DNQ",
+      "number": "36",
+      "driver": "Nanni Galli",
+      "constructor": "McLaren-Alfa Romeo",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "56",
+      "driver": "Silvio Moser",
+      "constructor": "Bellasi-Ford",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1970_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:06:42Z"
+}

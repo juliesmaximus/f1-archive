@@ -1,0 +1,111 @@
+{
+  "season": "2015",
+  "round": "2",
+  "race_name": "Malaysian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Romain Grosjean received a two place grid penalty for failing to \"leave the pitlane in the order of his arrival.\""
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "13",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "lotus_f1",
+      "laps": "47",
+      "status": "Retired"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "mclaren",
+      "laps": "41",
+      "status": "Turbo"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "21",
+      "status": "ERS"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "ericsson",
+      "driver_name": "Marcus Ericsson",
+      "constructor_id": "sauber",
+      "laps": "3",
+      "status": "Spun off"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "28",
+      "driver_id": "stevens",
+      "driver_name": "Will Stevens",
+      "constructor_id": "manor",
+      "laps": "0",
+      "status": "Fuel system"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "13",
+      "driver": "Pastor Maldonado",
+      "constructor": "Lotus-Mercedes",
+      "laps": "46",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Honda",
+      "laps": "40",
+      "status_text": "Turbo"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "McLaren-Honda",
+      "laps": "20",
+      "status_text": "Power Unit"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Marcus Ericsson",
+      "constructor": "Sauber-Ferrari",
+      "laps": "3",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "DNS",
+      "number": "28",
+      "driver": "Will Stevens",
+      "constructor": "Marussia-Ferrari",
+      "laps": "0",
+      "status_text": "Fuel system"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2015_Malaysian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:12:07Z"
+}

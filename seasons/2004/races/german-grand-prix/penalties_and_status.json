@@ -1,0 +1,75 @@
+{
+  "season": "2004",
+  "round": "12",
+  "race_name": "German Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Jenson Button received a 10-place grid penalty for an engine change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "heidfeld",
+      "driver_name": "Nick Heidfeld",
+      "constructor_id": "jordan",
+      "laps": "42",
+      "status": "Handling"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "matta",
+      "driver_name": "Cristiano da Matta",
+      "constructor_id": "toyota",
+      "laps": "38",
+      "status": "Puncture"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "mclaren",
+      "laps": "13",
+      "status": "Rear wing"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Nick Heidfeld",
+      "constructor": "Jordan-Ford",
+      "laps": "42",
+      "status_text": "Handling"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Cristiano da Matta",
+      "constructor": "Toyota",
+      "laps": "38",
+      "status_text": "Puncture"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "13",
+      "status_text": "Rear Wing/Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2004_German_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:01:42Z"
+}

@@ -1,0 +1,572 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2002_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T07:59:49Z",
+  "wikidata_qid": "Q65988",
+  "infobox": {
+    "date": "9 June 2002",
+    "pole_position": {
+      "drivers": [
+        "Juan Pablo Montoya"
+      ],
+      "time": "1:12.836"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Juan Pablo Montoya"
+      ],
+      "time": "1:15.960",
+      "lap": "50",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Juan Pablo Montoya"
+        ],
+        "time": "1:15.960",
+        "lap": "50"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "6",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "lap": "1:12.836",
+      "gap": "—",
+      "grid": "1",
+      "": ""
+    },
+    {
+      "pos": "2",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "lap": "1:13.018",
+      "gap": "+0.182",
+      "grid": "2",
+      "": ""
+    },
+    {
+      "pos": "3",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "lap": "1:13.280",
+      "gap": "+0.444",
+      "grid": "3",
+      "": ""
+    },
+    {
+      "pos": "4",
+      "no": "5",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "lap": "1:13.301",
+      "gap": "+0.465",
+      "grid": "4",
+      "": ""
+    },
+    {
+      "pos": "5",
+      "no": "4",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "lap": "1:13.898",
+      "gap": "+1.062",
+      "grid": "5",
+      "": ""
+    },
+    {
+      "pos": "6",
+      "no": "9",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Jordan-Honda",
+      "lap": "1:14.132",
+      "gap": "+1.296",
+      "grid": "6",
+      "": ""
+    },
+    {
+      "pos": "7",
+      "no": "7",
+      "driver": "Nick Heidfeld",
+      "constructor": "Sauber-Petronas",
+      "lap": "1:14.139",
+      "gap": "+1.303",
+      "grid": "7",
+      "": ""
+    },
+    {
+      "pos": "8",
+      "no": "3",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "lap": "1:14.385",
+      "gap": "+1.549",
+      "grid": "8",
+      "": ""
+    },
+    {
+      "pos": "9",
+      "no": "11",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "lap": "1:14.564",
+      "gap": "+1.728",
+      "grid": "9",
+      "": ""
+    },
+    {
+      "pos": "10",
+      "no": "14",
+      "driver": "Jarno Trulli",
+      "constructor": "Renault",
+      "lap": "1:14.688",
+      "gap": "+1.852",
+      "grid": "10",
+      "": ""
+    },
+    {
+      "pos": "11",
+      "no": "12",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "lap": "1:14.713",
+      "gap": "+1.877",
+      "grid": "11",
+      "": ""
+    },
+    {
+      "pos": "12",
+      "no": "8",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "lap": "1:14.823",
+      "gap": "+1.987",
+      "grid": "12",
+      "": ""
+    },
+    {
+      "pos": "13",
+      "no": "15",
+      "driver": "Jenson Button",
+      "constructor": "Renault",
+      "lap": "1:14.854",
+      "gap": "+2.018",
+      "grid": "13",
+      "": ""
+    },
+    {
+      "pos": "14",
+      "no": "16",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "lap": "1:14.882",
+      "gap": "+2.046",
+      "grid": "14",
+      "": ""
+    },
+    {
+      "pos": "15",
+      "no": "10",
+      "driver": "Takuma Sato",
+      "constructor": "Jordan-Honda",
+      "lap": "1:14.940",
+      "gap": "+2.104",
+      "grid": "15",
+      "": ""
+    },
+    {
+      "pos": "16",
+      "no": "17",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Jaguar-Cosworth",
+      "lap": "1:15.089",
+      "gap": "+2.253",
+      "grid": "16",
+      "": ""
+    },
+    {
+      "pos": "17",
+      "no": "21",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Cosworth",
+      "lap": "1:15.102",
+      "gap": "+2.266",
+      "grid": "17",
+      "": ""
+    },
+    {
+      "pos": "18",
+      "no": "24",
+      "driver": "Mika Salo",
+      "constructor": "Toyota",
+      "lap": "1:15.111",
+      "gap": "+2.275",
+      "grid": "18",
+      "": ""
+    },
+    {
+      "pos": "19",
+      "no": "20",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Arrows-Cosworth",
+      "lap": "1:15.115",
+      "gap": "+2.279",
+      "grid": "19",
+      "": ""
+    },
+    {
+      "pos": "20",
+      "no": "25",
+      "driver": "Allan McNish",
+      "constructor": "Toyota",
+      "lap": "1:15.321",
+      "gap": "+2.485",
+      "grid": "20",
+      "": ""
+    },
+    {
+      "pos": "21",
+      "no": "23",
+      "driver": "Mark Webber",
+      "constructor": "Minardi-Asiatech",
+      "lap": "1:15.508",
+      "gap": "+2.672",
+      "grid": "21",
+      "": ""
+    },
+    {
+      "pos": "22",
+      "no": "22",
+      "driver": "Alex Yoong",
+      "constructor": "Minardi-Asiatech",
+      "lap": "1:17.347",
+      "gap": "+4.511",
+      "grid": "22",
+      "": ""
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "70",
+      "time/retired": "1:33:36.111",
+      "grid": "2",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "3",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "M",
+      "laps": "70",
+      "time/retired": "+1.132",
+      "grid": "8",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "70",
+      "time/retired": "+7.082",
+      "grid": "3",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "4",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "M",
+      "laps": "70",
+      "time/retired": "+37.563",
+      "grid": "5",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "9",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Jordan-Honda",
+      "tyre": "B",
+      "laps": "70",
+      "time/retired": "+42.812",
+      "grid": "6",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "14",
+      "driver": "Jarno Trulli",
+      "constructor": "Renault",
+      "tyre": "M",
+      "laps": "70",
+      "time/retired": "+48.947",
+      "grid": "10",
+      "points": "1"
+    },
+    {
+      "pos": "7",
+      "no": "5",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "70",
+      "time/retired": "+51.518",
+      "grid": "4",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "12",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "tyre": "B",
+      "laps": "69",
+      "time/retired": "+1 Lap",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "8",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "tyre": "B",
+      "laps": "69",
+      "time/retired": "+1 Lap",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "10",
+      "driver": "Takuma Sato",
+      "constructor": "Jordan-Honda",
+      "tyre": "B",
+      "laps": "69",
+      "time/retired": "+1 Lap",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "23",
+      "driver": "Mark Webber",
+      "constructor": "Minardi-Asiatech",
+      "tyre": "M",
+      "laps": "69",
+      "time/retired": "+1 Lap",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "7",
+      "driver": "Nick Heidfeld",
+      "constructor": "Sauber-Petronas",
+      "tyre": "B",
+      "laps": "69",
+      "time/retired": "+1 Lap",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "20",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Arrows-Cosworth",
+      "tyre": "B",
+      "laps": "69",
+      "time/retired": "+1 Lap",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "14",
+      "no": "22",
+      "driver": "Alex Yoong",
+      "constructor": "Minardi-Asiatech",
+      "tyre": "M",
+      "laps": "68",
+      "time/retired": "+2 Laps",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "15",
+      "no": "15",
+      "driver": "Jenson Button",
+      "constructor": "Renault",
+      "tyre": "M",
+      "laps": "65",
+      "time/retired": "Gearbox",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "6",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "56",
+      "time/retired": "Engine",
+      "grid": "1",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "25",
+      "driver": "Allan McNish",
+      "constructor": "Toyota",
+      "tyre": "M",
+      "laps": "45",
+      "time/retired": "Spin",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "16",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "tyre": "M",
+      "laps": "41",
+      "time/retired": "Overheating",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "24",
+      "driver": "Mika Salo",
+      "constructor": "Toyota",
+      "tyre": "M",
+      "laps": "41",
+      "time/retired": "Brakes",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "17",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Jaguar-Cosworth",
+      "tyre": "M",
+      "laps": "29",
+      "time/retired": "Gearbox",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "21",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Cosworth",
+      "tyre": "B",
+      "laps": "16",
+      "time/retired": "Suspension",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "11",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "tyre": "B",
+      "laps": "8",
+      "time/retired": "Engine",
+      "grid": "9",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "laps": "56",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Allan McNish",
+      "constructor": "Toyota",
+      "laps": "45",
+      "status_text": "Spin"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "41",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Mika Salo",
+      "constructor": "Toyota",
+      "laps": "41",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "29",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Cosworth",
+      "laps": "16",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "laps": "8",
+      "status_text": "Engine"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "1 2 3 4 \"Canadian Grand Prix 2002 results\" . ESPN . Archived from the original on 11 October 2013 . Retrieved 2 August 2025 . \"2002 Canadian Grand Prix\" . Motor Sport . Retrieved 2 August 2025 .",
+      "↑ \"Canada 2002 – Qualifying\" . StatsF1 . Retrieved 3 August 2025 ."
+    ],
+    "race": [
+      "1 2 3 4 \"Canadian Grand Prix 2002 results\" . ESPN . Archived from the original on 11 October 2013 . Retrieved 2 August 2025 . \"2002 Canadian Grand Prix\" . Motor Sport . Retrieved 2 August 2025 ."
+    ]
+  }
+}

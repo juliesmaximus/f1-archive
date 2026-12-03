@@ -1,0 +1,134 @@
+{
+  "season": "2012",
+  "round": "12",
+  "race_name": "Belgian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Pastor Maldonado received a three-place grid penalty for impeding Nico Hülkenberg in Q1."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 — Mark Webber and Nico Rosberg both received a five-place grid penalty for changing their gearboxes before the race."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "karthikeyan",
+      "driver_name": "Narain Karthikeyan",
+      "constructor_id": "hrt",
+      "laps": "29",
+      "status": "Spun off"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "williams",
+      "laps": "4",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "sauber",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mclaren",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "lotus_f1",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Narain Karthikeyan",
+      "constructor": "HRT-Cosworth",
+      "laps": "30",
+      "status_text": "Wheel/accident"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Pastor Maldonado",
+      "constructor": "Williams-Renault",
+      "laps": "5",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Sergio Pérez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "0",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Fernando Alonso",
+      "constructor": "Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Romain Grosjean",
+      "constructor": "Lotus-Renault",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2012_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:08:46Z"
+}

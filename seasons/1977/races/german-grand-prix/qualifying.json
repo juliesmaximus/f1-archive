@@ -2,14 +2,607 @@
   "MRData": {
     "xmlns": "",
     "series": "f1",
-    "url": "https://api.jolpi.ca/ergast/f1/1977/11/qualifying.json",
-    "limit": "30",
+    "url": "https://en.wikipedia.org/wiki/1977_German_Grand_Prix",
+    "limit": "31",
     "offset": "0",
-    "total": "0",
+    "total": "31",
+    "origin": "wikipedia",
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/1977_German_Grand_Prix",
+    "licence": "CC BY-SA 4.0",
+    "retrieved_at": "2026-12-02T17:33:41Z",
+    "grid_basis": "qualifying",
     "RaceTable": {
       "season": "1977",
       "round": "11",
-      "Races": []
+      "Races": [
+        {
+          "season": "1977",
+          "round": "11",
+          "url": "https://en.wikipedia.org/wiki/1977_German_Grand_Prix",
+          "raceName": "German Grand Prix",
+          "Circuit": {
+            "circuitId": "hockenheimring",
+            "url": "https://en.wikipedia.org/wiki/Hockenheimring",
+            "circuitName": "Hockenheimring",
+            "Location": {
+              "lat": "49.3278",
+              "long": "8.56583",
+              "locality": "Hockenheim",
+              "country": "Germany"
+            }
+          },
+          "date": "1977-07-31",
+          "QualifyingResults": [
+            {
+              "number": "",
+              "position": "1",
+              "Driver": {
+                "driverId": "scheckter",
+                "url": "http://en.wikipedia.org/wiki/Jody_Scheckter",
+                "givenName": "Jody",
+                "familyName": "Scheckter",
+                "dateOfBirth": "1950-01-29",
+                "nationality": "South African"
+              },
+              "Constructor": {
+                "constructorId": "wolf",
+                "url": "https://en.wikipedia.org/wiki/Walter_Wolf_Racing",
+                "name": "Wolf",
+                "nationality": "Canadian"
+              },
+              "Q1": "1:53.07"
+            },
+            {
+              "number": "",
+              "position": "2",
+              "Driver": {
+                "driverId": "watson",
+                "url": "http://en.wikipedia.org/wiki/John_Watson_(racing_driver)",
+                "givenName": "John",
+                "familyName": "Watson",
+                "dateOfBirth": "1946-05-04",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "brabham",
+                "url": "https://en.wikipedia.org/wiki/Brabham",
+                "name": "Brabham",
+                "nationality": "British"
+              },
+              "Q1": "1:53.34"
+            },
+            {
+              "number": "",
+              "position": "3",
+              "Driver": {
+                "driverId": "lauda",
+                "url": "http://en.wikipedia.org/wiki/Niki_Lauda",
+                "givenName": "Niki",
+                "familyName": "Lauda",
+                "dateOfBirth": "1949-02-22",
+                "nationality": "Austrian"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "1:53.53"
+            },
+            {
+              "number": "",
+              "position": "4",
+              "Driver": {
+                "driverId": "hunt",
+                "url": "http://en.wikipedia.org/wiki/James_Hunt",
+                "givenName": "James",
+                "familyName": "Hunt",
+                "dateOfBirth": "1947-08-29",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "mclaren",
+                "url": "https://en.wikipedia.org/wiki/McLaren",
+                "name": "McLaren",
+                "nationality": "British"
+              },
+              "Q1": "1:53.68"
+            },
+            {
+              "number": "",
+              "position": "5",
+              "Driver": {
+                "driverId": "stuck",
+                "url": "http://en.wikipedia.org/wiki/Hans_Joachim_Stuck",
+                "givenName": "Hans-Joachim",
+                "familyName": "Stuck",
+                "dateOfBirth": "1951-01-01",
+                "nationality": "German"
+              },
+              "Constructor": {
+                "constructorId": "brabham",
+                "url": "https://en.wikipedia.org/wiki/Brabham",
+                "name": "Brabham",
+                "nationality": "British"
+              },
+              "Q1": "1:53.91"
+            },
+            {
+              "number": "",
+              "position": "6",
+              "Driver": {
+                "driverId": "laffite",
+                "url": "http://en.wikipedia.org/wiki/Jacques_Laffite",
+                "givenName": "Jacques",
+                "familyName": "Laffite",
+                "dateOfBirth": "1943-11-21",
+                "nationality": "French"
+              },
+              "Constructor": {
+                "constructorId": "ligier",
+                "url": "https://en.wikipedia.org/wiki/Ligier",
+                "name": "Ligier",
+                "nationality": "French"
+              },
+              "Q1": "1:53.97"
+            },
+            {
+              "number": "",
+              "position": "7",
+              "Driver": {
+                "driverId": "mario_andretti",
+                "url": "http://en.wikipedia.org/wiki/Mario_Andretti",
+                "givenName": "Mario",
+                "familyName": "Andretti",
+                "dateOfBirth": "1940-02-28",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "team_lotus",
+                "url": "https://en.wikipedia.org/wiki/Team_Lotus",
+                "name": "Team Lotus",
+                "nationality": "British"
+              },
+              "Q1": "1:53.99"
+            },
+            {
+              "number": "",
+              "position": "8",
+              "Driver": {
+                "driverId": "reutemann",
+                "url": "http://en.wikipedia.org/wiki/Carlos_Reutemann",
+                "givenName": "Carlos",
+                "familyName": "Reutemann",
+                "dateOfBirth": "1942-04-12",
+                "nationality": "Argentine"
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              },
+              "Q1": "1:54.27"
+            },
+            {
+              "number": "",
+              "position": "9",
+              "Driver": {
+                "driverId": "nilsson",
+                "url": "http://en.wikipedia.org/wiki/Gunnar_Nilsson",
+                "givenName": "Gunnar",
+                "familyName": "Nilsson",
+                "dateOfBirth": "1948-11-20",
+                "nationality": "Swedish"
+              },
+              "Constructor": {
+                "constructorId": "team_lotus",
+                "url": "https://en.wikipedia.org/wiki/Team_Lotus",
+                "name": "Team Lotus",
+                "nationality": "British"
+              },
+              "Q1": "1:54.44"
+            },
+            {
+              "number": "",
+              "position": "10",
+              "Driver": {
+                "driverId": "brambilla",
+                "url": "http://en.wikipedia.org/wiki/Vittorio_Brambilla",
+                "givenName": "Vittorio",
+                "familyName": "Brambilla",
+                "dateOfBirth": "1937-11-11",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "surtees",
+                "url": "https://en.wikipedia.org/wiki/Surtees",
+                "name": "Surtees",
+                "nationality": "British"
+              },
+              "Q1": "1:54.53"
+            },
+            {
+              "number": "",
+              "position": "11",
+              "Driver": {
+                "driverId": "tambay",
+                "url": "http://en.wikipedia.org/wiki/Patrick_Tambay",
+                "givenName": "Patrick",
+                "familyName": "Tambay",
+                "dateOfBirth": "1949-06-25",
+                "nationality": "French"
+              },
+              "Constructor": {
+                "constructorId": "ensign",
+                "url": "https://en.wikipedia.org/wiki/Ensign_Racing",
+                "name": "Ensign",
+                "nationality": "British"
+              },
+              "Q1": "1:54.77"
+            },
+            {
+              "number": "",
+              "position": "12",
+              "Driver": {
+                "driverId": "jarier",
+                "url": "http://en.wikipedia.org/wiki/Jean-Pierre_Jarier",
+                "givenName": "Jean-Pierre",
+                "familyName": "Jarier",
+                "dateOfBirth": "1946-07-10",
+                "nationality": "French"
+              },
+              "Constructor": {
+                "constructorId": "penske",
+                "url": "https://en.wikipedia.org/wiki/Team_Penske",
+                "name": "Penske",
+                "nationality": "American"
+              },
+              "Q1": "1:55.19"
+            },
+            {
+              "number": "",
+              "position": "13",
+              "Driver": {
+                "driverId": "mass",
+                "url": "http://en.wikipedia.org/wiki/Jochen_Mass",
+                "givenName": "Jochen",
+                "familyName": "Mass",
+                "dateOfBirth": "1946-09-30",
+                "nationality": "German"
+              },
+              "Constructor": {
+                "constructorId": "mclaren",
+                "url": "https://en.wikipedia.org/wiki/McLaren",
+                "name": "McLaren",
+                "nationality": "British"
+              },
+              "Q1": "1:55.25"
+            },
+            {
+              "number": "",
+              "position": "14",
+              "Driver": {
+                "driverId": "peterson",
+                "url": "http://en.wikipedia.org/wiki/Ronnie_Peterson",
+                "givenName": "Ronnie",
+                "familyName": "Peterson",
+                "dateOfBirth": "1944-02-14",
+                "nationality": "Swedish"
+              },
+              "Constructor": {
+                "constructorId": "tyrrell",
+                "url": "https://en.wikipedia.org/wiki/Tyrrell_Racing",
+                "name": "Tyrrell",
+                "nationality": "British"
+              },
+              "Q1": "1:55.70"
+            },
+            {
+              "number": "",
+              "position": "15",
+              "Driver": {
+                "driverId": "depailler",
+                "url": "http://en.wikipedia.org/wiki/Patrick_Depailler",
+                "givenName": "Patrick",
+                "familyName": "Depailler",
+                "dateOfBirth": "1944-08-09",
+                "nationality": "French"
+              },
+              "Constructor": {
+                "constructorId": "tyrrell",
+                "url": "https://en.wikipedia.org/wiki/Tyrrell_Racing",
+                "name": "Tyrrell",
+                "nationality": "British"
+              },
+              "Q1": "1:55.92"
+            },
+            {
+              "number": "",
+              "position": "16",
+              "Driver": {
+                "driverId": "patrese",
+                "url": "http://en.wikipedia.org/wiki/Riccardo_Patrese",
+                "givenName": "Riccardo",
+                "familyName": "Patrese",
+                "dateOfBirth": "1954-04-17",
+                "nationality": "Italian"
+              },
+              "Constructor": {
+                "constructorId": "shadow",
+                "url": "https://en.wikipedia.org/wiki/Shadow_Racing_Cars",
+                "name": "Shadow",
+                "nationality": "British"
+              },
+              "Q1": "1:56.09"
+            },
+            {
+              "number": "",
+              "position": "17",
+              "Driver": {
+                "driverId": "jones",
+                "url": "http://en.wikipedia.org/wiki/Alan_Jones_(Formula_1)",
+                "givenName": "Alan",
+                "familyName": "Jones",
+                "dateOfBirth": "1946-11-02",
+                "nationality": "Australian"
+              },
+              "Constructor": {
+                "constructorId": "shadow",
+                "url": "https://en.wikipedia.org/wiki/Shadow_Racing_Cars",
+                "name": "Shadow",
+                "nationality": "British"
+              },
+              "Q1": "1:56.22"
+            },
+            {
+              "number": "",
+              "position": "18",
+              "Driver": {
+                "driverId": "ian_scheckter",
+                "url": "http://en.wikipedia.org/wiki/Ian_Scheckter",
+                "givenName": "Ian",
+                "familyName": "Scheckter",
+                "dateOfBirth": "1947-08-22",
+                "nationality": "South African"
+              },
+              "Constructor": {
+                "constructorId": "march",
+                "url": "https://en.wikipedia.org/wiki/March_Engineering",
+                "name": "March",
+                "nationality": "British"
+              },
+              "Q1": "1:56.35"
+            },
+            {
+              "number": "",
+              "position": "19",
+              "Driver": {
+                "driverId": "schuppan",
+                "url": "http://en.wikipedia.org/wiki/Vern_Schuppan",
+                "givenName": "Vern",
+                "familyName": "Schuppan",
+                "dateOfBirth": "1943-03-19",
+                "nationality": "Australian"
+              },
+              "Constructor": {
+                "constructorId": "surtees",
+                "url": "https://en.wikipedia.org/wiki/Surtees",
+                "name": "Surtees",
+                "nationality": "British"
+              },
+              "Q1": "1:56.54"
+            },
+            {
+              "number": "",
+              "position": "20",
+              "Driver": {
+                "driverId": "ribeiro",
+                "url": "http://en.wikipedia.org/wiki/Alex_Ribeiro",
+                "givenName": "Alex",
+                "familyName": "Ribeiro",
+                "dateOfBirth": "1948-11-07",
+                "nationality": "Brazilian"
+              },
+              "Constructor": {
+                "constructorId": "march",
+                "url": "https://en.wikipedia.org/wiki/March_Engineering",
+                "name": "March",
+                "nationality": "British"
+              },
+              "Q1": "1:56.63"
+            },
+            {
+              "number": "",
+              "position": "21",
+              "Driver": {
+                "driverId": "lunger",
+                "url": "http://en.wikipedia.org/wiki/Brett_Lunger",
+                "givenName": "Brett",
+                "familyName": "Lunger",
+                "dateOfBirth": "1945-11-14",
+                "nationality": "American"
+              },
+              "Constructor": {
+                "constructorId": "mclaren",
+                "url": "https://en.wikipedia.org/wiki/McLaren",
+                "name": "McLaren",
+                "nationality": "British"
+              },
+              "Q1": "1:56.64"
+            },
+            {
+              "number": "",
+              "position": "22",
+              "Driver": {
+                "driverId": "regazzoni",
+                "url": "http://en.wikipedia.org/wiki/Clay_Regazzoni",
+                "givenName": "Clay",
+                "familyName": "Regazzoni",
+                "dateOfBirth": "1939-09-05",
+                "nationality": "Swiss"
+              },
+              "Constructor": {
+                "constructorId": "ensign",
+                "url": "http://en.wikipedia.org/wiki/Ensign_(racing_team)",
+                "name": "Ensign",
+                "nationality": "British"
+              },
+              "Q1": "1:56.68"
+            },
+            {
+              "number": "",
+              "position": "23",
+              "Driver": {
+                "driverId": "keegan",
+                "url": "http://en.wikipedia.org/wiki/Rupert_Keegan",
+                "givenName": "Rupert",
+                "familyName": "Keegan",
+                "dateOfBirth": "1955-02-26",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "hesketh",
+                "url": "https://en.wikipedia.org/wiki/Hesketh_Racing",
+                "name": "Hesketh",
+                "nationality": "British"
+              },
+              "Q1": "1:56.89"
+            },
+            {
+              "number": "",
+              "position": "24",
+              "Driver": {
+                "driverId": "rebaque",
+                "url": "http://en.wikipedia.org/wiki/Hector_Rebaque",
+                "givenName": "Hector",
+                "familyName": "Rebaque",
+                "dateOfBirth": "1956-02-05",
+                "nationality": "Mexican"
+              },
+              "Constructor": {
+                "constructorId": "hesketh",
+                "url": "https://en.wikipedia.org/wiki/Hesketh_Racing",
+                "name": "Hesketh",
+                "nationality": "British"
+              },
+              "Q1": "1:57.18"
+            },
+            {
+              "number": "",
+              "position": "Cut-off",
+              "Driver": {
+                "driverId": "",
+                "givenName": "",
+                "familyName": ""
+              },
+              "Constructor": {
+                "constructorId": "ferrari",
+                "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+                "name": "Ferrari",
+                "nationality": "Italian"
+              }
+            },
+            {
+              "number": "",
+              "position": "25",
+              "Driver": {
+                "driverId": "patrick_neve",
+                "givenName": "Patrick",
+                "familyName": "Nève"
+              },
+              "Constructor": {
+                "constructorId": "march",
+                "url": "https://en.wikipedia.org/wiki/March_Engineering",
+                "name": "March",
+                "nationality": "British"
+              },
+              "Q1": "1:57.26"
+            },
+            {
+              "number": "",
+              "position": "26",
+              "Driver": {
+                "driverId": "emilio_de_villota",
+                "givenName": "Emilio",
+                "familyName": "de Villota"
+              },
+              "Constructor": {
+                "constructorId": "mclaren",
+                "url": "https://en.wikipedia.org/wiki/McLaren",
+                "name": "McLaren",
+                "nationality": "British"
+              },
+              "Q1": "1:57.39"
+            },
+            {
+              "number": "",
+              "position": "27",
+              "Driver": {
+                "driverId": "heyer",
+                "url": "http://en.wikipedia.org/wiki/Hans_Heyer",
+                "givenName": "Hans",
+                "familyName": "Heyer",
+                "dateOfBirth": "1943-03-16",
+                "nationality": "German"
+              },
+              "Constructor": {
+                "constructorId": "penske",
+                "url": "http://en.wikipedia.org/wiki/Penske_Racing",
+                "name": "Penske",
+                "nationality": "American"
+              },
+              "Q1": "1:57.58"
+            },
+            {
+              "number": "",
+              "position": "28",
+              "Driver": {
+                "driverId": "emerson_fittipaldi",
+                "givenName": "Emerson",
+                "familyName": "Fittipaldi"
+              },
+              "Constructor": {
+                "constructorId": "fittipaldi_ford",
+                "name": "Fittipaldi-Ford"
+              },
+              "Q1": "1:58.53"
+            },
+            {
+              "number": "",
+              "position": "29",
+              "Driver": {
+                "driverId": "arturo_merzario",
+                "givenName": "Arturo",
+                "familyName": "Merzario"
+              },
+              "Constructor": {
+                "constructorId": "march",
+                "url": "https://en.wikipedia.org/wiki/March_Engineering",
+                "name": "March",
+                "nationality": "British"
+              },
+              "Q1": "1:59.13"
+            },
+            {
+              "number": "",
+              "position": "30",
+              "Driver": {
+                "driverId": "teddy_pilette",
+                "givenName": "Teddy",
+                "familyName": "Pilette"
+              },
+              "Constructor": {
+                "constructorId": "brm",
+                "name": "BRM"
+              },
+              "Q1": "1:59.55"
+            }
+          ]
+        }
+      ]
     }
   }
 }

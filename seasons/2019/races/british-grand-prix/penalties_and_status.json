@@ -1,0 +1,85 @@
+{
+  "season": "2019",
+  "round": "10",
+  "race_name": "British Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "↑ \"Formula 1 Rolex British Grand Prix – Qualifying\" . Formula1.com . 13 July 2019 . Retrieved 13 July 2019 ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Sebastian Vettel originally finished 15th, but received a 10-second time penalty for causing a collision with Max Verstappen ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 \"Formula 1 Rolex British Grand Prix – Race Result\" . Formula1.com . 14 July 2019 . Retrieved 14 July 2019 ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "99",
+      "driver_id": "giovinazzi",
+      "driver_name": "Antonio Giovinazzi",
+      "constructor_id": "alfa",
+      "laps": "18",
+      "status": "Spun off"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "haas",
+      "laps": "9",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "haas",
+      "laps": "6",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "99",
+      "driver": "Antonio Giovinazzi",
+      "constructor": "Alfa Romeo Racing-Ferrari",
+      "laps": "18",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Haas-Ferrari",
+      "laps": "9",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Kevin Magnussen",
+      "constructor": "Haas-Ferrari",
+      "laps": "6",
+      "status_text": "Collision damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2019_British_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:15:59Z"
+}

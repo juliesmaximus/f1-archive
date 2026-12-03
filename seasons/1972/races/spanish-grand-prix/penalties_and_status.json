@@ -1,0 +1,283 @@
+{
+  "season": "1972",
+  "round": "3",
+  "race_name": "Spanish Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "driver": "Mike Beuttler",
+      "number": "23",
+      "code": "DNQ",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "12",
+      "position_text": "R",
+      "number": "1",
+      "driver_id": "stewart",
+      "driver_name": "Jackie Stewart",
+      "constructor_id": "tyrrell",
+      "laps": "69",
+      "status": "Accident"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "amon",
+      "driver_name": "Chris Amon",
+      "constructor_id": "matra",
+      "laps": "66",
+      "status": "Gearbox"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "cevert",
+      "driver_name": "François Cevert",
+      "constructor_id": "tyrrell",
+      "laps": "65",
+      "status": "Ignition"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "gethin",
+      "driver_name": "Peter Gethin",
+      "constructor_id": "brm",
+      "laps": "65",
+      "status": "Engine"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "hulme",
+      "driver_name": "Denny Hulme",
+      "constructor_id": "mclaren",
+      "laps": "48",
+      "status": "Gearbox"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "ganley",
+      "driver_name": "Howden Ganley",
+      "constructor_id": "brm",
+      "laps": "38",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "wisell",
+      "driver_name": "Reine Wisell",
+      "constructor_id": "brm",
+      "laps": "24",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "mario_andretti",
+      "driver_name": "Mario Andretti",
+      "constructor_id": "ferrari",
+      "laps": "23",
+      "status": "Oil pressure"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "hailwood",
+      "driver_name": "Mike Hailwood",
+      "constructor_id": "surtees",
+      "laps": "20",
+      "status": "Electrical"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "peterson",
+      "driver_name": "Ronnie Peterson",
+      "constructor_id": "march",
+      "laps": "16",
+      "status": "Fuel leak"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "stommelen",
+      "driver_name": "Rolf Stommelen",
+      "constructor_id": "march",
+      "laps": "15",
+      "status": "Accident"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "19",
+      "driver_id": "beltoise",
+      "driver_name": "Jean-Pierre Beltoise",
+      "constructor_id": "brm",
+      "laps": "9",
+      "status": "Gearbox"
+    },
+    {
+      "position": "24",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "lauda",
+      "driver_name": "Niki Lauda",
+      "constructor_id": "march",
+      "laps": "7",
+      "status": "Differential"
+    },
+    {
+      "position": "25",
+      "position_text": "R",
+      "number": "28",
+      "driver_id": "roig",
+      "driver_name": "Alex Soler-Roig",
+      "constructor_id": "brm",
+      "laps": "6",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Jackie Stewart",
+      "constructor": "Tyrrell-Ford",
+      "laps": "69",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Chris Amon",
+      "constructor": "Matra",
+      "laps": "66",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "François Cevert",
+      "constructor": "Tyrrell-Ford",
+      "laps": "65",
+      "status_text": "Ignition"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Peter Gethin",
+      "constructor": "BRM",
+      "laps": "65",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Denny Hulme",
+      "constructor": "McLaren-Ford",
+      "laps": "48",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Howden Ganley",
+      "constructor": "BRM",
+      "laps": "38",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Reine Wisell",
+      "constructor": "BRM",
+      "laps": "24",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Mario Andretti",
+      "constructor": "Ferrari",
+      "laps": "23",
+      "status_text": "Oil Pressure"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Mike Hailwood",
+      "constructor": "Surtees-Ford",
+      "laps": "20",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Ronnie Peterson",
+      "constructor": "March-Ford",
+      "laps": "16",
+      "status_text": "Fuel Leak"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Rolf Stommelen",
+      "constructor": "Eifelland-Ford",
+      "laps": "15",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Jean-Pierre Beltoise",
+      "constructor": "BRM",
+      "laps": "9",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Niki Lauda",
+      "constructor": "March-Ford",
+      "laps": "7",
+      "status_text": "Differential"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Alex Soler-Roig",
+      "constructor": "BRM",
+      "laps": "6",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DNQ",
+      "number": "23",
+      "driver": "Mike Beuttler",
+      "constructor": "March-Ford",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1972_Spanish_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:08:04Z"
+}

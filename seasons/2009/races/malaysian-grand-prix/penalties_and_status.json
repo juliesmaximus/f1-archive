@@ -1,0 +1,92 @@
+{
+  "season": "2009",
+  "round": "2",
+  "race_name": "Malaysian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 Sebastian Vettel received a 10-place grid penalty for causing an avoidable accident involving Robert Kubica at the Australian Grand Prix ."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 Rubens Barrichello received a 5-place grid penalty for a gearbox change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "15",
+      "driver_id": "vettel",
+      "driver_name": "Sebastian Vettel",
+      "constructor_id": "red_bull",
+      "laps": "30",
+      "status": "Spun off"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "12",
+      "driver_id": "buemi",
+      "driver_name": "Sébastien Buemi",
+      "constructor_id": "toro_rosso",
+      "laps": "30",
+      "status": "Spun off"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "21",
+      "driver_id": "fisichella",
+      "driver_name": "Giancarlo Fisichella",
+      "constructor_id": "force_india",
+      "laps": "29",
+      "status": "Spun off"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "kubica",
+      "driver_name": "Robert Kubica",
+      "constructor_id": "bmw_sauber",
+      "laps": "1",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "kovalainen",
+      "driver_name": "Heikki Kovalainen",
+      "constructor_id": "mclaren",
+      "laps": "0",
+      "status": "Spun off"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Robert Kubica",
+      "constructor": "BMW Sauber",
+      "laps": "1",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "2‡",
+      "driver": "Heikki Kovalainen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "0",
+      "status_text": "Spun Off"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2009_Malaysian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:06:26Z"
+}

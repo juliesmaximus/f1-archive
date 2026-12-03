@@ -1,0 +1,546 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2004_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:01:20Z",
+  "wikidata_qid": "Q20982",
+  "infobox": {
+    "date": "29 August 2004",
+    "pole_position": {
+      "drivers": [
+        "Jarno Trulli"
+      ],
+      "time": "1:56.232"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Kimi Räikkönen"
+      ],
+      "time": "1:45.108",
+      "lap": "42",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Kimi Räikkönen"
+        ],
+        "time": "1:45.108",
+        "lap": "42"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "7",
+      "driver": "Jarno Trulli",
+      "constructor": "Renault",
+      "q1 time": "1:58.606",
+      "q2 time": "1:56.232",
+      "gap": "—",
+      "grid": "1"
+    },
+    {
+      "pos": "2",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "q1 time": "1:53.755",
+      "q2 time": "1:56.304",
+      "gap": "+0.072",
+      "grid": "2"
+    },
+    {
+      "pos": "3",
+      "no": "8",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "q1 time": "1:58.242",
+      "q2 time": "1:56.686",
+      "gap": "+0.454",
+      "grid": "3"
+    },
+    {
+      "pos": "4",
+      "no": "5",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "q1 time": "1:56.994",
+      "q2 time": "1:57.990",
+      "gap": "+1.758",
+      "grid": "4"
+    },
+    {
+      "pos": "5",
+      "no": "11",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Sauber-Petronas",
+      "q1 time": "1:56.068",
+      "q2 time": "1:58.040",
+      "gap": "+1.808",
+      "grid": "5"
+    },
+    {
+      "pos": "6",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "q1 time": "1:54.913",
+      "q2 time": "1:58.175",
+      "gap": "+1.943",
+      "grid": "6"
+    },
+    {
+      "pos": "7",
+      "no": "14",
+      "driver": "Mark Webber",
+      "constructor": "Jaguar-Cosworth",
+      "q1 time": "1:59.437",
+      "q2 time": "1:58.729",
+      "gap": "+2.497",
+      "grid": "7"
+    },
+    {
+      "pos": "8",
+      "no": "12",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "q1 time": "1:56.057",
+      "q2 time": "1:59.008",
+      "gap": "+2.776",
+      "grid": "8"
+    },
+    {
+      "pos": "9",
+      "no": "17",
+      "driver": "Olivier Panis",
+      "constructor": "Toyota",
+      "q1 time": "2:01.472",
+      "q2 time": "1:59.552",
+      "gap": "+3.320",
+      "grid": "9"
+    },
+    {
+      "pos": "10",
+      "no": "6",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "q1 time": "1:55.371",
+      "q2 time": "1:59.635",
+      "gap": "+3.403",
+      "grid": "10"
+    },
+    {
+      "pos": "11",
+      "no": "3",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "q1 time": "1:56.842",
+      "q2 time": "1:59.681",
+      "gap": "+3.449",
+      "grid": "11"
+    },
+    {
+      "pos": "12",
+      "no": "9",
+      "driver": "Jenson Button",
+      "constructor": "BAR-Honda",
+      "q1 time": "1:58.837",
+      "q2 time": "2:00.237",
+      "gap": "+4.005",
+      "grid": "12"
+    },
+    {
+      "pos": "13",
+      "no": "15",
+      "driver": "Christian Klien",
+      "constructor": "Jaguar-Cosworth",
+      "q1 time": "1:59.997",
+      "q2 time": "2:01.246",
+      "gap": "+5.014",
+      "grid": "13"
+    },
+    {
+      "pos": "14",
+      "no": "4",
+      "driver": "Antônio Pizzonia",
+      "constructor": "Williams-BMW",
+      "q1 time": "1:59.100",
+      "q2 time": "2:01.447",
+      "gap": "+5.215",
+      "grid": "14"
+    },
+    {
+      "pos": "15",
+      "no": "10",
+      "driver": "Takuma Sato",
+      "constructor": "BAR-Honda",
+      "q1 time": "1:58.929",
+      "q2 time": "2:01.813",
+      "gap": "+5.581",
+      "grid": "15"
+    },
+    {
+      "pos": "16",
+      "no": "18",
+      "driver": "Nick Heidfeld",
+      "constructor": "Jordan-Ford",
+      "q1 time": "2:00.166",
+      "q2 time": "2:02.645",
+      "gap": "+6.413",
+      "grid": "16"
+    },
+    {
+      "pos": "17",
+      "no": "20",
+      "driver": "Gianmaria Bruni",
+      "constructor": "Minardi-Cosworth",
+      "q1 time": "2:03.226",
+      "q2 time": "2:02.651",
+      "gap": "+6.419",
+      "grid": "17"
+    },
+    {
+      "pos": "18",
+      "no": "21",
+      "driver": "Zsolt Baumgartner",
+      "constructor": "Minardi-Cosworth",
+      "q1 time": "2:01.195",
+      "q2 time": "2:03.303",
+      "gap": "+7.071",
+      "grid": "18"
+    },
+    {
+      "pos": "19",
+      "no": "19",
+      "driver": "Giorgio Pantano",
+      "constructor": "Jordan-Ford",
+      "q1 time": "1:59.442",
+      "q2 time": "2:03.833",
+      "gap": "+7.601",
+      "grid": "19"
+    },
+    {
+      "pos": "20",
+      "no": "16",
+      "driver": "Ricardo Zonta",
+      "constructor": "Toyota",
+      "q1 time": "No time",
+      "q2 time": "2:03.895",
+      "gap": "+7.663",
+      "grid": "20"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "6",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "M",
+      "laps": "44",
+      "time/retired": "1:32:35.274",
+      "grid": "10",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "44",
+      "time/retired": "+3.132",
+      "grid": "2",
+      "points": "8"
+    },
+    {
+      "pos": "3",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "44",
+      "time/retired": "+4.371",
+      "grid": "6",
+      "points": "6"
+    },
+    {
+      "pos": "4",
+      "no": "12",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "tyre": "B",
+      "laps": "44",
+      "time/retired": "+12.504",
+      "grid": "8",
+      "points": "5"
+    },
+    {
+      "pos": "5",
+      "no": "11",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Sauber-Petronas",
+      "tyre": "B",
+      "laps": "44",
+      "time/retired": "+14.104",
+      "grid": "5",
+      "points": "4"
+    },
+    {
+      "pos": "6",
+      "no": "15",
+      "driver": "Christian Klien",
+      "constructor": "Jaguar-Cosworth",
+      "tyre": "M",
+      "laps": "44",
+      "time/retired": "+14.614",
+      "grid": "13",
+      "points": "3"
+    },
+    {
+      "pos": "7",
+      "no": "5",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "M",
+      "laps": "44",
+      "time/retired": "+17.970",
+      "grid": "4",
+      "points": "2"
+    },
+    {
+      "pos": "8",
+      "no": "17",
+      "driver": "Olivier Panis",
+      "constructor": "Toyota",
+      "tyre": "M",
+      "laps": "44",
+      "time/retired": "+18.693",
+      "grid": "9",
+      "points": "1"
+    },
+    {
+      "pos": "9",
+      "no": "7",
+      "driver": "Jarno Trulli",
+      "constructor": "Renault",
+      "tyre": "M",
+      "laps": "44",
+      "time/retired": "+22.115",
+      "grid": "1",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "16",
+      "driver": "Ricardo Zonta",
+      "constructor": "Toyota",
+      "tyre": "M",
+      "laps": "41",
+      "time/retired": "Engine",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "18",
+      "driver": "Nick Heidfeld",
+      "constructor": "Jordan-Ford",
+      "tyre": "B",
+      "laps": "40",
+      "time/retired": "+4 laps",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "3",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "37",
+      "time/retired": "Tyre",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "4",
+      "driver": "Antônio Pizzonia",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "31",
+      "time/retired": "Gearbox",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "9",
+      "driver": "Jenson Button",
+      "constructor": "BAR-Honda",
+      "tyre": "M",
+      "laps": "29",
+      "time/retired": "Tyre/collision",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "21",
+      "driver": "Zsolt Baumgartner",
+      "constructor": "Minardi-Cosworth",
+      "tyre": "B",
+      "laps": "28",
+      "time/retired": "Collision",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "8",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "tyre": "M",
+      "laps": "11",
+      "time/retired": "Engine/spin",
+      "grid": "3",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "14",
+      "driver": "Mark Webber",
+      "constructor": "Jaguar-Cosworth",
+      "tyre": "M",
+      "laps": "0",
+      "time/retired": "Collision damage",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "10",
+      "driver": "Takuma Sato",
+      "constructor": "BAR-Honda",
+      "tyre": "M",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "20",
+      "driver": "Gianmaria Bruni",
+      "constructor": "Minardi-Cosworth",
+      "tyre": "B",
+      "laps": "0",
+      "time/retired": "Collision/fire",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "19",
+      "driver": "Giorgio Pantano",
+      "constructor": "Jordan-Ford",
+      "tyre": "B",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "19",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "laps": "37",
+      "status_text": "Tyre"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Antônio Pizzonia",
+      "constructor": "Williams-BMW",
+      "laps": "31",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Jenson Button",
+      "constructor": "BAR-Honda",
+      "laps": "29",
+      "status_text": "Tyre/collision"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Zsolt Baumgartner",
+      "constructor": "Minardi-Cosworth",
+      "laps": "28",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Fernando Alonso",
+      "constructor": "Renault",
+      "laps": "11",
+      "status_text": "Engine/spin"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Mark Webber",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "0",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Takuma Sato",
+      "constructor": "BAR-Honda",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Gianmaria Bruni",
+      "constructor": "Minardi-Cosworth",
+      "laps": "0",
+      "status_text": "Collision/fire"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Giorgio Pantano",
+      "constructor": "Jordan-Ford",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "^1 – Ricardo Zonta did not get any time in Q1 after going off the track at the eleventh corner.",
+      "↑ \"2004 Belgian Grand Prix – Saturday Qualifying Results\" . Formula1.com . Formula1.com Limited. Archived from the original on 16 December 2014 . Retrieved 27 December 2015 ."
+    ],
+    "race": [
+      "↑ \"2004 Belgian Grand Prix – Race Results\" . Formula1.com . Formula1.com Limited. Archived from the original on 16 November 2014 . Retrieved 27 December 2015 ."
+    ]
+  }
+}

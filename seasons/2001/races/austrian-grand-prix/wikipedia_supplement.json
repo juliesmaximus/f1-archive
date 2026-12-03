@@ -1,0 +1,598 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2001_Austrian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T07:58:46Z",
+  "wikidata_qid": "Q15604",
+  "infobox": {
+    "date": "13 May 2001",
+    "pole_position": {
+      "drivers": [
+        "Michael Schumacher"
+      ],
+      "time": "1:09.562"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "David Coulthard"
+      ],
+      "time": "1:10.843",
+      "lap": "48",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "David Coulthard"
+        ],
+        "time": "1:10.843",
+        "lap": "48"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "lap": "1:09.562",
+      "gap": "—",
+      "grid": "1"
+    },
+    {
+      "pos": "2",
+      "no": "6",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "lap": "1:09.686",
+      "gap": "+0.124",
+      "grid": "2"
+    },
+    {
+      "pos": "3",
+      "no": "5",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "lap": "1:09.769",
+      "gap": "+0.207",
+      "grid": "3"
+    },
+    {
+      "pos": "4",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "lap": "1:09.786",
+      "gap": "+0.224",
+      "grid": "4"
+    },
+    {
+      "pos": "5",
+      "no": "12",
+      "driver": "Jarno Trulli",
+      "constructor": "Jordan-Honda",
+      "lap": "1:10.202",
+      "gap": "+0.640",
+      "grid": "5"
+    },
+    {
+      "pos": "6",
+      "no": "16",
+      "driver": "Nick Heidfeld",
+      "constructor": "Sauber-Petronas",
+      "lap": "1:10.211",
+      "gap": "+0.649",
+      "grid": "6"
+    },
+    {
+      "pos": "7",
+      "no": "4",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "lap": "1:10.331",
+      "gap": "+0.769",
+      "grid": "7"
+    },
+    {
+      "pos": "8",
+      "no": "3",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "lap": "1:10.342",
+      "gap": "+0.780",
+      "grid": "8"
+    },
+    {
+      "pos": "9",
+      "no": "17",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Sauber-Petronas",
+      "lap": "1:10.396",
+      "gap": "+0.834",
+      "grid": "9"
+    },
+    {
+      "pos": "10",
+      "no": "9",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "lap": "1:10.435",
+      "gap": "+0.873",
+      "grid": "10"
+    },
+    {
+      "pos": "11",
+      "no": "11",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Jordan-Honda",
+      "lap": "1:10.923",
+      "gap": "+1.361",
+      "grid": "11"
+    },
+    {
+      "pos": "12",
+      "no": "10",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "lap": "1:11.058",
+      "gap": "+1.496",
+      "grid": "12"
+    },
+    {
+      "pos": "13",
+      "no": "18",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "lap": "1:11.632",
+      "gap": "+2.070",
+      "grid": "13"
+    },
+    {
+      "pos": "14",
+      "no": "19",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Jaguar-Cosworth",
+      "lap": "1:11.752",
+      "gap": "+2.190",
+      "grid": "14"
+    },
+    {
+      "pos": "15",
+      "no": "15",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Asiatech",
+      "lap": "1:11.823",
+      "gap": "+2.261",
+      "grid": "15"
+    },
+    {
+      "pos": "16",
+      "no": "14",
+      "driver": "Jos Verstappen",
+      "constructor": "Arrows-Asiatech",
+      "lap": "1:12.187",
+      "gap": "+2.625",
+      "grid": "16"
+    },
+    {
+      "pos": "17",
+      "no": "23",
+      "driver": "Luciano Burti",
+      "constructor": "Prost-Acer",
+      "lap": "1:12.206",
+      "gap": "+2.644",
+      "grid": "17"
+    },
+    {
+      "pos": "18",
+      "no": "21",
+      "driver": "Fernando Alonso",
+      "constructor": "Minardi-European",
+      "lap": "1:12.640",
+      "gap": "+3.078",
+      "grid": "18"
+    },
+    {
+      "pos": "19",
+      "no": "7",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Benetton-Renault",
+      "lap": "1:12.644",
+      "gap": "+3.082",
+      "grid": "19"
+    },
+    {
+      "pos": "20",
+      "no": "22",
+      "driver": "Jean Alesi",
+      "constructor": "Prost-Acer",
+      "lap": "1:12.910",
+      "gap": "+3.348",
+      "grid": "20"
+    },
+    {
+      "pos": "21",
+      "no": "8",
+      "driver": "Jenson Button",
+      "constructor": "Benetton-Renault",
+      "lap": "1:13.459",
+      "gap": "+3.897",
+      "grid": "21"
+    },
+    {
+      "pos": "22",
+      "no": "20",
+      "driver": "Tarso Marques",
+      "constructor": "Minardi-European",
+      "lap": "1:13.585",
+      "gap": "+4.023",
+      "grid": "22"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "4",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "B",
+      "laps": "71",
+      "time/retired": "1:27:45.927",
+      "grid": "7",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "71",
+      "time/retired": "+2.190",
+      "grid": "1",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "tyre": "B",
+      "laps": "71",
+      "time/retired": "+2.527",
+      "grid": "4",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "17",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Sauber-Petronas",
+      "tyre": "B",
+      "laps": "71",
+      "time/retired": "+41.593",
+      "grid": "9",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "9",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "tyre": "B",
+      "laps": "71",
+      "time/retired": "+53.775",
+      "grid": "10",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "14",
+      "driver": "Jos Verstappen",
+      "constructor": "Arrows-Asiatech",
+      "tyre": "B",
+      "laps": "70",
+      "time/retired": "+1 Lap",
+      "grid": "16",
+      "points": "1"
+    },
+    {
+      "pos": "7",
+      "no": "18",
+      "driver": "Eddie Irvine",
+      "constructor": "Jaguar-Cosworth",
+      "tyre": "M",
+      "laps": "70",
+      "time/retired": "+1 Lap",
+      "grid": "13",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "10",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "tyre": "B",
+      "laps": "70",
+      "time/retired": "+1 Lap",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "16",
+      "driver": "Nick Heidfeld",
+      "constructor": "Sauber-Petronas",
+      "tyre": "B",
+      "laps": "69",
+      "time/retired": "+2 Laps",
+      "grid": "6",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "22",
+      "driver": "Jean Alesi",
+      "constructor": "Prost-Acer",
+      "tyre": "M",
+      "laps": "69",
+      "time/retired": "+2 Laps",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "23",
+      "driver": "Luciano Burti",
+      "constructor": "Prost-Acer",
+      "tyre": "M",
+      "laps": "69",
+      "time/retired": "+2 Laps",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "8",
+      "driver": "Jenson Button",
+      "constructor": "Benetton-Renault",
+      "tyre": "M",
+      "laps": "60",
+      "time/retired": "Engine/Spun off",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "19",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Jaguar-Cosworth",
+      "tyre": "M",
+      "laps": "48",
+      "time/retired": "Transmission",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "6",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "41",
+      "time/retired": "Hydraulics",
+      "grid": "2",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "21",
+      "driver": "Fernando Alonso",
+      "constructor": "Minardi-European",
+      "tyre": "M",
+      "laps": "38",
+      "time/retired": "Gearbox",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "20",
+      "driver": "Tarso Marques",
+      "constructor": "Minardi-European",
+      "tyre": "M",
+      "laps": "25",
+      "time/retired": "Gearbox",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "15",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Asiatech",
+      "tyre": "B",
+      "laps": "17",
+      "time/retired": "Hydraulics",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "5",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "tyre": "M",
+      "laps": "10",
+      "time/retired": "Brakes",
+      "grid": "3",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "7",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Benetton-Renault",
+      "tyre": "M",
+      "laps": "3",
+      "time/retired": "Engine",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "3",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "tyre": "B",
+      "laps": "1",
+      "time/retired": "Transmission",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "11",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Jordan-Honda",
+      "tyre": "B",
+      "laps": "0",
+      "time/retired": "Gearbox/Stalled",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "DSQ",
+      "no": "12",
+      "driver": "Jarno Trulli",
+      "constructor": "Jordan-Honda",
+      "tyre": "B",
+      "laps": "14",
+      "time/retired": "Exited pits under red light",
+      "grid": "5",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Jarno Trulli was disqualified from the Grand Prix for passing a red light at the exit of the pit lane ."
+    },
+    {
+      "session": "race",
+      "driver": "Jarno Trulli",
+      "number": "12",
+      "code": "DSQ",
+      "reason": "Exited pits under red light",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Jenson Button",
+      "constructor": "Benetton-Renault",
+      "laps": "60",
+      "status_text": "Engine/Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "19",
+      "driver": "Pedro de la Rosa",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "48",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Juan Pablo Montoya",
+      "constructor": "Williams-BMW",
+      "laps": "41",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Fernando Alonso",
+      "constructor": "Minardi-European",
+      "laps": "38",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Tarso Marques",
+      "constructor": "Minardi-European",
+      "laps": "25",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Asiatech",
+      "laps": "17",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "laps": "10",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Benetton-Renault",
+      "laps": "3",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "1",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Jordan-Honda",
+      "laps": "0",
+      "status_text": "Gearbox/Stalled"
+    },
+    {
+      "pos": "DSQ",
+      "number": "12",
+      "driver": "Jarno Trulli",
+      "constructor": "Jordan-Honda",
+      "laps": "14",
+      "status_text": "Exited pits under red light"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "1 2 \"2001 Austrian Grand Prix results\" . ESPN . Archived from the original on 13 January 2016 . Retrieved 14 March 2020 .",
+      "↑ \"Austria 2001 – Qualifications\" . StatsF1. Archived from the original on 14 November 2018 . Retrieved 14 November 2018 ."
+    ],
+    "race": [
+      "Notes:",
+      "^1 — Jarno Trulli was disqualified from the Grand Prix for passing a red light at the exit of the pit lane .",
+      "1 2 \"2001 Austrian Grand Prix results\" . ESPN . Archived from the original on 13 January 2016 . Retrieved 14 March 2020 ."
+    ]
+  }
+}

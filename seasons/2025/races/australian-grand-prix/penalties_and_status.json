@@ -1,0 +1,134 @@
+{
+  "season": "2025",
+  "round": "1",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Liam Lawson qualified 18th, but was required to start the race from the pit lane as his car was modified under parc fermé conditions."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Oliver Bearman failed to set a time during qualifying. He was permitted to race at the stewards' discretion, but was required to start from the pit lane as his car was modified under parc fermé conditions."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "lawson",
+      "driver_name": "Liam Lawson",
+      "constructor_id": "red_bull",
+      "laps": "46",
+      "status": "Retired"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "bortoleto",
+      "driver_name": "Gabriel Bortoleto",
+      "constructor_id": "sauber",
+      "laps": "45",
+      "status": "Retired"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "aston_martin",
+      "laps": "32",
+      "status": "Retired"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "doohan",
+      "driver_name": "Jack Doohan",
+      "constructor_id": "alpine",
+      "laps": "0",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "hadjar",
+      "driver_name": "Isack Hadjar",
+      "constructor_id": "rb",
+      "laps": "0",
+      "status": "Retired"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Liam Lawson",
+      "constructor": "Red Bull Racing-Honda RBPT",
+      "laps": "46",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Gabriel Bortoleto",
+      "constructor": "Kick Sauber-Ferrari",
+      "laps": "45",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "Aston Martin Aramco-Mercedes",
+      "laps": "32",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Williams-Mercedes",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Jack Doohan",
+      "constructor": "Alpine-Renault",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DNS",
+      "number": "6",
+      "driver": "Isack Hadjar",
+      "constructor": "Racing Bulls-Honda RBPT",
+      "laps": "0",
+      "status_text": "Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2025_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:22:24Z"
+}

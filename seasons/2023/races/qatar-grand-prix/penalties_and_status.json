@@ -1,0 +1,160 @@
+{
+  "season": "2023",
+  "round": "17",
+  "race_name": "Qatar Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Sergio Pérez qualified 13th, but he was required to start the race from the pit lane as the car was fitted with new power unit elements without the approval of the technical delegate during parc fermé and for the new chassis being considered a new car."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^a – Charles Leclerc finished seventh on track, but he received a post-sprint five-second time penalty for exceeding track limits."
+    },
+    {
+      "session": "sprint_results",
+      "source": "wikipedia_footnote",
+      "note": "^b – Lance Stroll finished thirteenth on track, but he received a post-sprint five-second time penalty for exceeding track limits."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Sergio Pérez finished eleventh, but he received a five-second time penalty for exceeding track limits. He gained a position following Lance Stroll 's penalty."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^c – Lance Stroll finished ninth, but he received two five-second time penalties for exceeding track limits."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^d – Pierre Gasly finished tenth, but he received two five-second time penalties for exceeding track limits."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^e – Alexander Albon received two five-second time penalties for exceeding track limits. His final position was not affected by the penalty."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^f – Nico Hülkenberg was due to start the race from fourteenth place, but he erroneously started from the twelfth grid slot which had been left vacant by Carlos Sainz Jr. being unable to start. He received a ten-second time penalty for the infraction."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^g – Carlos Sainz Jr. did not start the race due to a fuel leak. His place on the grid was erroneously occupied by Nico Hülkenberg who left the fourteenth place vacant."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "1 2 Cleeren, Filip (8 October 2023). \"Sainz won't race in F1 Qatar GP after fuel system problem\" . Motorsport.com . Archived from the original on 8 October 2023 . Retrieved 9 October 2023 ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "20",
+      "driver_id": "kevin_magnussen",
+      "driver_name": "Kevin Magnussen",
+      "constructor_id": "haas",
+      "laps": "56",
+      "status": "Lapped"
+    },
+    {
+      "position": "15",
+      "position_text": "15",
+      "number": "22",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "constructor_id": "alphatauri",
+      "laps": "56",
+      "status": "Lapped"
+    },
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "haas",
+      "laps": "56",
+      "status": "Lapped"
+    },
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "40",
+      "driver_id": "lawson",
+      "driver_name": "Liam Lawson",
+      "constructor_id": "alphatauri",
+      "laps": "56",
+      "status": "Lapped"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "sargeant",
+      "driver_name": "Logan Sargeant",
+      "constructor_id": "williams",
+      "laps": "40",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "44",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mercedes",
+      "laps": "0",
+      "status": "Retired"
+    },
+    {
+      "position": "20",
+      "position_text": "W",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Did not start"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Logan Sargeant",
+      "constructor": "Williams-Mercedes",
+      "laps": "40",
+      "status_text": "Heatstroke"
+    },
+    {
+      "pos": "RET",
+      "number": "44",
+      "driver": "Lewis Hamilton",
+      "constructor": "Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DNS",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Ferrari",
+      "laps": "0",
+      "status_text": "Fuel leak"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2023_Qatar_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:34:58Z"
+}

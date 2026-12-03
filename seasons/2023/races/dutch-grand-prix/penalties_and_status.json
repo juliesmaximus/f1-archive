@@ -1,0 +1,95 @@
+{
+  "season": "2023",
+  "round": "13",
+  "race_name": "Dutch Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Yuki Tsunoda received a three-place grid penalty for impeding Lewis Hamilton in Q2."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Kevin Magnussen qualified 18th, but he was required to start the race from the pit lane as the new elements were changed without the approval of the technical delegate during parc fermé ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Sergio Pérez finished third, but he received a five-second time penalty for speeding in the pit lane."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^c – Yuki Tsunoda finished 13th, but he received a five-second time penalty for causing a collision with George Russell ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^d – Kevin Magnussen finished 15th on track, but he received a post-race five-second time penalty for falling more than ten car lengths behind the safety car."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "zhou",
+      "driver_name": "Guanyu Zhou",
+      "constructor_id": "alfa",
+      "laps": "62",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "constructor_id": "ferrari",
+      "laps": "41",
+      "status": "Undertray"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "sargeant",
+      "driver_name": "Logan Sargeant",
+      "constructor_id": "williams",
+      "laps": "14",
+      "status": "Accident"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Zhou Guanyu",
+      "constructor": "Alfa Romeo-Ferrari",
+      "laps": "62",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Charles Leclerc",
+      "constructor": "Ferrari",
+      "laps": "41",
+      "status_text": "Floor"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Logan Sargeant",
+      "constructor": "Williams-Mercedes",
+      "laps": "14",
+      "status_text": "Hydraulics/Accident"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2023_Dutch_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:20:32Z"
+}

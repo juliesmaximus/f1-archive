@@ -1,0 +1,588 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1995_Belgian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:25:33Z",
+  "wikidata_qid": "Q20942",
+  "infobox": {
+    "date": "27 August 1995",
+    "pole_position": {
+      "drivers": [
+        "Gerhard Berger"
+      ],
+      "time": "1:54.392"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "David Coulthard"
+      ],
+      "time": "1:53.412",
+      "lap": "11",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "David Coulthard"
+        ],
+        "time": "1:53.412",
+        "lap": "11"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "28",
+      "driver": "Gerhard Berger",
+      "constructor": "Ferrari",
+      "q1": "2:14.744",
+      "q2": "1:54.392",
+      "gap": "—"
+    },
+    {
+      "pos": "2",
+      "no": "27",
+      "driver": "Jean Alesi",
+      "constructor": "Ferrari",
+      "q1": "2:15.077",
+      "q2": "1:54.631",
+      "gap": "+0.239"
+    },
+    {
+      "pos": "3",
+      "no": "8",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "q1": "2:15.848",
+      "q2": "1:55.435",
+      "gap": "+1.043"
+    },
+    {
+      "pos": "4",
+      "no": "2",
+      "driver": "Johnny Herbert",
+      "constructor": "Benetton-Renault",
+      "q1": "—",
+      "q2": "1:56.085",
+      "gap": "+1.693"
+    },
+    {
+      "pos": "5",
+      "no": "6",
+      "driver": "David Coulthard",
+      "constructor": "Williams-Renault",
+      "q1": "2:15.232",
+      "q2": "1:56.254",
+      "gap": "+1.862"
+    },
+    {
+      "pos": "6",
+      "no": "7",
+      "driver": "Mark Blundell",
+      "constructor": "McLaren-Mercedes",
+      "q1": "2:18.136",
+      "q2": "1:56.622",
+      "gap": "+2.230"
+    },
+    {
+      "pos": "7",
+      "no": "15",
+      "driver": "Eddie Irvine",
+      "constructor": "Jordan-Peugeot",
+      "q1": "2:16.540",
+      "q2": "1:57.001",
+      "gap": "+2.609"
+    },
+    {
+      "pos": "8",
+      "no": "5",
+      "driver": "Damon Hill",
+      "constructor": "Williams-Renault",
+      "q1": "2:15.143",
+      "q2": "1:57.768",
+      "gap": "+3.376"
+    },
+    {
+      "pos": "9",
+      "no": "26",
+      "driver": "Olivier Panis",
+      "constructor": "Ligier-Mugen-Honda",
+      "q1": "2:17.579",
+      "q2": "1:58.021",
+      "gap": "+3.629"
+    },
+    {
+      "pos": "10",
+      "no": "30",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Sauber-Ford",
+      "q1": "2:15.533",
+      "q2": "1:58.148",
+      "gap": "+3.756"
+    },
+    {
+      "pos": "11",
+      "no": "4",
+      "driver": "Mika Salo",
+      "constructor": "Tyrrell-Yamaha",
+      "q1": "2:18.104",
+      "q2": "1:58.224",
+      "gap": "+3.832"
+    },
+    {
+      "pos": "12",
+      "no": "14",
+      "driver": "Rubens Barrichello",
+      "constructor": "Jordan-Peugeot",
+      "q1": "2:17.144",
+      "q2": "1:58.293",
+      "gap": "+3.901"
+    },
+    {
+      "pos": "13",
+      "no": "25",
+      "driver": "Martin Brundle",
+      "constructor": "Ligier-Mugen-Honda",
+      "q1": "2:17.207",
+      "q2": "1:58.314",
+      "gap": "+3.922"
+    },
+    {
+      "pos": "14",
+      "no": "29",
+      "driver": "Jean-Christophe Boullion",
+      "constructor": "Sauber-Ford",
+      "q1": "2:17.406",
+      "q2": "1:58.356",
+      "gap": "+3.964"
+    },
+    {
+      "pos": "15",
+      "no": "3",
+      "driver": "Ukyo Katayama",
+      "constructor": "Tyrrell-Yamaha",
+      "q1": "2:18.194",
+      "q2": "1:58.551",
+      "gap": "+4.159"
+    },
+    {
+      "pos": "16",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Benetton-Renault",
+      "q1": "2:14.962",
+      "q2": "1:59.079",
+      "gap": "+4.687"
+    },
+    {
+      "pos": "17",
+      "no": "23",
+      "driver": "Pedro Lamy",
+      "constructor": "Minardi-Ford",
+      "q1": "2:18.547",
+      "q2": "1:59.256",
+      "gap": "+4.864"
+    },
+    {
+      "pos": "18",
+      "no": "10",
+      "driver": "Taki Inoue",
+      "constructor": "Footwork-Hart",
+      "q1": "2:23.311",
+      "q2": "2:00.990",
+      "gap": "+6.598"
+    },
+    {
+      "pos": "19",
+      "no": "24",
+      "driver": "Luca Badoer",
+      "constructor": "Minardi-Ford",
+      "q1": "2:17.335",
+      "q2": "2:01.013",
+      "gap": "+6.621"
+    },
+    {
+      "pos": "20",
+      "no": "9",
+      "driver": "Massimiliano Papis",
+      "constructor": "Footwork-Hart",
+      "q1": "2:19.300",
+      "q2": "2:01.685",
+      "gap": "+7.293"
+    },
+    {
+      "pos": "21",
+      "no": "17",
+      "driver": "Andrea Montermini",
+      "constructor": "Pacific-Ford",
+      "q1": "2:25.291",
+      "q2": "2:02.405",
+      "gap": "+8.013"
+    },
+    {
+      "pos": "22",
+      "no": "22",
+      "driver": "Roberto Moreno",
+      "constructor": "Forti-Ford",
+      "q1": "2:23.417",
+      "q2": "2:03.817",
+      "gap": "+9.425"
+    },
+    {
+      "pos": "23",
+      "no": "16",
+      "driver": "Giovanni Lavaggi",
+      "constructor": "Pacific-Ford",
+      "q1": "2:26.311",
+      "q2": "2:06.407",
+      "gap": "+12.015"
+    },
+    {
+      "pos": "24",
+      "no": "21",
+      "driver": "Pedro Diniz",
+      "constructor": "Forti-Ford",
+      "q1": "2:25.699",
+      "q2": "2:09.537",
+      "gap": "+15.145"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "1",
+      "driver": "Michael Schumacher",
+      "constructor": "Benetton-Renault",
+      "laps": "44",
+      "time/retired": "1:36:47.875",
+      "grid": "16",
+      "points": "10"
+    },
+    {
+      "pos": "2",
+      "no": "5",
+      "driver": "Damon Hill",
+      "constructor": "Williams-Renault",
+      "laps": "44",
+      "time/retired": "+ 19.493",
+      "grid": "8",
+      "points": "6"
+    },
+    {
+      "pos": "3",
+      "no": "25",
+      "driver": "Martin Brundle",
+      "constructor": "Ligier-Mugen-Honda",
+      "laps": "44",
+      "time/retired": "+ 24.998",
+      "grid": "13",
+      "points": "4"
+    },
+    {
+      "pos": "4",
+      "no": "30",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Sauber-Ford",
+      "laps": "44",
+      "time/retired": "+ 26.972",
+      "grid": "10",
+      "points": "3"
+    },
+    {
+      "pos": "5",
+      "no": "7",
+      "driver": "Mark Blundell",
+      "constructor": "McLaren-Mercedes",
+      "laps": "44",
+      "time/retired": "+ 33.772",
+      "grid": "6",
+      "points": "2"
+    },
+    {
+      "pos": "6",
+      "no": "14",
+      "driver": "Rubens Barrichello",
+      "constructor": "Jordan-Peugeot",
+      "laps": "44",
+      "time/retired": "+ 39.674",
+      "grid": "12",
+      "points": "1"
+    },
+    {
+      "pos": "7",
+      "no": "2",
+      "driver": "Johnny Herbert",
+      "constructor": "Benetton-Renault",
+      "laps": "44",
+      "time/retired": "+ 54.043",
+      "grid": "4",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "4",
+      "driver": "Mika Salo",
+      "constructor": "Tyrrell-Yamaha",
+      "laps": "44",
+      "time/retired": "+ 54.548",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "9",
+      "no": "26",
+      "driver": "Olivier Panis",
+      "constructor": "Ligier-Mugen-Honda",
+      "laps": "44",
+      "time/retired": "+ 1:06.170",
+      "grid": "9",
+      "points": ""
+    },
+    {
+      "pos": "10",
+      "no": "23",
+      "driver": "Pedro Lamy",
+      "constructor": "Minardi-Ford",
+      "laps": "44",
+      "time/retired": "+ 1:19.789",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "11",
+      "no": "29",
+      "driver": "Jean-Christophe Boullion",
+      "constructor": "Sauber-Ford",
+      "laps": "43",
+      "time/retired": "+ 1 lap",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "10",
+      "driver": "Taki Inoue",
+      "constructor": "Footwork-Hart",
+      "laps": "43",
+      "time/retired": "+ 1 lap",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "21",
+      "driver": "Pedro Diniz",
+      "constructor": "Forti-Ford",
+      "laps": "42",
+      "time/retired": "+ 2 laps",
+      "grid": "24",
+      "points": ""
+    },
+    {
+      "pos": "14",
+      "no": "22",
+      "driver": "Roberto Moreno",
+      "constructor": "Forti-Ford",
+      "laps": "42",
+      "time/retired": "+ 2 laps",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "3",
+      "driver": "Ukyo Katayama",
+      "constructor": "Tyrrell-Yamaha",
+      "laps": "28",
+      "time/retired": "Spun off",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "16",
+      "driver": "Giovanni Lavaggi",
+      "constructor": "Pacific-Ford",
+      "laps": "27",
+      "time/retired": "Gearbox",
+      "grid": "23",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "24",
+      "driver": "Luca Badoer",
+      "constructor": "Minardi-Ford",
+      "laps": "23",
+      "time/retired": "Accident",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "28",
+      "driver": "Gerhard Berger",
+      "constructor": "Ferrari",
+      "laps": "22",
+      "time/retired": "Electrical",
+      "grid": "1",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "15",
+      "driver": "Eddie Irvine",
+      "constructor": "Jordan-Peugeot",
+      "laps": "21",
+      "time/retired": "Fire",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "9",
+      "driver": "Massimiliano Papis",
+      "constructor": "Footwork-Hart",
+      "laps": "20",
+      "time/retired": "Spun off",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "17",
+      "driver": "Andrea Montermini",
+      "constructor": "Pacific-Ford",
+      "laps": "18",
+      "time/retired": "Out of fuel",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "6",
+      "driver": "David Coulthard",
+      "constructor": "Williams-Renault",
+      "laps": "13",
+      "time/retired": "Gearbox",
+      "grid": "5",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "27",
+      "driver": "Jean Alesi",
+      "constructor": "Ferrari",
+      "laps": "4",
+      "time/retired": "Suspension",
+      "grid": "2",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "8",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "1",
+      "time/retired": "Spun off",
+      "grid": "3",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Ukyo Katayama",
+      "constructor": "Tyrrell-Yamaha",
+      "laps": "28",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Giovanni Lavaggi",
+      "constructor": "Pacific-Ford",
+      "laps": "27",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Luca Badoer",
+      "constructor": "Minardi-Ford",
+      "laps": "23",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "28",
+      "driver": "Gerhard Berger",
+      "constructor": "Ferrari",
+      "laps": "22",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Eddie Irvine",
+      "constructor": "Jordan-Peugeot",
+      "laps": "21",
+      "status_text": "Fire"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Massimiliano Papis",
+      "constructor": "Footwork-Hart",
+      "laps": "20",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "17",
+      "driver": "Andrea Montermini",
+      "constructor": "Pacific-Ford",
+      "laps": "18",
+      "status_text": "Out of fuel"
+    },
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "David Coulthard",
+      "constructor": "Williams-Renault",
+      "laps": "13",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "27",
+      "driver": "Jean Alesi",
+      "constructor": "Ferrari",
+      "laps": "4",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Mika Häkkinen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "1",
+      "status_text": "Spun off"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "↑ \"Belgian Grand Prix – Qualifying 1\" . Formula1.com . Retrieved 29 December 2023 .",
+      "↑ \"Belgian Grand Prix – Qualifying 2\" . Formula1.com . Retrieved 29 December 2023 ."
+    ],
+    "race": []
+  }
+}

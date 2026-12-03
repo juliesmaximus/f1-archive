@@ -1,0 +1,206 @@
+{
+  "season": "2010",
+  "round": "2",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Jarno Trulli attempted to start the race from the pit lane after his Lotus suffered a hydraulic fault on the grid, but the team were unable to rectify the problem and Trulli did not start."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Virgin Racing nominated to start their drivers from pit lane after replacing the fuel collectors on their cars after issues in qualifying forced them to run with more fuel than would be ideal."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "24",
+      "driver_id": "glock",
+      "driver_name": "Timo Glock",
+      "constructor_id": "virgin",
+      "laps": "41",
+      "status": "Suspension"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "grassi",
+      "driver_name": "Lucas di Grassi",
+      "constructor_id": "virgin",
+      "laps": "26",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "vettel",
+      "driver_name": "Sebastian Vettel",
+      "constructor_id": "red_bull",
+      "laps": "25",
+      "status": "Wheel"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "sutil",
+      "driver_name": "Adrian Sutil",
+      "constructor_id": "force_india",
+      "laps": "9",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "petrov",
+      "driver_name": "Vitaly Petrov",
+      "constructor_id": "renault",
+      "laps": "9",
+      "status": "Spun off"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "21",
+      "driver_id": "bruno_senna",
+      "driver_name": "Bruno Senna",
+      "constructor_id": "hrt",
+      "laps": "4",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "16",
+      "driver_id": "buemi",
+      "driver_name": "Sébastien Buemi",
+      "constructor_id": "toro_rosso",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "23",
+      "position_text": "R",
+      "number": "23",
+      "driver_id": "kobayashi",
+      "driver_name": "Kamui Kobayashi",
+      "constructor_id": "sauber",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "24",
+      "position_text": "W",
+      "number": "18",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "lotus_racing",
+      "laps": "0",
+      "status": "Hydraulics"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "24",
+      "driver": "Timo Glock",
+      "constructor": "Virgin-Cosworth",
+      "laps": "41",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Lucas di Grassi",
+      "constructor": "Virgin-Cosworth",
+      "laps": "26",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull-Renault",
+      "laps": "25",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "laps": "9",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Vitaly Petrov",
+      "constructor": "Renault",
+      "laps": "9",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Bruno Senna",
+      "constructor": "HRT-Cosworth",
+      "laps": "4",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Williams-Cosworth",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Kamui Kobayashi",
+      "constructor": "BMW Sauber-Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DNS",
+      "number": "18",
+      "driver": "Jarno Trulli",
+      "constructor": "Lotus-Cosworth",
+      "laps": "0",
+      "status_text": "Hydraulics"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2010_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:06:44Z"
+}

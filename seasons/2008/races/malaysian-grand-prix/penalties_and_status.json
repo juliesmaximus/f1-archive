@@ -1,0 +1,121 @@
+{
+  "season": "2008",
+  "round": "2",
+  "race_name": "Malaysian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Heikki Kovalainen received a five-place grid penalty for obstructing Fernando Alonso in Q3."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Lewis Hamilton received a five-place grid penalty for obstructing Nick Heidfeld in Q3."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Kazuki Nakajima incurred a ten-place grid penalty for colliding with Robert Kubica in the Australian Grand Prix ."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "vettel",
+      "driver_name": "Sebastian Vettel",
+      "constructor_id": "toro_rosso",
+      "laps": "39",
+      "status": "Engine"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "ferrari",
+      "laps": "30",
+      "status": "Spun off"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "20",
+      "driver_id": "sutil",
+      "driver_name": "Adrian Sutil",
+      "constructor_id": "force_india",
+      "laps": "5",
+      "status": "Hydraulics"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "glock",
+      "driver_name": "Timo Glock",
+      "constructor_id": "toyota",
+      "laps": "1",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "bourdais",
+      "driver_name": "Sébastien Bourdais",
+      "constructor_id": "toro_rosso",
+      "laps": "0",
+      "status": "Spun off"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Sebastian Vettel",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "39",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "laps": "30",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Ferrari",
+      "laps": "5",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Timo Glock",
+      "constructor": "Toyota",
+      "laps": "1",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Sébastien Bourdais",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "0",
+      "status_text": "Spun off"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2008_Malaysian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:05:33Z"
+}

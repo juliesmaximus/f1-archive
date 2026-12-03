@@ -1,0 +1,113 @@
+{
+  "season": "2018",
+  "round": "11",
+  "race_name": "German Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Daniel Ricciardo received a 20-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Pierre Gasly received a 30-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Carlos Sainz originally finished 10th, but received a 10-second penalty for overtaking under safety car conditions demoting him to 12th."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "16",
+      "position_text": "16",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "65",
+      "status": "Retired"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "williams",
+      "laps": "53",
+      "status": "Engine"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "vettel",
+      "driver_name": "Sebastian Vettel",
+      "constructor_id": "ferrari",
+      "laps": "51",
+      "status": "Accident"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "35",
+      "driver_id": "sirotkin",
+      "driver_name": "Sergey Sirotkin",
+      "constructor_id": "williams",
+      "laps": "51",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "red_bull",
+      "laps": "27",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Williams-Mercedes",
+      "laps": "53",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Sebastian Vettel",
+      "constructor": "Ferrari",
+      "laps": "51",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "35",
+      "driver": "Sergey Sirotkin",
+      "constructor": "Williams-Mercedes",
+      "laps": "51",
+      "status_text": "Oil leak"
+    },
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Red Bull Racing-TAG Heuer",
+      "laps": "27",
+      "status_text": "Power loss"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2018_German_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:15:07Z"
+}

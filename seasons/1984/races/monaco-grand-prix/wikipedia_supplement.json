@@ -1,0 +1,759 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1984_Monaco_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:17:10Z",
+  "wikidata_qid": "Q418271",
+  "infobox": {
+    "date": "3 June 1984",
+    "pole_position": {
+      "drivers": [
+        "Alain Prost"
+      ],
+      "time": "1:22.661"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Ayrton Senna"
+      ],
+      "time": "1:54.334",
+      "lap": "24",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Ayrton Senna"
+        ],
+        "time": "1:54.334",
+        "lap": "24"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "7",
+      "driver": "Alain Prost",
+      "constructor": "McLaren-TAG",
+      "q1": "1:23.944",
+      "q2": "1:22.661",
+      "gap": ""
+    },
+    {
+      "pos": "2",
+      "no": "12",
+      "driver": "Nigel Mansell",
+      "constructor": "Lotus-Renault",
+      "q1": "1:24.927",
+      "q2": "1:22.752",
+      "gap": "+0.091"
+    },
+    {
+      "pos": "3",
+      "no": "28",
+      "driver": "René Arnoux",
+      "constructor": "Ferrari",
+      "q1": "1:24.661",
+      "q2": "1:22.935",
+      "gap": "+0.274"
+    },
+    {
+      "pos": "4",
+      "no": "27",
+      "driver": "Michele Alboreto",
+      "constructor": "Ferrari",
+      "q1": "1:23.581",
+      "q2": "1:22.937",
+      "gap": "+0.276"
+    },
+    {
+      "pos": "5",
+      "no": "16",
+      "driver": "Derek Warwick",
+      "constructor": "Renault",
+      "q1": "1:23.726",
+      "q2": "1:23.237",
+      "gap": "+0.576"
+    },
+    {
+      "pos": "6",
+      "no": "15",
+      "driver": "Patrick Tambay",
+      "constructor": "Renault",
+      "q1": "1:24.828",
+      "q2": "1:23.414",
+      "gap": "+0.753"
+    },
+    {
+      "pos": "7",
+      "no": "26",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Ligier-Renault",
+      "q1": "1:25.939",
+      "q2": "1:23.578",
+      "gap": "+0.917"
+    },
+    {
+      "pos": "8",
+      "no": "8",
+      "driver": "Niki Lauda",
+      "constructor": "McLaren-TAG",
+      "q1": "1:24.508",
+      "q2": "1:23.886",
+      "gap": "+1.225"
+    },
+    {
+      "pos": "9",
+      "no": "1",
+      "driver": "Nelson Piquet",
+      "constructor": "Brabham-BMW",
+      "q1": "1:24.139",
+      "q2": "1:23.918",
+      "gap": "+1.257"
+    },
+    {
+      "pos": "10",
+      "no": "6",
+      "driver": "Keke Rosberg",
+      "constructor": "Williams-Honda",
+      "q1": "1:26.017",
+      "q2": "1:24.151",
+      "gap": "+1.490"
+    },
+    {
+      "pos": "11",
+      "no": "11",
+      "driver": "Elio de Angelis",
+      "constructor": "Lotus-Renault",
+      "q1": "1:25.602",
+      "q2": "1:24.426",
+      "gap": "+1.765"
+    },
+    {
+      "pos": "12",
+      "no": "14",
+      "driver": "Manfred Winkelhock",
+      "constructor": "ATS-BMW",
+      "q1": "1:52.889",
+      "q2": "1:24.473",
+      "gap": "+1.812"
+    },
+    {
+      "pos": "13",
+      "no": "19",
+      "driver": "Ayrton Senna",
+      "constructor": "Toleman-Hart",
+      "q1": "1:27.865",
+      "q2": "1:25.009",
+      "gap": "+2.348"
+    },
+    {
+      "pos": "14",
+      "no": "22",
+      "driver": "Riccardo Patrese",
+      "constructor": "Alfa Romeo",
+      "q1": "1:28.072",
+      "q2": "1:25.101",
+      "gap": "+2.440"
+    },
+    {
+      "pos": "15",
+      "no": "2",
+      "driver": "Corrado Fabi",
+      "constructor": "Brabham-BMW",
+      "q1": "1:31.618",
+      "q2": "1:25.290",
+      "gap": "+2.629"
+    },
+    {
+      "pos": "16",
+      "no": "5",
+      "driver": "Jacques Laffite",
+      "constructor": "Williams-Honda",
+      "q1": "1:27.356",
+      "q2": "1:25.719",
+      "gap": "+3.058"
+    },
+    {
+      "pos": "17",
+      "no": "25",
+      "driver": "François Hesnault",
+      "constructor": "Ligier-Renault",
+      "q1": "1:27.678",
+      "q2": "1:25.815",
+      "gap": "+3.154"
+    },
+    {
+      "pos": "18",
+      "no": "20",
+      "driver": "Johnny Cecotto",
+      "constructor": "Toleman-Hart",
+      "q1": "1:28.241",
+      "q2": "1:25.872",
+      "gap": "+3.211"
+    },
+    {
+      "pos": "19",
+      "no": "24",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Osella-Alfa Romeo",
+      "q1": "1:27.723",
+      "q2": "1:25.877",
+      "gap": "+3.216"
+    },
+    {
+      "pos": "20",
+      "no": "4",
+      "driver": "Stefan Bellof",
+      "constructor": "Tyrrell-Ford",
+      "q1": "1:27.834",
+      "q2": "1:26.117",
+      "gap": "+3.456"
+    },
+    {
+      "pos": "21",
+      "no": "17",
+      "driver": "Marc Surer",
+      "constructor": "Arrows-Ford",
+      "q1": "1:27.919",
+      "q2": "1:26.273",
+      "gap": "+3.612"
+    },
+    {
+      "pos": "22",
+      "no": "3",
+      "driver": "Martin Brundle",
+      "constructor": "Tyrrell-Ford",
+      "q1": "1:27.891",
+      "q2": "1:26.373",
+      "gap": "+3.712"
+    },
+    {
+      "pos": "23",
+      "no": "23",
+      "driver": "Eddie Cheever",
+      "constructor": "Alfa Romeo",
+      "q1": "1:28.961",
+      "q2": "1:26.471",
+      "gap": "+3.810"
+    },
+    {
+      "pos": "24",
+      "no": "18",
+      "driver": "Thierry Boutsen",
+      "constructor": "Arrows-BMW",
+      "q1": "1:28.000",
+      "q2": "1:26.514",
+      "gap": "+3.853"
+    },
+    {
+      "pos": "25",
+      "no": "10",
+      "driver": "Jonathan Palmer",
+      "constructor": "RAM-Hart",
+      "q1": "1:29.778",
+      "q2": "1:27.458",
+      "gap": "+4.797"
+    },
+    {
+      "pos": "26",
+      "no": "21",
+      "driver": "Mauro Baldi",
+      "constructor": "Spirit-Hart",
+      "q1": "1:28.360",
+      "q2": "1:30.146",
+      "gap": "+5.699"
+    },
+    {
+      "pos": "27",
+      "no": "9",
+      "driver": "Philippe Alliot",
+      "constructor": "RAM-Hart",
+      "q1": "1:29.637",
+      "q2": "1:29.576",
+      "gap": "+6.915"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "7",
+      "driver": "Alain Prost",
+      "constructor": "McLaren-TAG",
+      "tyre": "M",
+      "laps": "31",
+      "time/retired": "1:01:07.740",
+      "grid": "1",
+      "points": "4.5"
+    },
+    {
+      "pos": "2",
+      "no": "19",
+      "driver": "Ayrton Senna",
+      "constructor": "Toleman-Hart",
+      "tyre": "M",
+      "laps": "31",
+      "time/retired": "+ 7.446",
+      "grid": "13",
+      "points": "3"
+    },
+    {
+      "pos": "3",
+      "no": "28",
+      "driver": "René Arnoux",
+      "constructor": "Ferrari",
+      "tyre": "G",
+      "laps": "31",
+      "time/retired": "+ 29.077",
+      "grid": "3",
+      "points": "2"
+    },
+    {
+      "pos": "4",
+      "no": "6",
+      "driver": "Keke Rosberg",
+      "constructor": "Williams-Honda",
+      "tyre": "G",
+      "laps": "31",
+      "time/retired": "+ 35.246",
+      "grid": "10",
+      "points": "1.5"
+    },
+    {
+      "pos": "5",
+      "no": "11",
+      "driver": "Elio de Angelis",
+      "constructor": "Lotus-Renault",
+      "tyre": "G",
+      "laps": "31",
+      "time/retired": "+ 44.439",
+      "grid": "11",
+      "points": "1"
+    },
+    {
+      "pos": "6",
+      "no": "27",
+      "driver": "Michele Alboreto",
+      "constructor": "Ferrari",
+      "tyre": "G",
+      "laps": "30",
+      "time/retired": "+ 1 Lap",
+      "grid": "4",
+      "points": "0.5"
+    },
+    {
+      "pos": "7",
+      "no": "24",
+      "driver": "Piercarlo Ghinzani",
+      "constructor": "Osella-Alfa Romeo",
+      "tyre": "P",
+      "laps": "30",
+      "time/retired": "+ 1 Lap",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "8",
+      "no": "5",
+      "driver": "Jacques Laffite",
+      "constructor": "Williams-Honda",
+      "tyre": "G",
+      "laps": "30",
+      "time/retired": "+ 1 Lap",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "DSQ",
+      "no": "4",
+      "driver": "Stefan Bellof",
+      "constructor": "Tyrrell-Ford",
+      "tyre": "G",
+      "laps": "31",
+      "time/retired": "Underweight car (+21.141)",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "22",
+      "driver": "Riccardo Patrese",
+      "constructor": "Alfa Romeo",
+      "tyre": "G",
+      "laps": "24",
+      "time/retired": "Steering",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "8",
+      "driver": "Niki Lauda",
+      "constructor": "McLaren-TAG",
+      "tyre": "M",
+      "laps": "23",
+      "time/retired": "Spun Off",
+      "grid": "8",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "14",
+      "driver": "Manfred Winkelhock",
+      "constructor": "ATS-BMW",
+      "tyre": "P",
+      "laps": "22",
+      "time/retired": "Spun Off",
+      "grid": "12",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "12",
+      "driver": "Nigel Mansell",
+      "constructor": "Lotus-Renault",
+      "tyre": "G",
+      "laps": "15",
+      "time/retired": "Spun Off",
+      "grid": "2",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "1",
+      "driver": "Nelson Piquet",
+      "constructor": "Brabham-BMW",
+      "tyre": "M",
+      "laps": "14",
+      "time/retired": "Electrical",
+      "grid": "9",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "25",
+      "driver": "François Hesnault",
+      "constructor": "Ligier-Renault",
+      "tyre": "M",
+      "laps": "12",
+      "time/retired": "Electrical",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "2",
+      "driver": "Corrado Fabi",
+      "constructor": "Brabham-BMW",
+      "tyre": "M",
+      "laps": "9",
+      "time/retired": "Electrical",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "20",
+      "driver": "Johnny Cecotto",
+      "constructor": "Toleman-Hart",
+      "tyre": "M",
+      "laps": "1",
+      "time/retired": "Spun Off",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "16",
+      "driver": "Derek Warwick",
+      "constructor": "Renault",
+      "tyre": "M",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "5",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "15",
+      "driver": "Patrick Tambay",
+      "constructor": "Renault",
+      "tyre": "M",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "6",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "26",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Ligier-Renault",
+      "tyre": "M",
+      "laps": "0",
+      "time/retired": "Accident",
+      "grid": "7",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "17",
+      "driver": "Marc Surer",
+      "constructor": "Arrows-Ford",
+      "tyre": "G",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "3",
+      "driver": "Martin Brundle",
+      "constructor": "Tyrrell-Ford",
+      "tyre": "G",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "23",
+      "driver": "Eddie Cheever",
+      "constructor": "Alfa Romeo",
+      "tyre": "G",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "18",
+      "driver": "Thierry Boutsen",
+      "constructor": "Arrows-BMW",
+      "tyre": "G",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "10",
+      "driver": "Jonathan Palmer",
+      "constructor": "RAM-Hart",
+      "tyre": "P",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "21",
+      "driver": "Mauro Baldi",
+      "constructor": "Spirit-Hart",
+      "tyre": "P",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    },
+    {
+      "pos": "DNQ",
+      "no": "9",
+      "driver": "Philippe Alliot",
+      "constructor": "RAM-Hart",
+      "tyre": "P",
+      "laps": "",
+      "time/retired": "",
+      "grid": "",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "Stefan Bellof originally finished 3rd in his Tyrrell but was later disqualified due to weight restrictions broken by Tyrrell."
+    },
+    {
+      "session": "race",
+      "driver": "Stefan Bellof",
+      "number": "4",
+      "code": "DSQ",
+      "reason": "Underweight car (+21.141)",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "DSQ",
+      "number": "4",
+      "driver": "Stefan Bellof",
+      "constructor": "Tyrrell-Ford",
+      "laps": "31",
+      "status_text": "Underweight car (+21.141)"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Riccardo Patrese",
+      "constructor": "Alfa Romeo",
+      "laps": "24",
+      "status_text": "Steering"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Niki Lauda",
+      "constructor": "McLaren-TAG",
+      "laps": "23",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Manfred Winkelhock",
+      "constructor": "ATS-BMW",
+      "laps": "22",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Nigel Mansell",
+      "constructor": "Lotus-Renault",
+      "laps": "15",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "1",
+      "driver": "Nelson Piquet",
+      "constructor": "Brabham-BMW",
+      "laps": "14",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "François Hesnault",
+      "constructor": "Ligier-Renault",
+      "laps": "12",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Corrado Fabi",
+      "constructor": "Brabham-BMW",
+      "laps": "9",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "20",
+      "driver": "Johnny Cecotto",
+      "constructor": "Toleman-Hart",
+      "laps": "1",
+      "status_text": "Spun Off"
+    },
+    {
+      "pos": "RET",
+      "number": "16",
+      "driver": "Derek Warwick",
+      "constructor": "Renault",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Patrick Tambay",
+      "constructor": "Renault",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Andrea de Cesaris",
+      "constructor": "Ligier-Renault",
+      "laps": "0",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "DNQ",
+      "number": "17",
+      "driver": "Marc Surer",
+      "constructor": "Arrows-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "3",
+      "driver": "Martin Brundle",
+      "constructor": "Tyrrell-Ford",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "23",
+      "driver": "Eddie Cheever",
+      "constructor": "Alfa Romeo",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "18",
+      "driver": "Thierry Boutsen",
+      "constructor": "Arrows-BMW",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "10",
+      "driver": "Jonathan Palmer",
+      "constructor": "RAM-Hart",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "21",
+      "driver": "Mauro Baldi",
+      "constructor": "Spirit-Hart",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNQ",
+      "number": "9",
+      "driver": "Philippe Alliot",
+      "constructor": "RAM-Hart",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "* Positions with a pink background indicate drivers that failed to qualify"
+    ],
+    "race": [
+      "Stefan Bellof originally finished 3rd in his Tyrrell but was later disqualified due to weight restrictions broken by Tyrrell."
+    ]
+  }
+}

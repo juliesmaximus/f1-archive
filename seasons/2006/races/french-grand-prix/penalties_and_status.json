@@ -1,0 +1,129 @@
+{
+  "season": "2006",
+  "round": "11",
+  "race_name": "French Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Nico Rosberg and Vitantonio Liuzzi received a 10-place grid penalty for engine changes."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "honda",
+      "laps": "61",
+      "status": "Technical"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "williams",
+      "laps": "53",
+      "status": "Wheel rim"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "toyota",
+      "laps": "39",
+      "status": "Brakes"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "constructor_id": "honda",
+      "laps": "18",
+      "status": "Engine"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "monteiro",
+      "driver_name": "Tiago Monteiro",
+      "constructor_id": "mf1",
+      "laps": "11",
+      "status": "Mechanical"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "sato",
+      "driver_name": "Takuma Sato",
+      "constructor_id": "super_aguri",
+      "laps": "0",
+      "status": "Transmission"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Jenson Button",
+      "constructor": "Honda",
+      "laps": "61",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Mark Webber",
+      "constructor": "Williams-Cosworth",
+      "laps": "55",
+      "status_text": "Wheel rim"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Jarno Trulli",
+      "constructor": "Toyota",
+      "laps": "39",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Rubens Barrichello",
+      "constructor": "Honda",
+      "laps": "18",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Tiago Monteiro",
+      "constructor": "MF1-Toyota",
+      "laps": "11",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Takuma Sato",
+      "constructor": "Super Aguri-Honda",
+      "laps": "0",
+      "status_text": "Transmission"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2006_French_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:03:28Z"
+}

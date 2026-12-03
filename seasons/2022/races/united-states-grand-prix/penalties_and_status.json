@@ -1,0 +1,110 @@
+{
+  "season": "2022",
+  "round": "19",
+  "race_name": "United States Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^a – Charles Leclerc received a ten-place grid penalty for exceeding his quota of power unit elements."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^b – Sergio Pérez , Zhou Guanyu and Fernando Alonso received a five-place grid penalty for exceeding their quota of power unit elements. Zhou gained a position following Yuki Tsunoda 's penalty."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^c – Yuki Tsunoda received a five-place grid penalty for a new gearbox driveline."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^d – Esteban Ocon qualified 17th, but he was required to start the race from the back of the grid for exceeding his quota of power unit elements. The new power unit elements were changed while the car was under parc fermé without the permission of the technical delegate. He was therefore required to start the race from the pit lane."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^b – Alexander Albon finished 13th, but he received a five-second time penalty for leaving the track and gaining an advantage. His final position was not affected by the penalty."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^c – Pierre Gasly finished 11th, but he received a ten-second time penalty for failing to serve a penalty following a safety car infringement."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^d – Mick Schumacher received a five-second time penalty for exceeding track limits. His final position was not affected by the penalty."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^e – Nicholas Latifi received a five-second time penalty for forcing Mick Schumacher off the track. His final position was not affected by the penalty. [ failed verification ]"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "constructor_id": "aston_martin",
+      "laps": "21",
+      "status": "Collision"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "77",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "constructor_id": "alfa",
+      "laps": "16",
+      "status": "Spun off"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "55",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "constructor_id": "ferrari",
+      "laps": "1",
+      "status": "Collision damage"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Lance Stroll",
+      "constructor": "Aston Martin Aramco-Mercedes",
+      "laps": "21",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "77",
+      "driver": "Valtteri Bottas",
+      "constructor": "Alfa Romeo-Ferrari",
+      "laps": "16",
+      "status_text": "Spun off"
+    },
+    {
+      "pos": "RET",
+      "number": "55",
+      "driver": "Carlos Sainz Jr.",
+      "constructor": "Ferrari",
+      "laps": "1",
+      "status_text": "Collision damage"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2022_United_States_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:20:05Z"
+}

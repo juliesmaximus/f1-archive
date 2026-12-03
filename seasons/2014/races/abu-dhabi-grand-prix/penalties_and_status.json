@@ -1,0 +1,99 @@
+{
+  "season": "2014",
+  "round": "19",
+  "race_name": "Abu Dhabi Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 — Romain Grosjean qualified in sixteenth but was demoted four grid places as part of twenty-place penalty for using his sixth power unit of the season."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 — Daniel Ricciardo and Sebastian Vettel originally qualified in fifth and sixth respectively, but were excluded from the qualifying results and were relegated to the back of the grid for illegal front wings."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 — Sebastian Vettel and Daniel Ricciardo were further penalised for having their front wings replaced after qualifying, which violated parc fermé regulations even though the wings were deemed illegal, and were forced to start from the pit lane instead of the back of the grid."
+    },
+    {
+      "session": "qualifying",
+      "driver": "Sebastian Vettel",
+      "number": "1",
+      "code": "EX",
+      "source": "qualifying_table"
+    },
+    {
+      "session": "qualifying",
+      "driver": "Daniel Ricciardo",
+      "number": "3",
+      "code": "EX",
+      "source": "qualifying_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "kobayashi",
+      "driver_name": "Kamui Kobayashi",
+      "constructor_id": "caterham",
+      "laps": "42",
+      "status": "Retired"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "13",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "lotus_f1",
+      "laps": "26",
+      "status": "Power Unit"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "kvyat",
+      "driver_name": "Daniil Kvyat",
+      "constructor_id": "toro_rosso",
+      "laps": "14",
+      "status": "Power Unit"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Caterham-Renault",
+      "laps": "42",
+      "status_text": "Vibrations"
+    },
+    {
+      "pos": "RET",
+      "number": "13",
+      "driver": "Pastor Maldonado",
+      "constructor": "Lotus-Renault",
+      "laps": "26",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "26",
+      "driver": "Daniil Kvyat",
+      "constructor": "Toro Rosso-Renault",
+      "laps": "14",
+      "status_text": "Driveshaft"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2014_Abu_Dhabi_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T17:34:55Z"
+}

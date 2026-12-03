@@ -1,0 +1,117 @@
+{
+  "season": "2017",
+  "round": "13",
+  "race_name": "Italian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Max Verstappen received a 20-place grid penalty for exceeding his quota of power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Daniel Ricciardo received a 25-place grid penalty for exceeding his quota of power unit components and an unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Stoffel Vandoorne received a 25-place grid penalty for exceeding his quota of power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Sergio Pérez received a 5-place grid penalty for an unscheduled gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Nico Hülkenberg received a 10-place grid penalty for exceeding his quota of power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^6 – Fernando Alonso received a 35-place grid penalty for exceeding his quota of power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^7 – Carlos Sainz Jr. received a 10-place grid penalty for exceeding his quota of power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^8 – Jolyon Palmer received a 15-place grid penalty for exceeding his quota of power unit components."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^9 – Romain Grosjean failed to set a time within the 107% requirement, but received permission from the stewards to start the race. He also received a 5-place grid penalty for an unscheduled gearbox change."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "17",
+      "number": "14",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "constructor_id": "mclaren",
+      "laps": "50",
+      "status": "Gearbox"
+    },
+    {
+      "position": "18",
+      "position_text": "18",
+      "number": "9",
+      "driver_id": "ericsson",
+      "driver_name": "Marcus Ericsson",
+      "constructor_id": "sauber",
+      "laps": "49",
+      "status": "Gearbox"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "vandoorne",
+      "driver_name": "Stoffel Vandoorne",
+      "constructor_id": "mclaren",
+      "laps": "33",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "30",
+      "driver_id": "jolyon_palmer",
+      "driver_name": "Jolyon Palmer",
+      "constructor_id": "renault",
+      "laps": "29",
+      "status": "Engine"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Stoffel Vandoorne",
+      "constructor": "McLaren-Honda",
+      "laps": "33",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "30",
+      "driver": "Jolyon Palmer",
+      "constructor": "Renault",
+      "laps": "29",
+      "status_text": "Transmission"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2017_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:14:07Z"
+}

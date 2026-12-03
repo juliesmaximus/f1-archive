@@ -1,0 +1,111 @@
+{
+  "season": "2019",
+  "round": "17",
+  "race_name": "Japanese Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Max Verstappen and Alexander Albon set identical times in Q3; Verstappen was classified ahead as he set his lap time earlier."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Kevin Magnussen and Robert Kubica both failed to set a Q1 time. They were allowed to race at the stewards discretion. Kubica was also required to start the race from the pit lane for changing his survival cell."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^1 – The race was scheduled to run 53 laps, but the results were taken at the end of lap 52 due to the chequered flag signal being mistakenly shown to drivers one lap too early. As a result, Sergio Pérez retained his ninth place, despite retiring from the race during the final scheduled lap. This later became eighth place after the disqualification of both Renault drivers."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Charles Leclerc received two time penalties: five seconds for causing a collision with Max Verstappen , and ten seconds for driving in an unsafe condition after the collision. After the disqualification of both Renault drivers, this did not affect his sixth-place finish."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Daniel Ricciardo and Nico Hülkenberg were originally classified seventh and tenth, but were disqualified ten days after the race for using illegal driver aids after a protest brought forward by Racing Point ."
+    },
+    {
+      "session": "race",
+      "driver": "Daniel Ricciardo",
+      "number": "3",
+      "code": "DSQ",
+      "reason": "Brake bias",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Nico Hülkenberg",
+      "number": "27",
+      "code": "DSQ",
+      "reason": "Brake bias",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "33",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "constructor_id": "red_bull",
+      "laps": "14",
+      "status": "Brakes"
+    },
+    {
+      "position": "19",
+      "position_text": "D",
+      "number": "3",
+      "driver_id": "ricciardo",
+      "driver_name": "Daniel Ricciardo",
+      "constructor_id": "renault",
+      "laps": "51",
+      "status": "Disqualified"
+    },
+    {
+      "position": "20",
+      "position_text": "D",
+      "number": "27",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico Hülkenberg",
+      "constructor_id": "renault",
+      "laps": "51",
+      "status": "Disqualified"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "33",
+      "driver": "Max Verstappen",
+      "constructor": "Red Bull Racing-Honda",
+      "laps": "14",
+      "status_text": "Collision damage"
+    },
+    {
+      "pos": "DSQ",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Renault",
+      "laps": "51",
+      "status_text": "Brake bias"
+    },
+    {
+      "pos": "DSQ",
+      "number": "27",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Renault",
+      "laps": "51",
+      "status_text": "Brake bias"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2019_Japanese_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:16:20Z"
+}

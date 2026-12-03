@@ -1,0 +1,312 @@
+{
+  "season": "2014",
+  "round": "7",
+  "race_name": "Canadian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Kamui Kobayashi was imposed a five-place grid penalty for a gearbox change."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Gutiérrez began from the pit lane because his car's gearbox and chassis were changed as a result of his accident during the final practice session."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "11",
+      "position_text": "11",
+      "number": "11",
+      "driver_id": "perez",
+      "driver_name": "Sergio Pérez",
+      "constructor_id": "force_india",
+      "laps": "69",
+      "status": "Collision"
+    },
+    {
+      "position": "12",
+      "position_text": "12",
+      "number": "19",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "williams",
+      "laps": "69",
+      "status": "Collision"
+    },
+    {
+      "position": "14",
+      "position_text": "14",
+      "number": "21",
+      "driver_id": "gutierrez",
+      "driver_name": "Esteban Gutiérrez",
+      "constructor_id": "sauber",
+      "laps": "64",
+      "status": "ERS"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "grosjean",
+      "driver_name": "Romain Grosjean",
+      "constructor_id": "lotus_f1",
+      "laps": "59",
+      "status": "Rear wing"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "26",
+      "driver_id": "kvyat",
+      "driver_name": "Daniil Kvyat",
+      "constructor_id": "toro_rosso",
+      "laps": "47",
+      "status": "Drivetrain"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "44",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "constructor_id": "mercedes",
+      "laps": "46",
+      "status": "Brakes"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "kobayashi",
+      "driver_name": "Kamui Kobayashi",
+      "constructor_id": "caterham",
+      "laps": "23",
+      "status": "Suspension"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "13",
+      "driver_id": "maldonado",
+      "driver_name": "Pastor Maldonado",
+      "constructor_id": "lotus_f1",
+      "laps": "21",
+      "status": "Power Unit"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "ericsson",
+      "driver_name": "Marcus Ericsson",
+      "constructor_id": "caterham",
+      "laps": "7",
+      "status": "Turbo"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "chilton",
+      "driver_name": "Max Chilton",
+      "constructor_id": "marussia",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "17",
+      "driver_id": "jules_bianchi",
+      "driver_name": "Jules Bianchi",
+      "constructor_id": "marussia",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "",
+      "number": "3",
+      "driver": "Daniel Ricciardo",
+      "constructor": "Red Bull Racing-Renault",
+      "laps": "70",
+      "status_text": "1:39:12.830"
+    },
+    {
+      "pos": "",
+      "number": "6",
+      "driver": "Nico Rosberg",
+      "constructor": "Mercedes",
+      "laps": "70",
+      "status_text": "+4.236"
+    },
+    {
+      "pos": "",
+      "number": "1",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull Racing-Renault",
+      "laps": "70",
+      "status_text": "+5.247"
+    },
+    {
+      "pos": "",
+      "number": "22",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Mercedes",
+      "laps": "70",
+      "status_text": "+11.755"
+    },
+    {
+      "pos": "",
+      "number": "27",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Force India-Mercedes",
+      "laps": "70",
+      "status_text": "+12.843"
+    },
+    {
+      "pos": "",
+      "number": "14",
+      "driver": "Fernando Alonso",
+      "constructor": "Ferrari",
+      "laps": "70",
+      "status_text": "+14.869"
+    },
+    {
+      "pos": "",
+      "number": "77",
+      "driver": "Valtteri Bottas",
+      "constructor": "Williams-Mercedes",
+      "laps": "70",
+      "status_text": "+23.578"
+    },
+    {
+      "pos": "",
+      "number": "25",
+      "driver": "Jean-Éric Vergne",
+      "constructor": "Toro Rosso-Renault",
+      "laps": "70",
+      "status_text": "+28.026"
+    },
+    {
+      "pos": "",
+      "number": "20",
+      "driver": "Kevin Magnussen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "70",
+      "status_text": "+29.254"
+    },
+    {
+      "pos": "",
+      "number": "7",
+      "driver": "Kimi Räikkönen",
+      "constructor": "Ferrari",
+      "laps": "70",
+      "status_text": "+53.678"
+    },
+    {
+      "pos": "",
+      "number": "11",
+      "driver": "Sergio Pérez",
+      "constructor": "Force India-Mercedes",
+      "laps": "69",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "",
+      "number": "19",
+      "driver": "Felipe Massa",
+      "constructor": "Williams-Mercedes",
+      "laps": "69",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "",
+      "number": "99",
+      "driver": "Adrian Sutil",
+      "constructor": "Sauber-Ferrari",
+      "laps": "69",
+      "status_text": "+1 Lap"
+    },
+    {
+      "pos": "",
+      "number": "21",
+      "driver": "Esteban Gutiérrez",
+      "constructor": "Sauber-Ferrari",
+      "laps": "64",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "",
+      "number": "8",
+      "driver": "Romain Grosjean",
+      "constructor": "Lotus-Renault",
+      "laps": "59",
+      "status_text": "Rear wing"
+    },
+    {
+      "pos": "",
+      "number": "26",
+      "driver": "Daniil Kvyat",
+      "constructor": "Toro Rosso-Renault",
+      "laps": "47",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "",
+      "number": "44",
+      "driver": "Lewis Hamilton",
+      "constructor": "Mercedes",
+      "laps": "46",
+      "status_text": "Brakes"
+    },
+    {
+      "pos": "",
+      "number": "10",
+      "driver": "Kamui Kobayashi",
+      "constructor": "Caterham-Renault",
+      "laps": "23",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "",
+      "number": "13",
+      "driver": "Pastor Maldonado",
+      "constructor": "Lotus-Renault",
+      "laps": "21",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "",
+      "number": "9",
+      "driver": "Marcus Ericsson",
+      "constructor": "Caterham-Renault",
+      "laps": "7",
+      "status_text": "Turbocharger"
+    },
+    {
+      "pos": "",
+      "number": "4",
+      "driver": "Max Chilton",
+      "constructor": "Marussia-Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "",
+      "number": "17",
+      "driver": "Jules Bianchi",
+      "constructor": "Marussia-Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2014_Canadian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:10:54Z"
+}

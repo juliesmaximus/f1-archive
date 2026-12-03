@@ -1,0 +1,98 @@
+{
+  "season": "2004",
+  "round": "2",
+  "race_name": "Malaysian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^4 – Giorgio Pantano , Fernando Alonso and Takuma Sato received a 10-place grid penalty for engine changes."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^5 – Giorgio Pantano became the first driver to experience the new penalty for using the spare car and as such a different engine during a Grand Prix weekend."
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "6",
+      "driver_id": "raikkonen",
+      "driver_name": "Kimi Räikkönen",
+      "constructor_id": "mclaren",
+      "laps": "40",
+      "status": "Transmission"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "heidfeld",
+      "driver_name": "Nick Heidfeld",
+      "constructor_id": "jordan",
+      "laps": "34",
+      "status": "Transmission"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "4",
+      "driver_id": "ralf_schumacher",
+      "driver_name": "Ralf Schumacher",
+      "constructor_id": "williams",
+      "laps": "27",
+      "status": "Engine"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "webber",
+      "driver_name": "Mark Webber",
+      "constructor_id": "jaguar",
+      "laps": "23",
+      "status": "Spun off"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "6",
+      "driver": "Kimi Räikkönen",
+      "constructor": "McLaren-Mercedes",
+      "laps": "40",
+      "status_text": "Hydraulics/Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Nick Heidfeld",
+      "constructor": "Jordan-Ford",
+      "laps": "34",
+      "status_text": "Transmission"
+    },
+    {
+      "pos": "RET",
+      "number": "4",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "laps": "27",
+      "status_text": "Engine"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Mark Webber",
+      "constructor": "Jaguar-Cosworth",
+      "laps": "23",
+      "status_text": "Spun off"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2004_Malaysian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:01:54Z"
+}

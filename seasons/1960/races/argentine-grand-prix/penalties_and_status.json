@@ -1,0 +1,219 @@
+{
+  "season": "1960",
+  "round": "1",
+  "race_name": "Argentine Grand Prix",
+  "penalties_and_disqualifications": [],
+  "non_finishers_classification": [
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "34",
+      "driver_id": "schell",
+      "driver_name": "Harry Schell",
+      "constructor_id": "cooper-climax",
+      "laps": "63",
+      "status": "Fuel pump"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "18",
+      "driver_id": "jack_brabham",
+      "driver_name": "Jack Brabham",
+      "constructor_id": "cooper-climax",
+      "laps": "42",
+      "status": "Gearbox"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "36",
+      "driver_id": "moss",
+      "driver_name": "Stirling Moss",
+      "constructor_id": "cooper-climax",
+      "laps": "40",
+      "status": "Suspension"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "42",
+      "driver_id": "hill",
+      "driver_name": "Graham Hill",
+      "constructor_id": "brm",
+      "laps": "37",
+      "status": "Overheating"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "22",
+      "driver_id": "stacey",
+      "driver_name": "Alan Stacey",
+      "constructor_id": "team_lotus",
+      "laps": "24",
+      "status": "Physical"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "44",
+      "driver_id": "chimeri",
+      "driver_name": "Ettore Chimeri",
+      "constructor_id": "maserati",
+      "laps": "23",
+      "status": "Physical"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "creus",
+      "driver_name": "Antonio Creus",
+      "constructor_id": "maserati",
+      "laps": "16",
+      "status": "Physical"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "scarlatti",
+      "driver_name": "Giorgio Scarlatti",
+      "constructor_id": "maserati",
+      "laps": "11",
+      "status": "Overheating"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "34",
+      "driver": "Harry Schell",
+      "constructor": "Cooper-Climax",
+      "laps": "63",
+      "status_text": "Fuel pump"
+    },
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Jack Brabham",
+      "constructor": "Cooper-Climax",
+      "laps": "42",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "36",
+      "driver": "Stirling Moss",
+      "constructor": "Cooper-Climax",
+      "laps": "40",
+      "status_text": "Suspension"
+    },
+    {
+      "pos": "RET",
+      "number": "42",
+      "driver": "Graham Hill",
+      "constructor": "BRM",
+      "laps": "37",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "RET",
+      "number": "22",
+      "driver": "Alan Stacey",
+      "constructor": "Lotus-Climax",
+      "laps": "24",
+      "status_text": "Physical"
+    },
+    {
+      "pos": "RET",
+      "number": "44",
+      "driver": "Ettore Chimeri",
+      "constructor": "Maserati",
+      "laps": "23",
+      "status_text": "Physical"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Antonio Creus",
+      "constructor": "Maserati",
+      "laps": "16",
+      "status_text": "Physical"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Giorgio Scarlatti",
+      "constructor": "Maserati",
+      "laps": "11",
+      "status_text": "Overheating"
+    },
+    {
+      "pos": "DNS",
+      "number": "10",
+      "driver": "Oscar Cabalén",
+      "constructor": "Maserati",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNS",
+      "number": "10",
+      "driver": "Pedro Llano",
+      "constructor": "Maserati",
+      "laps": "",
+      "status_text": ""
+    },
+    {
+      "pos": "DNS",
+      "number": "44",
+      "driver": "Julio Pola",
+      "constructor": "Maserati",
+      "laps": "",
+      "status_text": ""
+    }
+  ],
+  "shared_drives": [
+    {
+      "position": "3",
+      "car_number": "38",
+      "constructor": "Cooper-Climax",
+      "constructor_id": "cooper-climax",
+      "total_points_car": 0.0,
+      "drivers": [
+        {
+          "driver_id": "moss",
+          "driver_name": "Stirling Moss",
+          "points_awarded": 0.0,
+          "laps": "80",
+          "status": "Finished"
+        },
+        {
+          "driver_id": "trintignant",
+          "driver_name": "Maurice Trintignant",
+          "points_awarded": 0.0,
+          "laps": "80",
+          "status": "Finished"
+        }
+      ],
+      "source": "results.json + Wikipedia"
+    },
+    {
+      "position": "DNS",
+      "car_number": "10",
+      "constructor": "Maserati",
+      "drivers_raw": [
+        "Oscar Cabalén",
+        "Pedro Llano"
+      ],
+      "points_raw": " / ",
+      "source": "Wikipedia"
+    }
+  ],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/1960_Argentine_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-02T18:01:31Z"
+}

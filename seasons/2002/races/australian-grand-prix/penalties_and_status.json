@@ -1,0 +1,299 @@
+{
+  "season": "2002",
+  "round": "1",
+  "race_name": "Australian Grand Prix",
+  "penalties_and_disqualifications": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^1 – Takuma Sato set a time 107% slower than the fastest qualifying lap. He was granted permission from the stewards to start the race due to \"exceptional circumstances\"."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^2 – Heinz-Harald Frentzen and Enrique Bernoldi started the race from the pit lane ."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 – Heinz-Harald Frentzen and Enrique Bernoldi were disqualified for passing the red light at the exit of the pit lane and changing to the team's spare car after the commencement of the formation lap, respectively."
+    },
+    {
+      "session": "race",
+      "driver": "Heinz-Harald Frentzen",
+      "number": "20",
+      "code": "DSQ",
+      "reason": "Exited pits under red light",
+      "source": "race_table"
+    },
+    {
+      "session": "race",
+      "driver": "Enrique Bernoldi",
+      "number": "21",
+      "code": "DSQ",
+      "reason": "Illegal car change",
+      "source": "race_table"
+    }
+  ],
+  "non_finishers_classification": [
+    {
+      "position": "9",
+      "position_text": "R",
+      "number": "3",
+      "driver_id": "coulthard",
+      "driver_name": "David Coulthard",
+      "constructor_id": "mclaren",
+      "laps": "33",
+      "status": "Gearbox"
+    },
+    {
+      "position": "10",
+      "position_text": "R",
+      "number": "11",
+      "driver_id": "villeneuve",
+      "driver_name": "Jacques Villeneuve",
+      "constructor_id": "bar",
+      "laps": "27",
+      "status": "Broken wing"
+    },
+    {
+      "position": "11",
+      "position_text": "D",
+      "number": "20",
+      "driver_id": "frentzen",
+      "driver_name": "Heinz-Harald Frentzen",
+      "constructor_id": "arrows",
+      "laps": "16",
+      "status": "Disqualified"
+    },
+    {
+      "position": "12",
+      "position_text": "D",
+      "number": "21",
+      "driver_id": "bernoldi",
+      "driver_name": "Enrique Bernoldi",
+      "constructor_id": "arrows",
+      "laps": "15",
+      "status": "Disqualified"
+    },
+    {
+      "position": "13",
+      "position_text": "R",
+      "number": "10",
+      "driver_id": "sato",
+      "driver_name": "Takuma Sato",
+      "constructor_id": "jordan",
+      "laps": "12",
+      "status": "Electrical"
+    },
+    {
+      "position": "14",
+      "position_text": "R",
+      "number": "14",
+      "driver_id": "trulli",
+      "driver_name": "Jarno Trulli",
+      "constructor_id": "renault",
+      "laps": "8",
+      "status": "Spun off"
+    },
+    {
+      "position": "15",
+      "position_text": "R",
+      "number": "2",
+      "driver_id": "barrichello",
+      "driver_name": "Rubens Barrichello",
+      "constructor_id": "ferrari",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "16",
+      "position_text": "R",
+      "number": "5",
+      "driver_id": "ralf_schumacher",
+      "driver_name": "Ralf Schumacher",
+      "constructor_id": "williams",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "17",
+      "position_text": "R",
+      "number": "9",
+      "driver_id": "fisichella",
+      "driver_name": "Giancarlo Fisichella",
+      "constructor_id": "jordan",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "18",
+      "position_text": "R",
+      "number": "8",
+      "driver_id": "massa",
+      "driver_name": "Felipe Massa",
+      "constructor_id": "sauber",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "19",
+      "position_text": "R",
+      "number": "7",
+      "driver_id": "heidfeld",
+      "driver_name": "Nick Heidfeld",
+      "constructor_id": "sauber",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "20",
+      "position_text": "R",
+      "number": "15",
+      "driver_id": "button",
+      "driver_name": "Jenson Button",
+      "constructor_id": "renault",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "21",
+      "position_text": "R",
+      "number": "12",
+      "driver_id": "panis",
+      "driver_name": "Olivier Panis",
+      "constructor_id": "bar",
+      "laps": "0",
+      "status": "Collision"
+    },
+    {
+      "position": "22",
+      "position_text": "R",
+      "number": "25",
+      "driver_id": "mcnish",
+      "driver_name": "Allan McNish",
+      "constructor_id": "toyota",
+      "laps": "0",
+      "status": "Collision"
+    }
+  ],
+  "non_finishers_wikipedia": [
+    {
+      "pos": "RET",
+      "number": "3",
+      "driver": "David Coulthard",
+      "constructor": "McLaren-Mercedes",
+      "laps": "33",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "11",
+      "driver": "Jacques Villeneuve",
+      "constructor": "BAR-Honda",
+      "laps": "27",
+      "status_text": "Broken wing"
+    },
+    {
+      "pos": "RET",
+      "number": "10",
+      "driver": "Takuma Sato",
+      "constructor": "Jordan-Honda",
+      "laps": "12",
+      "status_text": "Electrical"
+    },
+    {
+      "pos": "RET",
+      "number": "14",
+      "driver": "Jarno Trulli",
+      "constructor": "Renault",
+      "laps": "8",
+      "status_text": "Accident"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Rubens Barrichello",
+      "constructor": "Ferrari",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "5",
+      "driver": "Ralf Schumacher",
+      "constructor": "Williams-BMW",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "9",
+      "driver": "Giancarlo Fisichella",
+      "constructor": "Jordan-Honda",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "8",
+      "driver": "Felipe Massa",
+      "constructor": "Sauber-Petronas",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "7",
+      "driver": "Nick Heidfeld",
+      "constructor": "Sauber-Petronas",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "15",
+      "driver": "Jenson Button",
+      "constructor": "Renault",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "12",
+      "driver": "Olivier Panis",
+      "constructor": "BAR-Honda",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "25",
+      "driver": "Allan McNish",
+      "constructor": "Toyota",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "DSQ",
+      "number": "20",
+      "driver": "Heinz-Harald Frentzen",
+      "constructor": "Arrows-Cosworth",
+      "laps": "16",
+      "status_text": "Exited pits under red light"
+    },
+    {
+      "pos": "DSQ",
+      "number": "21",
+      "driver": "Enrique Bernoldi",
+      "constructor": "Arrows-Cosworth",
+      "laps": "15",
+      "status_text": "Illegal car change"
+    }
+  ],
+  "shared_drives": [],
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2002_Australian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T07:59:34Z"
+}

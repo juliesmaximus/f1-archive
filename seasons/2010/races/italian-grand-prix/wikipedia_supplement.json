@@ -1,0 +1,583 @@
+{
+  "source_name": "Wikipedia",
+  "source_url": "https://en.wikipedia.org/wiki/2010_Italian_Grand_Prix",
+  "licence": "CC BY-SA 4.0",
+  "retrieved_at": "2026-12-03T08:07:15Z",
+  "wikidata_qid": "Q172942",
+  "infobox": {
+    "date": "12 September 2010",
+    "pole_position": {
+      "drivers": [
+        "Fernando Alonso"
+      ],
+      "time": "1:21.962"
+    },
+    "fastest_lap": {
+      "drivers": [
+        "Fernando Alonso"
+      ],
+      "time": "1:24.139",
+      "lap": "52",
+      "awarded": true,
+      "raw": {
+        "drivers": [
+          "Fernando Alonso"
+        ],
+        "time": "1:24.139",
+        "lap": "52"
+      }
+    }
+  },
+  "grid_basis": "qualifying",
+  "grid_basis_reason": "Qualifying classification session with recorded times.",
+  "pre_qualifying": [],
+  "qualifying": [
+    {
+      "pos": "1",
+      "no": "8",
+      "driver": "Fernando Alonso",
+      "constructor": "Ferrari",
+      "part 1": "1:22.646",
+      "part 2": "1:22.297",
+      "part 3": "1:21.962",
+      "grid": "1"
+    },
+    {
+      "pos": "2",
+      "no": "1",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Mercedes",
+      "part 1": "1:23.085",
+      "part 2": "1:22.354",
+      "part 3": "1:22.084",
+      "grid": "2"
+    },
+    {
+      "pos": "3",
+      "no": "7",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "part 1": "1:22.421",
+      "part 2": "1:22.610",
+      "part 3": "1:22.293",
+      "grid": "3"
+    },
+    {
+      "pos": "4",
+      "no": "6",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "part 1": "1:23.431",
+      "part 2": "1:22.706",
+      "part 3": "1:22.433",
+      "grid": "4"
+    },
+    {
+      "pos": "5",
+      "no": "2",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "part 1": "1:22.830",
+      "part 2": "1:22.394",
+      "part 3": "1:22.623",
+      "grid": "5"
+    },
+    {
+      "pos": "6",
+      "no": "5",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull-Renault",
+      "part 1": "1:23.235",
+      "part 2": "1:22.701",
+      "part 3": "1:22.675",
+      "grid": "6"
+    },
+    {
+      "pos": "7",
+      "no": "4",
+      "driver": "Nico Rosberg",
+      "constructor": "Mercedes",
+      "part 1": "1:23.529",
+      "part 2": "1:23.055",
+      "part 3": "1:23.027",
+      "grid": "7"
+    },
+    {
+      "pos": "8",
+      "no": "10",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Williams-Cosworth",
+      "part 1": "1:23.516",
+      "part 2": "1:22.989",
+      "part 3": "1:23.037",
+      "grid": "8"
+    },
+    {
+      "pos": "9",
+      "no": "11",
+      "driver": "Robert Kubica",
+      "constructor": "Renault",
+      "part 1": "1:23.234",
+      "part 2": "1:22.880",
+      "part 3": "1:23.039",
+      "grid": "9"
+    },
+    {
+      "pos": "10",
+      "no": "9",
+      "driver": "Rubens Barrichello",
+      "constructor": "Williams-Cosworth",
+      "part 1": "1:23.695",
+      "part 2": "1:23.142",
+      "part 3": "1:23.328",
+      "grid": "10"
+    },
+    {
+      "pos": "11",
+      "no": "14",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "part 1": "1:23.493",
+      "part 2": "1:23.199",
+      "part 3": "",
+      "grid": "11"
+    },
+    {
+      "pos": "12",
+      "no": "3",
+      "driver": "Michael Schumacher",
+      "constructor": "Mercedes",
+      "part 1": "1:23.840",
+      "part 2": "1:23.388",
+      "part 3": "",
+      "grid": "12"
+    },
+    {
+      "pos": "13",
+      "no": "23",
+      "driver": "Kamui Kobayashi",
+      "constructor": "BMW Sauber-Ferrari",
+      "part 1": "1:24.273",
+      "part 2": "1:23.659",
+      "part 3": "",
+      "grid": "13"
+    },
+    {
+      "pos": "14",
+      "no": "16",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "part 1": "1:23.744",
+      "part 2": "1:23.681",
+      "part 3": "",
+      "grid": "14"
+    },
+    {
+      "pos": "15",
+      "no": "12",
+      "driver": "Vitaly Petrov",
+      "constructor": "Renault",
+      "part 1": "1:24.086",
+      "part 2": "1:23.819",
+      "part 3": "",
+      "grid": "20"
+    },
+    {
+      "pos": "16",
+      "no": "17",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "part 1": "1:24.083",
+      "part 2": "1:23.919",
+      "part 3": "",
+      "grid": "15"
+    },
+    {
+      "pos": "17",
+      "no": "22",
+      "driver": "Pedro de la Rosa",
+      "constructor": "BMW Sauber-Ferrari",
+      "part 1": "1:24.442",
+      "part 2": "1:24.044",
+      "part 3": "",
+      "grid": "16"
+    },
+    {
+      "pos": "18",
+      "no": "18",
+      "driver": "Jarno Trulli",
+      "constructor": "Lotus-Cosworth",
+      "part 1": "1:25.540",
+      "part 2": "",
+      "part 3": "",
+      "grid": "17"
+    },
+    {
+      "pos": "19",
+      "no": "19",
+      "driver": "Heikki Kovalainen",
+      "constructor": "Lotus-Cosworth",
+      "part 1": "1:25.742",
+      "part 2": "",
+      "part 3": "",
+      "grid": "18"
+    },
+    {
+      "pos": "20",
+      "no": "15",
+      "driver": "Vitantonio Liuzzi",
+      "constructor": "Force India-Mercedes",
+      "part 1": "1:25.774",
+      "part 2": "",
+      "part 3": "",
+      "grid": "19"
+    },
+    {
+      "pos": "21",
+      "no": "24",
+      "driver": "Timo Glock",
+      "constructor": "Virgin-Cosworth",
+      "part 1": "1:25.934",
+      "part 2": "",
+      "part 3": "",
+      "grid": "24"
+    },
+    {
+      "pos": "22",
+      "no": "25",
+      "driver": "Lucas di Grassi",
+      "constructor": "Virgin-Cosworth",
+      "part 1": "1:25.974",
+      "part 2": "",
+      "part 3": "",
+      "grid": "21"
+    },
+    {
+      "pos": "23",
+      "no": "21",
+      "driver": "Bruno Senna",
+      "constructor": "HRT-Cosworth",
+      "part 1": "1:26.847",
+      "part 2": "",
+      "part 3": "",
+      "grid": "22"
+    },
+    {
+      "pos": "24",
+      "no": "20",
+      "driver": "Sakon Yamamoto",
+      "constructor": "HRT-Cosworth",
+      "part 1": "1:27.020",
+      "part 2": "",
+      "part 3": "",
+      "grid": "23"
+    }
+  ],
+  "starting_grid": [],
+  "sprint_qualifying": [],
+  "sprint_results": [],
+  "race_results": [
+    {
+      "pos": "1",
+      "no": "8",
+      "driver": "Fernando Alonso",
+      "constructor": "Ferrari",
+      "laps": "53",
+      "time/retired": "1:16:24.572",
+      "grid": "1",
+      "points": "25"
+    },
+    {
+      "pos": "2",
+      "no": "1",
+      "driver": "Jenson Button",
+      "constructor": "McLaren-Mercedes",
+      "laps": "53",
+      "time/retired": "+2.938",
+      "grid": "2",
+      "points": "18"
+    },
+    {
+      "pos": "3",
+      "no": "7",
+      "driver": "Felipe Massa",
+      "constructor": "Ferrari",
+      "laps": "53",
+      "time/retired": "+4.223",
+      "grid": "3",
+      "points": "15"
+    },
+    {
+      "pos": "4",
+      "no": "5",
+      "driver": "Sebastian Vettel",
+      "constructor": "Red Bull-Renault",
+      "laps": "53",
+      "time/retired": "+28.196",
+      "grid": "6",
+      "points": "12"
+    },
+    {
+      "pos": "5",
+      "no": "4",
+      "driver": "Nico Rosberg",
+      "constructor": "Mercedes",
+      "laps": "53",
+      "time/retired": "+29.942",
+      "grid": "7",
+      "points": "10"
+    },
+    {
+      "pos": "6",
+      "no": "6",
+      "driver": "Mark Webber",
+      "constructor": "Red Bull-Renault",
+      "laps": "53",
+      "time/retired": "+31.276",
+      "grid": "4",
+      "points": "8"
+    },
+    {
+      "pos": "7",
+      "no": "10",
+      "driver": "Nico Hülkenberg",
+      "constructor": "Williams-Cosworth",
+      "laps": "53",
+      "time/retired": "+32.812",
+      "grid": "8",
+      "points": "6"
+    },
+    {
+      "pos": "8",
+      "no": "11",
+      "driver": "Robert Kubica",
+      "constructor": "Renault",
+      "laps": "53",
+      "time/retired": "+34.028",
+      "grid": "9",
+      "points": "4"
+    },
+    {
+      "pos": "9",
+      "no": "3",
+      "driver": "Michael Schumacher",
+      "constructor": "Mercedes",
+      "laps": "53",
+      "time/retired": "+44.948",
+      "grid": "12",
+      "points": "2"
+    },
+    {
+      "pos": "10",
+      "no": "9",
+      "driver": "Rubens Barrichello",
+      "constructor": "Williams-Cosworth",
+      "laps": "53",
+      "time/retired": "+1:04.213",
+      "grid": "10",
+      "points": "1"
+    },
+    {
+      "pos": "11",
+      "no": "16",
+      "driver": "Sébastien Buemi",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "53",
+      "time/retired": "+1:05.056",
+      "grid": "14",
+      "points": ""
+    },
+    {
+      "pos": "12",
+      "no": "15",
+      "driver": "Vitantonio Liuzzi",
+      "constructor": "Force India-Mercedes",
+      "laps": "53",
+      "time/retired": "+1:06.106",
+      "grid": "19",
+      "points": ""
+    },
+    {
+      "pos": "13",
+      "no": "12",
+      "driver": "Vitaly Petrov",
+      "constructor": "Renault",
+      "laps": "53",
+      "time/retired": "+1:18.919",
+      "grid": "20",
+      "points": ""
+    },
+    {
+      "pos": "14",
+      "no": "22",
+      "driver": "Pedro de la Rosa",
+      "constructor": "BMW Sauber-Ferrari",
+      "laps": "52",
+      "time/retired": "+1 Lap",
+      "grid": "16",
+      "points": ""
+    },
+    {
+      "pos": "15",
+      "no": "17",
+      "driver": "Jaime Alguersuari",
+      "constructor": "Toro Rosso-Ferrari",
+      "laps": "52",
+      "time/retired": "+1 Lap",
+      "grid": "15",
+      "points": ""
+    },
+    {
+      "pos": "16",
+      "no": "14",
+      "driver": "Adrian Sutil",
+      "constructor": "Force India-Mercedes",
+      "laps": "52",
+      "time/retired": "+1 Lap",
+      "grid": "11",
+      "points": ""
+    },
+    {
+      "pos": "17",
+      "no": "24",
+      "driver": "Timo Glock",
+      "constructor": "Virgin-Cosworth",
+      "laps": "51",
+      "time/retired": "+2 Laps",
+      "grid": "24",
+      "points": ""
+    },
+    {
+      "pos": "18",
+      "no": "19",
+      "driver": "Heikki Kovalainen",
+      "constructor": "Lotus-Cosworth",
+      "laps": "51",
+      "time/retired": "+2 Laps",
+      "grid": "18",
+      "points": ""
+    },
+    {
+      "pos": "19",
+      "no": "20",
+      "driver": "Sakon Yamamoto",
+      "constructor": "HRT-Cosworth",
+      "laps": "51",
+      "time/retired": "+2 Laps",
+      "grid": "23",
+      "points": ""
+    },
+    {
+      "pos": "20",
+      "no": "25",
+      "driver": "Lucas di Grassi",
+      "constructor": "Virgin-Cosworth",
+      "laps": "50",
+      "time/retired": "Suspension",
+      "grid": "21",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "18",
+      "driver": "Jarno Trulli",
+      "constructor": "Lotus-Cosworth",
+      "laps": "46",
+      "time/retired": "Gearbox",
+      "grid": "17",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "21",
+      "driver": "Bruno Senna",
+      "constructor": "HRT-Cosworth",
+      "laps": "11",
+      "time/retired": "Hydraulics",
+      "grid": "22",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "2",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "0",
+      "time/retired": "Collision",
+      "grid": "5",
+      "points": ""
+    },
+    {
+      "pos": "Ret",
+      "no": "23",
+      "driver": "Kamui Kobayashi",
+      "constructor": "BMW Sauber-Ferrari",
+      "laps": "0",
+      "time/retired": "Gearbox",
+      "grid": "PL",
+      "points": ""
+    }
+  ],
+  "penalties_and_dsq": [
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^ Vitaly Petrov was handed a 5-place grid penalty for blocking Timo Glock in the first part of qualifying."
+    },
+    {
+      "session": "qualifying",
+      "source": "wikipedia_footnote",
+      "note": "^ Timo Glock was handed a 5-place grid penalty for a gearbox change."
+    },
+    {
+      "session": "race",
+      "source": "wikipedia_footnote",
+      "note": "^3 Kamui Kobayashi started from the pit lane. ^4 Di Grassi was classified for completing 90% of the race winner's distance."
+    }
+  ],
+  "non_finishers": [
+    {
+      "pos": "RET",
+      "number": "18",
+      "driver": "Jarno Trulli",
+      "constructor": "Lotus-Cosworth",
+      "laps": "46",
+      "status_text": "Gearbox"
+    },
+    {
+      "pos": "RET",
+      "number": "21",
+      "driver": "Bruno Senna",
+      "constructor": "HRT-Cosworth",
+      "laps": "11",
+      "status_text": "Hydraulics"
+    },
+    {
+      "pos": "RET",
+      "number": "2",
+      "driver": "Lewis Hamilton",
+      "constructor": "McLaren-Mercedes",
+      "laps": "0",
+      "status_text": "Collision"
+    },
+    {
+      "pos": "RET",
+      "number": "23",
+      "driver": "Kamui Kobayashi",
+      "constructor": "BMW Sauber-Ferrari",
+      "laps": "0",
+      "status_text": "Gearbox"
+    }
+  ],
+  "shared_drives_wiki": [],
+  "table_notes": {
+    "qualifying": [
+      "Notes:",
+      "^ Vitaly Petrov was handed a 5-place grid penalty for blocking Timo Glock in the first part of qualifying.",
+      "^ Timo Glock was handed a 5-place grid penalty for a gearbox change."
+    ],
+    "race": [
+      "^3 Kamui Kobayashi started from the pit lane. ^4 Di Grassi was classified for completing 90% of the race winner's distance."
+    ]
+  }
+}
