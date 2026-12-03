@@ -1,0 +1,111 @@
+{
+  "driver_id": "fischer",
+  "slug": "rudi-fischer",
+  "name": "Rudi Fischer",
+  "nationality": "Swiss",
+  "birth_date": "1912-04-19",
+  "birth_place": "Stuttgart , Württemberg , German Empire",
+  "birth_info_wikipedia": "Rudolf Fischer ( 1912-04-19 ) 19 April 1912 Stuttgart , Württemberg , German Empire",
+  "death_date": "1976-12-30",
+  "death_place": "Lucerne , Switzerland",
+  "death_info_wikipedia": "30 December 1976 (1976-12-30) (aged 64) Lucerne , Switzerland",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "117",
+    "18",
+    "19",
+    "34",
+    "38",
+    "42",
+    "91"
+  ],
+  "archive_totals": {
+    "starts": 7,
+    "entries": 7,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 2,
+    "fastest_laps": 0,
+    "points": 10.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 7.0,
+    "entries": 8.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 2.0,
+    "fastest_laps": 0.0,
+    "points": 10.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q171968",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171968.json",
+    "retrieved_at": "2026-12-03T09:05:01Z",
+    "label_en": "Rudi Fischer",
+    "birth_date": "1912-04-19",
+    "death_date": "1976-12-30",
+    "birth_place_qid": "Q1022",
+    "death_place_qid": "Q4191",
+    "nationality_qid": "Q39",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1951",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R6",
+      "rounds": [
+        1,
+        6
+      ],
+      "numbers": [
+        "38",
+        "91"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1952",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R8",
+      "rounds": [
+        1,
+        4,
+        5,
+        6,
+        8
+      ],
+      "numbers": [
+        "117",
+        "18",
+        "19",
+        "34",
+        "42"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 2,
+      "points": 10.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Rudi_Fischer",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:04:58Z"
+}

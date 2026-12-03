@@ -1,0 +1,442 @@
+{
+  "circuit_id": "suzuka",
+  "slug": "suzuka",
+  "name": "Suzuka Circuit",
+  "location": {
+    "lat": "34.8431",
+    "long": "136.541",
+    "locality": "Suzuka",
+    "country": "Japan"
+  },
+  "length_wikipedia": "5.807 km (3.608 mi)",
+  "turns_wikipedia": "18",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2003–present)",
+      "length": "5.807 km (3.608 mi)",
+      "turns": "18"
+    },
+    {
+      "layout_name": "Motorcycle Grand Prix Circuit (2004–present)",
+      "length": "5.821 km (3.617 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "East Circuit (1987–present)",
+      "length": "2.243 km (1.394 mi)",
+      "turns": "7"
+    },
+    {
+      "layout_name": "West Circuit (1987–present)",
+      "length": "3.466 km (2.154 mi)",
+      "turns": "9"
+    },
+    {
+      "layout_name": "Motorcycle Grand Prix Circuit (2003)",
+      "length": "5.824 km (3.619 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (2002)",
+      "length": "5.821 km (3.617 mi)",
+      "turns": "18"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1987–2001)",
+      "length": "5.860 km (3.641 mi)",
+      "turns": "18"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1983–1986)",
+      "length": "5.945 km (3.694 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Original Circuit (1962–1982)",
+      "length": "6.004 km (3.731 mi)",
+      "turns": "17"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 34.8431,
+    "lon": 136.541
+  },
+  "coordinates_wikipedia": {
+    "lat": 34.8417,
+    "lon": 136.5389
+  },
+  "coordinates_wikidata": {
+    "lat": 34.84166666666667,
+    "lon": 136.5388888888889
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q174170",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q174170.json",
+    "retrieved_at": "2026-12-03T08:41:22Z",
+    "label_en": "Suzuka Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1962-09-00",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 34.84166666666667,
+      "lon": 136.5388888888889
+    },
+    "length": "5807"
+  },
+  "races_hosted": 36,
+  "first_race": {
+    "season": "1987",
+    "round": 15,
+    "race_name": "Japanese Grand Prix",
+    "date": "1987-11-01",
+    "winners": [
+      "Gerhard Berger"
+    ]
+  },
+  "last_race": {
+    "season": "2026",
+    "round": 3,
+    "race_name": "Japanese Grand Prix",
+    "date": "2026-03-29",
+    "winners": [
+      "Andrea Kimi Antonelli"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1987",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "1987-11-01",
+      "winners": [
+        "Gerhard Berger"
+      ]
+    },
+    {
+      "season": "1988",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "1988-10-30",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1989",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "1989-10-22",
+      "winners": [
+        "Alessandro Nannini"
+      ]
+    },
+    {
+      "season": "1990",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "1990-10-21",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1991",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "1991-10-20",
+      "winners": [
+        "Gerhard Berger"
+      ]
+    },
+    {
+      "season": "1992",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "1992-10-25",
+      "winners": [
+        "Riccardo Patrese"
+      ]
+    },
+    {
+      "season": "1993",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "1993-10-24",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1994",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "1994-11-06",
+      "winners": [
+        "Damon Hill"
+      ]
+    },
+    {
+      "season": "1995",
+      "round": 16,
+      "race_name": "Japanese Grand Prix",
+      "date": "1995-10-29",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1996",
+      "round": 16,
+      "race_name": "Japanese Grand Prix",
+      "date": "1996-10-13",
+      "winners": [
+        "Damon Hill"
+      ]
+    },
+    {
+      "season": "1997",
+      "round": 16,
+      "race_name": "Japanese Grand Prix",
+      "date": "1997-10-12",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1998",
+      "round": 16,
+      "race_name": "Japanese Grand Prix",
+      "date": "1998-11-01",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    },
+    {
+      "season": "1999",
+      "round": 16,
+      "race_name": "Japanese Grand Prix",
+      "date": "1999-10-31",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    },
+    {
+      "season": "2000",
+      "round": 16,
+      "race_name": "Japanese Grand Prix",
+      "date": "2000-10-08",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2001",
+      "round": 17,
+      "race_name": "Japanese Grand Prix",
+      "date": "2001-10-14",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2002",
+      "round": 17,
+      "race_name": "Japanese Grand Prix",
+      "date": "2002-10-13",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2003",
+      "round": 16,
+      "race_name": "Japanese Grand Prix",
+      "date": "2003-10-12",
+      "winners": [
+        "Rubens Barrichello"
+      ]
+    },
+    {
+      "season": "2004",
+      "round": 17,
+      "race_name": "Japanese Grand Prix",
+      "date": "2004-10-10",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2005",
+      "round": 18,
+      "race_name": "Japanese Grand Prix",
+      "date": "2005-10-09",
+      "winners": [
+        "Kimi Räikkönen"
+      ]
+    },
+    {
+      "season": "2006",
+      "round": 17,
+      "race_name": "Japanese Grand Prix",
+      "date": "2006-10-08",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2009",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "2009-10-04",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2010",
+      "round": 16,
+      "race_name": "Japanese Grand Prix",
+      "date": "2010-10-10",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2011",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "2011-10-09",
+      "winners": [
+        "Jenson Button"
+      ]
+    },
+    {
+      "season": "2012",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "2012-10-07",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2013",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "2013-10-13",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2014",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "2014-10-05",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2015",
+      "round": 14,
+      "race_name": "Japanese Grand Prix",
+      "date": "2015-09-27",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2016",
+      "round": 17,
+      "race_name": "Japanese Grand Prix",
+      "date": "2016-10-09",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2017",
+      "round": 16,
+      "race_name": "Japanese Grand Prix",
+      "date": "2017-10-08",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2018",
+      "round": 17,
+      "race_name": "Japanese Grand Prix",
+      "date": "2018-10-07",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2019",
+      "round": 17,
+      "race_name": "Japanese Grand Prix",
+      "date": "2019-10-13",
+      "winners": [
+        "Valtteri Bottas"
+      ]
+    },
+    {
+      "season": "2022",
+      "round": 18,
+      "race_name": "Japanese Grand Prix",
+      "date": "2022-10-09",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2023",
+      "round": 16,
+      "race_name": "Japanese Grand Prix",
+      "date": "2023-09-24",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 4,
+      "race_name": "Japanese Grand Prix",
+      "date": "2024-04-07",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 3,
+      "race_name": "Japanese Grand Prix",
+      "date": "2025-04-06",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 3,
+      "race_name": "Japanese Grand Prix",
+      "date": "2026-03-29",
+      "winners": [
+        "Andrea Kimi Antonelli"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Suzuka_International_Racing_Course",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:41:19Z",
+  "verified": true
+}

@@ -1,0 +1,261 @@
+{
+  "circuit_id": "yas_marina",
+  "slug": "yas-marina",
+  "name": "Yas Marina Circuit",
+  "location": {
+    "lat": "24.4672",
+    "long": "54.6031",
+    "locality": "Abu Dhabi",
+    "country": "UAE"
+  },
+  "length_wikipedia": "5.281 km (3.281 mi)",
+  "turns_wikipedia": "16",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2021–present)",
+      "length": "5.281 km (3.281 mi)",
+      "turns": "16"
+    },
+    {
+      "layout_name": "Corkscrew Circuit (2021–present)",
+      "length": "4.572 km (2.841 mi)",
+      "turns": "18"
+    },
+    {
+      "layout_name": "North Circuit (2021–present)",
+      "length": "3.005 km (1.867 mi)",
+      "turns": "8"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (2009–2021)",
+      "length": "5.554 km (3.451 mi)",
+      "turns": "21"
+    },
+    {
+      "layout_name": "Corkscrew Circuit (2009–2021)",
+      "length": "4.730 km (2.939 mi)",
+      "turns": "19"
+    },
+    {
+      "layout_name": "North Circuit (2009–2021)",
+      "length": "3.130 km (1.945 mi)",
+      "turns": "10"
+    },
+    {
+      "layout_name": "South Circuit (2009–2021)",
+      "length": "2.360 km (1.466 mi)",
+      "turns": "12"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 24.4672,
+    "lon": 54.6031
+  },
+  "coordinates_wikipedia": {
+    "lat": 24.46722,
+    "lon": 54.60306
+  },
+  "coordinates_wikidata": {
+    "lat": 24.470244444444,
+    "lon": 54.606075
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172869",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172869.json",
+    "retrieved_at": "2026-12-03T08:41:40Z",
+    "label_en": "Yas Marina Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "2009-01-01",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 24.470244444444,
+      "lon": 54.606075
+    },
+    "length": "5554"
+  },
+  "races_hosted": 17,
+  "first_race": {
+    "season": "2009",
+    "round": 17,
+    "race_name": "Abu Dhabi Grand Prix",
+    "date": "2009-11-01",
+    "winners": [
+      "Sebastian Vettel"
+    ]
+  },
+  "last_race": {
+    "season": "2025",
+    "round": 24,
+    "race_name": "Abu Dhabi Grand Prix",
+    "date": "2025-12-07",
+    "winners": [
+      "Max Verstappen"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "2009",
+      "round": 17,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2009-11-01",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2010",
+      "round": 19,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2010-11-14",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2011",
+      "round": 18,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2011-11-13",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2012",
+      "round": 18,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2012-11-04",
+      "winners": [
+        "Kimi Räikkönen"
+      ]
+    },
+    {
+      "season": "2013",
+      "round": 17,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2013-11-03",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2014",
+      "round": 19,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2014-11-23",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2015",
+      "round": 19,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2015-11-29",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2016",
+      "round": 21,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2016-11-27",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2017",
+      "round": 20,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2017-11-26",
+      "winners": [
+        "Valtteri Bottas"
+      ]
+    },
+    {
+      "season": "2018",
+      "round": 21,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2018-11-25",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2019",
+      "round": 21,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2019-12-01",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2020",
+      "round": 17,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2020-12-13",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2021",
+      "round": 22,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2021-12-12",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2022",
+      "round": 22,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2022-11-20",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2023",
+      "round": 22,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2023-11-26",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 24,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2024-12-08",
+      "winners": [
+        "Lando Norris"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 24,
+      "race_name": "Abu Dhabi Grand Prix",
+      "date": "2025-12-07",
+      "winners": [
+        "Max Verstappen"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:41:37Z",
+  "verified": true
+}

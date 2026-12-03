@@ -1,0 +1,112 @@
+{
+  "circuit_id": "donington",
+  "slug": "donington",
+  "name": "Donington Park",
+  "location": {
+    "lat": "52.8306",
+    "long": "-1.37528",
+    "locality": "Castle Donington",
+    "country": "UK"
+  },
+  "length_wikipedia": "4.020 km (2.498 mi)",
+  "turns_wikipedia": "12",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1986–present)",
+      "length": "4.020 km (2.498 mi)",
+      "turns": "12"
+    },
+    {
+      "layout_name": "National Circuit with realigned Goddards Chicane (2010–present)",
+      "length": "3.149 km (1.957 mi)",
+      "turns": "10"
+    },
+    {
+      "layout_name": "National Circuit (1977–2009)",
+      "length": "3.149 km (1.957 mi)",
+      "turns": "10"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1937–1939)",
+      "length": "5.029 km (3.125 mi)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1935–1936)",
+      "length": "4.107 km (2.552 mi)",
+      "turns": "13"
+    },
+    {
+      "layout_name": "Original Circuit (1931–1934)",
+      "length": "3.518 km (2.186 mi)",
+      "turns": "13"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 52.8306,
+    "lon": -1.37528
+  },
+  "coordinates_wikipedia": {
+    "lat": 52.82917,
+    "lon": -1.375
+  },
+  "coordinates_wikidata": {
+    "lat": 52.829166666666666,
+    "lon": -1.375
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q173202",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173202.json",
+    "retrieved_at": "2026-12-03T08:38:54Z",
+    "label_en": null,
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 52.829166666666666,
+      "lon": -1.375
+    },
+    "length": null
+  },
+  "races_hosted": 1,
+  "first_race": {
+    "season": "1993",
+    "round": 3,
+    "race_name": "European Grand Prix",
+    "date": "1993-04-11",
+    "winners": [
+      "Ayrton Senna"
+    ]
+  },
+  "last_race": {
+    "season": "1993",
+    "round": 3,
+    "race_name": "European Grand Prix",
+    "date": "1993-04-11",
+    "winners": [
+      "Ayrton Senna"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1993",
+      "round": 3,
+      "race_name": "European Grand Prix",
+      "date": "1993-04-11",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Donington_Park",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:50Z",
+  "verified": true
+}

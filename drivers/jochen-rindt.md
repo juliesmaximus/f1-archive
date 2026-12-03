@@ -48,3 +48,16 @@ Karl Jochen Rindt holds a poignant, unique place in motorsport history as Formul
 - Jolpica-F1 Driver Database: `https://api.jolpi.ca/ergast/f1/drivers/rindt/`
 - Prüller, Heinz. *Jochen Rindt: The Story of a World Champion*. Kimber, 1970.
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 60 / 61
+- **World Titles**: 1 (1970)
+- **Wins**: 6 | **Poles**: 10 | **Podiums**: 13 | **Fastest Laps**: 3
+- **Archive Summed Points**: 109.0
+- **Birth**: 1942-04-18 (Karl Jochen Rindt  18 April 1942 Mainz , People's State of Hesse, German Reich) | **Death**: 1970-09-05
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jochen_Rindt
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q3234.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

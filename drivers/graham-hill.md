@@ -68,3 +68,16 @@ Graham's son Damon Hill won the Formula One World Championship in 1996, making G
 
 *Last verified: 2026-10-29*
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 176 / 177
+- **World Titles**: 2 (1962, 1968)
+- **Wins**: 14 | **Poles**: 13 | **Podiums**: 36 | **Fastest Laps**: 10
+- **Archive Summed Points**: 289.0
+- **Birth**: 1929-02-15 (Norman Graham Hill  15 February 1929 Hampstead , London, England) | **Death**: 1975-11-29
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Graham_Hill
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q3128.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

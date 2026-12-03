@@ -1,0 +1,104 @@
+{
+  "driver_id": "ongais",
+  "slug": "danny-ongais",
+  "name": "Danny Ongais",
+  "nationality": "American",
+  "birth_date": "1942-05-21",
+  "birth_place": "Kahului, Hawaii , U.S.",
+  "birth_info_wikipedia": "Ezekiel Ongais ( 1942-05-21 ) May 21, 1942 Kahului, Hawaii , U.S.",
+  "death_date": "2022-02-26",
+  "death_place": "Anaheim, California , U.S.",
+  "death_info_wikipedia": "February 26, 2022 (2022-02-26) (aged 79) Anaheim, California , U.S.",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "14",
+    "22"
+  ],
+  "archive_totals": {
+    "starts": 4,
+    "entries": 4,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 4.0,
+    "entries": 6.0,
+    "wins": 6.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172322",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172322.json",
+    "retrieved_at": "2026-12-03T09:23:17Z",
+    "label_en": "Danny Ongais",
+    "birth_date": "1942-05-21",
+    "death_date": "2022-02-26",
+    "birth_place_qid": "Q1012975",
+    "death_place_qid": "Q4750886",
+    "nationality_qid": "Q30",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 6
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1977",
+      "constructor_id": "penske",
+      "constructor": "Penske",
+      "round_range": "R15-R16",
+      "rounds": [
+        15,
+        16
+      ],
+      "numbers": [
+        "14"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1978",
+      "constructor_id": "ensign",
+      "constructor": "Ensign",
+      "round_range": "R1-R2",
+      "rounds": [
+        1,
+        2
+      ],
+      "numbers": [
+        "22"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Danny_Ongais",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:23:14Z"
+}

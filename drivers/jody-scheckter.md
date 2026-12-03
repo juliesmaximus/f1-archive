@@ -43,3 +43,16 @@ Jody David Scheckter is the **first and only driver from the continent of Africa
 - Formula 1 Official Hall of Fame: [formula1.com/en/drivers/hall-of-fame/Jody_Scheckter](https://www.formula1.com/en/drivers/hall-of-fame/Jody_Scheckter.html)
 - Jolpica-F1 Driver Database: `https://api.jolpi.ca/ergast/f1/drivers/scheckter/`
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 112 / 112
+- **World Titles**: 1 (1979)
+- **Wins**: 10 | **Poles**: 3 | **Podiums**: 33 | **Fastest Laps**: 5
+- **Archive Summed Points**: 255.0
+- **Birth**: 1950-01-29 (Jody David Scheckter  29 January 1950  East London , Eastern Cape, Union of South Africa) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jody_Scheckter
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172775.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

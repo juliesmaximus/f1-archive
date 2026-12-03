@@ -45,3 +45,16 @@ Carlos Alberto "Lole" Reutemann was Argentina's most successful Formula One driv
 - Formula 1 Official Hall of Fame: [formula1.com/en/drivers/hall-of-fame](https://www.formula1.com)
 - Jolpica-F1 Driver Database: `https://api.jolpi.ca/ergast/f1/drivers/reutemann/`
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 146 / 146
+- **World Titles**: 0 (None)
+- **Wins**: 12 | **Poles**: 6 | **Podiums**: 45 | **Fastest Laps**: 6
+- **Archive Summed Points**: 310.0
+- **Birth**: 1942-04-12 (Carlos Alberto Reutemann  12 April 1942 Santa Fe , Argentina) | **Death**: 2021-07-07
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Carlos_Reutemann
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173238.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

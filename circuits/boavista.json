@@ -1,0 +1,106 @@
+{
+  "circuit_id": "boavista",
+  "slug": "boavista",
+  "name": "Circuito da Boavista",
+  "location": {
+    "lat": "41.1705",
+    "long": "-8.67325",
+    "locality": "Oporto",
+    "country": "Portugal"
+  },
+  "length_wikipedia": "4.800 km (2.983 mi)",
+  "turns_wikipedia": "23",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Revival Circuit (2005–2013)",
+      "length": "4.800 km (2.983 mi)",
+      "turns": "23"
+    },
+    {
+      "layout_name": "Second Grand Prix Circuit (1952–1960)",
+      "length": "7.406 km (4.602 mi)",
+      "turns": "19"
+    },
+    {
+      "layout_name": "Original Grand Prix Circuit (1950–1951)",
+      "length": "7.775 km (4.831 mi)",
+      "turns": "19"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 41.1705,
+    "lon": -8.67325
+  },
+  "coordinates_wikipedia": {
+    "lat": 41.170472,
+    "lon": -8.67325
+  },
+  "coordinates_wikidata": {
+    "lat": 41.170472222222,
+    "lon": -8.67325
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172874",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172874.json",
+    "retrieved_at": "2026-12-03T08:38:26Z",
+    "label_en": "Boavista Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 41.170472222222,
+      "lon": -8.67325
+    },
+    "length": "7407"
+  },
+  "races_hosted": 2,
+  "first_race": {
+    "season": "1958",
+    "round": 9,
+    "race_name": "Portuguese Grand Prix",
+    "date": "1958-08-24",
+    "winners": [
+      "Stirling Moss"
+    ]
+  },
+  "last_race": {
+    "season": "1960",
+    "round": 8,
+    "race_name": "Portuguese Grand Prix",
+    "date": "1960-08-14",
+    "winners": [
+      "Jack Brabham"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1958",
+      "round": 9,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1958-08-24",
+      "winners": [
+        "Stirling Moss"
+      ]
+    },
+    {
+      "season": "1960",
+      "round": 8,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1960-08-14",
+      "winners": [
+        "Jack Brabham"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Circuito_da_Boavista",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:21Z",
+  "verified": true
+}

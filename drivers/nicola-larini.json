@@ -1,0 +1,251 @@
+{
+  "driver_id": "larini",
+  "slug": "nicola-larini",
+  "name": "Nicola Larini",
+  "nationality": "Italian",
+  "birth_date": "1964-03-19",
+  "birth_place": "Lido di Camaiore , Tuscany, Italy",
+  "birth_info_wikipedia": "Nicola Giuseppe Larini ( 1964-03-19 ) 19 March 1964 (age 62) Lido di Camaiore , Tuscany, Italy",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "17",
+    "21",
+    "25",
+    "27",
+    "28",
+    "32",
+    "34"
+  ],
+  "archive_totals": {
+    "starts": 50,
+    "entries": 50,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 1,
+    "fastest_laps": 0,
+    "points": 7.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 49.0,
+    "entries": 75.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 1.0,
+    "fastest_laps": 0.0,
+    "points": 7.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172970",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172970.json",
+    "retrieved_at": "2026-12-03T09:15:43Z",
+    "label_en": "Nicola Larini",
+    "birth_date": "1964-03-19",
+    "death_date": null,
+    "birth_place_qid": "Q216853",
+    "death_place_qid": null,
+    "nationality_qid": "Q38",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 50,
+      "wikipedia_infobox": 49
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1987",
+      "constructor_id": "coloni",
+      "constructor": "Coloni",
+      "round_range": "R13",
+      "rounds": [
+        13
+      ],
+      "numbers": [
+        "32"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1988",
+      "constructor_id": "osella",
+      "constructor": "Osella",
+      "round_range": "R2-R15",
+      "rounds": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "21"
+      ],
+      "starts": 11,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1989",
+      "constructor_id": "osella",
+      "constructor": "Osella",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        6,
+        8,
+        12,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "17"
+      ],
+      "starts": 8,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1990",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "25"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1991",
+      "constructor_id": "lambo",
+      "constructor": "Lambo",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        9,
+        10,
+        12,
+        16
+      ],
+      "numbers": [
+        "34"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1992",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R15-R16",
+      "rounds": [
+        15,
+        16
+      ],
+      "numbers": [
+        "28"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1994",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R2-R3",
+      "rounds": [
+        2,
+        3
+      ],
+      "numbers": [
+        "27"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 6.0
+    },
+    {
+      "season": "1997",
+      "constructor_id": "sauber",
+      "constructor": "Sauber",
+      "round_range": "R1-R5",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numbers": [
+        "17"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Nicola_Larini",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:15:41Z"
+}

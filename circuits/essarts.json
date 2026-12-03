@@ -1,0 +1,136 @@
+{
+  "circuit_id": "essarts",
+  "slug": "essarts",
+  "name": "Rouen-Les-Essarts",
+  "location": {
+    "lat": "49.3306",
+    "long": "1.00458",
+    "locality": "Rouen",
+    "country": "France"
+  },
+  "length_wikipedia": "5.543 km (3.444 mi)",
+  "turns_wikipedia": "13",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1972–1994)",
+      "surface": "Asphalt, cobblestones",
+      "length": "5.543 km (3.444 mi)",
+      "turns": "13"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1955–1971)",
+      "surface": "Asphalt, cobblestones",
+      "length": "6.542 km (4.065 mi)",
+      "turns": "12"
+    },
+    {
+      "layout_name": "Original Grand Prix Circuit (1950–1954)",
+      "surface": "Asphalt, cobblestones",
+      "length": "5.100 km (3.169 mi)",
+      "turns": "10"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 49.3306,
+    "lon": 1.00458
+  },
+  "coordinates_wikipedia": {
+    "lat": 49.330639,
+    "lon": 1.004583
+  },
+  "coordinates_wikidata": {
+    "lat": 49.330638888889,
+    "lon": 1.0045833333333
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q173138",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173138.json",
+    "retrieved_at": "2026-12-03T08:38:57Z",
+    "label_en": "Rouen-Les-Essarts",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 49.330638888889,
+      "lon": 1.0045833333333
+    },
+    "length": "6542"
+  },
+  "races_hosted": 5,
+  "first_race": {
+    "season": "1952",
+    "round": 4,
+    "race_name": "French Grand Prix",
+    "date": "1952-07-06",
+    "winners": [
+      "Alberto Ascari"
+    ]
+  },
+  "last_race": {
+    "season": "1968",
+    "round": 6,
+    "race_name": "French Grand Prix",
+    "date": "1968-07-07",
+    "winners": [
+      "Jacky Ickx"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1952",
+      "round": 4,
+      "race_name": "French Grand Prix",
+      "date": "1952-07-06",
+      "winners": [
+        "Alberto Ascari"
+      ]
+    },
+    {
+      "season": "1957",
+      "round": 4,
+      "race_name": "French Grand Prix",
+      "date": "1957-07-07",
+      "winners": [
+        "Juan Fangio"
+      ]
+    },
+    {
+      "season": "1962",
+      "round": 4,
+      "race_name": "French Grand Prix",
+      "date": "1962-07-08",
+      "winners": [
+        "Dan Gurney"
+      ]
+    },
+    {
+      "season": "1964",
+      "round": 4,
+      "race_name": "French Grand Prix",
+      "date": "1964-06-28",
+      "winners": [
+        "Dan Gurney"
+      ]
+    },
+    {
+      "season": "1968",
+      "round": 6,
+      "race_name": "French Grand Prix",
+      "date": "1968-07-07",
+      "winners": [
+        "Jacky Ickx"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Rouen-Les-Essarts",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:52Z",
+  "verified": true
+}

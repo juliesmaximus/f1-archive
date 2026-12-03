@@ -1,0 +1,495 @@
+{
+  "circuit_id": "interlagos",
+  "slug": "interlagos",
+  "name": "Autódromo de Interlagos",
+  "location": {
+    "lat": "-23.7036",
+    "long": "-46.6997",
+    "locality": "São Paulo",
+    "country": "Brazil"
+  },
+  "length_wikipedia": "4.309 km (2.677 mi)",
+  "turns_wikipedia": "15",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (5th Variation) (1999–present)",
+      "length": "4.309 km (2.677 mi)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Stock Car Circuit with Chicane (2011–2017)",
+      "length": "4.314 km (2.681 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (4th Variation) (1996–1998)",
+      "length": "4.292 km (2.667 mi)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (3rd Variation) (1990–1995)",
+      "length": "4.325 km (2.687 mi)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Motorcycle Circuit (1992)",
+      "length": "4.352 km (2.704 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (2nd Variation) (1980–1989)",
+      "length": "7.873 km (4.892 mi)",
+      "turns": "26"
+    },
+    {
+      "layout_name": "Original Grand Prix Circuit (1940–1979)",
+      "length": "7.960 km (4.946 mi)",
+      "turns": "26"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": -23.7036,
+    "lon": -46.6997
+  },
+  "coordinates_wikipedia": {
+    "lat": -23.70111,
+    "lon": -46.69722
+  },
+  "coordinates_wikidata": {
+    "lat": -23.701111111111,
+    "lon": -46.697222222222
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q171387",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171387.json",
+    "retrieved_at": "2026-12-03T08:39:24Z",
+    "label_en": "Autódromo José Carlos Pace",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": -23.701111111111,
+      "lon": -46.697222222222
+    },
+    "length": "4.309"
+  },
+  "races_hosted": 43,
+  "first_race": {
+    "season": "1973",
+    "round": 2,
+    "race_name": "Brazilian Grand Prix",
+    "date": "1973-02-11",
+    "winners": [
+      "Emerson Fittipaldi"
+    ]
+  },
+  "last_race": {
+    "season": "2026",
+    "round": 20,
+    "race_name": "Brazilian Grand Prix",
+    "date": "2026-11-08",
+    "winners": [
+      "Lando Norris"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1973",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1973-02-11",
+      "winners": [
+        "Emerson Fittipaldi"
+      ]
+    },
+    {
+      "season": "1974",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1974-01-27",
+      "winners": [
+        "Emerson Fittipaldi"
+      ]
+    },
+    {
+      "season": "1975",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1975-01-26",
+      "winners": [
+        "Carlos Pace"
+      ]
+    },
+    {
+      "season": "1976",
+      "round": 1,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1976-01-25",
+      "winners": [
+        "Niki Lauda"
+      ]
+    },
+    {
+      "season": "1977",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1977-01-23",
+      "winners": [
+        "Carlos Reutemann"
+      ]
+    },
+    {
+      "season": "1979",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1979-02-04",
+      "winners": [
+        "Jacques Laffite"
+      ]
+    },
+    {
+      "season": "1980",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1980-01-27",
+      "winners": [
+        "René Arnoux"
+      ]
+    },
+    {
+      "season": "1990",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1990-03-25",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1991",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1991-03-24",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1992",
+      "round": 3,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1992-04-05",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "1993",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1993-03-28",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1994",
+      "round": 1,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1994-03-27",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1995",
+      "round": 1,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1995-03-26",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1996",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1996-03-31",
+      "winners": [
+        "Damon Hill"
+      ]
+    },
+    {
+      "season": "1997",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1997-03-30",
+      "winners": [
+        "Jacques Villeneuve"
+      ]
+    },
+    {
+      "season": "1998",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1998-03-29",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    },
+    {
+      "season": "1999",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1999-04-11",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    },
+    {
+      "season": "2000",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2000-03-26",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2001",
+      "round": 3,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2001-04-01",
+      "winners": [
+        "David Coulthard"
+      ]
+    },
+    {
+      "season": "2002",
+      "round": 3,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2002-03-31",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2003",
+      "round": 3,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2003-04-06",
+      "winners": [
+        "Giancarlo Fisichella"
+      ]
+    },
+    {
+      "season": "2004",
+      "round": 18,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2004-10-24",
+      "winners": [
+        "Juan Pablo Montoya"
+      ]
+    },
+    {
+      "season": "2005",
+      "round": 17,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2005-09-25",
+      "winners": [
+        "Juan Pablo Montoya"
+      ]
+    },
+    {
+      "season": "2006",
+      "round": 18,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2006-10-22",
+      "winners": [
+        "Felipe Massa"
+      ]
+    },
+    {
+      "season": "2007",
+      "round": 17,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2007-10-21",
+      "winners": [
+        "Kimi Räikkönen"
+      ]
+    },
+    {
+      "season": "2008",
+      "round": 18,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2008-11-02",
+      "winners": [
+        "Felipe Massa"
+      ]
+    },
+    {
+      "season": "2009",
+      "round": 16,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2009-10-18",
+      "winners": [
+        "Mark Webber"
+      ]
+    },
+    {
+      "season": "2010",
+      "round": 18,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2010-11-07",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2011",
+      "round": 19,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2011-11-27",
+      "winners": [
+        "Mark Webber"
+      ]
+    },
+    {
+      "season": "2012",
+      "round": 20,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2012-11-25",
+      "winners": [
+        "Jenson Button"
+      ]
+    },
+    {
+      "season": "2013",
+      "round": 19,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2013-11-24",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2014",
+      "round": 18,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2014-11-09",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2015",
+      "round": 18,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2015-11-15",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2016",
+      "round": 20,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2016-11-13",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2017",
+      "round": 19,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2017-11-12",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2018",
+      "round": 20,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2018-11-11",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2019",
+      "round": 20,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2019-11-17",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2021",
+      "round": 19,
+      "race_name": "São Paulo Grand Prix",
+      "date": "2021-11-14",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2022",
+      "round": 21,
+      "race_name": "São Paulo Grand Prix",
+      "date": "2022-11-13",
+      "winners": [
+        "George Russell"
+      ]
+    },
+    {
+      "season": "2023",
+      "round": 20,
+      "race_name": "São Paulo Grand Prix",
+      "date": "2023-11-05",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 21,
+      "race_name": "São Paulo Grand Prix",
+      "date": "2024-11-03",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 21,
+      "race_name": "São Paulo Grand Prix",
+      "date": "2025-11-09",
+      "winners": [
+        "Lando Norris"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 20,
+      "race_name": "Brazilian Grand Prix",
+      "date": "2026-11-08",
+      "winners": [
+        "Lando Norris"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Interlagos_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:21Z",
+  "verified": true
+}

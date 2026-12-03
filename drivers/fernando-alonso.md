@@ -24,3 +24,17 @@ Fernando Alonso emerged in 2003 under Flavio Briatore's Renault team as one of t
 ## Primary Sources
 - Alpine F1 Team / Renault F1 Historical Archives
 - FIA Formula 1 World Championship Official Documentation
+
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 447 / 450
+- **World Titles**: 2 (2005, 2006)
+- **Wins**: 32 | **Poles**: 23 | **Podiums**: 106 | **Fastest Laps**: 26
+- **Archive Summed Points**: 2400.0
+- **Birth**: 1981-07-29 (Fernando Alonso Díaz  29 July 1981  Oviedo , Asturias, Spain) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Fernando_Alonso
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q10514.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

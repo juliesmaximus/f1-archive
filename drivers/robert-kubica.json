@@ -1,0 +1,298 @@
+{
+  "driver_id": "kubica",
+  "slug": "robert-kubica",
+  "name": "Robert Kubica",
+  "nationality": "Polish",
+  "birth_date": "1984-12-07",
+  "birth_place": "Kraków , Poland",
+  "birth_info_wikipedia": "Robert Józef Kubica ( 1984-12-07 ) 7 December 1984 (age 41) Kraków , Poland",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": "88",
+  "code": "KUB",
+  "numbers_used": [
+    "10",
+    "11",
+    "17",
+    "4",
+    "5",
+    "88"
+  ],
+  "archive_totals": {
+    "starts": 99,
+    "entries": 99,
+    "wins": 1,
+    "poles": 1,
+    "podiums": 12,
+    "fastest_laps": 1,
+    "points": 274.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 99.0,
+    "entries": 99.0,
+    "wins": 5.0,
+    "poles": 1.0,
+    "podiums": 10.0,
+    "fastest_laps": 0.0,
+    "points": 274.0,
+    "titles": 1.0
+  },
+  "wikidata": {
+    "qid": "Q160359",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q160359.json",
+    "retrieved_at": "2026-12-03T09:15:09Z",
+    "label_en": null,
+    "birth_date": "1984-12-07",
+    "death_date": null,
+    "birth_place_qid": "Q31487",
+    "death_place_qid": null,
+    "nationality_qid": "Q36",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 1,
+      "wikipedia_infobox": 5
+    },
+    {
+      "field": "podiums",
+      "archive": 12,
+      "wikipedia_infobox": 10
+    },
+    {
+      "field": "fastest_laps",
+      "archive": 1,
+      "wikipedia_infobox": 0
+    },
+    {
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2006",
+      "constructor_id": "bmw_sauber",
+      "constructor": "BMW Sauber",
+      "round_range": "R13-R18",
+      "rounds": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "numbers": [
+        "17"
+      ],
+      "starts": 6,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 6.0
+    },
+    {
+      "season": "2007",
+      "constructor_id": "bmw_sauber",
+      "constructor": "BMW Sauber",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "10"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 39.0
+    },
+    {
+      "season": "2008",
+      "constructor_id": "bmw_sauber",
+      "constructor": "BMW Sauber",
+      "round_range": "R1-R18",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "numbers": [
+        "4"
+      ],
+      "starts": 18,
+      "wins": 1,
+      "poles": 1,
+      "podiums": 7,
+      "points": 75.0
+    },
+    {
+      "season": "2009",
+      "constructor_id": "bmw_sauber",
+      "constructor": "BMW Sauber",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "5"
+      ],
+      "starts": 17,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 17.0
+    },
+    {
+      "season": "2010",
+      "constructor_id": "renault",
+      "constructor": "Renault",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "11"
+      ],
+      "starts": 19,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 3,
+      "points": 136.0
+    },
+    {
+      "season": "2019",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R21",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "numbers": [
+        "88"
+      ],
+      "starts": 21,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "2021",
+      "constructor_id": "alfa",
+      "constructor": "Alfa Romeo",
+      "round_range": "R13-R14",
+      "rounds": [
+        13,
+        14
+      ],
+      "numbers": [
+        "88"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Robert_Kubica",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:15:05Z"
+}

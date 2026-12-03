@@ -1,0 +1,90 @@
+{
+  "circuit_id": "pescara",
+  "slug": "pescara",
+  "name": "Pescara Circuit",
+  "location": {
+    "lat": "42.475",
+    "long": "14.1508",
+    "locality": "Pescara",
+    "country": "Italy"
+  },
+  "length_wikipedia": "25.801 km (16.032 mi)",
+  "turns_wikipedia": null,
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1934–1961)",
+      "length": "25.801 km (16.032 mi)"
+    },
+    {
+      "layout_name": "Original Road Course (1924–1933)",
+      "length": "25.578 km (15.893 mi)"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 42.475,
+    "lon": 14.1508
+  },
+  "coordinates_wikipedia": {
+    "lat": 42.475,
+    "lon": 14.15083
+  },
+  "coordinates_wikidata": {
+    "lat": 42.475,
+    "lon": 14.150833333333
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172882",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172882.json",
+    "retrieved_at": "2026-12-03T08:40:41Z",
+    "label_en": "Pescara Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 42.475,
+      "lon": 14.150833333333
+    },
+    "length": "25.579"
+  },
+  "races_hosted": 1,
+  "first_race": {
+    "season": "1957",
+    "round": 7,
+    "race_name": "Pescara Grand Prix",
+    "date": "1957-08-18",
+    "winners": [
+      "Stirling Moss"
+    ]
+  },
+  "last_race": {
+    "season": "1957",
+    "round": 7,
+    "race_name": "Pescara Grand Prix",
+    "date": "1957-08-18",
+    "winners": [
+      "Stirling Moss"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1957",
+      "round": 7,
+      "race_name": "Pescara Grand Prix",
+      "date": "1957-08-18",
+      "winners": [
+        "Stirling Moss"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Pescara_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:36Z",
+  "verified": true
+}

@@ -1,0 +1,503 @@
+{
+  "circuit_id": "villeneuve",
+  "slug": "gilles-villeneuve",
+  "name": "Île Notre-Dame Circuit",
+  "location": {
+    "lat": "45.5",
+    "long": "-73.5228",
+    "locality": "Montreal",
+    "country": "Canada"
+  },
+  "length_wikipedia": "4.361 km (2.710 mi)",
+  "turns_wikipedia": "14",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2002–present)",
+      "length": "4.361 km (2.710 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1996–2001)",
+      "length": "4.421 km (2.747 mi)",
+      "turns": "13"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1994–1995)",
+      "length": "4.450 km (2.765 mi)",
+      "turns": "20"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1988–1993)",
+      "length": "4.430 km (2.753 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1978–1986)",
+      "length": "4.410 km (2.740 mi)",
+      "turns": "19"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 45.5,
+    "lon": -73.5228
+  },
+  "coordinates_wikipedia": {
+    "lat": 45.50056,
+    "lon": -73.5225
+  },
+  "coordinates_wikidata": {
+    "lat": 45.50055555555556,
+    "lon": -73.5225
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172860",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172860.json",
+    "retrieved_at": "2026-12-03T08:41:34Z",
+    "label_en": "Circuit Gilles Villeneuve",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1978-00-00",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 45.50055555555556,
+      "lon": -73.5225
+    },
+    "length": "4361"
+  },
+  "races_hosted": 45,
+  "first_race": {
+    "season": "1978",
+    "round": 16,
+    "race_name": "Canadian Grand Prix",
+    "date": "1978-10-08",
+    "winners": [
+      "Gilles Villeneuve"
+    ]
+  },
+  "last_race": {
+    "season": "2026",
+    "round": 5,
+    "race_name": "Canadian Grand Prix",
+    "date": "2026-05-24",
+    "winners": [
+      "Andrea Kimi Antonelli"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1978",
+      "round": 16,
+      "race_name": "Canadian Grand Prix",
+      "date": "1978-10-08",
+      "winners": [
+        "Gilles Villeneuve"
+      ]
+    },
+    {
+      "season": "1979",
+      "round": 14,
+      "race_name": "Canadian Grand Prix",
+      "date": "1979-09-30",
+      "winners": [
+        "Alan Jones"
+      ]
+    },
+    {
+      "season": "1980",
+      "round": 13,
+      "race_name": "Canadian Grand Prix",
+      "date": "1980-09-28",
+      "winners": [
+        "Alan Jones"
+      ]
+    },
+    {
+      "season": "1981",
+      "round": 14,
+      "race_name": "Canadian Grand Prix",
+      "date": "1981-09-27",
+      "winners": [
+        "Jacques Laffite"
+      ]
+    },
+    {
+      "season": "1982",
+      "round": 8,
+      "race_name": "Canadian Grand Prix",
+      "date": "1982-06-13",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1983",
+      "round": 8,
+      "race_name": "Canadian Grand Prix",
+      "date": "1983-06-12",
+      "winners": [
+        "René Arnoux"
+      ]
+    },
+    {
+      "season": "1984",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "1984-06-17",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1985",
+      "round": 5,
+      "race_name": "Canadian Grand Prix",
+      "date": "1985-06-16",
+      "winners": [
+        "Michele Alboreto"
+      ]
+    },
+    {
+      "season": "1986",
+      "round": 6,
+      "race_name": "Canadian Grand Prix",
+      "date": "1986-06-15",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "1988",
+      "round": 5,
+      "race_name": "Canadian Grand Prix",
+      "date": "1988-06-12",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1989",
+      "round": 6,
+      "race_name": "Canadian Grand Prix",
+      "date": "1989-06-18",
+      "winners": [
+        "Thierry Boutsen"
+      ]
+    },
+    {
+      "season": "1990",
+      "round": 5,
+      "race_name": "Canadian Grand Prix",
+      "date": "1990-06-10",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1991",
+      "round": 5,
+      "race_name": "Canadian Grand Prix",
+      "date": "1991-06-02",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1992",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "1992-06-14",
+      "winners": [
+        "Gerhard Berger"
+      ]
+    },
+    {
+      "season": "1993",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "1993-06-13",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1994",
+      "round": 6,
+      "race_name": "Canadian Grand Prix",
+      "date": "1994-06-12",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1995",
+      "round": 6,
+      "race_name": "Canadian Grand Prix",
+      "date": "1995-06-11",
+      "winners": [
+        "Jean Alesi"
+      ]
+    },
+    {
+      "season": "1996",
+      "round": 8,
+      "race_name": "Canadian Grand Prix",
+      "date": "1996-06-16",
+      "winners": [
+        "Damon Hill"
+      ]
+    },
+    {
+      "season": "1997",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "1997-06-15",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1998",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "1998-06-07",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1999",
+      "round": 6,
+      "race_name": "Canadian Grand Prix",
+      "date": "1999-06-13",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    },
+    {
+      "season": "2000",
+      "round": 8,
+      "race_name": "Canadian Grand Prix",
+      "date": "2000-06-18",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2001",
+      "round": 8,
+      "race_name": "Canadian Grand Prix",
+      "date": "2001-06-10",
+      "winners": [
+        "Ralf Schumacher"
+      ]
+    },
+    {
+      "season": "2002",
+      "round": 8,
+      "race_name": "Canadian Grand Prix",
+      "date": "2002-06-09",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2003",
+      "round": 8,
+      "race_name": "Canadian Grand Prix",
+      "date": "2003-06-15",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2004",
+      "round": 8,
+      "race_name": "Canadian Grand Prix",
+      "date": "2004-06-13",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2005",
+      "round": 8,
+      "race_name": "Canadian Grand Prix",
+      "date": "2005-06-12",
+      "winners": [
+        "Kimi Räikkönen"
+      ]
+    },
+    {
+      "season": "2006",
+      "round": 9,
+      "race_name": "Canadian Grand Prix",
+      "date": "2006-06-25",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2007",
+      "round": 6,
+      "race_name": "Canadian Grand Prix",
+      "date": "2007-06-10",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2008",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "2008-06-08",
+      "winners": [
+        "Robert Kubica"
+      ]
+    },
+    {
+      "season": "2010",
+      "round": 8,
+      "race_name": "Canadian Grand Prix",
+      "date": "2010-06-13",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2011",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "2011-06-12",
+      "winners": [
+        "Jenson Button"
+      ]
+    },
+    {
+      "season": "2012",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "2012-06-10",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2013",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "2013-06-09",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2014",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "2014-06-08",
+      "winners": [
+        "Daniel Ricciardo"
+      ]
+    },
+    {
+      "season": "2015",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "2015-06-07",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2016",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "2016-06-12",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2017",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "2017-06-11",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2018",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "2018-06-10",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2019",
+      "round": 7,
+      "race_name": "Canadian Grand Prix",
+      "date": "2019-06-09",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2022",
+      "round": 9,
+      "race_name": "Canadian Grand Prix",
+      "date": "2022-06-19",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2023",
+      "round": 8,
+      "race_name": "Canadian Grand Prix",
+      "date": "2023-06-18",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 9,
+      "race_name": "Canadian Grand Prix",
+      "date": "2024-06-09",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 10,
+      "race_name": "Canadian Grand Prix",
+      "date": "2025-06-15",
+      "winners": [
+        "George Russell"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 5,
+      "race_name": "Canadian Grand Prix",
+      "date": "2026-05-24",
+      "winners": [
+        "Andrea Kimi Antonelli"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:41:32Z",
+  "verified": true
+}

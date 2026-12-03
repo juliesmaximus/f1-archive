@@ -1,0 +1,170 @@
+{
+  "driver_id": "gavin",
+  "slug": "johnny-servoz-gavin",
+  "name": "Johnny Servoz-Gavin",
+  "nationality": "French",
+  "birth_date": "1942-01-18",
+  "birth_place": "Grenoble , Rhône-Alpes , France",
+  "birth_info_wikipedia": "( 1942-01-18 ) 18 January 1942 Grenoble , Rhône-Alpes , France",
+  "death_date": "2006-05-29",
+  "death_place": "Grenoble, Rhône-Alpes, France",
+  "death_info_wikipedia": "29 May 2006 (2006-05-29) (aged 64) Grenoble, Rhône-Alpes, France",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "11",
+    "15",
+    "16",
+    "19",
+    "2",
+    "23",
+    "32",
+    "5"
+  ],
+  "archive_totals": {
+    "starts": 11,
+    "entries": 11,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 1,
+    "fastest_laps": 0,
+    "points": 9.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 12.0,
+    "entries": 13.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 1.0,
+    "fastest_laps": 0.0,
+    "points": 9.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q171767",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171767.json",
+    "retrieved_at": "2026-12-03T09:07:05Z",
+    "label_en": "Johnny Servoz-Gavin",
+    "birth_date": "1942-01-18",
+    "death_date": "2006-05-29",
+    "birth_place_qid": "Q1289",
+    "death_place_qid": "Q1289",
+    "nationality_qid": "Q142",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 11,
+      "wikipedia_infobox": 12
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1967",
+      "constructor_id": "matra",
+      "constructor": "Matra",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "2"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1968",
+      "constructor_id": "matra-ford",
+      "constructor": "Matra-Ford",
+      "round_range": "R3-R12",
+      "rounds": [
+        3,
+        9,
+        10,
+        12
+      ],
+      "numbers": [
+        "11",
+        "15",
+        "23",
+        "5"
+      ],
+      "starts": 4,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 6.0
+    },
+    {
+      "season": "1968",
+      "constructor_id": "cooper-brm",
+      "constructor": "Cooper-BRM",
+      "round_range": "R6",
+      "rounds": [
+        6
+      ],
+      "numbers": [
+        "32"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1969",
+      "constructor_id": "matra-ford",
+      "constructor": "Matra-Ford",
+      "round_range": "R9-R11",
+      "rounds": [
+        9,
+        10,
+        11
+      ],
+      "numbers": [
+        "16",
+        "19"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "1970",
+      "constructor_id": "march",
+      "constructor": "March",
+      "round_range": "R1-R2",
+      "rounds": [
+        1,
+        2
+      ],
+      "numbers": [
+        "16",
+        "2"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Johnny_Servoz-Gavin",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:07:02Z"
+}

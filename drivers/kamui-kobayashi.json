@@ -1,0 +1,241 @@
+{
+  "driver_id": "kobayashi",
+  "slug": "kamui-kobayashi",
+  "name": "Kamui Kobayashi",
+  "nationality": "Japanese",
+  "birth_date": "1986-09-13",
+  "birth_place": "Amagasaki , Hyōgo , Japan",
+  "birth_info_wikipedia": "( 1986-09-13 ) 13 September 1986 (age 40) Amagasaki , Hyōgo , Japan",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": "10",
+  "code": "KOB",
+  "numbers_used": [
+    "10",
+    "14",
+    "16",
+    "23"
+  ],
+  "archive_totals": {
+    "starts": 75,
+    "entries": 76,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 1,
+    "fastest_laps": 1,
+    "points": 125.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 75.0,
+    "entries": 76.0,
+    "wins": 19.0,
+    "poles": 0.0,
+    "podiums": 50.0,
+    "fastest_laps": 15.0,
+    "points": 125.0,
+    "titles": 2.0
+  },
+  "wikidata": {
+    "qid": "Q82798",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q82798.json",
+    "retrieved_at": "2026-12-03T09:14:56Z",
+    "label_en": "Kamui Kobayashi",
+    "birth_date": "1986-09-13",
+    "death_date": null,
+    "birth_place_qid": "Q213318",
+    "death_place_qid": null,
+    "nationality_qid": "Q17",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 19
+    },
+    {
+      "field": "podiums",
+      "archive": 1,
+      "wikipedia_infobox": 50
+    },
+    {
+      "field": "fastest_laps",
+      "archive": 1,
+      "wikipedia_infobox": 15
+    },
+    {
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2009",
+      "constructor_id": "toyota",
+      "constructor": "Toyota",
+      "round_range": "R16-R17",
+      "rounds": [
+        16,
+        17
+      ],
+      "numbers": [
+        "10"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "2010",
+      "constructor_id": "sauber",
+      "constructor": "Sauber",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "23"
+      ],
+      "starts": 19,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 32.0
+    },
+    {
+      "season": "2011",
+      "constructor_id": "sauber",
+      "constructor": "Sauber",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "16"
+      ],
+      "starts": 19,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 30.0
+    },
+    {
+      "season": "2012",
+      "constructor_id": "sauber",
+      "constructor": "Sauber",
+      "round_range": "R1-R20",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "numbers": [
+        "14"
+      ],
+      "starts": 20,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 60.0
+    },
+    {
+      "season": "2014",
+      "constructor_id": "caterham",
+      "constructor": "Caterham",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        19
+      ],
+      "numbers": [
+        "10"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Kamui_Kobayashi",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:14:53Z"
+}

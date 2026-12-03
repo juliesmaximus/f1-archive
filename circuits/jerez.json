@@ -1,0 +1,151 @@
+{
+  "circuit_id": "jerez",
+  "slug": "jerez",
+  "name": "Circuito de Jerez",
+  "location": {
+    "lat": "36.7083",
+    "long": "-6.03417",
+    "locality": "Jerez de la Frontera",
+    "country": "Spain"
+  },
+  "length_wikipedia": "4.428 km (2.751 mi)",
+  "turns_wikipedia": "15",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1994–present)",
+      "length": "4.428 km (2.751 mi)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Motorcycle Circuit (1992–present) & Grand Prix Circuit (1992–1993)",
+      "length": "4.423 km (2.748 mi)",
+      "turns": "13"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1985–1991)",
+      "length": "4.218 km (2.621 mi)",
+      "turns": "16"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 36.7083,
+    "lon": -6.03417
+  },
+  "coordinates_wikipedia": {
+    "lat": 36.70833,
+    "lon": -6.03417
+  },
+  "coordinates_wikidata": {
+    "lat": 36.708333333333,
+    "lon": -6.0341666666667
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172884",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172884.json",
+    "retrieved_at": "2026-12-03T08:39:40Z",
+    "label_en": "Jerez-Ángel Nieto Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1984-00-00",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 36.708333333333,
+      "lon": -6.0341666666667
+    },
+    "length": null
+  },
+  "races_hosted": 7,
+  "first_race": {
+    "season": "1986",
+    "round": 2,
+    "race_name": "Spanish Grand Prix",
+    "date": "1986-04-13",
+    "winners": [
+      "Ayrton Senna"
+    ]
+  },
+  "last_race": {
+    "season": "1997",
+    "round": 17,
+    "race_name": "European Grand Prix",
+    "date": "1997-10-26",
+    "winners": [
+      "Mika Häkkinen"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1986",
+      "round": 2,
+      "race_name": "Spanish Grand Prix",
+      "date": "1986-04-13",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1987",
+      "round": 13,
+      "race_name": "Spanish Grand Prix",
+      "date": "1987-09-27",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "1988",
+      "round": 14,
+      "race_name": "Spanish Grand Prix",
+      "date": "1988-10-02",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1989",
+      "round": 14,
+      "race_name": "Spanish Grand Prix",
+      "date": "1989-10-01",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1990",
+      "round": 14,
+      "race_name": "Spanish Grand Prix",
+      "date": "1990-09-30",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1994",
+      "round": 14,
+      "race_name": "European Grand Prix",
+      "date": "1994-10-16",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1997",
+      "round": 17,
+      "race_name": "European Grand Prix",
+      "date": "1997-10-26",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Circuito_de_Jerez",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:35Z",
+  "verified": true
+}

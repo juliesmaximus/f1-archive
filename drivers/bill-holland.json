@@ -1,0 +1,102 @@
+{
+  "driver_id": "holland",
+  "slug": "bill-holland",
+  "name": "Bill Holland",
+  "nationality": "American",
+  "birth_date": "1907-12-18",
+  "birth_place": "Philadelphia, Pennsylvania , U.S.",
+  "birth_info_wikipedia": "Willard Saulsbury Holland ( 1907-12-18 ) December 18, 1907 Philadelphia, Pennsylvania , U.S.",
+  "death_date": "1984-05-20",
+  "death_place": "Tucson, Arizona , U.S.",
+  "death_info_wikipedia": "May 20, 1984 (1984-05-20) (aged 76) Tucson, Arizona , U.S.",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "3",
+    "49"
+  ],
+  "archive_totals": {
+    "starts": 2,
+    "entries": 2,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 1,
+    "fastest_laps": 0,
+    "points": 6.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 2.0,
+    "entries": 3.0,
+    "wins": 20.0,
+    "poles": 0.0,
+    "podiums": 1.0,
+    "fastest_laps": 0.0,
+    "points": 6.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q173073",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173073.json",
+    "retrieved_at": "2026-12-03T09:11:58Z",
+    "label_en": "Bill Holland",
+    "birth_date": "1907-12-18",
+    "death_date": "1984-05-20",
+    "birth_place_qid": "Q1345",
+    "death_place_qid": "Q18575",
+    "nationality_qid": "Q30",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 20
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1950",
+      "constructor_id": "deidt",
+      "constructor": "Deidt",
+      "round_range": "R3",
+      "rounds": [
+        3
+      ],
+      "numbers": [
+        "3"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 6.0
+    },
+    {
+      "season": "1953",
+      "constructor_id": "kurtis_kraft",
+      "constructor": "Kurtis Kraft",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "49"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Bill_Holland",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:11:56Z"
+}

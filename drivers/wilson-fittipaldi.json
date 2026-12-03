@@ -1,0 +1,173 @@
+{
+  "driver_id": "wilson_fittipaldi",
+  "slug": "wilson-fittipaldi",
+  "name": "Wilson Fittipaldi",
+  "nationality": "Brazilian",
+  "birth_date": "1943-12-25",
+  "birth_place": "São Paulo , Brazil",
+  "birth_info_wikipedia": "( 1943-12-25 ) 25 December 1943 São Paulo , Brazil",
+  "death_date": "2024-02-23",
+  "death_place": "São Paulo, Brazil",
+  "death_info_wikipedia": "23 February 2024 (2024-02-23) (aged 80) São Paulo, Brazil",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "11",
+    "12",
+    "17",
+    "18",
+    "19",
+    "21",
+    "22",
+    "26",
+    "28",
+    "29",
+    "30",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 34,
+    "entries": 35,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 3.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 35.0,
+    "entries": 38.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 3.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q173296",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173296.json",
+    "retrieved_at": "2026-12-03T09:37:12Z",
+    "label_en": "Wilson Fittipaldi Júnior",
+    "birth_date": "1943-12-25",
+    "death_date": "2024-02-23",
+    "birth_place_qid": "Q174",
+    "death_place_qid": "Q174",
+    "nationality_qid": "Q155",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 34,
+      "wikipedia_infobox": 35
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1972",
+      "constructor_id": "brabham",
+      "constructor": "Brabham",
+      "round_range": "R3-R12",
+      "rounds": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "numbers": [
+        "18",
+        "19",
+        "21",
+        "22",
+        "26",
+        "28",
+        "29",
+        "30",
+        "9"
+      ],
+      "starts": 10,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1973",
+      "constructor_id": "brabham",
+      "constructor": "Brabham",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "11",
+        "12",
+        "17",
+        "18",
+        "19"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1975",
+      "constructor_id": "fittipaldi",
+      "constructor": "Fittipaldi",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14
+      ],
+      "numbers": [
+        "30"
+      ],
+      "starts": 9,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Wilson_Fittipaldi",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:37:09Z"
+}

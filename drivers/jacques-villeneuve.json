@@ -1,0 +1,418 @@
+{
+  "driver_id": "villeneuve",
+  "slug": "jacques-villeneuve",
+  "name": "Jacques Villeneuve",
+  "nationality": "Canadian",
+  "birth_date": "1971-04-09",
+  "birth_place": "Saint-Jean-sur-Richelieu, Quebec , Canada",
+  "birth_info_wikipedia": "Jacques Joseph Charles Villeneuve ( 1971-04-09 ) 9 April 1971 (age 55) Saint-Jean-sur-Richelieu, Quebec , Canada",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": "VIL",
+  "numbers_used": [
+    "1",
+    "10",
+    "11",
+    "16",
+    "17",
+    "22",
+    "3",
+    "6",
+    "7"
+  ],
+  "archive_totals": {
+    "starts": 164,
+    "entries": 165,
+    "wins": 11,
+    "poles": 13,
+    "podiums": 23,
+    "fastest_laps": 9,
+    "points": 235.0,
+    "titles": 1,
+    "title_seasons": [
+      "1997"
+    ]
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 163.0,
+    "entries": 165.0,
+    "wins": 11.0,
+    "poles": 13.0,
+    "podiums": 23.0,
+    "fastest_laps": 9.0,
+    "points": 235.0,
+    "titles": 1.0
+  },
+  "wikidata": {
+    "qid": "Q172843",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172843.json",
+    "retrieved_at": "2026-12-03T09:35:03Z",
+    "label_en": "Jacques Villeneuve",
+    "birth_date": "1971-04-09",
+    "death_date": null,
+    "birth_place_qid": "Q141977",
+    "death_place_qid": null,
+    "nationality_qid": "Q16",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 164,
+      "wikipedia_infobox": 163
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1996",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "6"
+      ],
+      "starts": 16,
+      "wins": 4,
+      "poles": 3,
+      "podiums": 11,
+      "points": 78.0
+    },
+    {
+      "season": "1997",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "3"
+      ],
+      "starts": 17,
+      "wins": 7,
+      "poles": 10,
+      "podiums": 8,
+      "points": 81.0
+    },
+    {
+      "season": "1998",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "1"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 2,
+      "points": 21.0
+    },
+    {
+      "season": "1999",
+      "constructor_id": "bar",
+      "constructor": "BAR",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "22"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "2000",
+      "constructor_id": "bar",
+      "constructor": "BAR",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "22"
+      ],
+      "starts": 17,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 17.0
+    },
+    {
+      "season": "2001",
+      "constructor_id": "bar",
+      "constructor": "BAR",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "10"
+      ],
+      "starts": 17,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 2,
+      "points": 12.0
+    },
+    {
+      "season": "2002",
+      "constructor_id": "bar",
+      "constructor": "BAR",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "11"
+      ],
+      "starts": 17,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 4.0
+    },
+    {
+      "season": "2003",
+      "constructor_id": "bar",
+      "constructor": "BAR",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "16"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 6.0
+    },
+    {
+      "season": "2004",
+      "constructor_id": "renault",
+      "constructor": "Renault",
+      "round_range": "R16-R18",
+      "rounds": [
+        16,
+        17,
+        18
+      ],
+      "numbers": [
+        "7"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "2005",
+      "constructor_id": "sauber",
+      "constructor": "Sauber",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "11"
+      ],
+      "starts": 18,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 9.0
+    },
+    {
+      "season": "2006",
+      "constructor_id": "bmw_sauber",
+      "constructor": "BMW Sauber",
+      "round_range": "R1-R12",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "numbers": [
+        "17"
+      ],
+      "starts": 12,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 7.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Jacques_Villeneuve",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:34:59Z"
+}

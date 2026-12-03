@@ -1,0 +1,106 @@
+{
+  "circuit_id": "okayama",
+  "slug": "okayama",
+  "name": "Okayama International Circuit",
+  "location": {
+    "lat": "34.915",
+    "long": "134.221",
+    "locality": "Okayama",
+    "country": "Japan"
+  },
+  "length_wikipedia": "3.703 km (2.301 mi)",
+  "turns_wikipedia": "13",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1990–present)",
+      "length": "3.703 km (2.301 mi)",
+      "turns": "13"
+    },
+    {
+      "layout_name": "Motorcycle Circuit (2020–present)",
+      "length": "3.747 km (2.328 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Piper Circuit (1990–present)",
+      "length": "1.956 km (1.215 mi)",
+      "turns": "8"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 34.915,
+    "lon": 134.221
+  },
+  "coordinates_wikipedia": {
+    "lat": 34.915,
+    "lon": 134.22111
+  },
+  "coordinates_wikidata": {
+    "lat": 34.915,
+    "lon": 134.22111111111
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q173185",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173185.json",
+    "retrieved_at": "2026-12-03T08:40:34Z",
+    "label_en": "Okayama International Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1988-08-13",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 34.915,
+      "lon": 134.22111111111
+    },
+    "length": "3.703"
+  },
+  "races_hosted": 2,
+  "first_race": {
+    "season": "1994",
+    "round": 2,
+    "race_name": "Pacific Grand Prix",
+    "date": "1994-04-17",
+    "winners": [
+      "Michael Schumacher"
+    ]
+  },
+  "last_race": {
+    "season": "1995",
+    "round": 15,
+    "race_name": "Pacific Grand Prix",
+    "date": "1995-10-22",
+    "winners": [
+      "Michael Schumacher"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1994",
+      "round": 2,
+      "race_name": "Pacific Grand Prix",
+      "date": "1994-04-17",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1995",
+      "round": 15,
+      "race_name": "Pacific Grand Prix",
+      "date": "1995-10-22",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Okayama_International_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:29Z",
+  "verified": true
+}

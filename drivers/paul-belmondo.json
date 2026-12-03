@@ -1,0 +1,101 @@
+{
+  "driver_id": "belmondo",
+  "slug": "paul-belmondo",
+  "name": "Paul Belmondo",
+  "nationality": "French",
+  "birth_date": "1963-04-23",
+  "birth_place": null,
+  "birth_info_wikipedia": null,
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "17",
+    "33"
+  ],
+  "archive_totals": {
+    "starts": 7,
+    "entries": 7,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": null,
+    "entries": null,
+    "wins": null,
+    "poles": null,
+    "podiums": null,
+    "fastest_laps": null,
+    "points": null,
+    "titles": null
+  },
+  "wikidata": {
+    "qid": "Q141492303",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q141492303.json",
+    "retrieved_at": "2026-12-03T08:54:47Z",
+    "label_en": "Paul Belmondo",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1992",
+      "constructor_id": "march",
+      "constructor": "March",
+      "round_range": "R4-R11",
+      "rounds": [
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "numbers": [
+        "17"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1994",
+      "constructor_id": "pacific",
+      "constructor": "Pacific",
+      "round_range": "R4-R5",
+      "rounds": [
+        4,
+        5
+      ],
+      "numbers": [
+        "33"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Paul_Belmondo",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:54:44Z"
+}

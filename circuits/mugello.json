@@ -1,0 +1,114 @@
+{
+  "circuit_id": "mugello",
+  "slug": "mugello",
+  "name": "Autodromo Internazionale del Mugello",
+  "location": {
+    "lat": "43.9975",
+    "long": "11.3719",
+    "locality": "Mugello",
+    "country": "Italy"
+  },
+  "length_wikipedia": "5.245 km (3.259 mi)",
+  "turns_wikipedia": "15",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1974–present)",
+      "surface": "Asphalt",
+      "length": "5.245 km (3.259 mi)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Road Course (1964–1970)",
+      "surface": "Asphalt/Concrete",
+      "length": "66.2 km (41.1 mi)",
+      "turns": "400+"
+    },
+    {
+      "layout_name": "Road Course (1955)",
+      "surface": "Asphalt/Concrete",
+      "length": "19.0 km (11.8 mi)"
+    },
+    {
+      "layout_name": "Road Course (1928–1929)",
+      "surface": "Asphalt/Concrete",
+      "length": "61.895 km (38.460 mi)"
+    },
+    {
+      "layout_name": "Road Course (1925)",
+      "surface": "Asphalt/Concrete",
+      "length": "18.17 km (11.29 mi)"
+    },
+    {
+      "layout_name": "Road Course (1920–1924)",
+      "surface": "Asphalt/Concrete",
+      "length": "64.591 km (40.135 mi)"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 43.9975,
+    "lon": 11.3719
+  },
+  "coordinates_wikipedia": {
+    "lat": 43.9975,
+    "lon": 11.37194
+  },
+  "coordinates_wikidata": {
+    "lat": 43.9975,
+    "lon": 11.37194
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q782455",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q782455.json",
+    "retrieved_at": "2026-12-03T08:40:26Z",
+    "label_en": "Mugello Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1973-00-00",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 43.9975,
+      "lon": 11.37194
+    },
+    "length": "5245"
+  },
+  "races_hosted": 1,
+  "first_race": {
+    "season": "2020",
+    "round": 9,
+    "race_name": "Tuscan Grand Prix",
+    "date": "2020-09-13",
+    "winners": [
+      "Lewis Hamilton"
+    ]
+  },
+  "last_race": {
+    "season": "2020",
+    "round": 9,
+    "race_name": "Tuscan Grand Prix",
+    "date": "2020-09-13",
+    "winners": [
+      "Lewis Hamilton"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "2020",
+      "round": 9,
+      "race_name": "Tuscan Grand Prix",
+      "date": "2020-09-13",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Mugello_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:20Z",
+  "verified": true
+}

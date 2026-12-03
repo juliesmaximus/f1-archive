@@ -1,0 +1,350 @@
+{
+  "driver_id": "tambay",
+  "slug": "patrick-tambay",
+  "name": "Patrick Tambay",
+  "nationality": "French",
+  "birth_date": "1949-06-25",
+  "birth_place": "Paris , France",
+  "birth_info_wikipedia": "Patrick Daniel Tambay ( 1949-06-25 ) 25 June 1949 Paris , France",
+  "death_date": "2022-12-04",
+  "death_place": "Paris , France",
+  "death_info_wikipedia": "4 December 2022 (2022-12-04) (aged 73) Paris , France",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "15",
+    "16",
+    "23",
+    "25",
+    "27",
+    "33",
+    "8"
+  ],
+  "archive_totals": {
+    "starts": 116,
+    "entries": 117,
+    "wins": 2,
+    "poles": 5,
+    "podiums": 11,
+    "fastest_laps": 2,
+    "points": 103.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 114.0,
+    "entries": 123.0,
+    "wins": 2.0,
+    "poles": 5.0,
+    "podiums": 11.0,
+    "fastest_laps": 2.0,
+    "points": 103.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q173020",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173020.json",
+    "retrieved_at": "2026-12-03T09:33:09Z",
+    "label_en": "Patrick Tambay",
+    "birth_date": "1949-06-25",
+    "death_date": "2022-12-04",
+    "birth_place_qid": "Q187153",
+    "death_place_qid": "Q33959",
+    "nationality_qid": "Q142",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 116,
+      "wikipedia_infobox": 114
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1977",
+      "constructor_id": "ensign",
+      "constructor": "Ensign",
+      "round_range": "R10-R17",
+      "rounds": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "numbers": [
+        "23"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 5.0
+    },
+    {
+      "season": "1978",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "8"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 8.0
+    },
+    {
+      "season": "1979",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "8"
+      ],
+      "starts": 13,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1981",
+      "constructor_id": "theodore",
+      "constructor": "Theodore",
+      "round_range": "R1-R7",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "numbers": [
+        "33"
+      ],
+      "starts": 6,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "1981",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R8-R15",
+      "rounds": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "25"
+      ],
+      "starts": 8,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1982",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R9-R16",
+      "rounds": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "27"
+      ],
+      "starts": 7,
+      "wins": 1,
+      "poles": 0,
+      "podiums": 3,
+      "points": 25.0
+    },
+    {
+      "season": "1983",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "27"
+      ],
+      "starts": 15,
+      "wins": 1,
+      "poles": 4,
+      "podiums": 5,
+      "points": 40.0
+    },
+    {
+      "season": "1984",
+      "constructor_id": "renault",
+      "constructor": "Renault",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "15"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 1,
+      "podiums": 1,
+      "points": 11.0
+    },
+    {
+      "season": "1985",
+      "constructor_id": "renault",
+      "constructor": "Renault",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16
+      ],
+      "numbers": [
+        "15"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 2,
+      "points": 11.0
+    },
+    {
+      "season": "1986",
+      "constructor_id": "lola",
+      "constructor": "Lola",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "16"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Patrick_Tambay",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:33:05Z"
+}

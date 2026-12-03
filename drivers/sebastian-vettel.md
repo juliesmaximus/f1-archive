@@ -23,3 +23,17 @@
 ## Primary Sources
 - Red Bull Racing Heritage Documentation
 - FIA Formula 1 World Championship Official Documentation
+
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 299 / 300
+- **World Titles**: 4 (2010, 2011, 2012, 2013)
+- **Wins**: 53 | **Poles**: 57 | **Podiums**: 122 | **Fastest Laps**: 38
+- **Archive Summed Points**: 3098.0
+- **Birth**: 1987-07-03 (Heppenheim , Hesse , West Germany) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Sebastian_Vettel
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q42311.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

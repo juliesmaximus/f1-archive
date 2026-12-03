@@ -51,3 +51,16 @@ Max Emilian Verstappen (born 30 September 1997 in Hasselt, Belgium) is a Dutch r
 
 Last verified: 2026-10-28
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 255 / 255
+- **World Titles**: 4 (2021, 2022, 2023, 2024)
+- **Wins**: 75 | **Poles**: 54 | **Podiums**: 140 | **Fastest Laps**: 38
+- **Archive Summed Points**: 3760.5
+- **Birth**: 1997-09-30 (Max Emilian Verstappen  30 September 1997  Hasselt , Limburg, Belgium) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Max_Verstappen
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q2239218.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

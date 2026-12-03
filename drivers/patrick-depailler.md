@@ -42,3 +42,16 @@ Renowned for his raw speed, feedback, and bravery—most notably in mastering an
 - Formula1.com Historical Archive: Patrick Depailler
 - Jolpica-F1 Ergast API Driver Records
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 95 / 95
+- **World Titles**: 0 (None)
+- **Wins**: 2 | **Poles**: 1 | **Podiums**: 19 | **Fastest Laps**: 4
+- **Archive Summed Points**: 141.0
+- **Birth**: 1944-08-09 (Patrick André Eugène Joseph Depailler  9 August 1944 Clermont-Ferrand , Puy-de-Dôme , France) | **Death**: 1980-08-01
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Patrick_Depailler
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171611.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

@@ -1,0 +1,184 @@
+{
+  "driver_id": "pryce",
+  "slug": "tom-pryce",
+  "name": "Tom Pryce",
+  "nationality": "British",
+  "birth_date": "1949-06-11",
+  "birth_place": "Ruthin , Denbighshire, Wales",
+  "birth_info_wikipedia": "Thomas Maldwyn Pryce ( 1949-06-11 ) 11 June 1949 Ruthin , Denbighshire, Wales",
+  "death_date": "1977-03-05",
+  "death_place": "Midrand , Transvaal , Republic of South Africa",
+  "death_info_wikipedia": "5 March 1977 (1977-03-05) (aged 27) Midrand , Transvaal , Republic of South Africa",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "16",
+    "42"
+  ],
+  "archive_totals": {
+    "starts": 42,
+    "entries": 42,
+    "wins": 0,
+    "poles": 1,
+    "podiums": 2,
+    "fastest_laps": 0,
+    "points": 19.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 42.0,
+    "entries": 42.0,
+    "wins": 0.0,
+    "poles": 1.0,
+    "podiums": 2.0,
+    "fastest_laps": 0.0,
+    "points": 19.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172835",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172835.json",
+    "retrieved_at": "2026-12-03T09:26:31Z",
+    "label_en": "Tom Pryce",
+    "birth_date": "1949-06-11",
+    "death_date": "1977-03-05",
+    "birth_place_qid": "Q1013633",
+    "death_place_qid": "Q171667",
+    "nationality_qid": "Q145",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1974",
+      "constructor_id": "token",
+      "constructor": "Token",
+      "round_range": "R5",
+      "rounds": [
+        5
+      ],
+      "numbers": [
+        "42"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1974",
+      "constructor_id": "shadow",
+      "constructor": "Shadow",
+      "round_range": "R8-R15",
+      "rounds": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "16"
+      ],
+      "starts": 8,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "1975",
+      "constructor_id": "shadow-ford",
+      "constructor": "Shadow-Ford",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "16"
+      ],
+      "starts": 14,
+      "wins": 0,
+      "poles": 1,
+      "podiums": 1,
+      "points": 8.0
+    },
+    {
+      "season": "1976",
+      "constructor_id": "shadow",
+      "constructor": "Shadow",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "16"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 10.0
+    },
+    {
+      "season": "1977",
+      "constructor_id": "shadow",
+      "constructor": "Shadow",
+      "round_range": "R1-R3",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "numbers": [
+        "16"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Tom_Pryce",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:26:28Z"
+}

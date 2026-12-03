@@ -1,0 +1,81 @@
+{
+  "circuit_id": "dallas",
+  "slug": "dallas",
+  "name": "Fair Park Street Circuit",
+  "location": {
+    "lat": "32.7774",
+    "long": "-96.7587",
+    "locality": "Dallas",
+    "country": "USA"
+  },
+  "length_wikipedia": null,
+  "turns_wikipedia": null,
+  "lap_record_wikipedia": null,
+  "layout_versions": [],
+  "coordinates_archive": {
+    "lat": 32.7774,
+    "lon": -96.7587
+  },
+  "coordinates_wikipedia": {
+    "lat": 32.78194,
+    "lon": -96.76556
+  },
+  "coordinates_wikidata": {
+    "lat": 32.7792681299999,
+    "lon": -96.76006959
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q278452",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q278452.json",
+    "retrieved_at": "2026-12-03T08:38:45Z",
+    "label_en": "Fair Park",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 32.7792681299999,
+      "lon": -96.76006959
+    },
+    "length": null
+  },
+  "races_hosted": 1,
+  "first_race": {
+    "season": "1984",
+    "round": 9,
+    "race_name": "Dallas Grand Prix",
+    "date": "1984-07-08",
+    "winners": [
+      "Keke Rosberg"
+    ]
+  },
+  "last_race": {
+    "season": "1984",
+    "round": 9,
+    "race_name": "Dallas Grand Prix",
+    "date": "1984-07-08",
+    "winners": [
+      "Keke Rosberg"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1984",
+      "round": 9,
+      "race_name": "Dallas Grand Prix",
+      "date": "1984-07-08",
+      "winners": [
+        "Keke Rosberg"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Fair_Park",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:41Z",
+  "verified": true
+}

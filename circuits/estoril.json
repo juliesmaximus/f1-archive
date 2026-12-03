@@ -1,0 +1,220 @@
+{
+  "circuit_id": "estoril",
+  "slug": "estoril",
+  "name": "Autódromo do Estoril",
+  "location": {
+    "lat": "38.7506",
+    "long": "-9.39417",
+    "locality": "Estoril",
+    "country": "Portugal"
+  },
+  "length_wikipedia": "4.182 km (2.599 mi)",
+  "turns_wikipedia": "14",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2000–present)",
+      "length": "4.182 km (2.599 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Tanque Circuit (2018–present)",
+      "length": "4.163 km (2.587 mi)",
+      "turns": "11"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1994–1999)",
+      "length": "4.360 km (2.709 mi)",
+      "turns": "13"
+    },
+    {
+      "layout_name": "Superbike Circuit (1993)",
+      "length": "4.520 km (2.809 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1972–1993)",
+      "length": "4.349 km (2.702 mi)",
+      "turns": "11"
+    },
+    {
+      "layout_name": "Perimeter Circuit (1972–1999)",
+      "length": "2.942 km (1.828 mi)",
+      "turns": "8"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 38.7506,
+    "lon": -9.39417
+  },
+  "coordinates_wikipedia": {
+    "lat": 38.75083,
+    "lon": -9.39417
+  },
+  "coordinates_wikidata": {
+    "lat": 38.750833333333,
+    "lon": -9.3941666666667
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172890",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172890.json",
+    "retrieved_at": "2026-12-03T08:39:00Z",
+    "label_en": "Circuito do Estoril",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 38.750833333333,
+      "lon": -9.3941666666667
+    },
+    "length": "4360"
+  },
+  "races_hosted": 13,
+  "first_race": {
+    "season": "1984",
+    "round": 16,
+    "race_name": "Portuguese Grand Prix",
+    "date": "1984-10-21",
+    "winners": [
+      "Alain Prost"
+    ]
+  },
+  "last_race": {
+    "season": "1996",
+    "round": 15,
+    "race_name": "Portuguese Grand Prix",
+    "date": "1996-09-22",
+    "winners": [
+      "Jacques Villeneuve"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1984",
+      "round": 16,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1984-10-21",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1985",
+      "round": 2,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1985-04-21",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1986",
+      "round": 14,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1986-09-21",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "1987",
+      "round": 12,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1987-09-20",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1988",
+      "round": 13,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1988-09-25",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1989",
+      "round": 13,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1989-09-24",
+      "winners": [
+        "Gerhard Berger"
+      ]
+    },
+    {
+      "season": "1990",
+      "round": 13,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1990-09-23",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "1991",
+      "round": 13,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1991-09-22",
+      "winners": [
+        "Riccardo Patrese"
+      ]
+    },
+    {
+      "season": "1992",
+      "round": 14,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1992-09-27",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "1993",
+      "round": 14,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1993-09-26",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1994",
+      "round": 13,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1994-09-25",
+      "winners": [
+        "Damon Hill"
+      ]
+    },
+    {
+      "season": "1995",
+      "round": 13,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1995-09-24",
+      "winners": [
+        "David Coulthard"
+      ]
+    },
+    {
+      "season": "1996",
+      "round": 15,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1996-09-22",
+      "winners": [
+        "Jacques Villeneuve"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Circuito_do_Estoril",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:56Z",
+  "verified": true
+}

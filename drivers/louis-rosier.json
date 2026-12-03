@@ -1,0 +1,277 @@
+{
+  "driver_id": "rosier",
+  "slug": "louis-rosier",
+  "name": "Louis Rosier",
+  "nationality": "French",
+  "birth_date": "1905-11-05",
+  "birth_place": "Chapdes-Beaufort , Puy-de-Dôme , France",
+  "birth_info_wikipedia": "Louis Claude Rosier ( 1905-11-05 ) 5 November 1905 Chapdes-Beaufort , Puy-de-Dôme , France",
+  "death_date": "1956-10-29",
+  "death_place": "Neuilly-sur-Seine , Hauts-de-Seine , France",
+  "death_info_wikipedia": "29 October 1956 (1956-10-29) (aged 50) Neuilly-sur-Seine , Hauts-de-Seine , France",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "10",
+    "12",
+    "14",
+    "15",
+    "16",
+    "18",
+    "20",
+    "22",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "32",
+    "36",
+    "40",
+    "44",
+    "58",
+    "62",
+    "64",
+    "8",
+    "84",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 38,
+    "entries": 39,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 2,
+    "fastest_laps": 0,
+    "points": 18.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": null,
+    "entries": 38.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 2.0,
+    "fastest_laps": 0.0,
+    "points": 18.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q173078",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173078.json",
+    "retrieved_at": "2026-12-03T09:28:44Z",
+    "label_en": "Louis Rosier",
+    "birth_date": "1905-11-05",
+    "death_date": "1956-10-29",
+    "birth_place_qid": "Q528838",
+    "death_place_qid": "Q48958",
+    "nationality_qid": "Q142",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1950",
+      "constructor_id": "lago",
+      "constructor": "Talbot-Lago",
+      "round_range": "R1-R7",
+      "rounds": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "numbers": [
+        "10",
+        "14",
+        "15",
+        "16",
+        "20",
+        "26",
+        "58"
+      ],
+      "starts": 6,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 2,
+      "points": 13.0
+    },
+    {
+      "season": "1951",
+      "constructor_id": "lago",
+      "constructor": "Talbot-Lago",
+      "round_range": "R1-R8",
+      "rounds": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "numbers": [
+        "14",
+        "18",
+        "22",
+        "28",
+        "40",
+        "8",
+        "84"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1952",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R8",
+      "rounds": [
+        1,
+        3,
+        4,
+        8
+      ],
+      "numbers": [
+        "12",
+        "14",
+        "22",
+        "62"
+      ],
+      "starts": 4,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1953",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R3-R9",
+      "rounds": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "numbers": [
+        "10",
+        "20",
+        "32",
+        "44",
+        "64",
+        "9"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1954",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R6",
+      "rounds": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "numbers": [
+        "15",
+        "24",
+        "25",
+        "36"
+      ],
+      "starts": 4,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1954",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R8-R9",
+      "rounds": [
+        8,
+        9
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1955",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R2-R5",
+      "rounds": [
+        2,
+        4,
+        5
+      ],
+      "numbers": [
+        "14",
+        "28"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1956",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R2-R7",
+      "rounds": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "numbers": [
+        "15",
+        "24",
+        "27",
+        "36",
+        "8"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Louis_Rosier",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:28:42Z"
+}

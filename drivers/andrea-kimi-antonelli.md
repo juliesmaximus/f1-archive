@@ -59,3 +59,16 @@ Andrea Kimi Antonelli (born 25 August 2006 in Bologna, Italy) is an Italian raci
 
 Last verified: 2026-10-28
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 46 / 46
+- **World Titles**: 0 (None)
+- **Wins**: 10 | **Poles**: 8 | **Podiums**: 20 | **Fastest Laps**: 12
+- **Archive Summed Points**: 577.0
+- **Birth**: 2006-08-25 (Andrea Kimi Antonelli  25 August 2006  Bologna , Emilia-Romagna, Italy) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Andrea_Kimi_Antonelli
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q112073790.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

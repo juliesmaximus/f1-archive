@@ -41,3 +41,16 @@ Sir Lewis Carl Davidson Hamilton MBE HonFREng (born 7 January 1985 in Stevenage,
 
 Last verified: 2026-10-28
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 402 / 402
+- **World Titles**: 7 (2008, 2014, 2015, 2017, 2018, 2019, 2020)
+- **Wins**: 106 | **Poles**: 106 | **Podiums**: 209 | **Fastest Laps**: 70
+- **Archive Summed Points**: 5293.5
+- **Birth**: 1985-01-07 (Lewis Carl Davidson Hamilton  7 January 1985  Stevenage , Hertfordshire, England) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Lewis_Hamilton
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q9673.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

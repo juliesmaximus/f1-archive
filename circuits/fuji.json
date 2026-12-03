@@ -1,0 +1,114 @@
+{
+  "circuit_id": "fuji",
+  "slug": "fuji",
+  "name": "Fuji Speedway",
+  "location": {
+    "lat": "35.3717",
+    "long": "138.927",
+    "locality": "Oyama",
+    "country": "Japan"
+  },
+  "length_wikipedia": "4.563 km (2.835 mi)",
+  "turns_wikipedia": "16",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Original Circuit (1965–1974)",
+      "length": "5.999 km (3.728 mi)",
+      "turns": "15"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 35.3717,
+    "lon": 138.927
+  },
+  "coordinates_wikipedia": {
+    "lat": 35.37167,
+    "lon": 138.92667
+  },
+  "coordinates_wikidata": {
+    "lat": 35.371666666667,
+    "lon": 138.92666666667
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q171399",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171399.json",
+    "retrieved_at": "2026-12-03T08:39:03Z",
+    "label_en": "Fuji Speedway",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1963-12-19",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 35.371666666667,
+      "lon": 138.92666666667
+    },
+    "length": "4.359"
+  },
+  "races_hosted": 4,
+  "first_race": {
+    "season": "1976",
+    "round": 16,
+    "race_name": "Japanese Grand Prix",
+    "date": "1976-10-24",
+    "winners": [
+      "Mario Andretti"
+    ]
+  },
+  "last_race": {
+    "season": "2008",
+    "round": 16,
+    "race_name": "Japanese Grand Prix",
+    "date": "2008-10-12",
+    "winners": [
+      "Fernando Alonso"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1976",
+      "round": 16,
+      "race_name": "Japanese Grand Prix",
+      "date": "1976-10-24",
+      "winners": [
+        "Mario Andretti"
+      ]
+    },
+    {
+      "season": "1977",
+      "round": 17,
+      "race_name": "Japanese Grand Prix",
+      "date": "1977-10-23",
+      "winners": [
+        "James Hunt"
+      ]
+    },
+    {
+      "season": "2007",
+      "round": 15,
+      "race_name": "Japanese Grand Prix",
+      "date": "2007-09-30",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2008",
+      "round": 16,
+      "race_name": "Japanese Grand Prix",
+      "date": "2008-10-12",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Fuji_Speedway",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:59Z",
+  "verified": true
+}

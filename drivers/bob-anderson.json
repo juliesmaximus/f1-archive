@@ -1,0 +1,197 @@
+{
+  "driver_id": "anderson",
+  "slug": "bob-anderson",
+  "name": "Bob Anderson",
+  "nationality": "British",
+  "birth_date": "1931-05-19",
+  "birth_place": "Hendon , London, UK",
+  "birth_info_wikipedia": "( 1931-05-19 ) 19 May 1931 Hendon , London, UK",
+  "death_date": "1967-08-14",
+  "death_place": "Northampton , UK",
+  "death_info_wikipedia": "14 August 1967 (1967-08-14) (aged 36) Northampton , UK",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "21",
+    "22",
+    "30",
+    "32",
+    "34",
+    "36",
+    "40",
+    "48",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 25,
+    "entries": 25,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 1,
+    "fastest_laps": 0,
+    "points": 8.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 25.0,
+    "entries": 29.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 1.0,
+    "fastest_laps": 0.0,
+    "points": 8.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q173430",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173430.json",
+    "retrieved_at": "2026-12-03T08:51:56Z",
+    "label_en": "Bob Anderson",
+    "birth_date": "1931-05-19",
+    "death_date": "1967-08-14",
+    "birth_place_qid": "Q149787",
+    "death_place_qid": "Q192240",
+    "nationality_qid": "Q145",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1963",
+      "constructor_id": "lola",
+      "constructor": "Lola",
+      "round_range": "R5-R7",
+      "rounds": [
+        5,
+        7
+      ],
+      "numbers": [
+        "22",
+        "48"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1964",
+      "constructor_id": "brabham-climax",
+      "constructor": "Brabham-Climax",
+      "round_range": "R1-R8",
+      "rounds": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "numbers": [
+        "16",
+        "19",
+        "22",
+        "32",
+        "34"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 5.0
+    },
+    {
+      "season": "1965",
+      "constructor_id": "brabham-climax",
+      "constructor": "Brabham-Climax",
+      "round_range": "R1-R6",
+      "rounds": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "numbers": [
+        "14",
+        "18",
+        "30",
+        "36",
+        "9"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1966",
+      "constructor_id": "brabham-climax",
+      "constructor": "Brabham-Climax",
+      "round_range": "R1-R7",
+      "rounds": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "numbers": [
+        "15",
+        "19",
+        "21",
+        "34",
+        "36",
+        "40"
+      ],
+      "starts": 6,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "1967",
+      "constructor_id": "brabham-climax",
+      "constructor": "Brabham-Climax",
+      "round_range": "R1-R6",
+      "rounds": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "numbers": [
+        "14",
+        "17",
+        "19",
+        "21"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Bob_Anderson_(racing_driver)",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:51:54Z"
+}

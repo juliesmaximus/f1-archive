@@ -1,0 +1,178 @@
+{
+  "driver_id": "albers",
+  "slug": "christijan-albers",
+  "name": "Christijan Albers",
+  "nationality": "Dutch",
+  "birth_date": "1979-04-16",
+  "birth_place": "Eindhoven , North Brabant , Netherlands",
+  "birth_info_wikipedia": "( 1979-04-16 ) 16 April 1979 (age 47) Eindhoven , North Brabant , Netherlands",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": "ALB",
+  "numbers_used": [
+    "19",
+    "21"
+  ],
+  "archive_totals": {
+    "starts": 46,
+    "entries": 46,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 4.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 5.0,
+    "entries": 46.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 4.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q171414",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171414.json",
+    "retrieved_at": "2026-12-03T08:51:13Z",
+    "label_en": "Christijan Albers",
+    "birth_date": "1979-04-16",
+    "death_date": null,
+    "birth_place_qid": "Q9832",
+    "death_place_qid": null,
+    "nationality_qid": "Q29999",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 46,
+      "wikipedia_infobox": 5
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2005",
+      "constructor_id": "minardi",
+      "constructor": "Minardi",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "21"
+      ],
+      "starts": 19,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 4.0
+    },
+    {
+      "season": "2006",
+      "constructor_id": "mf1",
+      "constructor": "MF1",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "19"
+      ],
+      "starts": 14,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "2006",
+      "constructor_id": "spyker_mf1",
+      "constructor": "Spyker MF1",
+      "round_range": "R15-R18",
+      "rounds": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "numbers": [
+        "19"
+      ],
+      "starts": 4,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "2007",
+      "constructor_id": "spyker",
+      "constructor": "Spyker",
+      "round_range": "R1-R9",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "numbers": [
+        "21"
+      ],
+      "starts": 9,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Christijan_Albers",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:51:10Z"
+}

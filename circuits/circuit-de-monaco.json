@@ -1,0 +1,741 @@
+{
+  "circuit_id": "monaco",
+  "slug": "circuit-de-monaco",
+  "name": "Circuit de Monaco",
+  "location": {
+    "lat": "43.7347",
+    "long": "7.42056",
+    "locality": "Monte Carlo",
+    "country": "Monaco"
+  },
+  "length_wikipedia": "3.337 km (2.074 mi)",
+  "turns_wikipedia": "19",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2015–present) (Tabac slightly moved)",
+      "length": "3.337 km (2.074 mi)",
+      "turns": "19"
+    },
+    {
+      "layout_name": "Extended Formula E Circuit (2021) (changes in Nouvelle Chicane)",
+      "length": "3.318 km (2.062 mi)",
+      "turns": "19"
+    },
+    {
+      "layout_name": "Original Formula E Circuit (2015–2019)",
+      "length": "3.145 km (1.954 mi)",
+      "turns": "13"
+    },
+    {
+      "layout_name": "Original Circuit (1929–1954)",
+      "length": "3.180 km (1.976 mi)",
+      "turns": "14"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 43.7347,
+    "lon": 7.42056
+  },
+  "coordinates_wikipedia": {
+    "lat": 43.73472,
+    "lon": 7.42056
+  },
+  "coordinates_wikidata": {
+    "lat": 43.734722222222,
+    "lon": 7.4205555555556
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q171400",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171400.json",
+    "retrieved_at": "2026-12-03T08:40:10Z",
+    "label_en": "Circuit de Monaco",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 43.734722222222,
+      "lon": 7.4205555555556
+    },
+    "length": "3337"
+  },
+  "races_hosted": 72,
+  "first_race": {
+    "season": "1950",
+    "round": 2,
+    "race_name": "Monaco Grand Prix",
+    "date": "1950-05-21",
+    "winners": [
+      "Juan Fangio"
+    ]
+  },
+  "last_race": {
+    "season": "2026",
+    "round": 6,
+    "race_name": "Monaco Grand Prix",
+    "date": "2026-06-07",
+    "winners": [
+      "Andrea Kimi Antonelli"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1950",
+      "round": 2,
+      "race_name": "Monaco Grand Prix",
+      "date": "1950-05-21",
+      "winners": [
+        "Juan Fangio"
+      ]
+    },
+    {
+      "season": "1955",
+      "round": 2,
+      "race_name": "Monaco Grand Prix",
+      "date": "1955-05-22",
+      "winners": [
+        "Maurice Trintignant"
+      ]
+    },
+    {
+      "season": "1956",
+      "round": 2,
+      "race_name": "Monaco Grand Prix",
+      "date": "1956-05-13",
+      "winners": [
+        "Stirling Moss"
+      ]
+    },
+    {
+      "season": "1957",
+      "round": 2,
+      "race_name": "Monaco Grand Prix",
+      "date": "1957-05-19",
+      "winners": [
+        "Juan Fangio"
+      ]
+    },
+    {
+      "season": "1958",
+      "round": 2,
+      "race_name": "Monaco Grand Prix",
+      "date": "1958-05-18",
+      "winners": [
+        "Maurice Trintignant"
+      ]
+    },
+    {
+      "season": "1959",
+      "round": 1,
+      "race_name": "Monaco Grand Prix",
+      "date": "1959-05-10",
+      "winners": [
+        "Jack Brabham"
+      ]
+    },
+    {
+      "season": "1960",
+      "round": 2,
+      "race_name": "Monaco Grand Prix",
+      "date": "1960-05-29",
+      "winners": [
+        "Stirling Moss"
+      ]
+    },
+    {
+      "season": "1961",
+      "round": 1,
+      "race_name": "Monaco Grand Prix",
+      "date": "1961-05-14",
+      "winners": [
+        "Stirling Moss"
+      ]
+    },
+    {
+      "season": "1962",
+      "round": 2,
+      "race_name": "Monaco Grand Prix",
+      "date": "1962-06-03",
+      "winners": [
+        "Bruce McLaren"
+      ]
+    },
+    {
+      "season": "1963",
+      "round": 1,
+      "race_name": "Monaco Grand Prix",
+      "date": "1963-05-26",
+      "winners": [
+        "Graham Hill"
+      ]
+    },
+    {
+      "season": "1964",
+      "round": 1,
+      "race_name": "Monaco Grand Prix",
+      "date": "1964-05-10",
+      "winners": [
+        "Graham Hill"
+      ]
+    },
+    {
+      "season": "1965",
+      "round": 2,
+      "race_name": "Monaco Grand Prix",
+      "date": "1965-05-30",
+      "winners": [
+        "Graham Hill"
+      ]
+    },
+    {
+      "season": "1966",
+      "round": 1,
+      "race_name": "Monaco Grand Prix",
+      "date": "1966-05-22",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1967",
+      "round": 2,
+      "race_name": "Monaco Grand Prix",
+      "date": "1967-05-07",
+      "winners": [
+        "Denny Hulme"
+      ]
+    },
+    {
+      "season": "1968",
+      "round": 3,
+      "race_name": "Monaco Grand Prix",
+      "date": "1968-05-26",
+      "winners": [
+        "Graham Hill"
+      ]
+    },
+    {
+      "season": "1969",
+      "round": 3,
+      "race_name": "Monaco Grand Prix",
+      "date": "1969-05-18",
+      "winners": [
+        "Graham Hill"
+      ]
+    },
+    {
+      "season": "1970",
+      "round": 3,
+      "race_name": "Monaco Grand Prix",
+      "date": "1970-05-10",
+      "winners": [
+        "Jochen Rindt"
+      ]
+    },
+    {
+      "season": "1971",
+      "round": 3,
+      "race_name": "Monaco Grand Prix",
+      "date": "1971-05-23",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1972",
+      "round": 4,
+      "race_name": "Monaco Grand Prix",
+      "date": "1972-05-14",
+      "winners": [
+        "Jean-Pierre Beltoise"
+      ]
+    },
+    {
+      "season": "1973",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "1973-06-03",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1974",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "1974-05-26",
+      "winners": [
+        "Ronnie Peterson"
+      ]
+    },
+    {
+      "season": "1975",
+      "round": 5,
+      "race_name": "Monaco Grand Prix",
+      "date": "1975-05-11",
+      "winners": [
+        "Niki Lauda"
+      ]
+    },
+    {
+      "season": "1976",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "1976-05-30",
+      "winners": [
+        "Niki Lauda"
+      ]
+    },
+    {
+      "season": "1977",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "1977-05-22",
+      "winners": [
+        "Jody Scheckter"
+      ]
+    },
+    {
+      "season": "1978",
+      "round": 5,
+      "race_name": "Monaco Grand Prix",
+      "date": "1978-05-07",
+      "winners": [
+        "Patrick Depailler"
+      ]
+    },
+    {
+      "season": "1979",
+      "round": 7,
+      "race_name": "Monaco Grand Prix",
+      "date": "1979-05-27",
+      "winners": [
+        "Jody Scheckter"
+      ]
+    },
+    {
+      "season": "1980",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "1980-05-18",
+      "winners": [
+        "Carlos Reutemann"
+      ]
+    },
+    {
+      "season": "1981",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "1981-05-31",
+      "winners": [
+        "Gilles Villeneuve"
+      ]
+    },
+    {
+      "season": "1982",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "1982-05-23",
+      "winners": [
+        "Riccardo Patrese"
+      ]
+    },
+    {
+      "season": "1983",
+      "round": 5,
+      "race_name": "Monaco Grand Prix",
+      "date": "1983-05-15",
+      "winners": [
+        "Keke Rosberg"
+      ]
+    },
+    {
+      "season": "1984",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "1984-06-03",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1985",
+      "round": 4,
+      "race_name": "Monaco Grand Prix",
+      "date": "1985-05-19",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1986",
+      "round": 4,
+      "race_name": "Monaco Grand Prix",
+      "date": "1986-05-11",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1987",
+      "round": 4,
+      "race_name": "Monaco Grand Prix",
+      "date": "1987-05-31",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1988",
+      "round": 3,
+      "race_name": "Monaco Grand Prix",
+      "date": "1988-05-15",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1989",
+      "round": 3,
+      "race_name": "Monaco Grand Prix",
+      "date": "1989-05-07",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1990",
+      "round": 4,
+      "race_name": "Monaco Grand Prix",
+      "date": "1990-05-27",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1991",
+      "round": 4,
+      "race_name": "Monaco Grand Prix",
+      "date": "1991-05-12",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1992",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "1992-05-31",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1993",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "1993-05-23",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1994",
+      "round": 4,
+      "race_name": "Monaco Grand Prix",
+      "date": "1994-05-15",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1995",
+      "round": 5,
+      "race_name": "Monaco Grand Prix",
+      "date": "1995-05-28",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1996",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "1996-05-19",
+      "winners": [
+        "Olivier Panis"
+      ]
+    },
+    {
+      "season": "1997",
+      "round": 5,
+      "race_name": "Monaco Grand Prix",
+      "date": "1997-05-11",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1998",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "1998-05-24",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    },
+    {
+      "season": "1999",
+      "round": 4,
+      "race_name": "Monaco Grand Prix",
+      "date": "1999-05-16",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2000",
+      "round": 7,
+      "race_name": "Monaco Grand Prix",
+      "date": "2000-06-04",
+      "winners": [
+        "David Coulthard"
+      ]
+    },
+    {
+      "season": "2001",
+      "round": 7,
+      "race_name": "Monaco Grand Prix",
+      "date": "2001-05-27",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2002",
+      "round": 7,
+      "race_name": "Monaco Grand Prix",
+      "date": "2002-05-26",
+      "winners": [
+        "David Coulthard"
+      ]
+    },
+    {
+      "season": "2003",
+      "round": 7,
+      "race_name": "Monaco Grand Prix",
+      "date": "2003-06-01",
+      "winners": [
+        "Juan Pablo Montoya"
+      ]
+    },
+    {
+      "season": "2004",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2004-05-23",
+      "winners": [
+        "Jarno Trulli"
+      ]
+    },
+    {
+      "season": "2005",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2005-05-22",
+      "winners": [
+        "Kimi Räikkönen"
+      ]
+    },
+    {
+      "season": "2006",
+      "round": 7,
+      "race_name": "Monaco Grand Prix",
+      "date": "2006-05-28",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2007",
+      "round": 5,
+      "race_name": "Monaco Grand Prix",
+      "date": "2007-05-27",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2008",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2008-05-25",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2009",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2009-05-24",
+      "winners": [
+        "Jenson Button"
+      ]
+    },
+    {
+      "season": "2010",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2010-05-16",
+      "winners": [
+        "Mark Webber"
+      ]
+    },
+    {
+      "season": "2011",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2011-05-29",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2012",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2012-05-27",
+      "winners": [
+        "Mark Webber"
+      ]
+    },
+    {
+      "season": "2013",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2013-05-26",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2014",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2014-05-25",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2015",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2015-05-24",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2016",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2016-05-29",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2017",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2017-05-28",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2018",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2018-05-27",
+      "winners": [
+        "Daniel Ricciardo"
+      ]
+    },
+    {
+      "season": "2019",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2019-05-26",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2021",
+      "round": 5,
+      "race_name": "Monaco Grand Prix",
+      "date": "2021-05-23",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2022",
+      "round": 7,
+      "race_name": "Monaco Grand Prix",
+      "date": "2022-05-29",
+      "winners": [
+        "Sergio Pérez"
+      ]
+    },
+    {
+      "season": "2023",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2023-05-28",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 8,
+      "race_name": "Monaco Grand Prix",
+      "date": "2024-05-26",
+      "winners": [
+        "Charles Leclerc"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 8,
+      "race_name": "Monaco Grand Prix",
+      "date": "2025-05-25",
+      "winners": [
+        "Lando Norris"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 6,
+      "race_name": "Monaco Grand Prix",
+      "date": "2026-06-07",
+      "winners": [
+        "Andrea Kimi Antonelli"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Circuit_de_Monaco",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:07Z",
+  "verified": true
+}

@@ -43,3 +43,16 @@ Norris secured the 2025 title in a thrilling season-long duel with Max Verstappe
 
 Last verified: 2026-10-28
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 172 / 174
+- **World Titles**: 1 (2025)
+- **Wins**: 14 | **Poles**: 20 | **Podiums**: 51 | **Fastest Laps**: 20
+- **Archive Summed Points**: 1704.0
+- **Birth**: 1999-11-13 (Bristol , England) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Lando_Norris
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q22007193.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

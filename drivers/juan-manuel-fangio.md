@@ -45,3 +45,17 @@ Juan Manuel Fangio (24 June 1911 – 17 July 1995), nicknamed *El Maestro* ("The
 - Jolpica-F1 API Driver Endpoint: https://api.jolpi.ca/ergast/f1/drivers/fangio.json
 
 Last verified: 2026-10-29
+
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 51 / 58
+- **World Titles**: 5 (1951, 1954, 1955, 1956, 1957)
+- **Wins**: 24 | **Poles**: 36 | **Podiums**: 35 | **Fastest Laps**: 27
+- **Archive Summed Points**: 277.14
+- **Birth**: 1911-06-24 (Balcarce, Buenos Aires , Argentina) | **Death**: 1995-07-17
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Juan_Manuel_Fangio
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q2069.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

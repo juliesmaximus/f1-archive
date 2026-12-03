@@ -1,0 +1,112 @@
+{
+  "circuit_id": "riverside",
+  "slug": "riverside",
+  "name": "Riverside International Raceway",
+  "location": {
+    "lat": "33.937",
+    "long": "-117.273",
+    "locality": "California",
+    "country": "USA"
+  },
+  "length_wikipedia": "3.300 mi (5.311 km)",
+  "turns_wikipedia": "9",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Long Grand Prix Road Course (1969–1989)",
+      "surface": "Asphalt",
+      "length": "3.300 mi (5.311 km)",
+      "turns": "9"
+    },
+    {
+      "layout_name": "NASCAR Course (1969–1989)",
+      "surface": "Asphalt",
+      "length": "2.620 mi (4.216 km)",
+      "turns": "9"
+    },
+    {
+      "layout_name": "Sports Car Short Course (1969–1989)",
+      "surface": "Asphalt",
+      "length": "2.547 mi (4.099 km)",
+      "turns": "9"
+    },
+    {
+      "layout_name": "Original Grand Prix Road Course (1957–1968)",
+      "surface": "Asphalt",
+      "length": "3.250 mi (5.230 km)",
+      "turns": "9"
+    },
+    {
+      "layout_name": "Sports Car Short Course (1957–1968)",
+      "surface": "Asphalt",
+      "length": "2.595 mi (4.176 km)",
+      "turns": "9"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 33.937,
+    "lon": -117.273
+  },
+  "coordinates_wikipedia": {
+    "lat": 33.933389,
+    "lon": -117.272278
+  },
+  "coordinates_wikidata": {
+    "lat": 33.937,
+    "lon": -117.27255555556
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172871",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172871.json",
+    "retrieved_at": "2026-12-03T08:40:59Z",
+    "label_en": "Riverside International Raceway",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1957-09-22",
+    "dissolved": "1989-07-02",
+    "coordinates": {
+      "lat": 33.937,
+      "lon": -117.27255555556
+    },
+    "length": "5271"
+  },
+  "races_hosted": 1,
+  "first_race": {
+    "season": "1960",
+    "round": 10,
+    "race_name": "United States Grand Prix",
+    "date": "1960-11-20",
+    "winners": [
+      "Stirling Moss"
+    ]
+  },
+  "last_race": {
+    "season": "1960",
+    "round": 10,
+    "race_name": "United States Grand Prix",
+    "date": "1960-11-20",
+    "winners": [
+      "Stirling Moss"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1960",
+      "round": 10,
+      "race_name": "United States Grand Prix",
+      "date": "1960-11-20",
+      "winners": [
+        "Stirling Moss"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Riverside_International_Raceway",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:55Z",
+  "verified": true
+}

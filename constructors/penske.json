@@ -1,0 +1,784 @@
+{
+  "constructor_id": "penske",
+  "slug": "penske",
+  "name": "Penske",
+  "names_by_era": [
+    "Penske"
+  ],
+  "former_names_wikipedia": null,
+  "next_names_wikipedia": null,
+  "nationality": "American",
+  "base_wikipedia": "Mooresville, North Carolina",
+  "founders_wikipedia": null,
+  "chassis_wikipedia": null,
+  "engine_wikipedia": null,
+  "year_specs_wikipedia": {
+    "1968": {
+      "chassis": [
+        "Eagle 68"
+      ],
+      "engines": [
+        "Offy 159 tc"
+      ],
+      "entrants": []
+    },
+    "1969": {
+      "chassis": [
+        "Lola T152 4WD"
+      ],
+      "engines": [
+        "Offy 159 tc"
+      ],
+      "entrants": []
+    },
+    "1970": {
+      "chassis": [
+        "Lola T154"
+      ],
+      "engines": [
+        "Chevy V8",
+        "Ford DOHC tc"
+      ],
+      "entrants": []
+    },
+    "1971": {
+      "chassis": [
+        "Lola T153",
+        "McLaren M16A"
+      ],
+      "engines": [
+        "Ford DOHC tc",
+        "Offenhauser L4t 159 ci",
+        "Offy 159 tc"
+      ],
+      "entrants": []
+    },
+    "1972": {
+      "chassis": [
+        "McLaren M16A",
+        "McLaren M16A/B",
+        "McLaren M16B"
+      ],
+      "engines": [
+        "Offenhauser",
+        "Offenhauser L4t 159 ci",
+        "Offy 159 tc"
+      ],
+      "entrants": []
+    },
+    "1973": {
+      "chassis": [
+        "Eagle 72",
+        "McLaren M16B",
+        "McLaren M16C"
+      ],
+      "engines": [
+        "Offenhauser L4t 159 ci",
+        "Offy 159 tc",
+        "Offy Drake tc"
+      ],
+      "entrants": []
+    },
+    "1974": {
+      "chassis": [
+        "Eagle 72",
+        "McLaren M16C"
+      ],
+      "engines": [
+        "Offy 159 tc",
+        "Offy Drake tc"
+      ],
+      "entrants": []
+    },
+    "1975": {
+      "chassis": [
+        "McLaren M16C",
+        "McLaren M16C/D"
+      ],
+      "engines": [
+        "Offenhauser L4t 159 ci",
+        "Offy Drake tc"
+      ],
+      "entrants": []
+    },
+    "1976": {
+      "chassis": [
+        "McLaren M16C/D"
+      ],
+      "engines": [
+        "Offy Drake tc"
+      ],
+      "entrants": []
+    },
+    "1977": {
+      "chassis": [
+        "McLaren M24",
+        "McLaren M24 Penske PC-5",
+        "Penske PC5/77"
+      ],
+      "engines": [
+        "Cosworth",
+        "Cosworth DFX",
+        "Cosworth DFX V8t"
+      ],
+      "entrants": []
+    },
+    "1978": {
+      "chassis": [
+        "Penske PC-6",
+        "Penske PC-6/78"
+      ],
+      "engines": [
+        "Cosworth",
+        "Cosworth DFX",
+        "Cosworth DFX V8t"
+      ],
+      "entrants": []
+    },
+    "1979": {
+      "chassis": [
+        "Penske PC-6",
+        "Penske PC-6/7",
+        "Penske PC-7",
+        "Penske PC-7 Penske PC-6"
+      ],
+      "engines": [
+        "Cosworth",
+        "Cosworth DFX",
+        "Cosworth DFX V8t"
+      ],
+      "entrants": []
+    },
+    "1980": {
+      "chassis": [
+        "Penske PC-7",
+        "Penske PC-7/9",
+        "Penske PC-9"
+      ],
+      "engines": [
+        "Cosworth DFX",
+        "Cosworth DFX V8t"
+      ],
+      "entrants": []
+    },
+    "1981": {
+      "chassis": [
+        "Penske PC-9B"
+      ],
+      "engines": [
+        "Cosworth",
+        "Cosworth DFX",
+        "Cosworth DFX V8t"
+      ],
+      "entrants": []
+    },
+    "1982": {
+      "chassis": [
+        "Penske PC-10"
+      ],
+      "engines": [
+        "Cosworth",
+        "Cosworth DFX",
+        "Cosworth DFX V8t"
+      ],
+      "entrants": []
+    },
+    "1983": {
+      "chassis": [
+        "Penske PC-10B",
+        "Penske PC-11",
+        "Penske PC-11/10B"
+      ],
+      "engines": [
+        "Cosworth",
+        "Cosworth DFX",
+        "Cosworth DFX V8t"
+      ],
+      "entrants": []
+    },
+    "1984": {
+      "chassis": [
+        "March 84C",
+        "Penske PC-12 March 84C"
+      ],
+      "engines": [
+        "Cosworth",
+        "Cosworth DFX",
+        "Cosworth DFX V8t"
+      ],
+      "entrants": []
+    },
+    "1985": {
+      "chassis": [
+        "March 85C"
+      ],
+      "engines": [
+        "Cosworth",
+        "Cosworth DFX",
+        "Cosworth DFX V8t"
+      ],
+      "entrants": []
+    },
+    "1986": {
+      "chassis": [
+        "March 86C",
+        "Penske PC-15"
+      ],
+      "engines": [
+        "Chevrolet 265A",
+        "Chevrolet 265A Cosworth DFX",
+        "Cosworth DFX V8t"
+      ],
+      "entrants": []
+    },
+    "1987": {
+      "chassis": [
+        "March 86C",
+        "Penske PC-16"
+      ],
+      "engines": [
+        "Chevrolet 265A",
+        "Chevrolet 265A V8t",
+        "Cosworth",
+        "Cosworth DFX",
+        "Cosworth DFX V8t"
+      ],
+      "entrants": []
+    },
+    "1988": {
+      "chassis": [
+        "Penske PC-17"
+      ],
+      "engines": [
+        "Chevrolet 265A",
+        "Chevrolet 265A V8t",
+        "Chevrolet A"
+      ],
+      "entrants": []
+    },
+    "1989": {
+      "chassis": [
+        "Penske PC-18"
+      ],
+      "engines": [
+        "Chevrolet 265A",
+        "Chevrolet 265A V8t"
+      ],
+      "entrants": []
+    },
+    "1990": {
+      "chassis": [
+        "Penske PC-19"
+      ],
+      "engines": [
+        "Chevrolet 265A",
+        "Chevrolet 265A V8t"
+      ],
+      "entrants": []
+    },
+    "1991": {
+      "chassis": [
+        "Penske PC-19",
+        "Penske PC-20"
+      ],
+      "engines": [
+        "Chevrolet 265A",
+        "Chevrolet 265A V8t",
+        "Chevrolet A"
+      ],
+      "entrants": []
+    },
+    "1992": {
+      "chassis": [
+        "Penske PC-20",
+        "Penske PC-21"
+      ],
+      "engines": [
+        "Chevrolet 265A",
+        "Chevrolet 265B",
+        "Chevrolet 265B V8t"
+      ],
+      "entrants": []
+    },
+    "1993": {
+      "chassis": [
+        "Penske PC-22"
+      ],
+      "engines": [
+        "Chevrolet 265C",
+        "Chevrolet 265C V8t",
+        "Chevrolet C"
+      ],
+      "entrants": []
+    },
+    "1994": {
+      "chassis": [
+        "Penske PC-23"
+      ],
+      "engines": [
+        "Ilmor 265D",
+        "Ilmor 265D V8t",
+        "Ilmor, Mercedes-Benz",
+        "Mercedes-Benz 500I",
+        "Mercedes-Benz 500I V8t"
+      ],
+      "entrants": []
+    },
+    "1995": {
+      "chassis": [
+        "Lola T95/00",
+        "Penske PC-23",
+        "Penske PC-24",
+        "Reynard 94i"
+      ],
+      "engines": [
+        "Mercedes-Benz IC108B",
+        "Mercedes-Benz IC108B V8t"
+      ],
+      "entrants": []
+    },
+    "1996": {
+      "chassis": [
+        "Penske PC-25"
+      ],
+      "engines": [
+        "Mercedes-Benz IC108C"
+      ],
+      "entrants": []
+    },
+    "1997": {
+      "chassis": [
+        "Penske PC-26"
+      ],
+      "engines": [
+        "Mercedes-Benz IC108D",
+        "Mercedes-Benz IC108D V8t"
+      ],
+      "entrants": []
+    },
+    "1998": {
+      "chassis": [
+        "Penske PC-27"
+      ],
+      "engines": [
+        "Mercedes-Benz IC108E"
+      ],
+      "entrants": []
+    },
+    "1999": {
+      "chassis": [
+        "Lola B99/00",
+        "Penske PC-27B"
+      ],
+      "engines": [
+        "Mercedes-Benz IC108E"
+      ],
+      "entrants": []
+    },
+    "2000": {
+      "chassis": [
+        "Reynard 2KI",
+        "Reynard 2Ki"
+      ],
+      "engines": [
+        "Honda HR-0",
+        "Honda HR-0 V8t"
+      ],
+      "entrants": []
+    },
+    "2001": {
+      "chassis": [
+        "Dallara IR-01",
+        "Reynard 01i"
+      ],
+      "engines": [
+        "Honda HR-1",
+        "Honda HR-1 V8t",
+        "Oldsmobile Aurora V8"
+      ],
+      "entrants": []
+    },
+    "2002": {
+      "chassis": [
+        "Dallara IR-02"
+      ],
+      "engines": [
+        "Chevrolet Indy V8"
+      ],
+      "entrants": []
+    },
+    "2003": {
+      "chassis": [
+        "Dallara IR-03",
+        "Dallara IR-03 G-Force GF09",
+        "G-Force GF09"
+      ],
+      "engines": [
+        "Toyota Indy V8"
+      ],
+      "entrants": []
+    },
+    "2004": {
+      "chassis": [
+        "Dallara IR-04"
+      ],
+      "engines": [
+        "Toyota Indy V8"
+      ],
+      "entrants": []
+    },
+    "2005": {
+      "chassis": [
+        "Dallara IR-05"
+      ],
+      "engines": [
+        "Toyota Indy V8"
+      ],
+      "entrants": []
+    },
+    "2006": {
+      "chassis": [
+        "Dallara IR-05"
+      ],
+      "engines": [
+        "Honda HI6R",
+        "Honda HI6R V8"
+      ],
+      "entrants": []
+    },
+    "2007": {
+      "chassis": [
+        "Dallara IR-05"
+      ],
+      "engines": [
+        "Honda HI7R V8"
+      ],
+      "entrants": []
+    },
+    "2008": {
+      "chassis": [
+        "Dallara IR-05",
+        "Dodge Charger"
+      ],
+      "engines": [
+        "Honda HI8R V8"
+      ],
+      "entrants": []
+    },
+    "2009": {
+      "chassis": [
+        "Dallara IR-05"
+      ],
+      "engines": [
+        "Honda HI9R",
+        "Honda HI9R V8"
+      ],
+      "entrants": []
+    },
+    "2010": {
+      "chassis": [
+        "Dallara IR-05",
+        "Dodge Charger/Challenger"
+      ],
+      "engines": [
+        "Honda HI10R V8"
+      ],
+      "entrants": []
+    },
+    "2011": {
+      "chassis": [
+        "Dallara IR-05"
+      ],
+      "engines": [
+        "Honda HI11R V8"
+      ],
+      "entrants": []
+    },
+    "2012": {
+      "chassis": [
+        "Dallara DW12",
+        "Dodge Charger"
+      ],
+      "engines": [
+        "Chevrolet IndyCar V6t"
+      ],
+      "entrants": []
+    },
+    "2013": {
+      "chassis": [
+        "Dallara DW12"
+      ],
+      "engines": [
+        "Chevrolet IndyCar V6t"
+      ],
+      "entrants": []
+    },
+    "2014": {
+      "chassis": [
+        "Dallara DW12"
+      ],
+      "engines": [
+        "Chevrolet IndyCar V6t"
+      ],
+      "entrants": []
+    },
+    "2015": {
+      "chassis": [
+        "Dallara DW12",
+        "Ford Fusion"
+      ],
+      "engines": [
+        "Chevrolet IndyCar V6t"
+      ],
+      "entrants": []
+    },
+    "2016": {
+      "chassis": [
+        "Dallara DW12"
+      ],
+      "engines": [
+        "Chevrolet IndyCar V6t"
+      ],
+      "entrants": []
+    },
+    "2017": {
+      "chassis": [
+        "Dallara DW12"
+      ],
+      "engines": [
+        "Chevrolet IndyCar V6t"
+      ],
+      "entrants": []
+    },
+    "2018": {
+      "chassis": [
+        "Acura ARX-05",
+        "Dallara DW12",
+        "Ford Falcon",
+        "Ford Fusion"
+      ],
+      "engines": [
+        "Acura AR35TT 3.5 L Turbo V6",
+        "Chevrolet IndyCar V6t"
+      ],
+      "entrants": []
+    },
+    "2019": {
+      "chassis": [
+        "Acura ARX-05",
+        "Dallara DW12",
+        "Ford Mustang"
+      ],
+      "engines": [
+        "Acura AR35TT 3.5 L Turbo V6",
+        "Chevrolet IndyCar V6t"
+      ],
+      "entrants": []
+    },
+    "2020": {
+      "chassis": [
+        "Acura ARX-05",
+        "Dallara DW12",
+        "Ford Mustang"
+      ],
+      "engines": [
+        "Acura AR35TT 3.5 L Turbo V6",
+        "Chevrolet IndyCar V6t"
+      ],
+      "entrants": []
+    },
+    "2021": {
+      "chassis": [
+        "Dallara DW12"
+      ],
+      "engines": [
+        "Chevrolet IndyCar V6t"
+      ],
+      "entrants": []
+    },
+    "2022": {
+      "chassis": [
+        "Dallara DW12",
+        "Ford Mustang"
+      ],
+      "engines": [
+        "Chevrolet IndyCar V6t"
+      ],
+      "entrants": []
+    },
+    "2023": {
+      "chassis": [
+        "Dallara DW12",
+        "Ford Mustang",
+        "Porsche 963"
+      ],
+      "engines": [
+        "Chevrolet IndyCar V6t",
+        "Porsche 9RD 4.6 L Turbo V8"
+      ],
+      "entrants": []
+    },
+    "2024": {
+      "chassis": [
+        "Dallara DW12",
+        "Ford Mustang",
+        "Porsche 963"
+      ],
+      "engines": [
+        "Chevrolet IndyCar V6t",
+        "Porsche 9RD 4.6 L Turbo V8"
+      ],
+      "entrants": []
+    },
+    "2025": {
+      "chassis": [
+        "Dallara DW12",
+        "Porsche 963"
+      ],
+      "engines": [
+        "Chevrolet IndyCar V6t",
+        "Porsche 9RD 4.6 L Turbo V8"
+      ],
+      "entrants": []
+    },
+    "2026": {
+      "chassis": [
+        "Dallara DW12",
+        "Porsche 963"
+      ],
+      "engines": [
+        "Chevrolet IndyCar V6t",
+        "Porsche 9RD 4.6 L Turbo V8"
+      ],
+      "entrants": []
+    }
+  },
+  "archive_totals": {
+    "starts": 44,
+    "wins": 1,
+    "poles": 0,
+    "podiums": 3,
+    "fastest_laps": 0,
+    "constructors_titles": 0,
+    "title_seasons": []
+  },
+  "seasons": [
+    {
+      "season": "1974",
+      "rounds": [
+        14,
+        15
+      ],
+      "drivers": [
+        "Mark Donohue"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1975",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        14
+      ],
+      "drivers": [
+        "John Watson",
+        "Mark Donohue"
+      ],
+      "starts": 10,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    },
+    {
+      "season": "1976",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "drivers": [
+        "Boy Hayje",
+        "John Watson"
+      ],
+      "starts": 17,
+      "wins": 1,
+      "poles": 0,
+      "podiums": 3,
+      "points": 20.0
+    },
+    {
+      "season": "1977",
+      "rounds": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "drivers": [
+        "Danny Ongais",
+        "Hans Binder",
+        "Hans Heyer",
+        "Jean-Pierre Jarier"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    }
+  ],
+  "wikidata": {
+    "qid": "Q174144",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q174144.json",
+    "retrieved_at": "2026-12-03T08:47:51Z",
+    "label_en": "Team Penske",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1968-00-00",
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Team_Penske",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:47:47Z",
+  "verified": true
+}

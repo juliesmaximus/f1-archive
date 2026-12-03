@@ -1,0 +1,166 @@
+{
+  "circuit_id": "lemans",
+  "slug": "lemans",
+  "name": "Le Mans",
+  "location": {
+    "lat": "47.95",
+    "long": "0.224231",
+    "locality": "Le Mans",
+    "country": "France"
+  },
+  "length_wikipedia": "13.626 km (8.467 mi)",
+  "turns_wikipedia": "38",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Circuit des 24 Heures du Mans (2018–present)",
+      "surface": "Tarmac",
+      "length": "13.626 km (8.467 mi)",
+      "turns": "38"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (2007–2017)",
+      "surface": "Tarmac",
+      "length": "13.629 km (8.469 mi)",
+      "turns": "38"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (2002–2006)",
+      "surface": "Tarmac",
+      "length": "13.650 km (8.482 mi)",
+      "turns": "38"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (1997–2001)",
+      "surface": "Tarmac",
+      "length": "13.605 km (8.454 mi)",
+      "turns": "36"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (1990–1996)",
+      "surface": "Tarmac",
+      "length": "13.600 km (8.451 mi)",
+      "turns": "36"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (1987–1989)",
+      "surface": "Tarmac",
+      "length": "13.535 km (8.410 mi)",
+      "turns": "30"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (1986)",
+      "surface": "Tarmac",
+      "length": "13.528 km (8.406 mi)",
+      "turns": "28"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (1979–1985)",
+      "surface": "Tarmac",
+      "length": "13.626 km (8.467 mi)",
+      "turns": "27"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (1972–1978)",
+      "surface": "Tarmac",
+      "length": "13.640 km (8.476 mi)",
+      "turns": "26"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (1968–1971)",
+      "surface": "Tarmac",
+      "length": "13.469 km (8.369 mi)",
+      "turns": "19"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (1956–1967)",
+      "surface": "Tarmac",
+      "length": "13.461 km (8.364 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (1932–1955)",
+      "surface": "Tarmac",
+      "length": "13.492 km (8.384 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (1929–1931)",
+      "surface": "Tarmac",
+      "length": "16.340 km (10.153 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Circuit de la Sarthe (1923–1928)",
+      "surface": "Tarmac",
+      "length": "17.262 km (10.726 mi)",
+      "turns": "16"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 47.95,
+    "lon": 0.224231
+  },
+  "coordinates_wikipedia": {
+    "lat": 47.933,
+    "lon": 0.233
+  },
+  "coordinates_wikidata": {
+    "lat": 47.949861111111,
+    "lon": 0.20753055555556
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q174090",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q174090.json",
+    "retrieved_at": "2026-12-03T08:39:49Z",
+    "label_en": "Circuit de la Sarthe",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1923-01-01",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 47.949861111111,
+      "lon": 0.20753055555556
+    },
+    "length": null
+  },
+  "races_hosted": 1,
+  "first_race": {
+    "season": "1967",
+    "round": 5,
+    "race_name": "French Grand Prix",
+    "date": "1967-07-02",
+    "winners": [
+      "Jack Brabham"
+    ]
+  },
+  "last_race": {
+    "season": "1967",
+    "round": 5,
+    "race_name": "French Grand Prix",
+    "date": "1967-07-02",
+    "winners": [
+      "Jack Brabham"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1967",
+      "round": 5,
+      "race_name": "French Grand Prix",
+      "date": "1967-07-02",
+      "winners": [
+        "Jack Brabham"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Circuit_de_la_Sarthe#Bugatti_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:44Z",
+  "verified": true
+}

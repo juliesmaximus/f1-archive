@@ -1,0 +1,120 @@
+{
+  "driver_id": "sutton",
+  "slug": "len-sutton",
+  "name": "Len Sutton",
+  "nationality": "American",
+  "birth_date": "1925-08-09",
+  "birth_place": "Aims, Oregon, U.S.",
+  "birth_info_wikipedia": "Lenard Dale Sutton ( 1925-08-09 ) August 9, 1925 Aims, Oregon, U.S.",
+  "death_date": "2006-12-04",
+  "death_place": "Portland, Oregon , U.S.",
+  "death_info_wikipedia": "December 4, 2006 (2006-12-04) (aged 81) Portland, Oregon , U.S.",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "68",
+    "8",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 3,
+    "entries": 3,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 3.0,
+    "entries": 4.0,
+    "wins": 3.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q173674",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173674.json",
+    "retrieved_at": "2026-12-03T09:32:48Z",
+    "label_en": "Len Sutton",
+    "birth_date": "1925-08-09",
+    "death_date": "2006-12-04",
+    "birth_place_qid": "Q824",
+    "death_place_qid": "Q6106",
+    "nationality_qid": "Q30",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1958",
+      "constructor_id": "kurtis_kraft",
+      "constructor": "Kurtis Kraft",
+      "round_range": "R4",
+      "rounds": [
+        4
+      ],
+      "numbers": [
+        "68"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1959",
+      "constructor_id": "lesovsky",
+      "constructor": "Lesovsky",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "8"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1960",
+      "constructor_id": "watson",
+      "constructor": "Watson",
+      "round_range": "R3",
+      "rounds": [
+        3
+      ],
+      "numbers": [
+        "9"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Len_Sutton",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:32:39Z"
+}

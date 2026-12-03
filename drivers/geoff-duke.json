@@ -1,0 +1,89 @@
+{
+  "driver_id": "duke",
+  "slug": "geoff-duke",
+  "name": "Geoff Duke",
+  "nationality": "British",
+  "birth_date": "1923-03-29",
+  "birth_place": "St. Helens , Lancashire , England",
+  "birth_info_wikipedia": "( 1923-03-29 ) 29 March 1923 St. Helens , Lancashire , England",
+  "death_date": "2015-05-01",
+  "death_place": "Isle of Man",
+  "death_info_wikipedia": "1 May 2015 (2015-05-01) (aged 92) Isle of Man",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "35"
+  ],
+  "archive_totals": {
+    "starts": 0,
+    "entries": 1,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 89.0,
+    "entries": null,
+    "wins": null,
+    "poles": null,
+    "podiums": null,
+    "fastest_laps": null,
+    "points": null,
+    "titles": 350.0
+  },
+  "wikidata": {
+    "qid": "Q339600",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q339600.json",
+    "retrieved_at": "2026-12-03T09:03:32Z",
+    "label_en": "Geoff Duke",
+    "birth_date": "1923-03-29",
+    "death_date": "2015-05-01",
+    "birth_place_qid": "Q153647",
+    "death_place_qid": "Q9676",
+    "nationality_qid": "Q145",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 0,
+      "wikipedia_infobox": 89
+    },
+    {
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 350
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1961",
+      "constructor_id": "cooper-climax",
+      "constructor": "Cooper-Climax",
+      "round_range": "R6",
+      "rounds": [
+        6
+      ],
+      "numbers": [
+        "35"
+      ],
+      "starts": 0,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Geoff_Duke",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:03:30Z"
+}

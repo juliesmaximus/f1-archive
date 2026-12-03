@@ -1,0 +1,99 @@
+{
+  "driver_id": "aitken",
+  "slug": "jack-aitken",
+  "name": "Jack Aitken",
+  "nationality": "British",
+  "birth_date": "1995-09-23",
+  "birth_place": "London , England",
+  "birth_info_wikipedia": "Jack Anthony Han-Aitken ( 1995-09-23 ) 23 September 1995 (age 31) London , England",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": "89",
+  "code": "AIT",
+  "numbers_used": [
+    "89"
+  ],
+  "archive_totals": {
+    "starts": 1,
+    "entries": 1,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 1.0,
+    "entries": 1.0,
+    "wins": 5.0,
+    "poles": 0.0,
+    "podiums": 14.0,
+    "fastest_laps": 6.0,
+    "points": 0.0,
+    "titles": 1.0
+  },
+  "wikidata": {
+    "qid": "Q15292751",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q15292751.json",
+    "retrieved_at": "2026-12-03T08:51:06Z",
+    "label_en": "Jack Aitken",
+    "birth_date": "1995-09-23",
+    "death_date": null,
+    "birth_place_qid": "Q84",
+    "death_place_qid": null,
+    "nationality_qid": "Q145",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 5
+    },
+    {
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 14
+    },
+    {
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 6
+    },
+    {
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2020",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R16",
+      "rounds": [
+        16
+      ],
+      "numbers": [
+        "89"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Jack_Aitken",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:51:03Z"
+}

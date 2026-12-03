@@ -73,3 +73,16 @@ Tragically, on 7 April 1968, during a minor Formula Two race at the Hockenheimri
 
 *Last verified: 2026-10-29*
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 72 / 73
+- **World Titles**: 2 (1963, 1965)
+- **Wins**: 25 | **Poles**: 34 | **Podiums**: 32 | **Fastest Laps**: 29
+- **Archive Summed Points**: 274.0
+- **Birth**: 1936-03-04 (James Clark  4 March 1936 Kilmany , Fife, Scotland) | **Death**: 1968-04-07
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jim_Clark
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q3137.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

@@ -43,3 +43,16 @@ Sir Jackie Stewart is widely regarded as one of the greatest, most influential f
 - Jolpica-F1 Driver Database: `https://api.jolpi.ca/ergast/f1/drivers/stewart/`
 - Stewart, Jackie. *Winning Is Not Enough: The Autobiography*. Headline, 2007.
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 99 / 100
+- **World Titles**: 3 (1969, 1971, 1973)
+- **Wins**: 27 | **Poles**: 17 | **Podiums**: 43 | **Fastest Laps**: 15
+- **Archive Summed Points**: 360.0
+- **Birth**: 1939-06-11 (John Young Stewart  11 June 1939  Milton, West Dunbartonshire , Scotland) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jackie_Stewart
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q3188.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

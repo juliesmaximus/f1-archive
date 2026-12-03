@@ -1,0 +1,457 @@
+{
+  "circuit_id": "hungaroring",
+  "slug": "hungaroring",
+  "name": "Hungaroring",
+  "location": {
+    "lat": "47.5789",
+    "long": "19.2486",
+    "locality": "Budapest",
+    "country": "Hungary"
+  },
+  "length_wikipedia": "4.381 km (2.722 mi)",
+  "turns_wikipedia": "14",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2003–present)",
+      "length": "4.381 km (2.722 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Modified Grand Prix Circuit (1989–2002)",
+      "length": "3.975 km (2.470 mi)",
+      "turns": "13"
+    },
+    {
+      "layout_name": "Original Grand Prix Circuit (1986–1988)",
+      "length": "4.014 km (2.494 mi)",
+      "turns": "16"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 47.5789,
+    "lon": 19.2486
+  },
+  "coordinates_wikipedia": {
+    "lat": 47.58222,
+    "lon": 19.25111
+  },
+  "coordinates_wikidata": {
+    "lat": 47.582222222222,
+    "lon": 19.251111111111
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q171356",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171356.json",
+    "retrieved_at": "2026-12-03T08:39:15Z",
+    "label_en": "Hungaroring",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1985-00-00",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 47.582222222222,
+      "lon": 19.251111111111
+    },
+    "length": "4381"
+  },
+  "races_hosted": 41,
+  "first_race": {
+    "season": "1986",
+    "round": 11,
+    "race_name": "Hungarian Grand Prix",
+    "date": "1986-08-10",
+    "winners": [
+      "Nelson Piquet"
+    ]
+  },
+  "last_race": {
+    "season": "2026",
+    "round": 11,
+    "race_name": "Hungarian Grand Prix",
+    "date": "2026-07-26",
+    "winners": [
+      "Lando Norris"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1986",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1986-08-10",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1987",
+      "round": 9,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1987-08-09",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1988",
+      "round": 10,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1988-08-07",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1989",
+      "round": 10,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1989-08-13",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "1990",
+      "round": 10,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1990-08-12",
+      "winners": [
+        "Thierry Boutsen"
+      ]
+    },
+    {
+      "season": "1991",
+      "round": 10,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1991-08-11",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1992",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1992-08-16",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1993",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1993-08-15",
+      "winners": [
+        "Damon Hill"
+      ]
+    },
+    {
+      "season": "1994",
+      "round": 10,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1994-08-14",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1995",
+      "round": 10,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1995-08-13",
+      "winners": [
+        "Damon Hill"
+      ]
+    },
+    {
+      "season": "1996",
+      "round": 12,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1996-08-11",
+      "winners": [
+        "Jacques Villeneuve"
+      ]
+    },
+    {
+      "season": "1997",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1997-08-10",
+      "winners": [
+        "Jacques Villeneuve"
+      ]
+    },
+    {
+      "season": "1998",
+      "round": 12,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1998-08-16",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1999",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "1999-08-15",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    },
+    {
+      "season": "2000",
+      "round": 12,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2000-08-13",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    },
+    {
+      "season": "2001",
+      "round": 13,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2001-08-19",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2002",
+      "round": 13,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2002-08-18",
+      "winners": [
+        "Rubens Barrichello"
+      ]
+    },
+    {
+      "season": "2003",
+      "round": 13,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2003-08-24",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2004",
+      "round": 13,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2004-08-15",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2005",
+      "round": 13,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2005-07-31",
+      "winners": [
+        "Kimi Räikkönen"
+      ]
+    },
+    {
+      "season": "2006",
+      "round": 13,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2006-08-06",
+      "winners": [
+        "Jenson Button"
+      ]
+    },
+    {
+      "season": "2007",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2007-08-05",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2008",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2008-08-03",
+      "winners": [
+        "Heikki Kovalainen"
+      ]
+    },
+    {
+      "season": "2009",
+      "round": 10,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2009-07-26",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2010",
+      "round": 12,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2010-08-01",
+      "winners": [
+        "Mark Webber"
+      ]
+    },
+    {
+      "season": "2011",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2011-07-31",
+      "winners": [
+        "Jenson Button"
+      ]
+    },
+    {
+      "season": "2012",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2012-07-29",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2013",
+      "round": 10,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2013-07-28",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2014",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2014-07-27",
+      "winners": [
+        "Daniel Ricciardo"
+      ]
+    },
+    {
+      "season": "2015",
+      "round": 10,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2015-07-26",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2016",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2016-07-24",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2017",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2017-07-30",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2018",
+      "round": 12,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2018-07-29",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2019",
+      "round": 12,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2019-08-04",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2020",
+      "round": 3,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2020-07-19",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2021",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2021-08-01",
+      "winners": [
+        "Esteban Ocon"
+      ]
+    },
+    {
+      "season": "2022",
+      "round": 13,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2022-07-31",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2023",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2023-07-23",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 13,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2024-07-21",
+      "winners": [
+        "Oscar Piastri"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 14,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2025-08-03",
+      "winners": [
+        "Lando Norris"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 11,
+      "race_name": "Hungarian Grand Prix",
+      "date": "2026-07-26",
+      "winners": [
+        "Lando Norris"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Hungaroring",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:10Z",
+  "verified": true
+}

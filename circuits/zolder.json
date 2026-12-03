@@ -1,0 +1,188 @@
+{
+  "circuit_id": "zolder",
+  "slug": "zolder",
+  "name": "Zolder",
+  "location": {
+    "lat": "50.9894",
+    "long": "5.25694",
+    "locality": "Heusden-Zolder",
+    "country": "Belgium"
+  },
+  "length_wikipedia": "4.010 km (2.492 mi)",
+  "turns_wikipedia": "10",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2002–present)",
+      "length": "4.010 km (2.492 mi)",
+      "turns": "10"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1986–2001)",
+      "length": "4.184 km (2.600 mi)",
+      "turns": "10"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1975–1985)",
+      "length": "4.262 km (2.648 mi)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1973–1974)",
+      "length": "4.220 km (2.622 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Original Grand Prix Circuit (1963–1972)",
+      "length": "4.186 km (2.601 mi)",
+      "turns": "12"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 50.9894,
+    "lon": 5.25694
+  },
+  "coordinates_wikipedia": {
+    "lat": 50.98889,
+    "lon": 5.25556
+  },
+  "coordinates_wikidata": {
+    "lat": 50.988888888889,
+    "lon": 5.2555555555556
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172868",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172868.json",
+    "retrieved_at": "2026-12-03T08:41:52Z",
+    "label_en": "Circuit Zolder",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 50.988888888889,
+      "lon": 5.2555555555556
+    },
+    "length": null
+  },
+  "races_hosted": 10,
+  "first_race": {
+    "season": "1973",
+    "round": 5,
+    "race_name": "Belgian Grand Prix",
+    "date": "1973-05-20",
+    "winners": [
+      "Jackie Stewart"
+    ]
+  },
+  "last_race": {
+    "season": "1984",
+    "round": 3,
+    "race_name": "Belgian Grand Prix",
+    "date": "1984-04-29",
+    "winners": [
+      "Michele Alboreto"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1973",
+      "round": 5,
+      "race_name": "Belgian Grand Prix",
+      "date": "1973-05-20",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1975",
+      "round": 6,
+      "race_name": "Belgian Grand Prix",
+      "date": "1975-05-25",
+      "winners": [
+        "Niki Lauda"
+      ]
+    },
+    {
+      "season": "1976",
+      "round": 5,
+      "race_name": "Belgian Grand Prix",
+      "date": "1976-05-16",
+      "winners": [
+        "Niki Lauda"
+      ]
+    },
+    {
+      "season": "1977",
+      "round": 7,
+      "race_name": "Belgian Grand Prix",
+      "date": "1977-06-05",
+      "winners": [
+        "Gunnar Nilsson"
+      ]
+    },
+    {
+      "season": "1978",
+      "round": 6,
+      "race_name": "Belgian Grand Prix",
+      "date": "1978-05-21",
+      "winners": [
+        "Mario Andretti"
+      ]
+    },
+    {
+      "season": "1979",
+      "round": 6,
+      "race_name": "Belgian Grand Prix",
+      "date": "1979-05-13",
+      "winners": [
+        "Jody Scheckter"
+      ]
+    },
+    {
+      "season": "1980",
+      "round": 5,
+      "race_name": "Belgian Grand Prix",
+      "date": "1980-05-04",
+      "winners": [
+        "Didier Pironi"
+      ]
+    },
+    {
+      "season": "1981",
+      "round": 5,
+      "race_name": "Belgian Grand Prix",
+      "date": "1981-05-17",
+      "winners": [
+        "Carlos Reutemann"
+      ]
+    },
+    {
+      "season": "1982",
+      "round": 5,
+      "race_name": "Belgian Grand Prix",
+      "date": "1982-05-09",
+      "winners": [
+        "John Watson"
+      ]
+    },
+    {
+      "season": "1984",
+      "round": 3,
+      "race_name": "Belgian Grand Prix",
+      "date": "1984-04-29",
+      "winners": [
+        "Michele Alboreto"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Circuit_Zolder",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:41:50Z",
+  "verified": true
+}

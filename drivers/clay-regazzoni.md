@@ -49,3 +49,16 @@ Regazzoni won 5 World Championship Grands Prix, secured 28 podiums, and finished
 - Williams Racing Heritage Collection
 - Jolpica-F1 Ergast API Driver Records
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 131 / 132
+- **World Titles**: 0 (None)
+- **Wins**: 5 | **Poles**: 5 | **Podiums**: 28 | **Fastest Laps**: 14
+- **Archive Summed Points**: 212.0
+- **Birth**: 1939-09-05 (Gianclaudio Giuseppe Regazzoni  5 September 1939 Mendrisio , Ticino , Switzerland) | **Death**: 2006-12-15
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Clay_Regazzoni
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173284.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

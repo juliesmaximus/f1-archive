@@ -1,0 +1,99 @@
+{
+  "driver_id": "follmer",
+  "slug": "george-follmer",
+  "name": "George Follmer",
+  "nationality": "American",
+  "birth_date": "1934-01-27",
+  "birth_place": "Phoenix, Arizona , U.S.",
+  "birth_info_wikipedia": "George Richard Follmer ( 1934-01-27 ) January 27, 1934 (age 92) Phoenix, Arizona , U.S.",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "16",
+    "20",
+    "23"
+  ],
+  "archive_totals": {
+    "starts": 12,
+    "entries": 12,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 1,
+    "fastest_laps": 0,
+    "points": 5.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 12.0,
+    "entries": 13.0,
+    "wins": 1.0,
+    "poles": 0.0,
+    "podiums": 1.0,
+    "fastest_laps": 0.0,
+    "points": 5.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172096",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172096.json",
+    "retrieved_at": "2026-12-03T09:05:43Z",
+    "label_en": "George Follmer",
+    "birth_date": "1934-01-27",
+    "death_date": null,
+    "birth_place_qid": "Q16556",
+    "death_place_qid": null,
+    "nationality_qid": "Q30",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1973",
+      "constructor_id": "shadow",
+      "constructor": "Shadow",
+      "round_range": "R3-R15",
+      "rounds": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "16",
+        "20",
+        "23"
+      ],
+      "starts": 12,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 5.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/George_Follmer",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:05:41Z"
+}

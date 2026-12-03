@@ -45,3 +45,16 @@ Albert François Cevert Goldenberg was one of the most charismatic, gifted, and 
 - Jolpica-F1 Driver Database: `https://api.jolpi.ca/ergast/f1/drivers/cevert/`
 - Hamilton, Maurice. *Ken Tyrrell: The Authorised Biography*. HarperSport, 2002.
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 46 / 47
+- **World Titles**: 0 (None)
+- **Wins**: 1 | **Poles**: 0 | **Podiums**: 13 | **Fastest Laps**: 2
+- **Archive Summed Points**: 89.0
+- **Birth**: 1944-02-25 (Albert François Cevert  25 February 1944 Paris , Nazi-occupied France) | **Death**: 1973-10-06
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Fran%C3%A7ois_Cevert
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172773.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

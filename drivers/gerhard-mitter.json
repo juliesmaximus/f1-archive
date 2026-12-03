@@ -1,0 +1,124 @@
+{
+  "driver_id": "mitter",
+  "slug": "gerhard-mitter",
+  "name": "Gerhard Mitter",
+  "nationality": "German",
+  "birth_date": "1935-08-30",
+  "birth_place": "Krásná Lípa , Czechoslovakia",
+  "birth_info_wikipedia": "Gerhard Karl Mitter ( 1935-08-30 ) 30 August 1935 Krásná Lípa , Czechoslovakia",
+  "death_date": "1969-08-01",
+  "death_place": "Nürburgring Circuit , Germany",
+  "death_info_wikipedia": "1 August 1969 (1969-08-01) (aged 33) Nürburgring Circuit , Germany",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "23",
+    "26",
+    "3",
+    "34"
+  ],
+  "archive_totals": {
+    "starts": 4,
+    "entries": 5,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 3.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 5.0,
+    "entries": 7.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 3.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q60883",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q60883.json",
+    "retrieved_at": "2026-12-03T09:21:06Z",
+    "label_en": "Gerhard Mitter",
+    "birth_date": "1935-08-30",
+    "death_date": "1969-08-01",
+    "birth_place_qid": "Q1757191",
+    "death_place_qid": "Q152207",
+    "nationality_qid": "Q183",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 4,
+      "wikipedia_infobox": 5
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1963",
+      "constructor_id": "porsche",
+      "constructor": "Porsche",
+      "round_range": "R3-R7",
+      "rounds": [
+        3,
+        6,
+        7
+      ],
+      "numbers": [
+        "26",
+        "34"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1964",
+      "constructor_id": "lotus-climax",
+      "constructor": "Lotus-Climax",
+      "round_range": "R6",
+      "rounds": [
+        6
+      ],
+      "numbers": [
+        "23"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1965",
+      "constructor_id": "lotus-climax",
+      "constructor": "Lotus-Climax",
+      "round_range": "R7",
+      "rounds": [
+        7
+      ],
+      "numbers": [
+        "3"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Gerhard_Mitter",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:21:04Z"
+}

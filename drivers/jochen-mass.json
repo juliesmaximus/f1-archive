@@ -1,0 +1,336 @@
+{
+  "driver_id": "mass",
+  "slug": "jochen-mass",
+  "name": "Jochen Mass",
+  "nationality": "German",
+  "birth_date": "1946-09-30",
+  "birth_place": "Dorfen , Bavaria , Germany",
+  "birth_info_wikipedia": "Jochen Richard Mass ( 1946-09-30 ) 30 September 1946 Dorfen , Bavaria , Germany",
+  "death_date": "2025-05-04",
+  "death_place": "Cannes , Alpes-Maritimes, France",
+  "death_info_wikipedia": "4 May 2025 (2025-05-04) (aged 78) Cannes , Alpes-Maritimes, France",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "12",
+    "17",
+    "19",
+    "2",
+    "30",
+    "31",
+    "33",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 105,
+    "entries": 107,
+    "wins": 1,
+    "poles": 0,
+    "podiums": 8,
+    "fastest_laps": 2,
+    "points": 71.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 105.0,
+    "entries": 114.0,
+    "wins": 1.0,
+    "poles": 0.0,
+    "podiums": 8.0,
+    "fastest_laps": 2.0,
+    "points": 71.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q57459",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q57459.json",
+    "retrieved_at": "2026-12-03T09:19:41Z",
+    "label_en": null,
+    "birth_date": "1946-09-30",
+    "death_date": "2025-05-04",
+    "birth_place_qid": "Q264395",
+    "death_place_qid": "Q39984",
+    "nationality_qid": "Q183",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1973",
+      "constructor_id": "surtees",
+      "constructor": "Surtees",
+      "round_range": "R9-R15",
+      "rounds": [
+        9,
+        11,
+        15
+      ],
+      "numbers": [
+        "30",
+        "31"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1974",
+      "constructor_id": "surtees",
+      "constructor": "Surtees",
+      "round_range": "R1-R11",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "numbers": [
+        "19"
+      ],
+      "starts": 10,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1974",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R14-R15",
+      "rounds": [
+        14,
+        15
+      ],
+      "numbers": [
+        "33"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1975",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "2"
+      ],
+      "starts": 14,
+      "wins": 1,
+      "poles": 0,
+      "podiums": 4,
+      "points": 20.0
+    },
+    {
+      "season": "1976",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "12"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 2,
+      "points": 19.0
+    },
+    {
+      "season": "1977",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "2"
+      ],
+      "starts": 17,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 2,
+      "points": 25.0
+    },
+    {
+      "season": "1978",
+      "constructor_id": "ats",
+      "constructor": "ATS",
+      "round_range": "R1-R11",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "numbers": [
+        "9"
+      ],
+      "starts": 10,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1979",
+      "constructor_id": "arrows",
+      "constructor": "Arrows",
+      "round_range": "R1-R13",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "numbers": [
+        "30"
+      ],
+      "starts": 13,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1980",
+      "constructor_id": "arrows",
+      "constructor": "Arrows",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        13,
+        14
+      ],
+      "numbers": [
+        "30"
+      ],
+      "starts": 11,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 4.0
+    },
+    {
+      "season": "1982",
+      "constructor_id": "march",
+      "constructor": "March",
+      "round_range": "R1-R11",
+      "rounds": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "numbers": [
+        "17"
+      ],
+      "starts": 9,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Jochen_Mass",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:19:24Z"
+}

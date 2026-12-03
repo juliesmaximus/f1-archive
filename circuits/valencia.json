@@ -1,0 +1,124 @@
+{
+  "circuit_id": "valencia",
+  "slug": "valencia",
+  "name": "Valencia Street Circuit",
+  "location": {
+    "lat": "39.4589",
+    "long": "-0.331667",
+    "locality": "Valencia",
+    "country": "Spain"
+  },
+  "length_wikipedia": "5.419 km (3.367 mi)",
+  "turns_wikipedia": "25",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2008–2012)",
+      "surface": "Asphalt",
+      "length": "5.419 km (3.367 mi)",
+      "turns": "25"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 39.4589,
+    "lon": -0.331667
+  },
+  "coordinates_wikipedia": {
+    "lat": 39.458778,
+    "lon": -0.32556
+  },
+  "coordinates_wikidata": {
+    "lat": 39.45767,
+    "lon": -0.33163
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q171406",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171406.json",
+    "retrieved_at": "2026-12-03T08:41:28Z",
+    "label_en": "Valencia Street Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 39.45767,
+      "lon": -0.33163
+    },
+    "length": "5419"
+  },
+  "races_hosted": 5,
+  "first_race": {
+    "season": "2008",
+    "round": 12,
+    "race_name": "European Grand Prix",
+    "date": "2008-08-24",
+    "winners": [
+      "Felipe Massa"
+    ]
+  },
+  "last_race": {
+    "season": "2012",
+    "round": 8,
+    "race_name": "European Grand Prix",
+    "date": "2012-06-24",
+    "winners": [
+      "Fernando Alonso"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "2008",
+      "round": 12,
+      "race_name": "European Grand Prix",
+      "date": "2008-08-24",
+      "winners": [
+        "Felipe Massa"
+      ]
+    },
+    {
+      "season": "2009",
+      "round": 11,
+      "race_name": "European Grand Prix",
+      "date": "2009-08-23",
+      "winners": [
+        "Rubens Barrichello"
+      ]
+    },
+    {
+      "season": "2010",
+      "round": 9,
+      "race_name": "European Grand Prix",
+      "date": "2010-06-27",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2011",
+      "round": 8,
+      "race_name": "European Grand Prix",
+      "date": "2011-06-26",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2012",
+      "round": 8,
+      "race_name": "European Grand Prix",
+      "date": "2012-06-24",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Valencia_Street_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:41:25Z",
+  "verified": true
+}

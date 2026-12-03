@@ -1,0 +1,163 @@
+{
+  "driver_id": "bruno_senna",
+  "slug": "bruno-senna",
+  "name": "Bruno Senna",
+  "nationality": "Brazilian",
+  "birth_date": "1983-10-15",
+  "birth_place": "São Paulo , Brazil",
+  "birth_info_wikipedia": "Bruno Senna Lalli ( 1983-10-15 ) 15 October 1983 (age 43) São Paulo , Brazil",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": "SEN",
+  "numbers_used": [
+    "19",
+    "21",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 46,
+    "entries": 46,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 1,
+    "points": 33.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 42.0,
+    "entries": 46.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 1.0,
+    "points": 33.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q82864",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q82864.json",
+    "retrieved_at": "2026-12-03T08:58:12Z",
+    "label_en": "Bruno Senna",
+    "birth_date": "1983-10-15",
+    "death_date": null,
+    "birth_place_qid": "Q174",
+    "death_place_qid": null,
+    "nationality_qid": "Q155",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 46,
+      "wikipedia_infobox": 42
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2010",
+      "constructor_id": "hrt",
+      "constructor": "HRT",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "21"
+      ],
+      "starts": 18,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "2011",
+      "constructor_id": "renault",
+      "constructor": "Renault",
+      "round_range": "R12-R19",
+      "rounds": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "9"
+      ],
+      "starts": 8,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    },
+    {
+      "season": "2012",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R20",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "numbers": [
+        "19"
+      ],
+      "starts": 20,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 31.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Bruno_Senna",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:58:10Z"
+}

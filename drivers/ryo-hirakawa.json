@@ -1,0 +1,89 @@
+{
+  "driver_id": "ryo_hirakawa",
+  "slug": "ryo-hirakawa",
+  "name": "Ryo Hirakawa",
+  "nationality": "Japanese",
+  "birth_date": "1994-03-07",
+  "birth_place": "Kure , Hiroshima , Japan",
+  "birth_info_wikipedia": "( 1994-03-07 ) 7 March 1994 (age 32) Kure , Hiroshima , Japan",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": "50",
+  "code": "HIR",
+  "numbers_used": [
+    "50"
+  ],
+  "archive_totals": {
+    "starts": 1,
+    "entries": 1,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 1.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 1.0,
+    "entries": 1.0,
+    "wins": 9.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 1.0,
+    "titles": 3.0
+  },
+  "wikidata": {
+    "qid": "Q9325154",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q9325154.json",
+    "retrieved_at": "2026-12-03T09:29:12Z",
+    "label_en": "Ryō Hirakawa",
+    "birth_date": "1994-03-07",
+    "death_date": null,
+    "birth_place_qid": "Q223439",
+    "death_place_qid": null,
+    "nationality_qid": "Q17",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 9
+    },
+    {
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2026",
+      "constructor_id": "haas",
+      "constructor": "Haas F1 Team",
+      "round_range": "R19",
+      "rounds": [
+        19
+      ],
+      "numbers": [
+        "50"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Ryo_Hirakawa",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:29:10Z"
+}

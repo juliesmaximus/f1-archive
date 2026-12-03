@@ -1,0 +1,110 @@
+{
+  "circuit_id": "phoenix",
+  "slug": "phoenix",
+  "name": "Phoenix street circuit",
+  "location": {
+    "lat": "33.4479",
+    "long": "-112.075",
+    "locality": "Phoenix",
+    "country": "USA"
+  },
+  "length_wikipedia": "2.312 mi (3.721 km)",
+  "turns_wikipedia": "15",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1991)",
+      "length": "2.312 mi (3.721 km)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1989–1990)",
+      "length": "2.361 mi (3.800 km)",
+      "turns": "15"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 33.4479,
+    "lon": -112.075
+  },
+  "coordinates_wikipedia": {
+    "lat": 33.447917,
+    "lon": -112.074583
+  },
+  "coordinates_wikidata": {
+    "lat": 33.4479,
+    "lon": -112.075
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q173368",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173368.json",
+    "retrieved_at": "2026-12-03T08:40:44Z",
+    "label_en": "Phoenix street circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 33.4479,
+      "lon": -112.075
+    },
+    "length": null
+  },
+  "races_hosted": 3,
+  "first_race": {
+    "season": "1989",
+    "round": 5,
+    "race_name": "United States Grand Prix",
+    "date": "1989-06-04",
+    "winners": [
+      "Alain Prost"
+    ]
+  },
+  "last_race": {
+    "season": "1991",
+    "round": 1,
+    "race_name": "United States Grand Prix",
+    "date": "1991-03-10",
+    "winners": [
+      "Ayrton Senna"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1989",
+      "round": 5,
+      "race_name": "United States Grand Prix",
+      "date": "1989-06-04",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1990",
+      "round": 1,
+      "race_name": "United States Grand Prix",
+      "date": "1990-03-11",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1991",
+      "round": 1,
+      "race_name": "United States Grand Prix",
+      "date": "1991-03-10",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Phoenix_street_circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:40Z",
+  "verified": true
+}

@@ -1,0 +1,120 @@
+{
+  "driver_id": "nalon",
+  "slug": "duke-nalon",
+  "name": "Duke Nalon",
+  "nationality": "American",
+  "birth_date": "1913-03-02",
+  "birth_place": "Chicago, Illinois , U.S.",
+  "birth_info_wikipedia": "Dennis Clayton Nalon ( 1913-03-02 ) March 2, 1913 Chicago, Illinois , U.S.",
+  "death_date": "2001-02-26",
+  "death_place": "Indianapolis, Indiana , U.S.",
+  "death_info_wikipedia": "February 26, 2001 (2001-02-26) (aged 87) Indianapolis, Indiana , U.S.",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "18",
+    "36",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 3,
+    "entries": 3,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 3.0,
+    "entries": 5.0,
+    "wins": 0.0,
+    "poles": 1.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q113496",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q113496.json",
+    "retrieved_at": "2026-12-03T09:22:12Z",
+    "label_en": "Duke Nalon",
+    "birth_date": "1913-03-02",
+    "death_date": "2001-02-26",
+    "birth_place_qid": "Q1297",
+    "death_place_qid": "Q6346",
+    "nationality_qid": "Q30",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "poles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1951",
+      "constructor_id": "kurtis_kraft",
+      "constructor": "Kurtis Kraft",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "18"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1952",
+      "constructor_id": "kurtis_kraft",
+      "constructor": "Kurtis Kraft",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "36"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1953",
+      "constructor_id": "kurtis_kraft",
+      "constructor": "Kurtis Kraft",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "9"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Duke_Nalon",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:22:09Z"
+}

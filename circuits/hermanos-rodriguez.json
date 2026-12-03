@@ -1,0 +1,391 @@
+{
+  "circuit_id": "rodriguez",
+  "slug": "hermanos-rodriguez",
+  "name": "Autódromo Hermanos Rodríguez",
+  "location": {
+    "lat": "19.4042",
+    "long": "-99.0907",
+    "locality": "Mexico City",
+    "country": "Mexico"
+  },
+  "length_wikipedia": "4.304 km (2.674 mi)",
+  "turns_wikipedia": "17",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2015–present)",
+      "surface": "Asphalt",
+      "length": "4.304 km (2.674 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Formula E Circuit (2020–2022, 2026)",
+      "surface": "Asphalt",
+      "length": "2.606 km (1.619 mi)",
+      "turns": "16"
+    },
+    {
+      "layout_name": "National Circuit (2015–present)",
+      "surface": "Asphalt",
+      "length": "3.909 km (2.429 mi)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Oval Circuit (1962–present)",
+      "surface": "Asphalt",
+      "length": "1.609 km (1.000 mi)",
+      "turns": "4"
+    },
+    {
+      "layout_name": "Formula E Circuit (2023–2025)",
+      "surface": "Asphalt",
+      "length": "2.628 km (1.633 mi)",
+      "turns": "19"
+    },
+    {
+      "layout_name": "Formula E Circuit (2017–2019)",
+      "surface": "Asphalt",
+      "length": "2.093 km (1.301 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Original Formula E Circuit (2016)",
+      "surface": "Asphalt",
+      "length": "2.091 km (1.299 mi)",
+      "turns": "18"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1986–2014)",
+      "surface": "Asphalt",
+      "length": "4.421 km (2.747 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "NASCAR Circuit (2007–2014)",
+      "surface": "Asphalt",
+      "length": "4.053 km (2.518 mi)",
+      "turns": "16"
+    },
+    {
+      "layout_name": "Champ Car Grand Prix Circuit (2006–2007)",
+      "surface": "Asphalt",
+      "length": "4.463 km (2.773 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "NASCAR Circuit (2005–2006)",
+      "surface": "Asphalt",
+      "length": "4.052 km (2.518 mi)",
+      "turns": "16"
+    },
+    {
+      "layout_name": "CART/Champ Car Grand Prix Circuit (2002–2005)",
+      "surface": "Asphalt",
+      "length": "4.484 km (2.786 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Original Grand Prix Circuit (1959–1985)",
+      "surface": "Asphalt",
+      "length": "5.000 km (3.107 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Original Short Circuit (1959–1985)",
+      "surface": "Asphalt",
+      "length": "3.991 km (2.480 mi)",
+      "turns": "10"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 19.4042,
+    "lon": -99.0907
+  },
+  "coordinates_wikipedia": {
+    "lat": 19.40611,
+    "lon": -99.0925
+  },
+  "coordinates_wikidata": {
+    "lat": 19.404197222222,
+    "lon": -99.088747222222
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q173099",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173099.json",
+    "retrieved_at": "2026-12-03T08:41:02Z",
+    "label_en": "Autódromo Hermanos Rodríguez",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1962-01-01",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 19.404197222222,
+      "lon": -99.088747222222
+    },
+    "length": "4304"
+  },
+  "races_hosted": 26,
+  "first_race": {
+    "season": "1963",
+    "round": 9,
+    "race_name": "Mexican Grand Prix",
+    "date": "1963-10-27",
+    "winners": [
+      "Jim Clark"
+    ]
+  },
+  "last_race": {
+    "season": "2026",
+    "round": 19,
+    "race_name": "Mexico City Grand Prix",
+    "date": "2026-11-01",
+    "winners": [
+      "Max Verstappen"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1963",
+      "round": 9,
+      "race_name": "Mexican Grand Prix",
+      "date": "1963-10-27",
+      "winners": [
+        "Jim Clark"
+      ]
+    },
+    {
+      "season": "1964",
+      "round": 10,
+      "race_name": "Mexican Grand Prix",
+      "date": "1964-10-25",
+      "winners": [
+        "Dan Gurney"
+      ]
+    },
+    {
+      "season": "1965",
+      "round": 10,
+      "race_name": "Mexican Grand Prix",
+      "date": "1965-10-24",
+      "winners": [
+        "Richie Ginther"
+      ]
+    },
+    {
+      "season": "1966",
+      "round": 9,
+      "race_name": "Mexican Grand Prix",
+      "date": "1966-10-23",
+      "winners": [
+        "John Surtees"
+      ]
+    },
+    {
+      "season": "1967",
+      "round": 11,
+      "race_name": "Mexican Grand Prix",
+      "date": "1967-10-22",
+      "winners": [
+        "Jim Clark"
+      ]
+    },
+    {
+      "season": "1968",
+      "round": 12,
+      "race_name": "Mexican Grand Prix",
+      "date": "1968-11-03",
+      "winners": [
+        "Graham Hill"
+      ]
+    },
+    {
+      "season": "1969",
+      "round": 11,
+      "race_name": "Mexican Grand Prix",
+      "date": "1969-10-19",
+      "winners": [
+        "Denny Hulme"
+      ]
+    },
+    {
+      "season": "1970",
+      "round": 13,
+      "race_name": "Mexican Grand Prix",
+      "date": "1970-10-25",
+      "winners": [
+        "Jacky Ickx"
+      ]
+    },
+    {
+      "season": "1986",
+      "round": 15,
+      "race_name": "Mexican Grand Prix",
+      "date": "1986-10-12",
+      "winners": [
+        "Gerhard Berger"
+      ]
+    },
+    {
+      "season": "1987",
+      "round": 14,
+      "race_name": "Mexican Grand Prix",
+      "date": "1987-10-18",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "1988",
+      "round": 4,
+      "race_name": "Mexican Grand Prix",
+      "date": "1988-05-29",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1989",
+      "round": 4,
+      "race_name": "Mexican Grand Prix",
+      "date": "1989-05-28",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1990",
+      "round": 6,
+      "race_name": "Mexican Grand Prix",
+      "date": "1990-06-24",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1991",
+      "round": 6,
+      "race_name": "Mexican Grand Prix",
+      "date": "1991-06-16",
+      "winners": [
+        "Riccardo Patrese"
+      ]
+    },
+    {
+      "season": "1992",
+      "round": 2,
+      "race_name": "Mexican Grand Prix",
+      "date": "1992-03-22",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "2015",
+      "round": 17,
+      "race_name": "Mexican Grand Prix",
+      "date": "2015-11-01",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2016",
+      "round": 19,
+      "race_name": "Mexican Grand Prix",
+      "date": "2016-10-30",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2017",
+      "round": 18,
+      "race_name": "Mexican Grand Prix",
+      "date": "2017-10-29",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2018",
+      "round": 19,
+      "race_name": "Mexican Grand Prix",
+      "date": "2018-10-28",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2019",
+      "round": 18,
+      "race_name": "Mexican Grand Prix",
+      "date": "2019-10-27",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2021",
+      "round": 18,
+      "race_name": "Mexico City Grand Prix",
+      "date": "2021-11-07",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2022",
+      "round": 20,
+      "race_name": "Mexico City Grand Prix",
+      "date": "2022-10-30",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2023",
+      "round": 19,
+      "race_name": "Mexico City Grand Prix",
+      "date": "2023-10-29",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 20,
+      "race_name": "Mexico City Grand Prix",
+      "date": "2024-10-27",
+      "winners": [
+        "Carlos Sainz"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 20,
+      "race_name": "Mexico City Grand Prix",
+      "date": "2025-10-26",
+      "winners": [
+        "Lando Norris"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 19,
+      "race_name": "Mexico City Grand Prix",
+      "date": "2026-11-01",
+      "winners": [
+        "Max Verstappen"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:57Z",
+  "verified": true
+}

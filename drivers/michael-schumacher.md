@@ -24,3 +24,17 @@ Despite never having driven a Formula 1 car around Spa, Schumacher stunned the p
 - FIA Official Formula 1 World Championship Hall of Fame: Michael Schumacher
 - Jordan Grand Prix Archives: 1991 Belgian Grand Prix Official Entry & Timing Sheets
 - Benetton Formula Official Racing Records (1991)
+
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 307 / 308
+- **World Titles**: 7 (1994, 1995, 2000, 2001, 2002, 2003, 2004)
+- **Wins**: 91 | **Poles**: 69 | **Podiums**: 155 | **Fastest Laps**: 77
+- **Archive Summed Points**: 1566.0
+- **Birth**: 1969-01-03 (Unknown) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Michael_Schumacher
+- **Wikidata (CC0)**: N/A
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

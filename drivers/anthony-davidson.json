@@ -1,0 +1,173 @@
+{
+  "driver_id": "davidson",
+  "slug": "anthony-davidson",
+  "name": "Anthony Davidson",
+  "nationality": "British",
+  "birth_date": "1979-04-18",
+  "birth_place": "Hemel Hempstead , Hertfordshire, England",
+  "birth_info_wikipedia": "Anthony Denis Davidson ( 1979-04-18 ) 18 April 1979 (age 47) Hemel Hempstead , Hertfordshire, England",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": "DAV",
+  "numbers_used": [
+    "19",
+    "22",
+    "23",
+    "4"
+  ],
+  "archive_totals": {
+    "starts": 24,
+    "entries": 24,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 24.0,
+    "entries": 24.0,
+    "wins": 13.0,
+    "poles": 0.0,
+    "podiums": 31.0,
+    "fastest_laps": 2.0,
+    "points": 0.0,
+    "titles": 1.0
+  },
+  "wikidata": {
+    "qid": "Q171319",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171319.json",
+    "retrieved_at": "2026-12-03T09:02:26Z",
+    "label_en": "Anthony Davidson",
+    "birth_date": "1979-04-18",
+    "death_date": null,
+    "birth_place_qid": "Q3532",
+    "death_place_qid": null,
+    "nationality_qid": "Q145",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 13
+    },
+    {
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 31
+    },
+    {
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    },
+    {
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2002",
+      "constructor_id": "minardi",
+      "constructor": "Minardi",
+      "round_range": "R13-R14",
+      "rounds": [
+        13,
+        14
+      ],
+      "numbers": [
+        "22"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "2005",
+      "constructor_id": "bar",
+      "constructor": "BAR",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "4"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "2007",
+      "constructor_id": "super_aguri",
+      "constructor": "Super Aguri",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "23"
+      ],
+      "starts": 17,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "2008",
+      "constructor_id": "super_aguri",
+      "constructor": "Super Aguri",
+      "round_range": "R1-R4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "numbers": [
+        "19"
+      ],
+      "starts": 4,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Anthony_Davidson",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:02:24Z"
+}

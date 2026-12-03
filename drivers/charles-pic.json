@@ -1,0 +1,133 @@
+{
+  "driver_id": "pic",
+  "slug": "charles-pic",
+  "name": "Charles Pic",
+  "nationality": "French",
+  "birth_date": "1990-02-15",
+  "birth_place": "Montélimar, Drôme , France",
+  "birth_info_wikipedia": "Charles Maurice Marcel Pic ( 1990-02-15 ) 15 February 1990 (age 36) Montélimar, Drôme , France",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": "PIC",
+  "numbers_used": [
+    "20",
+    "25"
+  ],
+  "archive_totals": {
+    "starts": 39,
+    "entries": 39,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": null,
+    "entries": 39.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q82965",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q82965.json",
+    "retrieved_at": "2026-12-03T09:25:06Z",
+    "label_en": "Charles Pic",
+    "birth_date": "1990-02-15",
+    "death_date": null,
+    "birth_place_qid": "Q234270",
+    "death_place_qid": null,
+    "nationality_qid": "Q142",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "2012",
+      "constructor_id": "marussia",
+      "constructor": "Marussia",
+      "round_range": "R1-R20",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "numbers": [
+        "25"
+      ],
+      "starts": 20,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "2013",
+      "constructor_id": "caterham",
+      "constructor": "Caterham",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "20"
+      ],
+      "starts": 19,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Charles_Pic",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:25:05Z"
+}

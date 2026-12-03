@@ -47,3 +47,16 @@ Bengt Ronnie Peterson, universally revered by fans and peers as *"SuperSwede"*, 
 - Jolpica-F1 Driver Database: `https://api.jolpi.ca/ergast/f1/drivers/peterson/`
 - Tipler, Johnny. *Ronnie Peterson: A Photographic Portrait*. Coterie Press, 2003.
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 123 / 123
+- **World Titles**: 0 (None)
+- **Wins**: 10 | **Poles**: 14 | **Podiums**: 26 | **Fastest Laps**: 9
+- **Archive Summed Points**: 206.0
+- **Birth**: 1944-02-14 (Bengt Ronnie Peterson  14 February 1944 Örebro , Sweden) | **Death**: 1978-09-11
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Ronnie_Peterson
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173280.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

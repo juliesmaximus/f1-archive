@@ -1,0 +1,286 @@
+{
+  "circuit_id": "indianapolis",
+  "slug": "indianapolis",
+  "name": "Indianapolis Motor Speedway",
+  "location": {
+    "lat": "39.795",
+    "long": "-86.2347",
+    "locality": "Indianapolis",
+    "country": "USA"
+  },
+  "length_wikipedia": "2.500 mi (4.023 km)",
+  "turns_wikipedia": "4",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Rectangular Oval Track (1909–present)",
+      "surface": "Asphalt and brick (start-finish line)",
+      "length": "2.500 mi (4.023 km)",
+      "turns": "4"
+    },
+    {
+      "layout_name": "Grand Prix Road Course (2014–present)",
+      "surface": "Asphalt and brick (start-finish line)",
+      "length": "2.439 mi (3.925 km)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Modified Motorcycle Course (2014–present)",
+      "surface": "Asphalt and brick",
+      "length": "2.591 mi (4.170 km)",
+      "turns": "16"
+    },
+    {
+      "layout_name": "SCCA Runoffs Road Course (2014–present)",
+      "surface": "Asphalt and brick (start-finish line)",
+      "length": "2.589 mi (4.166 km)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Original Motorcycle Course (2008–2013)",
+      "surface": "Asphalt and brick",
+      "length": "2.621 mi (4.218 km)",
+      "turns": "16"
+    },
+    {
+      "layout_name": "Grand Prix Road Course (2008–2013)",
+      "surface": "Asphalt and brick (start-finish line)",
+      "length": "2.534 mi (4.078 km)",
+      "turns": "13"
+    },
+    {
+      "layout_name": "Grand Prix Road Course (2000–2007)",
+      "surface": "Asphalt and brick (start-finish line)",
+      "length": "2.605 mi (4.192 km)",
+      "turns": "13"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 39.795,
+    "lon": -86.2347
+  },
+  "coordinates_wikipedia": {
+    "lat": 39.79833,
+    "lon": -86.23278
+  },
+  "coordinates_wikidata": {
+    "lat": 39.794853,
+    "lon": -86.234822
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172732",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172732.json",
+    "retrieved_at": "2026-12-03T08:39:22Z",
+    "label_en": "Indianapolis Motor Speedway",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1909-03-15",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 39.794853,
+      "lon": -86.234822
+    },
+    "length": "2.5"
+  },
+  "races_hosted": 19,
+  "first_race": {
+    "season": "1950",
+    "round": 3,
+    "race_name": "Indianapolis 500",
+    "date": "1950-05-30",
+    "winners": [
+      "Johnnie Parsons"
+    ]
+  },
+  "last_race": {
+    "season": "2007",
+    "round": 7,
+    "race_name": "United States Grand Prix",
+    "date": "2007-06-17",
+    "winners": [
+      "Lewis Hamilton"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1950",
+      "round": 3,
+      "race_name": "Indianapolis 500",
+      "date": "1950-05-30",
+      "winners": [
+        "Johnnie Parsons"
+      ]
+    },
+    {
+      "season": "1951",
+      "round": 2,
+      "race_name": "Indianapolis 500",
+      "date": "1951-05-30",
+      "winners": [
+        "Lee Wallard"
+      ]
+    },
+    {
+      "season": "1952",
+      "round": 2,
+      "race_name": "Indianapolis 500",
+      "date": "1952-05-30",
+      "winners": [
+        "Troy Ruttman"
+      ]
+    },
+    {
+      "season": "1953",
+      "round": 2,
+      "race_name": "Indianapolis 500",
+      "date": "1953-05-30",
+      "winners": [
+        "Bill Vukovich"
+      ]
+    },
+    {
+      "season": "1954",
+      "round": 2,
+      "race_name": "Indianapolis 500",
+      "date": "1954-05-31",
+      "winners": [
+        "Bill Vukovich"
+      ]
+    },
+    {
+      "season": "1955",
+      "round": 3,
+      "race_name": "Indianapolis 500",
+      "date": "1955-05-30",
+      "winners": [
+        "Bob Sweikert"
+      ]
+    },
+    {
+      "season": "1956",
+      "round": 3,
+      "race_name": "Indianapolis 500",
+      "date": "1956-05-30",
+      "winners": [
+        "Pat Flaherty"
+      ]
+    },
+    {
+      "season": "1957",
+      "round": 3,
+      "race_name": "Indianapolis 500",
+      "date": "1957-05-30",
+      "winners": [
+        "Sam Hanks"
+      ]
+    },
+    {
+      "season": "1958",
+      "round": 4,
+      "race_name": "Indianapolis 500",
+      "date": "1958-05-30",
+      "winners": [
+        "Jimmy Bryan"
+      ]
+    },
+    {
+      "season": "1959",
+      "round": 2,
+      "race_name": "Indianapolis 500",
+      "date": "1959-05-30",
+      "winners": [
+        "Rodger Ward"
+      ]
+    },
+    {
+      "season": "1960",
+      "round": 3,
+      "race_name": "Indianapolis 500",
+      "date": "1960-05-30",
+      "winners": [
+        "Jim Rathmann"
+      ]
+    },
+    {
+      "season": "2000",
+      "round": 15,
+      "race_name": "United States Grand Prix",
+      "date": "2000-09-24",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2001",
+      "round": 16,
+      "race_name": "United States Grand Prix",
+      "date": "2001-09-30",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    },
+    {
+      "season": "2002",
+      "round": 16,
+      "race_name": "United States Grand Prix",
+      "date": "2002-09-29",
+      "winners": [
+        "Rubens Barrichello"
+      ]
+    },
+    {
+      "season": "2003",
+      "round": 15,
+      "race_name": "United States Grand Prix",
+      "date": "2003-09-28",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2004",
+      "round": 9,
+      "race_name": "United States Grand Prix",
+      "date": "2004-06-20",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2005",
+      "round": 9,
+      "race_name": "United States Grand Prix",
+      "date": "2005-06-19",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2006",
+      "round": 10,
+      "race_name": "United States Grand Prix",
+      "date": "2006-07-02",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2007",
+      "round": 7,
+      "race_name": "United States Grand Prix",
+      "date": "2007-06-17",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Indianapolis_Motor_Speedway",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:17Z",
+  "verified": true
+}

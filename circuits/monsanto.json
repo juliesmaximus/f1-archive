@@ -1,0 +1,86 @@
+{
+  "circuit_id": "monsanto",
+  "slug": "monsanto",
+  "name": "Monsanto Park Circuit",
+  "location": {
+    "lat": "38.7197",
+    "long": "-9.20306",
+    "locality": "Lisbon",
+    "country": "Portugal"
+  },
+  "length_wikipedia": "5.440 km (3.380 mi)",
+  "turns_wikipedia": null,
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1953–1959)",
+      "length": "5.440 km (3.380 mi)"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 38.7197,
+    "lon": -9.20306
+  },
+  "coordinates_wikipedia": {
+    "lat": 38.71972,
+    "lon": -9.20306
+  },
+  "coordinates_wikidata": {
+    "lat": 38.719722222222,
+    "lon": -9.2030555555556
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q174062",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q174062.json",
+    "retrieved_at": "2026-12-03T08:40:13Z",
+    "label_en": "Monsanto Park Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 38.719722222222,
+      "lon": -9.2030555555556
+    },
+    "length": "5440"
+  },
+  "races_hosted": 1,
+  "first_race": {
+    "season": "1959",
+    "round": 7,
+    "race_name": "Portuguese Grand Prix",
+    "date": "1959-08-23",
+    "winners": [
+      "Stirling Moss"
+    ]
+  },
+  "last_race": {
+    "season": "1959",
+    "round": 7,
+    "race_name": "Portuguese Grand Prix",
+    "date": "1959-08-23",
+    "winners": [
+      "Stirling Moss"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1959",
+      "round": 7,
+      "race_name": "Portuguese Grand Prix",
+      "date": "1959-08-23",
+      "winners": [
+        "Stirling Moss"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Circuito_de_Monsanto",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:08Z",
+  "verified": true
+}

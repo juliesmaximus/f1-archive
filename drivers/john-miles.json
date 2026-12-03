@@ -1,0 +1,124 @@
+{
+  "driver_id": "miles",
+  "slug": "john-miles",
+  "name": "John Miles",
+  "nationality": "British",
+  "birth_date": "1943-06-14",
+  "birth_place": null,
+  "birth_info_wikipedia": "( 1943-06-14 ) 14 June 1943",
+  "death_date": "2018-04-08",
+  "death_place": null,
+  "death_info_wikipedia": "8 April 2018 (2018-04-08) (aged 74)",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "10",
+    "12",
+    "14",
+    "16",
+    "21",
+    "24",
+    "3",
+    "6",
+    "7",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 12,
+    "entries": 13,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 2.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 12.0,
+    "entries": 15.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 2.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172189",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172189.json",
+    "retrieved_at": "2026-12-03T09:20:57Z",
+    "label_en": "John Miles",
+    "birth_date": "1943-06-14",
+    "death_date": "2018-04-08",
+    "birth_place_qid": "Q84",
+    "death_place_qid": "Q130191",
+    "nationality_qid": "Q145",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1969",
+      "constructor_id": "lotus-ford",
+      "constructor": "Lotus-Ford",
+      "round_range": "R5-R11",
+      "rounds": [
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "numbers": [
+        "14",
+        "3",
+        "6",
+        "9"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1970",
+      "constructor_id": "team_lotus",
+      "constructor": "Team Lotus",
+      "round_range": "R1-R10",
+      "rounds": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "numbers": [
+        "10",
+        "12",
+        "16",
+        "21",
+        "24",
+        "6",
+        "7"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/John_Miles_(auto_racer)",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:20:54Z"
+}

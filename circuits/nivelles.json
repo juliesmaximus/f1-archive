@@ -1,0 +1,97 @@
+{
+  "circuit_id": "nivelles",
+  "slug": "nivelles",
+  "name": "Nivelles-Baulers",
+  "location": {
+    "lat": "50.6211",
+    "long": "4.32694",
+    "locality": "Brussels",
+    "country": "Belgium"
+  },
+  "length_wikipedia": "3.724 km (2.314 mi)",
+  "turns_wikipedia": "7",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1972–1981)",
+      "surface": "Tarmac",
+      "length": "3.724 km (2.314 mi)",
+      "turns": "7"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 50.6211,
+    "lon": 4.32694
+  },
+  "coordinates_wikipedia": {
+    "lat": 50.62111,
+    "lon": 4.32694
+  },
+  "coordinates_wikidata": {
+    "lat": 50.621111111111,
+    "lon": 4.3269444444444
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172878",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172878.json",
+    "retrieved_at": "2026-12-03T08:40:28Z",
+    "label_en": "Nivelles-Baulers",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 50.621111111111,
+      "lon": 4.3269444444444
+    },
+    "length": "3724"
+  },
+  "races_hosted": 2,
+  "first_race": {
+    "season": "1972",
+    "round": 5,
+    "race_name": "Belgian Grand Prix",
+    "date": "1972-06-04",
+    "winners": [
+      "Emerson Fittipaldi"
+    ]
+  },
+  "last_race": {
+    "season": "1974",
+    "round": 5,
+    "race_name": "Belgian Grand Prix",
+    "date": "1974-05-12",
+    "winners": [
+      "Emerson Fittipaldi"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1972",
+      "round": 5,
+      "race_name": "Belgian Grand Prix",
+      "date": "1972-06-04",
+      "winners": [
+        "Emerson Fittipaldi"
+      ]
+    },
+    {
+      "season": "1974",
+      "round": 5,
+      "race_name": "Belgian Grand Prix",
+      "date": "1974-05-12",
+      "winners": [
+        "Emerson Fittipaldi"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Nivelles-Baulers",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:24Z",
+  "verified": true
+}

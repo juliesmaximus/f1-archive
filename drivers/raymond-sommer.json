@@ -1,0 +1,103 @@
+{
+  "driver_id": "sommer",
+  "slug": "raymond-sommer",
+  "name": "Raymond Sommer",
+  "nationality": "French",
+  "birth_date": "1906-08-31",
+  "birth_place": "Mouzon , Ardennes , France",
+  "birth_info_wikipedia": "Pierre Raymond Sommer ( 1906-08-31 ) 31 August 1906 Mouzon , Ardennes , France",
+  "death_date": "1950-09-10",
+  "death_place": "Cadours , Haute-Garonne , France",
+  "death_info_wikipedia": "10 September 1950 (1950-09-10) (aged 44) Cadours , Haute-Garonne , France",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "12",
+    "20",
+    "42",
+    "6"
+  ],
+  "archive_totals": {
+    "starts": 5,
+    "entries": 5,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 3.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": null,
+    "entries": 5.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 3.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q171878",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171878.json",
+    "retrieved_at": "2026-12-03T09:31:49Z",
+    "label_en": "Raymond Sommer",
+    "birth_date": "1906-08-31",
+    "death_date": "1950-09-10",
+    "birth_place_qid": "Q474507",
+    "death_place_qid": "Q1371233",
+    "nationality_qid": "Q142",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1950",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R2-R4",
+      "rounds": [
+        2,
+        4
+      ],
+      "numbers": [
+        "20",
+        "42"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1950",
+      "constructor_id": "lago",
+      "constructor": "Talbot-Lago",
+      "round_range": "R5-R7",
+      "rounds": [
+        5,
+        6,
+        7
+      ],
+      "numbers": [
+        "12",
+        "6"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Raymond_Sommer",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:31:40Z"
+}

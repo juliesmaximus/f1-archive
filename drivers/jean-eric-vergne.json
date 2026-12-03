@@ -1,0 +1,195 @@
+{
+  "driver_id": "vergne",
+  "slug": "jean-eric-vergne",
+  "name": "Jean-Éric Vergne",
+  "nationality": "French",
+  "birth_date": "1990-04-25",
+  "birth_place": "Pontoise , France",
+  "birth_info_wikipedia": "Jean-Éric Serge Raymond Vergne ( 1990-04-25 ) 25 April 1990 (age 36) Pontoise , France",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": "25",
+  "code": "VER",
+  "numbers_used": [
+    "17",
+    "18",
+    "25"
+  ],
+  "archive_totals": {
+    "starts": 58,
+    "entries": 58,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 51.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 151.0,
+    "entries": 58.0,
+    "wins": 11.0,
+    "poles": 0.0,
+    "podiums": 38.0,
+    "fastest_laps": 6.0,
+    "points": 51.0,
+    "titles": 2.0
+  },
+  "wikidata": {
+    "qid": "Q82829",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q82829.json",
+    "retrieved_at": "2026-12-03T09:34:50Z",
+    "label_en": "Jean-Éric Vergne",
+    "birth_date": "1990-04-25",
+    "death_date": null,
+    "birth_place_qid": "Q201352",
+    "death_place_qid": null,
+    "nationality_qid": "Q142",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 58,
+      "wikipedia_infobox": 151
+    },
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 11
+    },
+    {
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 38
+    },
+    {
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 6
+    },
+    {
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2012",
+      "constructor_id": "toro_rosso",
+      "constructor": "Toro Rosso",
+      "round_range": "R1-R20",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "numbers": [
+        "17"
+      ],
+      "starts": 20,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 16.0
+    },
+    {
+      "season": "2013",
+      "constructor_id": "toro_rosso",
+      "constructor": "Toro Rosso",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "18"
+      ],
+      "starts": 19,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 13.0
+    },
+    {
+      "season": "2014",
+      "constructor_id": "toro_rosso",
+      "constructor": "Toro Rosso",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "25"
+      ],
+      "starts": 19,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 22.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Jean-%C3%89ric_Vergne",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:34:48Z"
+}

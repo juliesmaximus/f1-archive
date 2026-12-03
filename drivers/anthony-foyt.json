@@ -1,0 +1,120 @@
+{
+  "driver_id": "foyt",
+  "slug": "anthony-foyt",
+  "name": "Anthony Foyt",
+  "nationality": "American",
+  "birth_date": "1935-01-16",
+  "birth_place": "Houston, Texas , U.S.",
+  "birth_info_wikipedia": "Anthony Joseph Foyt Jr. ( 1935-01-16 ) January 16, 1935 (age 91) Houston, Texas , U.S.",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "10",
+    "29",
+    "5"
+  ],
+  "archive_totals": {
+    "starts": 3,
+    "entries": 3,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": null,
+    "entries": 3.0,
+    "wins": 67.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q173228",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173228.json",
+    "retrieved_at": "2026-12-03T09:06:05Z",
+    "label_en": "A. J. Foyt",
+    "birth_date": "1935-01-16",
+    "death_date": null,
+    "birth_place_qid": "Q16555",
+    "death_place_qid": null,
+    "nationality_qid": "Q30",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 67
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1958",
+      "constructor_id": "kuzma",
+      "constructor": "Kuzma",
+      "round_range": "R4",
+      "rounds": [
+        4
+      ],
+      "numbers": [
+        "29"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1959",
+      "constructor_id": "kuzma",
+      "constructor": "Kuzma",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "10"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1960",
+      "constructor_id": "kurtis_kraft",
+      "constructor": "Kurtis Kraft",
+      "round_range": "R3",
+      "rounds": [
+        3
+      ],
+      "numbers": [
+        "5"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/A.J._Foyt",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:06:02Z"
+}

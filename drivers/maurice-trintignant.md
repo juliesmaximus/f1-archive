@@ -32,3 +32,17 @@ Maurice Bienvenu Jean Paul Trintignant (30 October 1917 – 13 February 2005), n
 - Jolpica-F1 API Driver Endpoint: https://api.jolpi.ca/ergast/f1/drivers/trintignant.json
 
 Last verified: 2026-10-29
+
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 82 / 86
+- **World Titles**: 0 (None)
+- **Wins**: 2 | **Poles**: 0 | **Podiums**: 10 | **Fastest Laps**: 1
+- **Archive Summed Points**: 72.33
+- **Birth**: 1917-10-30 (Maurice Bienvenu Jean Paul Trintignant  30 October 1917 Sainte-Cécile-les-Vignes , Vaucluse, France) | **Death**: 2005-02-13
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Maurice_Trintignant
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171438.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

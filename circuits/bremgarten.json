@@ -1,0 +1,123 @@
+{
+  "circuit_id": "bremgarten",
+  "slug": "bremgarten",
+  "name": "Circuit Bremgarten",
+  "location": {
+    "lat": "46.9589",
+    "long": "7.40194",
+    "locality": "Bern",
+    "country": "Switzerland"
+  },
+  "length_wikipedia": "7.280 km (4.524 mi)",
+  "turns_wikipedia": "13",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1931–1955)",
+      "length": "7.280 km (4.524 mi)",
+      "turns": "13"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 46.9589,
+    "lon": 7.40194
+  },
+  "coordinates_wikipedia": {
+    "lat": 46.95,
+    "lon": 7.41083
+  },
+  "coordinates_wikidata": {
+    "lat": 46.95,
+    "lon": 7.4108333333333
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172895",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172895.json",
+    "retrieved_at": "2026-12-03T08:38:32Z",
+    "label_en": "Circuit Bremgarten",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 46.95,
+      "lon": 7.4108333333333
+    },
+    "length": "7.280"
+  },
+  "races_hosted": 5,
+  "first_race": {
+    "season": "1950",
+    "round": 4,
+    "race_name": "Swiss Grand Prix",
+    "date": "1950-06-04",
+    "winners": [
+      "Nino Farina"
+    ]
+  },
+  "last_race": {
+    "season": "1954",
+    "round": 7,
+    "race_name": "Swiss Grand Prix",
+    "date": "1954-08-22",
+    "winners": [
+      "Juan Fangio"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1950",
+      "round": 4,
+      "race_name": "Swiss Grand Prix",
+      "date": "1950-06-04",
+      "winners": [
+        "Nino Farina"
+      ]
+    },
+    {
+      "season": "1951",
+      "round": 1,
+      "race_name": "Swiss Grand Prix",
+      "date": "1951-05-27",
+      "winners": [
+        "Juan Fangio"
+      ]
+    },
+    {
+      "season": "1952",
+      "round": 1,
+      "race_name": "Swiss Grand Prix",
+      "date": "1952-05-18",
+      "winners": [
+        "Piero Taruffi"
+      ]
+    },
+    {
+      "season": "1953",
+      "round": 8,
+      "race_name": "Swiss Grand Prix",
+      "date": "1953-08-23",
+      "winners": [
+        "Alberto Ascari"
+      ]
+    },
+    {
+      "season": "1954",
+      "round": 7,
+      "race_name": "Swiss Grand Prix",
+      "date": "1954-08-22",
+      "winners": [
+        "Juan Fangio"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Circuit_Bremgarten",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:28Z",
+  "verified": true
+}

@@ -42,3 +42,17 @@ Alberto Ascari (13 July 1918 – 26 May 1955) was an Italian racing driver who b
 - Jolpica-F1 API Driver Endpoint: https://api.jolpi.ca/ergast/f1/drivers/ascari.json
 
 Last verified: 2026-10-29
+
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 32 / 36
+- **World Titles**: 2 (1952, 1953)
+- **Wins**: 13 | **Poles**: 15 | **Podiums**: 17 | **Fastest Laps**: 14
+- **Archive Summed Points**: 140.64
+- **Birth**: 1918-07-13 (Milan , Lombardy , Kingdom of Italy) | **Death**: 1955-05-26
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Alberto_Ascari
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q2086.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

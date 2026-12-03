@@ -1,0 +1,119 @@
+{
+  "circuit_id": "charade",
+  "slug": "charade",
+  "name": "Charade Circuit",
+  "location": {
+    "lat": "45.7472",
+    "long": "3.03889",
+    "locality": "Clermont-Ferrand",
+    "country": "France"
+  },
+  "length_wikipedia": "3.975 km (2.470 mi)",
+  "turns_wikipedia": "18",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Modern Circuit (1989–present)",
+      "length": "3.975 km (2.470 mi)",
+      "turns": "18"
+    },
+    {
+      "layout_name": "Original Circuit (1958–1988)",
+      "length": "8.055 km (5.005 mi)",
+      "turns": "48"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 45.7472,
+    "lon": 3.03889
+  },
+  "coordinates_wikipedia": {
+    "lat": 45.74722,
+    "lon": 3.03889
+  },
+  "coordinates_wikidata": {
+    "lat": 45.7424969,
+    "lon": 3.028937
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172879",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172879.json",
+    "retrieved_at": "2026-12-03T08:38:42Z",
+    "label_en": "Charade Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1957-00-00",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 45.7424969,
+      "lon": 3.028937
+    },
+    "length": "8.055"
+  },
+  "races_hosted": 4,
+  "first_race": {
+    "season": "1965",
+    "round": 4,
+    "race_name": "French Grand Prix",
+    "date": "1965-06-27",
+    "winners": [
+      "Jim Clark"
+    ]
+  },
+  "last_race": {
+    "season": "1972",
+    "round": 6,
+    "race_name": "French Grand Prix",
+    "date": "1972-07-02",
+    "winners": [
+      "Jackie Stewart"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1965",
+      "round": 4,
+      "race_name": "French Grand Prix",
+      "date": "1965-06-27",
+      "winners": [
+        "Jim Clark"
+      ]
+    },
+    {
+      "season": "1969",
+      "round": 5,
+      "race_name": "French Grand Prix",
+      "date": "1969-07-06",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1970",
+      "round": 6,
+      "race_name": "French Grand Prix",
+      "date": "1970-07-05",
+      "winners": [
+        "Jochen Rindt"
+      ]
+    },
+    {
+      "season": "1972",
+      "round": 6,
+      "race_name": "French Grand Prix",
+      "date": "1972-07-02",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Circuit_de_Charade",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:37Z",
+  "verified": true
+}

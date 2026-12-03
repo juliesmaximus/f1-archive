@@ -34,3 +34,17 @@ In his maiden World Championship campaign in 1952, Hawthorn astonished the Grand
 - Jolpica-F1 API Driver Endpoint: https://api.jolpi.ca/ergast/f1/drivers/hawthorn.json
 
 Last verified: 2026-10-29
+
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 45 / 48
+- **World Titles**: 1 (1958)
+- **Wins**: 3 | **Poles**: 4 | **Podiums**: 18 | **Fastest Laps**: 6
+- **Archive Summed Points**: 127.64
+- **Birth**: 1929-04-10 (John Michael Hawthorn  10 April 1929 Mexborough , West Riding of Yorkshire, England) | **Death**: 1959-01-22
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mike_Hawthorn
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q2104.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

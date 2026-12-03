@@ -1,0 +1,140 @@
+{
+  "driver_id": "montermini",
+  "slug": "andrea-montermini",
+  "name": "Andrea Montermini",
+  "nationality": "Italian",
+  "birth_date": "1964-05-30",
+  "birth_place": "Sassuolo , Italy",
+  "birth_info_wikipedia": "( 1964-05-30 ) 30 May 1964 (age 62) Sassuolo , Italy",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "17",
+    "23",
+    "32"
+  ],
+  "archive_totals": {
+    "starts": 21,
+    "entries": 23,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 19.0,
+    "entries": 29.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172973",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172973.json",
+    "retrieved_at": "2026-12-03T09:21:29Z",
+    "label_en": "Andrea Montermini",
+    "birth_date": "1964-05-30",
+    "death_date": null,
+    "birth_place_qid": "Q8598",
+    "death_place_qid": null,
+    "nationality_qid": "Q38",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 21,
+      "wikipedia_infobox": 19
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1994",
+      "constructor_id": "simtek",
+      "constructor": "Simtek",
+      "round_range": "R5",
+      "rounds": [
+        5
+      ],
+      "numbers": [
+        "32"
+      ],
+      "starts": 0,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1995",
+      "constructor_id": "pacific",
+      "constructor": "Pacific",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "17"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1996",
+      "constructor_id": "forti",
+      "constructor": "Forti",
+      "round_range": "R2-R9",
+      "rounds": [
+        2,
+        3,
+        6,
+        8,
+        9
+      ],
+      "numbers": [
+        "23"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Andrea_Montermini",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:21:28Z"
+}

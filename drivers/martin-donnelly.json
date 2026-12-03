@@ -1,0 +1,115 @@
+{
+  "driver_id": "donnelly",
+  "slug": "martin-donnelly",
+  "name": "Martin Donnelly",
+  "nationality": "British",
+  "birth_date": "1964-03-26",
+  "birth_place": "Belfast , Northern Ireland",
+  "birth_info_wikipedia": "Hugh Peter Martin Donnelly ( 1964-03-26 ) 26 March 1964 (age 62) Belfast , Northern Ireland",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "12",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 14,
+    "entries": 15,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 13.0,
+    "entries": 15.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q171528",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171528.json",
+    "retrieved_at": "2026-12-03T09:03:07Z",
+    "label_en": "Martin Donnelly",
+    "birth_date": "1964-03-26",
+    "death_date": null,
+    "birth_place_qid": "Q10686",
+    "death_place_qid": null,
+    "nationality_qid": "Q145",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 14,
+      "wikipedia_infobox": 13
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1989",
+      "constructor_id": "arrows",
+      "constructor": "Arrows",
+      "round_range": "R7",
+      "rounds": [
+        7
+      ],
+      "numbers": [
+        "9"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1990",
+      "constructor_id": "team_lotus",
+      "constructor": "Team Lotus",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "12"
+      ],
+      "starts": 13,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Martin_Donnelly_(racing_driver)",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:03:04Z"
+}

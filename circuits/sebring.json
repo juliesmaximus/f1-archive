@@ -1,0 +1,108 @@
+{
+  "circuit_id": "sebring",
+  "slug": "sebring",
+  "name": "Sebring International Raceway",
+  "location": {
+    "lat": "27.4547",
+    "long": "-81.3483",
+    "locality": "Florida",
+    "country": "USA"
+  },
+  "length_wikipedia": "3.740 mi (6.019 km)",
+  "turns_wikipedia": "17",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "GP Road Course (8th variation) (1999–present)",
+      "surface": "Asphalt/Concrete",
+      "length": "3.740 mi (6.019 km)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "School Circuit (1998–present)",
+      "length": "2.000 mi (3.219 km)",
+      "turns": "9"
+    },
+    {
+      "layout_name": "Johnson Club Circuit (1998–present)",
+      "length": "5.200 mi (8.369 km)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Original short road course (1969–1970)",
+      "length": "5.192 mi (8.356 km)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Original circuit (1950–1951)",
+      "length": "3.500 mi (5.632 km)",
+      "turns": "12"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 27.4547,
+    "lon": -81.3483
+  },
+  "coordinates_wikipedia": {
+    "lat": 27.455,
+    "lon": -81.35
+  },
+  "coordinates_wikidata": {
+    "lat": 27.4547,
+    "lon": -81.3483
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172883",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172883.json",
+    "retrieved_at": "2026-12-03T08:41:05Z",
+    "label_en": "Sebring International Raceway",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 27.4547,
+      "lon": -81.3483
+    },
+    "length": null
+  },
+  "races_hosted": 1,
+  "first_race": {
+    "season": "1959",
+    "round": 9,
+    "race_name": "United States Grand Prix",
+    "date": "1959-12-12",
+    "winners": [
+      "Bruce McLaren"
+    ]
+  },
+  "last_race": {
+    "season": "1959",
+    "round": 9,
+    "race_name": "United States Grand Prix",
+    "date": "1959-12-12",
+    "winners": [
+      "Bruce McLaren"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1959",
+      "round": 9,
+      "race_name": "United States Grand Prix",
+      "date": "1959-12-12",
+      "winners": [
+        "Bruce McLaren"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Sebring_International_Raceway",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:41:00Z",
+  "verified": true
+}

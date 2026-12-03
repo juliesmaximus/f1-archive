@@ -1,0 +1,424 @@
+{
+  "circuit_id": "hockenheimring",
+  "slug": "hockenheimring",
+  "name": "Hockenheimring",
+  "location": {
+    "lat": "49.3278",
+    "long": "8.56583",
+    "locality": "Hockenheim",
+    "country": "Germany"
+  },
+  "length_wikipedia": "4.574 km (2.842 mi)",
+  "turns_wikipedia": "17",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2002–present)",
+      "surface": "Asphalt",
+      "length": "4.574 km (2.842 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "National Circuit (2002–present)",
+      "surface": "Asphalt",
+      "length": "3.736 km (2.321 mi)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Short Circuit (1966–2001)",
+      "surface": "Asphalt",
+      "length": "12.045 km (7.484 mi)",
+      "turns": "9"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 49.3278,
+    "lon": 8.56583
+  },
+  "coordinates_wikipedia": {
+    "lat": 49.32778,
+    "lon": 8.56583
+  },
+  "coordinates_wikidata": {
+    "lat": 49.327777777778,
+    "lon": 8.5658333333333
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q152408",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q152408.json",
+    "retrieved_at": "2026-12-03T08:39:12Z",
+    "label_en": "Hockenheimring",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1932-00-00",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 49.327777777778,
+      "lon": 8.5658333333333
+    },
+    "length": "4574"
+  },
+  "races_hosted": 37,
+  "first_race": {
+    "season": "1970",
+    "round": 8,
+    "race_name": "German Grand Prix",
+    "date": "1970-08-02",
+    "winners": [
+      "Jochen Rindt"
+    ]
+  },
+  "last_race": {
+    "season": "2019",
+    "round": 11,
+    "race_name": "German Grand Prix",
+    "date": "2019-07-28",
+    "winners": [
+      "Max Verstappen"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1970",
+      "round": 8,
+      "race_name": "German Grand Prix",
+      "date": "1970-08-02",
+      "winners": [
+        "Jochen Rindt"
+      ]
+    },
+    {
+      "season": "1977",
+      "round": 11,
+      "race_name": "German Grand Prix",
+      "date": "1977-07-31",
+      "winners": [
+        "Niki Lauda"
+      ]
+    },
+    {
+      "season": "1978",
+      "round": 11,
+      "race_name": "German Grand Prix",
+      "date": "1978-07-30",
+      "winners": [
+        "Mario Andretti"
+      ]
+    },
+    {
+      "season": "1979",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "1979-07-29",
+      "winners": [
+        "Alan Jones"
+      ]
+    },
+    {
+      "season": "1980",
+      "round": 9,
+      "race_name": "German Grand Prix",
+      "date": "1980-08-10",
+      "winners": [
+        "Jacques Laffite"
+      ]
+    },
+    {
+      "season": "1981",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "1981-08-02",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1982",
+      "round": 12,
+      "race_name": "German Grand Prix",
+      "date": "1982-08-08",
+      "winners": [
+        "Patrick Tambay"
+      ]
+    },
+    {
+      "season": "1983",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "1983-08-07",
+      "winners": [
+        "René Arnoux"
+      ]
+    },
+    {
+      "season": "1984",
+      "round": 11,
+      "race_name": "German Grand Prix",
+      "date": "1984-08-05",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1986",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "1986-07-27",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1987",
+      "round": 8,
+      "race_name": "German Grand Prix",
+      "date": "1987-07-26",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1988",
+      "round": 9,
+      "race_name": "German Grand Prix",
+      "date": "1988-07-24",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1989",
+      "round": 9,
+      "race_name": "German Grand Prix",
+      "date": "1989-07-30",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1990",
+      "round": 9,
+      "race_name": "German Grand Prix",
+      "date": "1990-07-29",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1991",
+      "round": 9,
+      "race_name": "German Grand Prix",
+      "date": "1991-07-28",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "1992",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "1992-07-26",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "1993",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "1993-07-25",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1994",
+      "round": 9,
+      "race_name": "German Grand Prix",
+      "date": "1994-07-31",
+      "winners": [
+        "Gerhard Berger"
+      ]
+    },
+    {
+      "season": "1995",
+      "round": 9,
+      "race_name": "German Grand Prix",
+      "date": "1995-07-30",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1996",
+      "round": 11,
+      "race_name": "German Grand Prix",
+      "date": "1996-07-28",
+      "winners": [
+        "Damon Hill"
+      ]
+    },
+    {
+      "season": "1997",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "1997-07-27",
+      "winners": [
+        "Gerhard Berger"
+      ]
+    },
+    {
+      "season": "1998",
+      "round": 11,
+      "race_name": "German Grand Prix",
+      "date": "1998-08-02",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    },
+    {
+      "season": "1999",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "1999-08-01",
+      "winners": [
+        "Eddie Irvine"
+      ]
+    },
+    {
+      "season": "2000",
+      "round": 11,
+      "race_name": "German Grand Prix",
+      "date": "2000-07-30",
+      "winners": [
+        "Rubens Barrichello"
+      ]
+    },
+    {
+      "season": "2001",
+      "round": 12,
+      "race_name": "German Grand Prix",
+      "date": "2001-07-29",
+      "winners": [
+        "Ralf Schumacher"
+      ]
+    },
+    {
+      "season": "2002",
+      "round": 12,
+      "race_name": "German Grand Prix",
+      "date": "2002-07-28",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2003",
+      "round": 12,
+      "race_name": "German Grand Prix",
+      "date": "2003-08-03",
+      "winners": [
+        "Juan Pablo Montoya"
+      ]
+    },
+    {
+      "season": "2004",
+      "round": 12,
+      "race_name": "German Grand Prix",
+      "date": "2004-07-25",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2005",
+      "round": 12,
+      "race_name": "German Grand Prix",
+      "date": "2005-07-24",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2006",
+      "round": 12,
+      "race_name": "German Grand Prix",
+      "date": "2006-07-30",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2008",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "2008-07-20",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2010",
+      "round": 11,
+      "race_name": "German Grand Prix",
+      "date": "2010-07-25",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2012",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "2012-07-22",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2014",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "2014-07-20",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2016",
+      "round": 12,
+      "race_name": "German Grand Prix",
+      "date": "2016-07-31",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2018",
+      "round": 11,
+      "race_name": "German Grand Prix",
+      "date": "2018-07-22",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2019",
+      "round": 11,
+      "race_name": "German Grand Prix",
+      "date": "2019-07-28",
+      "winners": [
+        "Max Verstappen"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Hockenheimring",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:09Z",
+  "verified": true
+}

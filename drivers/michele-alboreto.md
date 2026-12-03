@@ -46,3 +46,16 @@ Over 194 Grand Prix starts, Alboreto scored 5 victories and 23 podiums. In 1985,
 - Formula1.com Driver Archive: Michele Alboreto
 - Jolpica-F1 Ergast API Career Records
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 194 / 194
+- **World Titles**: 0 (None)
+- **Wins**: 5 | **Poles**: 3 | **Podiums**: 23 | **Fastest Laps**: 5
+- **Archive Summed Points**: 186.5
+- **Birth**: 1956-12-23 (Milan , Lombardy , Italy) | **Death**: 2001-04-25
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Michele_Alboreto
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172983.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

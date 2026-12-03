@@ -1,0 +1,117 @@
+{
+  "circuit_id": "avus",
+  "slug": "avus",
+  "name": "AVUS",
+  "location": {
+    "lat": "52.4806",
+    "long": "13.2514",
+    "locality": "Berlin",
+    "country": "Germany"
+  },
+  "length_wikipedia": "2.660 km (1.653 mi)",
+  "turns_wikipedia": "6",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit with Chicane (1994–1998)",
+      "length": "2.660 km (1.653 mi)",
+      "turns": "6"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1992–1993)",
+      "length": "2.639 km (1.640 mi)",
+      "turns": "4"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1989–1991)",
+      "length": "4.879 km (3.032 mi)",
+      "turns": "4"
+    },
+    {
+      "layout_name": "Grand Prix Circuit with Unbanked Nord Kehre (1968–1988)",
+      "length": "8.109 km (5.039 mi)",
+      "turns": "4"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1951–1967)",
+      "length": "8.300 km (5.157 mi)",
+      "turns": "4"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1937–1939)",
+      "length": "19.291 km (11.987 mi)",
+      "turns": "4"
+    },
+    {
+      "layout_name": "Original Grand Prix Circuit (1921–1936)",
+      "length": "19.569 km (12.160 mi)",
+      "turns": "4"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 52.4806,
+    "lon": 13.2514
+  },
+  "coordinates_wikipedia": {
+    "lat": 52.48056,
+    "lon": 13.25139
+  },
+  "coordinates_wikidata": {
+    "lat": 52.480555555556,
+    "lon": 13.251388888889
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q155810",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q155810.json",
+    "retrieved_at": "2026-12-03T08:38:17Z",
+    "label_en": "AVUS",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 52.480555555556,
+      "lon": 13.251388888889
+    },
+    "length": "9"
+  },
+  "races_hosted": 1,
+  "first_race": {
+    "season": "1959",
+    "round": 6,
+    "race_name": "German Grand Prix",
+    "date": "1959-08-02",
+    "winners": [
+      "Tony Brooks"
+    ]
+  },
+  "last_race": {
+    "season": "1959",
+    "round": 6,
+    "race_name": "German Grand Prix",
+    "date": "1959-08-02",
+    "winners": [
+      "Tony Brooks"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1959",
+      "round": 6,
+      "race_name": "German Grand Prix",
+      "date": "1959-08-02",
+      "winners": [
+        "Tony Brooks"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/AVUS",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:13Z",
+  "verified": true
+}

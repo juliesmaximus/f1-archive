@@ -45,3 +45,16 @@ Ayrton Senna da Silva (21 March 1960 – 1 May 1994) was a Brazilian racing driv
 
 Last verified: 2026-10-28
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 161 / 161
+- **World Titles**: 3 (1988, 1990, 1991)
+- **Wins**: 41 | **Poles**: 65 | **Podiums**: 80 | **Fastest Laps**: 19
+- **Archive Summed Points**: 614.0
+- **Birth**: 1960-03-21 (Ayrton Senna da Silva  21 March 1960 São Paulo , Brazil) | **Death**: 1994-05-01
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Ayrton_Senna
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q10490.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

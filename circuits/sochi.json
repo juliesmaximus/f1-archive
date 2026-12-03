@@ -1,0 +1,155 @@
+{
+  "circuit_id": "sochi",
+  "slug": "sochi",
+  "name": "Sochi Autodrom",
+  "location": {
+    "lat": "43.4057",
+    "long": "39.9578",
+    "locality": "Sochi",
+    "country": "Russia"
+  },
+  "length_wikipedia": "2.313 km (1.437 mi)",
+  "turns_wikipedia": "11",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Permanent Circuit (2014–present)",
+      "length": "2.313 km (1.437 mi)",
+      "turns": "11"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (2014–2023)",
+      "length": "5.848 km (3.634 mi)",
+      "turns": "18"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 43.4057,
+    "lon": 39.9578
+  },
+  "coordinates_wikipedia": {
+    "lat": 43.41028,
+    "lon": 39.9682722
+  },
+  "coordinates_wikidata": {
+    "lat": 43.40833,
+    "lon": 39.96556
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q174004",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q174004.json",
+    "retrieved_at": "2026-12-03T08:41:16Z",
+    "label_en": "Sirius Autodrom",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "2014-01-01",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 43.40833,
+      "lon": 39.96556
+    },
+    "length": "5848"
+  },
+  "races_hosted": 8,
+  "first_race": {
+    "season": "2014",
+    "round": 16,
+    "race_name": "Russian Grand Prix",
+    "date": "2014-10-12",
+    "winners": [
+      "Lewis Hamilton"
+    ]
+  },
+  "last_race": {
+    "season": "2021",
+    "round": 15,
+    "race_name": "Russian Grand Prix",
+    "date": "2021-09-26",
+    "winners": [
+      "Lewis Hamilton"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "2014",
+      "round": 16,
+      "race_name": "Russian Grand Prix",
+      "date": "2014-10-12",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2015",
+      "round": 15,
+      "race_name": "Russian Grand Prix",
+      "date": "2015-10-11",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2016",
+      "round": 4,
+      "race_name": "Russian Grand Prix",
+      "date": "2016-05-01",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2017",
+      "round": 4,
+      "race_name": "Russian Grand Prix",
+      "date": "2017-04-30",
+      "winners": [
+        "Valtteri Bottas"
+      ]
+    },
+    {
+      "season": "2018",
+      "round": 16,
+      "race_name": "Russian Grand Prix",
+      "date": "2018-09-30",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2019",
+      "round": 16,
+      "race_name": "Russian Grand Prix",
+      "date": "2019-09-29",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2020",
+      "round": 10,
+      "race_name": "Russian Grand Prix",
+      "date": "2020-09-27",
+      "winners": [
+        "Valtteri Bottas"
+      ]
+    },
+    {
+      "season": "2021",
+      "round": 15,
+      "race_name": "Russian Grand Prix",
+      "date": "2021-09-26",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Sochi_Autodrom",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:41:14Z",
+  "verified": true
+}

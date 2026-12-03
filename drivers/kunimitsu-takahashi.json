@@ -1,0 +1,84 @@
+{
+  "driver_id": "takahashi",
+  "slug": "kunimitsu-takahashi",
+  "name": "Kunimitsu Takahashi",
+  "nationality": "Japanese",
+  "birth_date": "1940-01-29",
+  "birth_place": "Tokyo , Japan",
+  "birth_info_wikipedia": "( 1940-01-29 ) 29 January 1940 Tokyo , Japan",
+  "death_date": "2022-03-16",
+  "death_place": null,
+  "death_info_wikipedia": "16 March 2022 (2022-03-16) (aged 82)",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "50"
+  ],
+  "archive_totals": {
+    "starts": 1,
+    "entries": 1,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 129.0,
+    "entries": 1.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172252",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172252.json",
+    "retrieved_at": "2026-12-03T09:33:06Z",
+    "label_en": "Kunimitsu Takahashi",
+    "birth_date": "1940-01-29",
+    "death_date": "2022-03-16",
+    "birth_place_qid": "Q242874",
+    "death_place_qid": "Q1490",
+    "nationality_qid": "Q17",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 129
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1977",
+      "constructor_id": "tyrrell",
+      "constructor": "Tyrrell",
+      "round_range": "R17",
+      "rounds": [
+        17
+      ],
+      "numbers": [
+        "50"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Kunimitsu_Takahashi",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:33:01Z"
+}

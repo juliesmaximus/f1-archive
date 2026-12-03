@@ -1,0 +1,23 @@
+# Gregor Foitek
+
+- **Nationality**: Swiss
+- **Numbers Used**: 35, 7
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 7 / 7
+- **World Titles**: 0 (None)
+- **Wins**: 0 | **Poles**: 0 | **Podiums**: 0 | **Fastest Laps**: 0
+- **Archive Summed Points**: 0.0
+- **Birth**: 1965-03-27 (Zürich , Switzerland) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Gregor_Foitek
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171725.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->
+
+## Career Stints
+
+| Season | Constructor | Rounds | Starts | Wins | Poles | Podiums | Points |
+|:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1990 | Brabham | R1-R2 | 2 | 0 | 0 | 0 | 0.0 |
+| 1990 | Onyx | R3-R9 | 5 | 0 | 0 | 0 | 0.0 |

@@ -1,0 +1,89 @@
+{
+  "driver_id": "pagani",
+  "slug": "nello-pagani",
+  "name": "Nello Pagani",
+  "nationality": "Italian",
+  "birth_date": "1911-10-11",
+  "birth_place": "Milan , Italy",
+  "birth_info_wikipedia": "( 1911-10-11 ) 11 October 1911 Milan , Italy",
+  "death_date": "2003-10-19",
+  "death_place": "Bresso , Lombardy , Italy",
+  "death_info_wikipedia": "19 October 2003 (2003-10-19) (aged 92) Bresso , Lombardy , Italy",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "2"
+  ],
+  "archive_totals": {
+    "starts": 1,
+    "entries": 1,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 22.0,
+    "entries": null,
+    "wins": null,
+    "poles": null,
+    "podiums": null,
+    "fastest_laps": null,
+    "points": null,
+    "titles": 1949.0
+  },
+  "wikidata": {
+    "qid": "Q172460",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172460.json",
+    "retrieved_at": "2026-12-03T09:23:35Z",
+    "label_en": "Nello Pagani",
+    "birth_date": "1911-10-11",
+    "death_date": "2003-10-19",
+    "birth_place_qid": "Q490",
+    "death_place_qid": "Q42898",
+    "nationality_qid": "Q38",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 22
+    },
+    {
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 1949
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1950",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R4",
+      "rounds": [
+        4
+      ],
+      "numbers": [
+        "2"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Nello_Pagani",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:23:33Z"
+}

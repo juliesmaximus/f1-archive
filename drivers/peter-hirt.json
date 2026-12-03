@@ -1,0 +1,120 @@
+{
+  "driver_id": "hirt",
+  "slug": "peter-hirt",
+  "name": "Peter Hirt",
+  "nationality": "Swiss",
+  "birth_date": "1910-03-30",
+  "birth_place": "Lenzburg , Switzerland",
+  "birth_info_wikipedia": "( 1910-03-30 ) 30 March 1910 Lenzburg , Switzerland",
+  "death_date": "1992-06-28",
+  "death_place": "Zürich , Switzerland",
+  "death_info_wikipedia": "28 June 1992 (1992-06-28) (aged 82) Zürich , Switzerland",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "20",
+    "34",
+    "38",
+    "44",
+    "52"
+  ],
+  "archive_totals": {
+    "starts": 5,
+    "entries": 5,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": null,
+    "entries": 5.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172120",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172120.json",
+    "retrieved_at": "2026-12-03T09:11:44Z",
+    "label_en": "Peter Hirt",
+    "birth_date": "1910-03-30",
+    "death_date": "1992-06-28",
+    "birth_place_qid": "Q69216",
+    "death_place_qid": "Q72",
+    "nationality_qid": "Q39",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1951",
+      "constructor_id": "veritas",
+      "constructor": "Veritas",
+      "round_range": "R1",
+      "rounds": [
+        1
+      ],
+      "numbers": [
+        "52"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1952",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R5",
+      "rounds": [
+        1,
+        4,
+        5
+      ],
+      "numbers": [
+        "20",
+        "34",
+        "44"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1953",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R8",
+      "rounds": [
+        8
+      ],
+      "numbers": [
+        "38"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Peter_Hirt",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:11:41Z"
+}

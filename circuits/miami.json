@@ -1,0 +1,124 @@
+{
+  "circuit_id": "miami",
+  "slug": "miami",
+  "name": "Miami International Autodrome",
+  "location": {
+    "lat": "25.9581",
+    "long": "-80.2389",
+    "locality": "Miami",
+    "country": "USA"
+  },
+  "length_wikipedia": "3.363 mi (5.412 km)",
+  "turns_wikipedia": "19",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2022–present)",
+      "surface": "Asphalt",
+      "length": "1.442 mi (2.320 km)",
+      "turns": "13"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 25.9581,
+    "lon": -80.2389
+  },
+  "coordinates_wikipedia": {
+    "lat": 25.95806,
+    "lon": -80.23889
+  },
+  "coordinates_wikidata": {
+    "lat": 25.958055555555557,
+    "lon": -80.2388888888889
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q106544792",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q106544792.json",
+    "retrieved_at": "2026-12-03T08:40:07Z",
+    "label_en": "Miami International Autodrome",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 25.958055555555557,
+      "lon": -80.2388888888889
+    },
+    "length": "5412"
+  },
+  "races_hosted": 5,
+  "first_race": {
+    "season": "2022",
+    "round": 5,
+    "race_name": "Miami Grand Prix",
+    "date": "2022-05-08",
+    "winners": [
+      "Max Verstappen"
+    ]
+  },
+  "last_race": {
+    "season": "2026",
+    "round": 4,
+    "race_name": "Miami Grand Prix",
+    "date": "2026-05-03",
+    "winners": [
+      "Andrea Kimi Antonelli"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "2022",
+      "round": 5,
+      "race_name": "Miami Grand Prix",
+      "date": "2022-05-08",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2023",
+      "round": 5,
+      "race_name": "Miami Grand Prix",
+      "date": "2023-05-07",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 6,
+      "race_name": "Miami Grand Prix",
+      "date": "2024-05-05",
+      "winners": [
+        "Lando Norris"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 6,
+      "race_name": "Miami Grand Prix",
+      "date": "2025-05-04",
+      "winners": [
+        "Oscar Piastri"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 4,
+      "race_name": "Miami Grand Prix",
+      "date": "2026-05-03",
+      "winners": [
+        "Andrea Kimi Antonelli"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Miami_International_Autodrome",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:02Z",
+  "verified": true
+}

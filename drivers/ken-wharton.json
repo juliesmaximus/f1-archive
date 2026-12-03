@@ -1,0 +1,181 @@
+{
+  "driver_id": "wharton",
+  "slug": "ken-wharton",
+  "name": "Ken Wharton",
+  "nationality": "British",
+  "birth_date": "1916-03-21",
+  "birth_place": "Smethwick , Staffordshire, England",
+  "birth_info_wikipedia": "( 1916-03-21 ) 21 March 1916 Smethwick , Staffordshire, England",
+  "death_date": "1957-01-12",
+  "death_place": "Ardmore , Auckland, New Zealand",
+  "death_info_wikipedia": "12 January 1957 (1957-01-12) (aged 40) Ardmore , Auckland, New Zealand",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "16",
+    "17",
+    "18",
+    "20",
+    "22",
+    "28",
+    "30",
+    "32",
+    "34",
+    "36",
+    "40",
+    "42",
+    "44",
+    "8"
+  ],
+  "archive_totals": {
+    "starts": 15,
+    "entries": 16,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 3.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 15.0,
+    "entries": 16.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 3.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172452",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172452.json",
+    "retrieved_at": "2026-12-03T09:36:45Z",
+    "label_en": "Ken Wharton",
+    "birth_date": "1916-03-21",
+    "death_date": "1957-01-12",
+    "birth_place_qid": "Q1018565",
+    "death_place_qid": "Q37100",
+    "nationality_qid": "Q145",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1952",
+      "constructor_id": "frazer_nash",
+      "constructor": "Frazer Nash",
+      "round_range": "R1-R7",
+      "rounds": [
+        1,
+        3,
+        7
+      ],
+      "numbers": [
+        "22",
+        "34",
+        "36"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1952",
+      "constructor_id": "cooper",
+      "constructor": "Cooper",
+      "round_range": "R8",
+      "rounds": [
+        8
+      ],
+      "numbers": [
+        "40"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1953",
+      "constructor_id": "cooper",
+      "constructor": "Cooper",
+      "round_range": "R3-R9",
+      "rounds": [
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "numbers": [
+        "16",
+        "20",
+        "30",
+        "32",
+        "40"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1954",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R4-R9",
+      "rounds": [
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "numbers": [
+        "17",
+        "18",
+        "28",
+        "42",
+        "8"
+      ],
+      "starts": 4,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1955",
+      "constructor_id": "vanwall",
+      "constructor": "Vanwall",
+      "round_range": "R6-R7",
+      "rounds": [
+        6,
+        7
+      ],
+      "numbers": [
+        "28",
+        "44"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Ken_Wharton",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:36:42Z"
+}

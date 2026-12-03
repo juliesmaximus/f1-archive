@@ -1,0 +1,274 @@
+{
+  "driver_id": "sato",
+  "slug": "takuma-sato",
+  "name": "Takuma Sato",
+  "nationality": "Japanese",
+  "birth_date": "1977-01-28",
+  "birth_place": "Shinjuku, Tokyo , Japan",
+  "birth_info_wikipedia": "( 1977-01-28 ) 28 January 1977 (age 49) Shinjuku, Tokyo , Japan",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": "SAT",
+  "numbers_used": [
+    "10",
+    "16",
+    "18",
+    "22",
+    "4"
+  ],
+  "archive_totals": {
+    "starts": 90,
+    "entries": 91,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 1,
+    "fastest_laps": 0,
+    "points": 44.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 90.0,
+    "entries": 92.0,
+    "wins": 6.0,
+    "poles": 0.0,
+    "podiums": 1.0,
+    "fastest_laps": 0.0,
+    "points": 44.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q171297",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171297.json",
+    "retrieved_at": "2026-12-03T09:29:47Z",
+    "label_en": "Takuma Sato",
+    "birth_date": "1977-01-28",
+    "death_date": null,
+    "birth_place_qid": "Q179645",
+    "death_place_qid": null,
+    "nationality_qid": "Q17",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 6
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2002",
+      "constructor_id": "jordan",
+      "constructor": "Jordan",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "10"
+      ],
+      "starts": 17,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    },
+    {
+      "season": "2003",
+      "constructor_id": "bar",
+      "constructor": "BAR",
+      "round_range": "R16",
+      "rounds": [
+        16
+      ],
+      "numbers": [
+        "16"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "2004",
+      "constructor_id": "bar",
+      "constructor": "BAR",
+      "round_range": "R1-R18",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "numbers": [
+        "10"
+      ],
+      "starts": 18,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 34.0
+    },
+    {
+      "season": "2005",
+      "constructor_id": "bar",
+      "constructor": "BAR",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "4"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "2006",
+      "constructor_id": "super_aguri",
+      "constructor": "Super Aguri",
+      "round_range": "R1-R18",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "numbers": [
+        "22"
+      ],
+      "starts": 18,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "2007",
+      "constructor_id": "super_aguri",
+      "constructor": "Super Aguri",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "22"
+      ],
+      "starts": 17,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 4.0
+    },
+    {
+      "season": "2008",
+      "constructor_id": "super_aguri",
+      "constructor": "Super Aguri",
+      "round_range": "R1-R4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "numbers": [
+        "18"
+      ],
+      "starts": 4,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Takuma_Sato",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:29:45Z"
+}

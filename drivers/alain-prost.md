@@ -51,3 +51,16 @@ Prost held the all-time Formula One records for most victories (51) and most pod
 - McLaren Racing & Williams Racing Heritage Collections
 - Jolpica-F1 Ergast API Career Records
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 198 / 202
+- **World Titles**: 4 (1985, 1986, 1989, 1993)
+- **Wins**: 51 | **Poles**: 32 | **Podiums**: 106 | **Fastest Laps**: 41
+- **Archive Summed Points**: 798.5
+- **Birth**: 1955-02-24 (Alain Marie Pascal Prost  24 February 1955  Lorette , France) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Alain_Prost
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q10494.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

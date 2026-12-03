@@ -1,0 +1,360 @@
+{
+  "driver_id": "keke_rosberg",
+  "slug": "keke-rosberg",
+  "name": "Keke Rosberg",
+  "nationality": "Finnish",
+  "birth_date": "1948-12-06",
+  "birth_place": "Solna , Sweden",
+  "birth_info_wikipedia": "Keijo Erik Rosberg ( 1948-12-06 ) 6 December 1948 (age 77) Solna , Sweden",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "1",
+    "10",
+    "2",
+    "20",
+    "21",
+    "32",
+    "6"
+  ],
+  "archive_totals": {
+    "starts": 114,
+    "entries": 114,
+    "wins": 5,
+    "poles": 5,
+    "podiums": 17,
+    "fastest_laps": 3,
+    "points": 159.5,
+    "titles": 1,
+    "title_seasons": [
+      "1982"
+    ]
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 114.0,
+    "entries": 128.0,
+    "wins": 5.0,
+    "poles": 5.0,
+    "podiums": 17.0,
+    "fastest_laps": 3.0,
+    "points": 159.5,
+    "titles": 1.0
+  },
+  "wikidata": {
+    "qid": "Q171381",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171381.json",
+    "retrieved_at": "2026-12-03T09:14:12Z",
+    "label_en": "Keke Rosberg",
+    "birth_date": "1948-12-06",
+    "death_date": null,
+    "birth_place_qid": "Q109010",
+    "death_place_qid": null,
+    "nationality_qid": "Q33",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1978",
+      "constructor_id": "theodore",
+      "constructor": "Theodore",
+      "round_range": "R3",
+      "rounds": [
+        3
+      ],
+      "numbers": [
+        "32"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1978",
+      "constructor_id": "ats",
+      "constructor": "ATS",
+      "round_range": "R8-R16",
+      "rounds": [
+        8,
+        9,
+        10,
+        15,
+        16
+      ],
+      "numbers": [
+        "10",
+        "32"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1978",
+      "constructor_id": "wolf",
+      "constructor": "Wolf",
+      "round_range": "R11-R13",
+      "rounds": [
+        11,
+        12,
+        13
+      ],
+      "numbers": [
+        "32"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1979",
+      "constructor_id": "wolf",
+      "constructor": "Wolf",
+      "round_range": "R8-R15",
+      "rounds": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15
+      ],
+      "numbers": [
+        "20"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1980",
+      "constructor_id": "fittipaldi",
+      "constructor": "Fittipaldi",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "21"
+      ],
+      "starts": 11,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 6.0
+    },
+    {
+      "season": "1981",
+      "constructor_id": "fittipaldi",
+      "constructor": "Fittipaldi",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        15
+      ],
+      "numbers": [
+        "20"
+      ],
+      "starts": 9,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1982",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "6"
+      ],
+      "starts": 15,
+      "wins": 1,
+      "poles": 1,
+      "podiums": 6,
+      "points": 44.0
+    },
+    {
+      "season": "1983",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "1"
+      ],
+      "starts": 15,
+      "wins": 1,
+      "poles": 1,
+      "podiums": 2,
+      "points": 27.0
+    },
+    {
+      "season": "1984",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "6"
+      ],
+      "starts": 16,
+      "wins": 1,
+      "poles": 0,
+      "podiums": 2,
+      "points": 20.5
+    },
+    {
+      "season": "1985",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "6"
+      ],
+      "starts": 16,
+      "wins": 2,
+      "poles": 2,
+      "podiums": 5,
+      "points": 40.0
+    },
+    {
+      "season": "1986",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "2"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 1,
+      "podiums": 1,
+      "points": 22.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Keke_Rosberg",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:14:09Z"
+}

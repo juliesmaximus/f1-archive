@@ -50,3 +50,16 @@ Berger is forever remembered for delivering **Benetton's historic maiden Grand P
 - McLaren Racing Heritage Collection
 - Jolpica-F1 Ergast API Career Records
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 210 / 210
+- **World Titles**: 0 (None)
+- **Wins**: 10 | **Poles**: 12 | **Podiums**: 48 | **Fastest Laps**: 21
+- **Archive Summed Points**: 385.0
+- **Birth**: 1959-08-27 (Wörgl , Tyrol, Austria) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Gerhard_Berger
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q78502.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

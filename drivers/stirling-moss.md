@@ -34,3 +34,17 @@ Sir Stirling Craufurd Moss OBE (17 September 1929 – 12 April 2020) was an Engl
 - Jolpica-F1 API Driver Endpoint: https://api.jolpi.ca/ergast/f1/drivers/moss.json
 
 Last verified: 2026-10-29
+
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 65 / 73
+- **World Titles**: 0 (None)
+- **Wins**: 16 | **Poles**: 18 | **Podiums**: 24 | **Fastest Laps**: 22
+- **Archive Summed Points**: 186.64
+- **Birth**: 1929-09-17 (Stirling Craufurd Moss  17 September 1929 West Kensington , London, England) | **Death**: 2020-04-12
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Stirling_Moss
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172728.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

@@ -45,3 +45,16 @@ James Simon Wallis Hunt was the definitive charismatic, non-conformist rockstar 
 - Jolpica-F1 Driver Database: `https://api.jolpi.ca/ergast/f1/drivers/hunt/`
 - Donaldson, Gerald. *James Hunt: The Biography*. Virgin Books, 1994.
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 92 / 93
+- **World Titles**: 1 (1976)
+- **Wins**: 10 | **Poles**: 14 | **Podiums**: 23 | **Fastest Laps**: 8
+- **Archive Summed Points**: 179.0
+- **Birth**: 1947-08-29 (James Simon Wallis Hunt  29 August 1947 Belmont , Surrey, England) | **Death**: 1993-06-15
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/James_Hunt
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q140393.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

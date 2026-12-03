@@ -1,0 +1,455 @@
+{
+  "driver_id": "laffite",
+  "slug": "jacques-laffite",
+  "name": "Jacques Laffite",
+  "nationality": "French",
+  "birth_date": "1943-11-21",
+  "birth_place": "Paris , Nazi-occupied France",
+  "birth_info_wikipedia": "Jacques-Henri Marie Sabin Laffite ( 1943-11-21 ) 21 November 1943 (age 83) Paris , Nazi-occupied France",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "2",
+    "21",
+    "26",
+    "5"
+  ],
+  "archive_totals": {
+    "starts": 176,
+    "entries": 177,
+    "wins": 6,
+    "poles": 7,
+    "podiums": 33,
+    "fastest_laps": 7,
+    "points": 228.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 176.0,
+    "entries": 180.0,
+    "wins": 6.0,
+    "poles": 7.0,
+    "podiums": 32.0,
+    "fastest_laps": 7.0,
+    "points": 228.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q171434",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171434.json",
+    "retrieved_at": "2026-12-03T09:15:20Z",
+    "label_en": "Jacques Laffite",
+    "birth_date": "1943-11-21",
+    "death_date": null,
+    "birth_place_qid": "Q90",
+    "death_place_qid": null,
+    "nationality_qid": "Q142",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "podiums",
+      "archive": 33,
+      "wikipedia_infobox": 32
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1974",
+      "constructor_id": "iso_marlboro",
+      "constructor": "Iso Marlboro",
+      "round_range": "R11-R15",
+      "rounds": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "21"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1975",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "21"
+      ],
+      "starts": 10,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 6.0
+    },
+    {
+      "season": "1976",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 1,
+      "podiums": 3,
+      "points": 20.0
+    },
+    {
+      "season": "1977",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 17,
+      "wins": 1,
+      "poles": 0,
+      "podiums": 2,
+      "points": 18.0
+    },
+    {
+      "season": "1978",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 2,
+      "points": 19.0
+    },
+    {
+      "season": "1979",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 15,
+      "wins": 2,
+      "poles": 4,
+      "podiums": 6,
+      "points": 36.0
+    },
+    {
+      "season": "1980",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 14,
+      "wins": 1,
+      "poles": 1,
+      "podiums": 5,
+      "points": 34.0
+    },
+    {
+      "season": "1981",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 15,
+      "wins": 2,
+      "poles": 1,
+      "podiums": 7,
+      "points": 44.0
+    },
+    {
+      "season": "1982",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 5.0
+    },
+    {
+      "season": "1983",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        15
+      ],
+      "numbers": [
+        "2"
+      ],
+      "starts": 13,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 11.0
+    },
+    {
+      "season": "1984",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "5"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 5.0
+    },
+    {
+      "season": "1985",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 3,
+      "points": 16.0
+    },
+    {
+      "season": "1986",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R1-R9",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 9,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 2,
+      "points": 14.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Jacques_Laffite",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:15:18Z"
+}

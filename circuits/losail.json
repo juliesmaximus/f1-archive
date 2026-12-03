@@ -1,0 +1,138 @@
+{
+  "circuit_id": "losail",
+  "slug": "losail",
+  "name": "Lusail International Circuit",
+  "location": {
+    "lat": "25.49",
+    "long": "51.4542",
+    "locality": "Lusail",
+    "country": "Qatar"
+  },
+  "length_wikipedia": "5.419 km (3.367 mi)",
+  "turns_wikipedia": "16",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2023–present)",
+      "length": "5.419 km (3.367 mi)",
+      "turns": "16"
+    },
+    {
+      "layout_name": "Short Circuit (2023–present)",
+      "length": "3.701 km (2.300 mi)",
+      "turns": "11"
+    },
+    {
+      "layout_name": "Club Circuit (2023–present)",
+      "length": "2.446 km (1.520 mi)",
+      "turns": "12"
+    },
+    {
+      "layout_name": "Original Grand Prix Circuit (2004–2022)",
+      "length": "5.380 km (3.343 mi)",
+      "turns": "16"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 25.49,
+    "lon": 51.4542
+  },
+  "coordinates_wikipedia": {
+    "lat": 25.49,
+    "lon": 51.45417
+  },
+  "coordinates_wikidata": {
+    "lat": 25.49,
+    "lon": 51.45417
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q547535",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q547535.json",
+    "retrieved_at": "2026-12-03T08:39:55Z",
+    "label_en": "Losail International Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "2003-00-00",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 25.49,
+      "lon": 51.45417
+    },
+    "length": null
+  },
+  "races_hosted": 5,
+  "first_race": {
+    "season": "2021",
+    "round": 20,
+    "race_name": "Qatar Grand Prix",
+    "date": "2021-11-21",
+    "winners": [
+      "Lewis Hamilton"
+    ]
+  },
+  "last_race": {
+    "season": "2026",
+    "round": 22,
+    "race_name": "Qatar Grand Prix",
+    "date": "2026-11-29",
+    "winners": [
+      "Andrea Kimi Antonelli"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "2021",
+      "round": 20,
+      "race_name": "Qatar Grand Prix",
+      "date": "2021-11-21",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2023",
+      "round": 17,
+      "race_name": "Qatar Grand Prix",
+      "date": "2023-10-08",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 23,
+      "race_name": "Qatar Grand Prix",
+      "date": "2024-12-01",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 23,
+      "race_name": "Qatar Grand Prix",
+      "date": "2025-11-30",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "winners": [
+        "Andrea Kimi Antonelli"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:50Z",
+  "verified": true
+}

@@ -1,0 +1,343 @@
+{
+  "driver_id": "alliot",
+  "slug": "philippe-alliot",
+  "name": "Philippe Alliot",
+  "nationality": "French",
+  "birth_date": "1953-07-27",
+  "birth_place": "Voves, Eure-et-Loir , France",
+  "birth_info_wikipedia": "Philippe René Gabriel Alliot ( 1954-07-27 ) 27 July 1954 (age 72) Voves, Eure-et-Loir , France",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "10",
+    "19",
+    "26",
+    "30",
+    "7",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 110,
+    "entries": 110,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 7.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 109.0,
+    "entries": 116.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 7.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q173305",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173305.json",
+    "retrieved_at": "2026-12-03T08:51:33Z",
+    "label_en": "Philippe Alliot",
+    "birth_date": "1953-07-27",
+    "death_date": null,
+    "birth_place_qid": "Q470959",
+    "death_place_qid": null,
+    "nationality_qid": "Q142",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 110,
+      "wikipedia_infobox": 109
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1984",
+      "constructor_id": "ram",
+      "constructor": "RAM",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "9"
+      ],
+      "starts": 13,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1985",
+      "constructor_id": "ram",
+      "constructor": "RAM",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "10",
+        "9"
+      ],
+      "starts": 13,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1986",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R10-R16",
+      "rounds": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "1987",
+      "constructor_id": "larrousse",
+      "constructor": "Larrousse",
+      "round_range": "R2-R16",
+      "rounds": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "30"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1988",
+      "constructor_id": "larrousse",
+      "constructor": "Larrousse",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "30"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1989",
+      "constructor_id": "larrousse",
+      "constructor": "Larrousse",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "30"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "1990",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1993",
+      "constructor_id": "larrousse",
+      "constructor": "Larrousse",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "19"
+      ],
+      "starts": 14,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    },
+    {
+      "season": "1994",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R10",
+      "rounds": [
+        10
+      ],
+      "numbers": [
+        "7"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1994",
+      "constructor_id": "larrousse",
+      "constructor": "Larrousse",
+      "round_range": "R11",
+      "rounds": [
+        11
+      ],
+      "numbers": [
+        "19"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Philippe_Alliot",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:51:32Z"
+}

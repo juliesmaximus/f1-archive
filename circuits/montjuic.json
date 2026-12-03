@@ -1,0 +1,122 @@
+{
+  "circuit_id": "montjuic",
+  "slug": "montjuic",
+  "name": "Montjuïc",
+  "location": {
+    "lat": "41.3664",
+    "long": "2.15167",
+    "locality": "Barcelona",
+    "country": "Spain"
+  },
+  "length_wikipedia": "3.791 km (2.356 mi)",
+  "turns_wikipedia": "12",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Temporary Street Circuit (1933–1950, 1953–1986)",
+      "length": "3.791 km (2.356 mi)",
+      "turns": "12"
+    },
+    {
+      "layout_name": "Temporary Street Circuit (1952)",
+      "length": "4.205 km (2.613 mi)"
+    },
+    {
+      "layout_name": "Temporary Street Circuit (1951)",
+      "length": "6.033 km (3.749 mi)"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 41.3664,
+    "lon": 2.15167
+  },
+  "coordinates_wikipedia": {
+    "lat": 41.36639,
+    "lon": 2.15167
+  },
+  "coordinates_wikidata": {
+    "lat": 41.36611,
+    "lon": 2.15194
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172892",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172892.json",
+    "retrieved_at": "2026-12-03T08:40:16Z",
+    "label_en": "Montjuïc circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 41.36611,
+      "lon": 2.15194
+    },
+    "length": "3790"
+  },
+  "races_hosted": 4,
+  "first_race": {
+    "season": "1969",
+    "round": 2,
+    "race_name": "Spanish Grand Prix",
+    "date": "1969-05-04",
+    "winners": [
+      "Jackie Stewart"
+    ]
+  },
+  "last_race": {
+    "season": "1975",
+    "round": 4,
+    "race_name": "Spanish Grand Prix",
+    "date": "1975-04-27",
+    "winners": [
+      "Jochen Mass"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1969",
+      "round": 2,
+      "race_name": "Spanish Grand Prix",
+      "date": "1969-05-04",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1971",
+      "round": 2,
+      "race_name": "Spanish Grand Prix",
+      "date": "1971-04-18",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1973",
+      "round": 4,
+      "race_name": "Spanish Grand Prix",
+      "date": "1973-04-29",
+      "winners": [
+        "Emerson Fittipaldi"
+      ]
+    },
+    {
+      "season": "1975",
+      "round": 4,
+      "race_name": "Spanish Grand Prix",
+      "date": "1975-04-27",
+      "winners": [
+        "Jochen Mass"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Montju%C3%AFc_circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:13Z",
+  "verified": true
+}

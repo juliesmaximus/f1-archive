@@ -1,0 +1,842 @@
+{
+  "circuit_id": "monza",
+  "slug": "monza",
+  "name": "Autodromo Nazionale di Monza",
+  "location": {
+    "lat": "45.6156",
+    "long": "9.28111",
+    "locality": "Monza",
+    "country": "Italy"
+  },
+  "length_wikipedia": "5.793 km (3.600 mi)",
+  "turns_wikipedia": "11",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Modern Grand Prix Circuit (2000–present)",
+      "surface": "Asphalt",
+      "length": "5.793 km (3.600 mi)",
+      "turns": "11"
+    },
+    {
+      "layout_name": "Motorcycle Circuit (2010–present)",
+      "surface": "Asphalt",
+      "length": "5.777 km (3.590 mi)",
+      "turns": "11"
+    },
+    {
+      "layout_name": "Junior Course (1959–present)",
+      "surface": "Asphalt",
+      "length": "2.405 km (1.494 mi)",
+      "turns": "4"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1996–1999)",
+      "surface": "Asphalt",
+      "length": "5.770 km (3.585 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1994–1995)",
+      "surface": "Asphalt",
+      "length": "5.834 km (3.625 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1976–1993)",
+      "surface": "Asphalt",
+      "length": "5.800 km (3.604 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1974–1976)",
+      "surface": "Asphalt",
+      "length": "5.780 km (3.592 mi)",
+      "turns": "11"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1972–1973)",
+      "surface": "Asphalt",
+      "length": "5.775 km (3.588 mi)",
+      "turns": "11"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1955–1959, 1962–1971) Motorcycle Circuit (1955–1973)",
+      "surface": "Concrete/Asphalt",
+      "length": "4.250 km (2.641 mi)",
+      "turns": "2"
+    },
+    {
+      "layout_name": "Combined Course (1955–1971)",
+      "surface": "Asphalt/Concrete",
+      "length": "10.000 km (6.214 mi)",
+      "turns": "9"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1948–1954)",
+      "length": "6.300 km (3.915 mi)",
+      "turns": "7"
+    },
+    {
+      "layout_name": "Florio Circuit (1938–1949)",
+      "length": "6.993 km (4.345 mi)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "Florio Circuit with Temporary Chicanes (1935–1937)",
+      "length": "6.952 km (4.320 mi)",
+      "turns": "23"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1934)",
+      "length": "4.329 km (2.690 mi)",
+      "turns": "13"
+    },
+    {
+      "layout_name": "Original Grand Prix Circuit (1922–1933)",
+      "length": "10.000 km (6.214 mi)",
+      "turns": "9"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 45.6156,
+    "lon": 9.28111
+  },
+  "coordinates_wikipedia": {
+    "lat": 45.62056,
+    "lon": 9.28944
+  },
+  "coordinates_wikidata": {
+    "lat": 45.620555555556,
+    "lon": 9.2894444444444
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q171417",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171417.json",
+    "retrieved_at": "2026-12-03T08:40:19Z",
+    "label_en": "Monza Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 45.620555555556,
+      "lon": 9.2894444444444
+    },
+    "length": "5793"
+  },
+  "races_hosted": 76,
+  "first_race": {
+    "season": "1950",
+    "round": 7,
+    "race_name": "Italian Grand Prix",
+    "date": "1950-09-03",
+    "winners": [
+      "Nino Farina"
+    ]
+  },
+  "last_race": {
+    "season": "2026",
+    "round": 13,
+    "race_name": "Italian Grand Prix",
+    "date": "2026-09-06",
+    "winners": [
+      "Andrea Kimi Antonelli"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1950",
+      "round": 7,
+      "race_name": "Italian Grand Prix",
+      "date": "1950-09-03",
+      "winners": [
+        "Nino Farina"
+      ]
+    },
+    {
+      "season": "1951",
+      "round": 7,
+      "race_name": "Italian Grand Prix",
+      "date": "1951-09-16",
+      "winners": [
+        "Alberto Ascari"
+      ]
+    },
+    {
+      "season": "1952",
+      "round": 8,
+      "race_name": "Italian Grand Prix",
+      "date": "1952-09-07",
+      "winners": [
+        "Alberto Ascari"
+      ]
+    },
+    {
+      "season": "1953",
+      "round": 9,
+      "race_name": "Italian Grand Prix",
+      "date": "1953-09-13",
+      "winners": [
+        "Juan Fangio"
+      ]
+    },
+    {
+      "season": "1954",
+      "round": 8,
+      "race_name": "Italian Grand Prix",
+      "date": "1954-09-05",
+      "winners": [
+        "Juan Fangio"
+      ]
+    },
+    {
+      "season": "1955",
+      "round": 7,
+      "race_name": "Italian Grand Prix",
+      "date": "1955-09-11",
+      "winners": [
+        "Juan Fangio"
+      ]
+    },
+    {
+      "season": "1956",
+      "round": 8,
+      "race_name": "Italian Grand Prix",
+      "date": "1956-09-02",
+      "winners": [
+        "Stirling Moss"
+      ]
+    },
+    {
+      "season": "1957",
+      "round": 8,
+      "race_name": "Italian Grand Prix",
+      "date": "1957-09-08",
+      "winners": [
+        "Stirling Moss"
+      ]
+    },
+    {
+      "season": "1958",
+      "round": 10,
+      "race_name": "Italian Grand Prix",
+      "date": "1958-09-07",
+      "winners": [
+        "Tony Brooks"
+      ]
+    },
+    {
+      "season": "1959",
+      "round": 8,
+      "race_name": "Italian Grand Prix",
+      "date": "1959-09-13",
+      "winners": [
+        "Stirling Moss"
+      ]
+    },
+    {
+      "season": "1960",
+      "round": 9,
+      "race_name": "Italian Grand Prix",
+      "date": "1960-09-04",
+      "winners": [
+        "Phil Hill"
+      ]
+    },
+    {
+      "season": "1961",
+      "round": 7,
+      "race_name": "Italian Grand Prix",
+      "date": "1961-09-10",
+      "winners": [
+        "Phil Hill"
+      ]
+    },
+    {
+      "season": "1962",
+      "round": 7,
+      "race_name": "Italian Grand Prix",
+      "date": "1962-09-16",
+      "winners": [
+        "Graham Hill"
+      ]
+    },
+    {
+      "season": "1963",
+      "round": 7,
+      "race_name": "Italian Grand Prix",
+      "date": "1963-09-08",
+      "winners": [
+        "Jim Clark"
+      ]
+    },
+    {
+      "season": "1964",
+      "round": 8,
+      "race_name": "Italian Grand Prix",
+      "date": "1964-09-06",
+      "winners": [
+        "John Surtees"
+      ]
+    },
+    {
+      "season": "1965",
+      "round": 8,
+      "race_name": "Italian Grand Prix",
+      "date": "1965-09-12",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1966",
+      "round": 7,
+      "race_name": "Italian Grand Prix",
+      "date": "1966-09-04",
+      "winners": [
+        "Ludovico Scarfiotti"
+      ]
+    },
+    {
+      "season": "1967",
+      "round": 9,
+      "race_name": "Italian Grand Prix",
+      "date": "1967-09-10",
+      "winners": [
+        "John Surtees"
+      ]
+    },
+    {
+      "season": "1968",
+      "round": 9,
+      "race_name": "Italian Grand Prix",
+      "date": "1968-09-08",
+      "winners": [
+        "Denny Hulme"
+      ]
+    },
+    {
+      "season": "1969",
+      "round": 8,
+      "race_name": "Italian Grand Prix",
+      "date": "1969-09-07",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1970",
+      "round": 10,
+      "race_name": "Italian Grand Prix",
+      "date": "1970-09-06",
+      "winners": [
+        "Clay Regazzoni"
+      ]
+    },
+    {
+      "season": "1971",
+      "round": 9,
+      "race_name": "Italian Grand Prix",
+      "date": "1971-09-05",
+      "winners": [
+        "Peter Gethin"
+      ]
+    },
+    {
+      "season": "1972",
+      "round": 10,
+      "race_name": "Italian Grand Prix",
+      "date": "1972-09-10",
+      "winners": [
+        "Emerson Fittipaldi"
+      ]
+    },
+    {
+      "season": "1973",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "1973-09-09",
+      "winners": [
+        "Ronnie Peterson"
+      ]
+    },
+    {
+      "season": "1974",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "1974-09-08",
+      "winners": [
+        "Ronnie Peterson"
+      ]
+    },
+    {
+      "season": "1975",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "1975-09-07",
+      "winners": [
+        "Clay Regazzoni"
+      ]
+    },
+    {
+      "season": "1976",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "1976-09-12",
+      "winners": [
+        "Ronnie Peterson"
+      ]
+    },
+    {
+      "season": "1977",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "1977-09-11",
+      "winners": [
+        "Mario Andretti"
+      ]
+    },
+    {
+      "season": "1978",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "1978-09-10",
+      "winners": [
+        "Niki Lauda"
+      ]
+    },
+    {
+      "season": "1979",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "1979-09-09",
+      "winners": [
+        "Jody Scheckter"
+      ]
+    },
+    {
+      "season": "1981",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "1981-09-13",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1982",
+      "round": 15,
+      "race_name": "Italian Grand Prix",
+      "date": "1982-09-12",
+      "winners": [
+        "René Arnoux"
+      ]
+    },
+    {
+      "season": "1983",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "1983-09-11",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1984",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "1984-09-09",
+      "winners": [
+        "Niki Lauda"
+      ]
+    },
+    {
+      "season": "1985",
+      "round": 12,
+      "race_name": "Italian Grand Prix",
+      "date": "1985-09-08",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1986",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "1986-09-07",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1987",
+      "round": 11,
+      "race_name": "Italian Grand Prix",
+      "date": "1987-09-06",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1988",
+      "round": 12,
+      "race_name": "Italian Grand Prix",
+      "date": "1988-09-11",
+      "winners": [
+        "Gerhard Berger"
+      ]
+    },
+    {
+      "season": "1989",
+      "round": 12,
+      "race_name": "Italian Grand Prix",
+      "date": "1989-09-10",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1990",
+      "round": 12,
+      "race_name": "Italian Grand Prix",
+      "date": "1990-09-09",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1991",
+      "round": 12,
+      "race_name": "Italian Grand Prix",
+      "date": "1991-09-08",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "1992",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "1992-09-13",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1993",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "1993-09-12",
+      "winners": [
+        "Damon Hill"
+      ]
+    },
+    {
+      "season": "1994",
+      "round": 12,
+      "race_name": "Italian Grand Prix",
+      "date": "1994-09-11",
+      "winners": [
+        "Damon Hill"
+      ]
+    },
+    {
+      "season": "1995",
+      "round": 12,
+      "race_name": "Italian Grand Prix",
+      "date": "1995-09-10",
+      "winners": [
+        "Johnny Herbert"
+      ]
+    },
+    {
+      "season": "1996",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "1996-09-08",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1997",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "1997-09-07",
+      "winners": [
+        "David Coulthard"
+      ]
+    },
+    {
+      "season": "1998",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "1998-09-13",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1999",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "1999-09-12",
+      "winners": [
+        "Heinz-Harald Frentzen"
+      ]
+    },
+    {
+      "season": "2000",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "2000-09-10",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2001",
+      "round": 15,
+      "race_name": "Italian Grand Prix",
+      "date": "2001-09-16",
+      "winners": [
+        "Juan Pablo Montoya"
+      ]
+    },
+    {
+      "season": "2002",
+      "round": 15,
+      "race_name": "Italian Grand Prix",
+      "date": "2002-09-15",
+      "winners": [
+        "Rubens Barrichello"
+      ]
+    },
+    {
+      "season": "2003",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "2003-09-14",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2004",
+      "round": 15,
+      "race_name": "Italian Grand Prix",
+      "date": "2004-09-12",
+      "winners": [
+        "Rubens Barrichello"
+      ]
+    },
+    {
+      "season": "2005",
+      "round": 15,
+      "race_name": "Italian Grand Prix",
+      "date": "2005-09-04",
+      "winners": [
+        "Juan Pablo Montoya"
+      ]
+    },
+    {
+      "season": "2006",
+      "round": 15,
+      "race_name": "Italian Grand Prix",
+      "date": "2006-09-10",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2007",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "2007-09-09",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2008",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "2008-09-14",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2009",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "2009-09-13",
+      "winners": [
+        "Rubens Barrichello"
+      ]
+    },
+    {
+      "season": "2010",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "2010-09-12",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2011",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "2011-09-11",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2012",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "2012-09-09",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2013",
+      "round": 12,
+      "race_name": "Italian Grand Prix",
+      "date": "2013-09-08",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2014",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "2014-09-07",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2015",
+      "round": 12,
+      "race_name": "Italian Grand Prix",
+      "date": "2015-09-06",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2016",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "2016-09-04",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2017",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "2017-09-03",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2018",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "2018-09-02",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2019",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "2019-09-08",
+      "winners": [
+        "Charles Leclerc"
+      ]
+    },
+    {
+      "season": "2020",
+      "round": 8,
+      "race_name": "Italian Grand Prix",
+      "date": "2020-09-06",
+      "winners": [
+        "Pierre Gasly"
+      ]
+    },
+    {
+      "season": "2021",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "2021-09-12",
+      "winners": [
+        "Daniel Ricciardo"
+      ]
+    },
+    {
+      "season": "2022",
+      "round": 16,
+      "race_name": "Italian Grand Prix",
+      "date": "2022-09-11",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2023",
+      "round": 14,
+      "race_name": "Italian Grand Prix",
+      "date": "2023-09-03",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 16,
+      "race_name": "Italian Grand Prix",
+      "date": "2024-09-01",
+      "winners": [
+        "Charles Leclerc"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 16,
+      "race_name": "Italian Grand Prix",
+      "date": "2025-09-07",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 13,
+      "race_name": "Italian Grand Prix",
+      "date": "2026-09-06",
+      "winners": [
+        "Andrea Kimi Antonelli"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Monza_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:15Z",
+  "verified": true
+}

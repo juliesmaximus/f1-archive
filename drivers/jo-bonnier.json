@@ -1,0 +1,625 @@
+{
+  "driver_id": "bonnier",
+  "slug": "jo-bonnier",
+  "name": "Jo Bonnier",
+  "nationality": "Swedish",
+  "birth_date": "1930-01-31",
+  "birth_place": "Stockholm , Sweden",
+  "birth_info_wikipedia": "Joakim Bonnier ( 1930-01-31 ) 31 January 1930 Stockholm , Sweden",
+  "death_date": "1972-06-11",
+  "death_place": "Circuit de la Sarthe , Le Mans , France",
+  "death_info_wikipedia": "11 June 1972 (1972-06-11) (aged 42) Circuit de la Sarthe , Le Mans , France",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "10",
+    "11",
+    "12",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "2",
+    "20",
+    "22",
+    "23",
+    "24",
+    "26",
+    "27",
+    "28",
+    "29",
+    "3",
+    "30",
+    "32",
+    "34",
+    "36",
+    "38",
+    "39",
+    "4",
+    "40",
+    "42",
+    "44",
+    "58",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 105,
+    "entries": 106,
+    "wins": 1,
+    "poles": 1,
+    "podiums": 1,
+    "fastest_laps": 0,
+    "points": 39.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 104.0,
+    "entries": 108.0,
+    "wins": 1.0,
+    "poles": 1.0,
+    "podiums": 1.0,
+    "fastest_laps": 0.0,
+    "points": 39.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172239",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172239.json",
+    "retrieved_at": "2026-12-03T08:56:20Z",
+    "label_en": "Joakim Bonnier",
+    "birth_date": "1930-01-31",
+    "death_date": "1972-06-11",
+    "birth_place_qid": "Q1754",
+    "death_place_qid": "Q1476",
+    "nationality_qid": "Q34",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 105,
+      "wikipedia_infobox": 104
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1956",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R8",
+      "rounds": [
+        8
+      ],
+      "numbers": [
+        "34"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1957",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R1-R8",
+      "rounds": [
+        1,
+        5,
+        7,
+        8
+      ],
+      "numbers": [
+        "16",
+        "24",
+        "28"
+      ],
+      "starts": 4,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1958",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R2-R9",
+      "rounds": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "numbers": [
+        "11",
+        "16",
+        "22",
+        "32",
+        "36",
+        "38",
+        "58"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1958",
+      "constructor_id": "brm",
+      "constructor": "BRM",
+      "round_range": "R10-R11",
+      "rounds": [
+        10,
+        11
+      ],
+      "numbers": [
+        "12",
+        "18"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1959",
+      "constructor_id": "brm",
+      "constructor": "BRM",
+      "round_range": "R1-R8",
+      "rounds": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "numbers": [
+        "10",
+        "18",
+        "4",
+        "6",
+        "7",
+        "9"
+      ],
+      "starts": 7,
+      "wins": 1,
+      "poles": 1,
+      "podiums": 1,
+      "points": 10.0
+    },
+    {
+      "season": "1960",
+      "constructor_id": "brm",
+      "constructor": "BRM",
+      "round_range": "R1-R10",
+      "rounds": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "numbers": [
+        "14",
+        "15",
+        "2",
+        "20",
+        "40",
+        "6",
+        "8"
+      ],
+      "starts": 8,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 4.0
+    },
+    {
+      "season": "1961",
+      "constructor_id": "porsche",
+      "constructor": "Porsche",
+      "round_range": "R1-R8",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "numbers": [
+        "10",
+        "11",
+        "18",
+        "2",
+        "44",
+        "6",
+        "8"
+      ],
+      "starts": 8,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1962",
+      "constructor_id": "porsche",
+      "constructor": "Porsche",
+      "round_range": "R1-R8",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "numbers": [
+        "10",
+        "11",
+        "18",
+        "2",
+        "24",
+        "32",
+        "8"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1963",
+      "constructor_id": "cooper-climax",
+      "constructor": "Cooper-Climax",
+      "round_range": "R1-R10",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "numbers": [
+        "11",
+        "12",
+        "14",
+        "16",
+        "28",
+        "44",
+        "58"
+      ],
+      "starts": 10,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 6.0
+    },
+    {
+      "season": "1964",
+      "constructor_id": "cooper-climax",
+      "constructor": "Cooper-Climax",
+      "round_range": "R1",
+      "rounds": [
+        1
+      ],
+      "numbers": [
+        "19"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    },
+    {
+      "season": "1964",
+      "constructor_id": "brabham-brm",
+      "constructor": "Brabham-BRM",
+      "round_range": "R2-R6",
+      "rounds": [
+        2,
+        5,
+        6
+      ],
+      "numbers": [
+        "11",
+        "16",
+        "26"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1964",
+      "constructor_id": "brabham-climax",
+      "constructor": "Brabham-Climax",
+      "round_range": "R3-R10",
+      "rounds": [
+        3,
+        7,
+        8,
+        9,
+        10
+      ],
+      "numbers": [
+        "11",
+        "16",
+        "34"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "1965",
+      "constructor_id": "brabham-climax",
+      "constructor": "Brabham-Climax",
+      "round_range": "R1-R10",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "numbers": [
+        "11",
+        "12",
+        "15",
+        "16",
+        "20",
+        "26",
+        "34",
+        "42"
+      ],
+      "starts": 10,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1966",
+      "constructor_id": "cooper-maserati",
+      "constructor": "Cooper-Maserati",
+      "round_range": "R1-R9",
+      "rounds": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "numbers": [
+        "17",
+        "18",
+        "20",
+        "22",
+        "30",
+        "38"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "1966",
+      "constructor_id": "brabham-climax",
+      "constructor": "Brabham-Climax",
+      "round_range": "R3-R4",
+      "rounds": [
+        3,
+        4
+      ],
+      "numbers": [
+        "18",
+        "30"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1967",
+      "constructor_id": "cooper-maserati",
+      "constructor": "Cooper-Maserati",
+      "round_range": "R1-R11",
+      "rounds": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "numbers": [
+        "15",
+        "16",
+        "23",
+        "26",
+        "39",
+        "9"
+      ],
+      "starts": 8,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1968",
+      "constructor_id": "cooper-maserati",
+      "constructor": "Cooper-Maserati",
+      "round_range": "R1",
+      "rounds": [
+        1
+      ],
+      "numbers": [
+        "20"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1968",
+      "constructor_id": "mclaren-brm",
+      "constructor": "McLaren-BRM",
+      "round_range": "R4-R11",
+      "rounds": [
+        4,
+        5,
+        7,
+        9,
+        10,
+        11
+      ],
+      "numbers": [
+        "17",
+        "19",
+        "22",
+        "23",
+        "3"
+      ],
+      "starts": 6,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "1968",
+      "constructor_id": "honda",
+      "constructor": "Honda",
+      "round_range": "R12",
+      "rounds": [
+        12
+      ],
+      "numbers": [
+        "17"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    },
+    {
+      "season": "1969",
+      "constructor_id": "lotus-ford",
+      "constructor": "Lotus-Ford",
+      "round_range": "R6-R7",
+      "rounds": [
+        6,
+        7
+      ],
+      "numbers": [
+        "16",
+        "18"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1970",
+      "constructor_id": "mclaren-ford",
+      "constructor": "McLaren-Ford",
+      "round_range": "R12",
+      "rounds": [
+        12
+      ],
+      "numbers": [
+        "27"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1971",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R11",
+      "rounds": [
+        1,
+        8,
+        9,
+        11
+      ],
+      "numbers": [
+        "23",
+        "28",
+        "29"
+      ],
+      "starts": 4,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Joakim_Bonnier",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:56:18Z"
+}

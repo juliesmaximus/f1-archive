@@ -1,0 +1,181 @@
+{
+  "circuit_id": "jacarepagua",
+  "slug": "jacarepagua",
+  "name": "Autódromo de Jacarepaguá",
+  "location": {
+    "lat": "-22.9756",
+    "long": "-43.395",
+    "locality": "Rio de Janeiro",
+    "country": "Brazil"
+  },
+  "length_wikipedia": "3.336 km (2.073 mi)",
+  "turns_wikipedia": "7",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Short Circuit (1996–2012)",
+      "surface": "Asphalt",
+      "length": "3.336 km (2.073 mi)",
+      "turns": "7"
+    },
+    {
+      "layout_name": "Modified Grand Prix Circuit (1996–2005)",
+      "surface": "Asphalt",
+      "length": "3.000 km (1.864 mi)",
+      "turns": "4"
+    },
+    {
+      "layout_name": "Original Grand Prix Circuit (1978–1995)",
+      "surface": "Asphalt",
+      "length": "5.031 km (3.126 mi)",
+      "turns": "11"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": -22.9756,
+    "lon": -43.395
+  },
+  "coordinates_wikipedia": {
+    "lat": -22.97556,
+    "lon": -43.395
+  },
+  "coordinates_wikidata": {
+    "lat": -22.975555555556,
+    "lon": -43.395
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q171437",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171437.json",
+    "retrieved_at": "2026-12-03T08:39:30Z",
+    "label_en": "Autódromo Internacional Nelson Piquet",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1971-00-00",
+    "dissolved": null,
+    "coordinates": {
+      "lat": -22.975555555556,
+      "lon": -43.395
+    },
+    "length": null
+  },
+  "races_hosted": 10,
+  "first_race": {
+    "season": "1978",
+    "round": 2,
+    "race_name": "Brazilian Grand Prix",
+    "date": "1978-01-29",
+    "winners": [
+      "Carlos Reutemann"
+    ]
+  },
+  "last_race": {
+    "season": "1989",
+    "round": 1,
+    "race_name": "Brazilian Grand Prix",
+    "date": "1989-03-26",
+    "winners": [
+      "Nigel Mansell"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1978",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1978-01-29",
+      "winners": [
+        "Carlos Reutemann"
+      ]
+    },
+    {
+      "season": "1981",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1981-03-29",
+      "winners": [
+        "Carlos Reutemann"
+      ]
+    },
+    {
+      "season": "1982",
+      "round": 2,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1982-03-21",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1983",
+      "round": 1,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1983-03-13",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1984",
+      "round": 1,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1984-03-25",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1985",
+      "round": 1,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1985-04-07",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1986",
+      "round": 1,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1986-03-23",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1987",
+      "round": 1,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1987-04-12",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1988",
+      "round": 1,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1988-04-03",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1989",
+      "round": 1,
+      "race_name": "Brazilian Grand Prix",
+      "date": "1989-03-26",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Internacional_Nelson_Piquet",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:26Z",
+  "verified": true
+}

@@ -1,0 +1,95 @@
+{
+  "driver_id": "montagny",
+  "slug": "franck-montagny",
+  "name": "Franck Montagny",
+  "nationality": "French",
+  "birth_date": "1978-01-05",
+  "birth_place": "Feurs , Loire , France",
+  "birth_info_wikipedia": "( 1978-01-05 ) 5 January 1978 (age 48) Feurs , Loire , France",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": "FMO",
+  "numbers_used": [
+    "23"
+  ],
+  "archive_totals": {
+    "starts": 7,
+    "entries": 7,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 2.0,
+    "entries": 7.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 1.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q173162",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173162.json",
+    "retrieved_at": "2026-12-03T09:21:17Z",
+    "label_en": "Franck Montagny",
+    "birth_date": "1978-01-05",
+    "death_date": null,
+    "birth_place_qid": "Q504919",
+    "death_place_qid": null,
+    "nationality_qid": "Q142",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 7,
+      "wikipedia_infobox": 2
+    },
+    {
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2006",
+      "constructor_id": "super_aguri",
+      "constructor": "Super Aguri",
+      "round_range": "R5-R11",
+      "rounds": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "numbers": [
+        "23"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Franck_Montagny",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:21:16Z"
+}

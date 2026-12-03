@@ -35,3 +35,17 @@ On 14 July 1951 at Silverstone, González produced one of the most consequential
 - Jolpica-F1 API Driver Endpoint: https://api.jolpi.ca/ergast/f1/drivers/gonzalez.json
 
 Last verified: 2026-10-29
+
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 26 / 29
+- **World Titles**: 0 (None)
+- **Wins**: 2 | **Poles**: 3 | **Podiums**: 15 | **Fastest Laps**: 7
+- **Archive Summed Points**: 77.64
+- **Birth**: 1922-10-05 (Arrecifes , Argentina) | **Death**: 2013-06-15
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Jos%C3%A9_Froil%C3%A1n_Gonz%C3%A1lez
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171447.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

@@ -25,3 +25,17 @@
 ## Primary Sources
 - FIA Official Formula 1 Hall of Fame: Mika Häkkinen
 - McLaren Racing Heritage: Driver Archives - Mika Häkkinen
+
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 161 / 163
+- **World Titles**: 2 (1998, 1999)
+- **Wins**: 20 | **Poles**: 26 | **Podiums**: 51 | **Fastest Laps**: 25
+- **Archive Summed Points**: 420.0
+- **Birth**: 1968-09-28 (Mika Pauli Häkkinen  28 September 1968  Vantaa , Uusimaa, Finland) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mika_H%C3%A4kkinen
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172842.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

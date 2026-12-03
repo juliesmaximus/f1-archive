@@ -1,0 +1,192 @@
+{
+  "driver_id": "buemi",
+  "slug": "sebastien-buemi",
+  "name": "Sébastien Buemi",
+  "nationality": "Swiss",
+  "birth_date": "1988-10-31",
+  "birth_place": "Aigle, Vaud , Switzerland",
+  "birth_info_wikipedia": "Sébastien Olivier Humbert Buemi ( 1988-10-31 ) 31 October 1988 (age 38) Aigle, Vaud , Switzerland",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": "BUE",
+  "numbers_used": [
+    "12",
+    "16",
+    "18"
+  ],
+  "archive_totals": {
+    "starts": 55,
+    "entries": 55,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 29.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 101.0,
+    "entries": 55.0,
+    "wins": 29.0,
+    "poles": 0.0,
+    "podiums": 58.0,
+    "fastest_laps": 11.0,
+    "points": 29.0,
+    "titles": 5.0
+  },
+  "wikidata": {
+    "qid": "Q171310",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171310.json",
+    "retrieved_at": "2026-12-03T08:58:39Z",
+    "label_en": "Sébastien Buemi",
+    "birth_date": "1988-10-31",
+    "death_date": null,
+    "birth_place_qid": "Q43195",
+    "death_place_qid": null,
+    "nationality_qid": "Q39",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 55,
+      "wikipedia_infobox": 101
+    },
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 29
+    },
+    {
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 58
+    },
+    {
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 11
+    },
+    {
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 5
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2009",
+      "constructor_id": "toro_rosso",
+      "constructor": "Toro Rosso",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "12"
+      ],
+      "starts": 17,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 6.0
+    },
+    {
+      "season": "2010",
+      "constructor_id": "toro_rosso",
+      "constructor": "Toro Rosso",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "16"
+      ],
+      "starts": 19,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 8.0
+    },
+    {
+      "season": "2011",
+      "constructor_id": "toro_rosso",
+      "constructor": "Toro Rosso",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "18"
+      ],
+      "starts": 19,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 15.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Buemi",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:58:37Z"
+}

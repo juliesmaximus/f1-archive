@@ -1,0 +1,84 @@
+{
+  "driver_id": "george",
+  "slug": "elmer-george",
+  "name": "Elmer George",
+  "nationality": "American",
+  "birth_date": "1928-07-15",
+  "birth_place": "Hockerville, Oklahoma , U.S.",
+  "birth_info_wikipedia": "Elmer Ray George ( 1928-07-05 ) July 5, 1928 Hockerville, Oklahoma , U.S.",
+  "death_date": "1976-05-31",
+  "death_place": "Terre Haute, Indiana , U.S.",
+  "death_info_wikipedia": "May 31, 1976 (1976-05-31) (aged 47) Terre Haute, Indiana , U.S.",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "23"
+  ],
+  "archive_totals": {
+    "starts": 1,
+    "entries": 1,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 1.0,
+    "entries": 3.0,
+    "wins": 1.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172552",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172552.json",
+    "retrieved_at": "2026-12-03T09:07:21Z",
+    "label_en": "Elmer George",
+    "birth_date": "1928-07-15",
+    "death_date": "1976-05-31",
+    "birth_place_qid": "Q106103319",
+    "death_place_qid": "Q492478",
+    "nationality_qid": "Q30",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1957",
+      "constructor_id": "kurtis_kraft",
+      "constructor": "Kurtis Kraft",
+      "round_range": "R3",
+      "rounds": [
+        3
+      ],
+      "numbers": [
+        "23"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Elmer_George",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:07:20Z"
+}

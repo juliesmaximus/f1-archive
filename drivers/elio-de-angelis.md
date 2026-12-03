@@ -43,3 +43,16 @@ De Angelis achieved 2 Grand Prix victories and 9 podiums, notably scoring the **
 - Formula1.com Driver Archive: Elio de Angelis
 - Jolpica-F1 Ergast API Career Records
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 108 / 109
+- **World Titles**: 0 (None)
+- **Wins**: 2 | **Poles**: 3 | **Podiums**: 9 | **Fastest Laps**: 0
+- **Archive Summed Points**: 122.0
+- **Birth**: 1958-03-26 (Rome , Italy) | **Death**: 1986-05-15
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Elio_de_Angelis
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q173115.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

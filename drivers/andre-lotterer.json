@@ -1,0 +1,104 @@
+{
+  "driver_id": "lotterer",
+  "slug": "andre-lotterer",
+  "name": "André Lotterer",
+  "nationality": "German",
+  "birth_date": "1981-11-19",
+  "birth_place": "Duisburg , North Rhine-Westphalia, West Germany",
+  "birth_info_wikipedia": "( 1981-11-19 ) 19 November 1981 (age 45) Duisburg , North Rhine-Westphalia, West Germany",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": "45",
+  "code": "LOT",
+  "numbers_used": [
+    "45"
+  ],
+  "archive_totals": {
+    "starts": 1,
+    "entries": 1,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 80.0,
+    "entries": 1.0,
+    "wins": 12.0,
+    "poles": 0.0,
+    "podiums": 42.0,
+    "fastest_laps": 11.0,
+    "points": 0.0,
+    "titles": 2.0
+  },
+  "wikidata": {
+    "qid": "Q61395",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q61395.json",
+    "retrieved_at": "2026-12-03T09:18:03Z",
+    "label_en": "André Lotterer",
+    "birth_date": "1981-11-19",
+    "death_date": null,
+    "birth_place_qid": "Q2100",
+    "death_place_qid": null,
+    "nationality_qid": "Q183",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 80
+    },
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 12
+    },
+    {
+      "field": "podiums",
+      "archive": 0,
+      "wikipedia_infobox": 42
+    },
+    {
+      "field": "fastest_laps",
+      "archive": 0,
+      "wikipedia_infobox": 11
+    },
+    {
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 2
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2014",
+      "constructor_id": "caterham",
+      "constructor": "Caterham",
+      "round_range": "R12",
+      "rounds": [
+        12
+      ],
+      "numbers": [
+        "45"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Lotterer",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:17:26Z"
+}

@@ -48,3 +48,16 @@ Known as *"Il Grande John"* by Italian tifosi, Surtees combined technical brilli
 - Formula 1 Official Hall of Fame: [formula1.com/en/drivers/hall-of-fame/John_Surtees](https://www.formula1.com/en/drivers/hall-of-fame/John_Surtees.html)
 - Jolpica-F1 Driver Database: `https://api.jolpi.ca/ergast/f1/drivers/surtees/`
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 111 / 112
+- **World Titles**: 1 (1964)
+- **Wins**: 6 | **Poles**: 8 | **Podiums**: 24 | **Fastest Laps**: 10
+- **Archive Summed Points**: 180.0
+- **Birth**: 1934-02-11 (John Norman Surtees  11 February 1934 Tatsfield , Surrey, England) | **Death**: 2017-03-10
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/John_Surtees
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q3153.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

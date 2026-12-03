@@ -1,0 +1,121 @@
+{
+  "circuit_id": "tremblant",
+  "slug": "tremblant",
+  "name": "Circuit Mont-Tremblant",
+  "location": {
+    "lat": "46.1877",
+    "long": "-74.6099",
+    "locality": "Quebec",
+    "country": "Canada"
+  },
+  "length_wikipedia": "2.621 mi (4.218 km)",
+  "turns_wikipedia": "17",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Road Course (2004–present)",
+      "surface": "Asphalt",
+      "length": "2.621 mi (4.218 km)",
+      "turns": "17"
+    },
+    {
+      "layout_name": "North Course (2004–present)",
+      "surface": "Asphalt",
+      "length": "1.529 mi (2.460 km)",
+      "turns": "12"
+    },
+    {
+      "layout_name": "South Course (2004–present)",
+      "surface": "Asphalt",
+      "length": "1.187 mi (1.910 km)",
+      "turns": "7"
+    },
+    {
+      "layout_name": "Road Course (1965–2003)",
+      "surface": "Asphalt",
+      "length": "2.650 mi (4.265 km)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Original North Road Course (1964–2002)",
+      "surface": "Asphalt",
+      "length": "1.560 mi (2.510 km)",
+      "turns": "12"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 46.1877,
+    "lon": -74.6099
+  },
+  "coordinates_wikipedia": {
+    "lat": 46.1877056,
+    "lon": -74.6099361
+  },
+  "coordinates_wikidata": {
+    "lat": 46.1877,
+    "lon": -74.6099
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172873",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172873.json",
+    "retrieved_at": "2026-12-03T08:41:25Z",
+    "label_en": "Circuit Mont-Tremblant",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 46.1877,
+      "lon": -74.6099
+    },
+    "length": "4265"
+  },
+  "races_hosted": 2,
+  "first_race": {
+    "season": "1968",
+    "round": 10,
+    "race_name": "Canadian Grand Prix",
+    "date": "1968-09-22",
+    "winners": [
+      "Denny Hulme"
+    ]
+  },
+  "last_race": {
+    "season": "1970",
+    "round": 11,
+    "race_name": "Canadian Grand Prix",
+    "date": "1970-09-20",
+    "winners": [
+      "Jacky Ickx"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1968",
+      "round": 10,
+      "race_name": "Canadian Grand Prix",
+      "date": "1968-09-22",
+      "winners": [
+        "Denny Hulme"
+      ]
+    },
+    {
+      "season": "1970",
+      "round": 11,
+      "race_name": "Canadian Grand Prix",
+      "date": "1970-09-20",
+      "winners": [
+        "Jacky Ickx"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Circuit_Mont-Tremblant",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:41:22Z",
+  "verified": true
+}

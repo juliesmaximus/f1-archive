@@ -1,0 +1,128 @@
+{
+  "driver_id": "matta",
+  "slug": "cristiano-da-matta",
+  "name": "Cristiano da Matta",
+  "nationality": "Brazilian",
+  "birth_date": "1973-09-19",
+  "birth_place": "Belo Horizonte , Minas Gerais , Brazil",
+  "birth_info_wikipedia": "Cristiano Monteiro da Matta ( 1973-09-19 ) 19 September 1973 (age 53) Belo Horizonte , Minas Gerais , Brazil",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "16",
+    "21"
+  ],
+  "archive_totals": {
+    "starts": 28,
+    "entries": 28,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 13.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": null,
+    "entries": 28.0,
+    "wins": 12.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 13.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172995",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172995.json",
+    "retrieved_at": "2026-12-03T09:19:47Z",
+    "label_en": "Cristiano da Matta",
+    "birth_date": "1973-09-19",
+    "death_date": null,
+    "birth_place_qid": "Q42800",
+    "death_place_qid": null,
+    "nationality_qid": "Q155",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 12
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2003",
+      "constructor_id": "toyota",
+      "constructor": "Toyota",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "21"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 10.0
+    },
+    {
+      "season": "2004",
+      "constructor_id": "toyota",
+      "constructor": "Toyota",
+      "round_range": "R1-R12",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "numbers": [
+        "16"
+      ],
+      "starts": 12,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Cristiano_da_Matta",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:19:33Z"
+}

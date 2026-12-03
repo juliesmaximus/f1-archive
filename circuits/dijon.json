@@ -1,0 +1,137 @@
+{
+  "circuit_id": "dijon",
+  "slug": "dijon",
+  "name": "Dijon-Prenois",
+  "location": {
+    "lat": "47.3625",
+    "long": "4.89913",
+    "locality": "Dijon",
+    "country": "France"
+  },
+  "length_wikipedia": "3.801 km (2.362 mi)",
+  "turns_wikipedia": "12",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1976–present)",
+      "length": "3.801 km (2.362 mi)",
+      "turns": "12"
+    },
+    {
+      "layout_name": "Short Circuit (1972–present)",
+      "length": "3.289 km (2.044 mi)",
+      "turns": "8"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 47.3625,
+    "lon": 4.89913
+  },
+  "coordinates_wikipedia": {
+    "lat": 47.3625,
+    "lon": 4.89917
+  },
+  "coordinates_wikidata": {
+    "lat": 47.36199,
+    "lon": 4.89962
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172888",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172888.json",
+    "retrieved_at": "2026-12-03T08:38:51Z",
+    "label_en": "Dijon-Prenois",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1974-00-00",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 47.36199,
+      "lon": 4.89962
+    },
+    "length": "3.289"
+  },
+  "races_hosted": 6,
+  "first_race": {
+    "season": "1974",
+    "round": 9,
+    "race_name": "French Grand Prix",
+    "date": "1974-07-07",
+    "winners": [
+      "Ronnie Peterson"
+    ]
+  },
+  "last_race": {
+    "season": "1984",
+    "round": 5,
+    "race_name": "French Grand Prix",
+    "date": "1984-05-20",
+    "winners": [
+      "Niki Lauda"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1974",
+      "round": 9,
+      "race_name": "French Grand Prix",
+      "date": "1974-07-07",
+      "winners": [
+        "Ronnie Peterson"
+      ]
+    },
+    {
+      "season": "1977",
+      "round": 9,
+      "race_name": "French Grand Prix",
+      "date": "1977-07-03",
+      "winners": [
+        "Mario Andretti"
+      ]
+    },
+    {
+      "season": "1979",
+      "round": 8,
+      "race_name": "French Grand Prix",
+      "date": "1979-07-01",
+      "winners": [
+        "Jean-Pierre Jabouille"
+      ]
+    },
+    {
+      "season": "1981",
+      "round": 8,
+      "race_name": "French Grand Prix",
+      "date": "1981-07-05",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1982",
+      "round": 14,
+      "race_name": "Swiss Grand Prix",
+      "date": "1982-08-29",
+      "winners": [
+        "Keke Rosberg"
+      ]
+    },
+    {
+      "season": "1984",
+      "round": 5,
+      "race_name": "French Grand Prix",
+      "date": "1984-05-20",
+      "winners": [
+        "Niki Lauda"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Dijon-Prenois",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:46Z",
+  "verified": true
+}

@@ -1,0 +1,120 @@
+{
+  "driver_id": "banks",
+  "slug": "henry-banks",
+  "name": "Henry Banks",
+  "nationality": "American",
+  "birth_date": "1913-06-14",
+  "birth_place": "Croydon , Surrey, England",
+  "birth_info_wikipedia": "Henry Edwin Banks ( 1913-06-14 ) June 14, 1913 Croydon , Surrey, England",
+  "death_date": "1994-12-18",
+  "death_place": "Indianapolis, Indiana , U.S.",
+  "death_info_wikipedia": "December 18, 1994 (1994-12-18) (aged 81) Indianapolis, Indiana , U.S.",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "1",
+    "12",
+    "2"
+  ],
+  "archive_totals": {
+    "starts": 3,
+    "entries": 3,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 3.0,
+    "entries": 5.0,
+    "wins": 1.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q172431",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172431.json",
+    "retrieved_at": "2026-12-03T08:53:46Z",
+    "label_en": "Henry Banks",
+    "birth_date": "1913-06-14",
+    "death_date": "1994-12-18",
+    "birth_place_qid": "Q23276",
+    "death_place_qid": "Q6346",
+    "nationality_qid": "Q30",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 1
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1950",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R3",
+      "rounds": [
+        3
+      ],
+      "numbers": [
+        "12"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1951",
+      "constructor_id": "moore",
+      "constructor": "Moore",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "1"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1952",
+      "constructor_id": "lesovsky",
+      "constructor": "Lesovsky",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "2"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Henry_Banks",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:53:43Z"
+}

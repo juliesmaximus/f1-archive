@@ -23,3 +23,17 @@ Juan Pablo Montoya arrived in Formula 1 in 2001 after winning the 1999 CART Cham
 ## Primary Sources
 - Williams Grand Prix Heritage: Driver Archive - Juan Pablo Montoya
 - FIA Formula 1 World Championship Official Documentation
+
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 94 / 95
+- **World Titles**: 0 (None)
+- **Wins**: 7 | **Poles**: 12 | **Podiums**: 30 | **Fastest Laps**: 12
+- **Archive Summed Points**: 307.0
+- **Birth**: 1970-09-20 (Juan Pablo Montoya Roldán  20 September 1975  Bogotá , Colombia) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Juan_Pablo_Montoya
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172744.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

@@ -1,0 +1,85 @@
+{
+  "driver_id": "leoni",
+  "slug": "lamberto-leoni",
+  "name": "Lamberto Leoni",
+  "nationality": "Italian",
+  "birth_date": "1953-05-24",
+  "birth_place": "Argenta, Italy",
+  "birth_info_wikipedia": "( 1953-05-24 ) 24 May 1953 (age 73) Argenta, Italy",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "23"
+  ],
+  "archive_totals": {
+    "starts": 2,
+    "entries": 2,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 1.0,
+    "entries": 5.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q171967",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171967.json",
+    "retrieved_at": "2026-12-03T09:17:02Z",
+    "label_en": "Lamberto Leoni",
+    "birth_date": "1953-05-24",
+    "death_date": null,
+    "birth_place_qid": "Q95090",
+    "death_place_qid": null,
+    "nationality_qid": "Q38",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 2,
+      "wikipedia_infobox": 1
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1978",
+      "constructor_id": "ensign",
+      "constructor": "Ensign",
+      "round_range": "R1-R2",
+      "rounds": [
+        1,
+        2
+      ],
+      "numbers": [
+        "23"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Lamberto_Leoni",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:16:37Z"
+}

@@ -1,0 +1,453 @@
+{
+  "driver_id": "schell",
+  "slug": "harry-schell",
+  "name": "Harry Schell",
+  "nationality": "American",
+  "birth_date": "1921-06-29",
+  "birth_place": "Paris , France",
+  "birth_info_wikipedia": "Harry Lawrence O'Reilly Schell ( 1921-06-29 ) June 29, 1921 Paris , France",
+  "death_date": "1960-05-13",
+  "death_place": "Silverstone Circuit , Northamptonshire , England",
+  "death_info_wikipedia": "May 13, 1960 (1960-05-13) (aged 38) Silverstone Circuit , Northamptonshire , England",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "10",
+    "11",
+    "12",
+    "15",
+    "16",
+    "18",
+    "19",
+    "2",
+    "20",
+    "22",
+    "24",
+    "26",
+    "28",
+    "3",
+    "30",
+    "32",
+    "33",
+    "34",
+    "38",
+    "4",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "6",
+    "8"
+  ],
+  "archive_totals": {
+    "starts": 56,
+    "entries": 64,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 2,
+    "fastest_laps": 0,
+    "points": 32.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 56.0,
+    "entries": 57.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 2.0,
+    "fastest_laps": 0.0,
+    "points": 32.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q171561",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171561.json",
+    "retrieved_at": "2026-12-03T09:30:06Z",
+    "label_en": "Harry Schell",
+    "birth_date": "1921-06-29",
+    "death_date": "1960-05-13",
+    "birth_place_qid": "Q90",
+    "death_place_qid": "Q339226",
+    "nationality_qid": "Q142",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1950",
+      "constructor_id": "cooper",
+      "constructor": "Cooper",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "8"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1950",
+      "constructor_id": "lago",
+      "constructor": "Talbot-Lago",
+      "round_range": "R4",
+      "rounds": [
+        4
+      ],
+      "numbers": [
+        "44"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1951",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R1-R4",
+      "rounds": [
+        1,
+        4
+      ],
+      "numbers": [
+        "20",
+        "32"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1952",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R1-R5",
+      "rounds": [
+        1,
+        4,
+        5
+      ],
+      "numbers": [
+        "16",
+        "18",
+        "33",
+        "40"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1953",
+      "constructor_id": "gordini",
+      "constructor": "Gordini",
+      "round_range": "R1-R9",
+      "rounds": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "numbers": [
+        "11",
+        "20",
+        "28",
+        "38",
+        "6"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1954",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R1-R9",
+      "rounds": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "numbers": [
+        "15",
+        "24",
+        "28",
+        "3",
+        "34",
+        "48"
+      ],
+      "starts": 6,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1955",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R1",
+      "rounds": [
+        1
+      ],
+      "numbers": [
+        "22",
+        "26",
+        "28"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1955",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R2-R4",
+      "rounds": [
+        2,
+        4
+      ],
+      "numbers": [
+        "4",
+        "46"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1955",
+      "constructor_id": "vanwall",
+      "constructor": "Vanwall",
+      "round_range": "R6-R7",
+      "rounds": [
+        6,
+        7
+      ],
+      "numbers": [
+        "28",
+        "30",
+        "42"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1956",
+      "constructor_id": "vanwall",
+      "constructor": "Vanwall",
+      "round_range": "R2-R8",
+      "rounds": [
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      "numbers": [
+        "10",
+        "16",
+        "18",
+        "22",
+        "24"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1956",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R7",
+      "rounds": [
+        7
+      ],
+      "numbers": [
+        "12"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1957",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R1-R8",
+      "rounds": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "numbers": [
+        "22",
+        "3",
+        "34",
+        "38",
+        "4",
+        "6",
+        "8"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 10.0
+    },
+    {
+      "season": "1958",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R1",
+      "rounds": [
+        1
+      ],
+      "numbers": [
+        "8"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1958",
+      "constructor_id": "brm",
+      "constructor": "BRM",
+      "round_range": "R2-R11",
+      "rounds": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "numbers": [
+        "10",
+        "15",
+        "16",
+        "20",
+        "6",
+        "8"
+      ],
+      "starts": 9,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 14.0
+    },
+    {
+      "season": "1959",
+      "constructor_id": "brm",
+      "constructor": "BRM",
+      "round_range": "R1-R8",
+      "rounds": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "numbers": [
+        "10",
+        "16",
+        "2",
+        "6",
+        "8"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 5.0
+    },
+    {
+      "season": "1959",
+      "constructor_id": "cooper-climax",
+      "constructor": "Cooper-Climax",
+      "round_range": "R9",
+      "rounds": [
+        9
+      ],
+      "numbers": [
+        "19"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1960",
+      "constructor_id": "cooper-climax",
+      "constructor": "Cooper-Climax",
+      "round_range": "R1",
+      "rounds": [
+        1
+      ],
+      "numbers": [
+        "34"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Harry_Schell",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:30:03Z"
+}

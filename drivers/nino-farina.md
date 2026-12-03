@@ -48,3 +48,17 @@ Farina secured the inaugural title with 30 net points from 3 victories (Great Br
 - Jolpica-F1 API Driver Endpoint: https://api.jolpi.ca/ergast/f1/drivers/farina.json
 
 Last verified: 2026-10-29
+
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 33 / 37
+- **World Titles**: 1 (1950)
+- **Wins**: 5 | **Poles**: 6 | **Podiums**: 20 | **Fastest Laps**: 6
+- **Archive Summed Points**: 127.33
+- **Birth**: 1906-10-30 (Emilio Giuseppe Farina  30 October 1906 Turin , Piedmont, Kingdom of Italy) | **Death**: 1966-06-30
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Nino_Farina
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q2040.json
+- **Cross-check status**: Conflict flagged in JSON
+<!-- ARCHIVE_VERIFIED_STATS_END -->

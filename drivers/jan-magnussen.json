@@ -1,0 +1,142 @@
+{
+  "driver_id": "magnussen",
+  "slug": "jan-magnussen",
+  "name": "Jan Magnussen",
+  "nationality": "Danish",
+  "birth_date": "1973-07-04",
+  "birth_place": "Roskilde , Denmark",
+  "birth_info_wikipedia": "Jan Ellegaard Magnussen ( 1973-07-04 ) 4 July 1973 (age 53) Roskilde , Denmark",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": "MAG",
+  "numbers_used": [
+    "19",
+    "23",
+    "8"
+  ],
+  "archive_totals": {
+    "starts": 25,
+    "entries": 25,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 1.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 24.0,
+    "entries": 25.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 1.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q173092",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173092.json",
+    "retrieved_at": "2026-12-03T09:18:48Z",
+    "label_en": "Jan Magnussen",
+    "birth_date": "1973-07-04",
+    "death_date": null,
+    "birth_place_qid": "Q26563",
+    "death_place_qid": null,
+    "nationality_qid": "Q756617",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 25,
+      "wikipedia_infobox": 24
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1995",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R15",
+      "rounds": [
+        15
+      ],
+      "numbers": [
+        "8"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1997",
+      "constructor_id": "stewart",
+      "constructor": "Stewart",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "23"
+      ],
+      "starts": 17,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1998",
+      "constructor_id": "stewart",
+      "constructor": "Stewart",
+      "round_range": "R1-R7",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "numbers": [
+        "19"
+      ],
+      "starts": 7,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Jan_Magnussen",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:18:27Z"
+}

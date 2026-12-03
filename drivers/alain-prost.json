@@ -1,0 +1,493 @@
+{
+  "driver_id": "prost",
+  "slug": "alain-prost",
+  "name": "Alain Prost",
+  "nationality": "French",
+  "birth_date": "1955-02-24",
+  "birth_place": "Lorette , France",
+  "birth_info_wikipedia": "Alain Marie Pascal Prost ( 1955-02-24 ) 24 February 1955 (age 71) Lorette , France",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "1",
+    "11",
+    "15",
+    "2",
+    "27",
+    "7",
+    "8"
+  ],
+  "archive_totals": {
+    "starts": 198,
+    "entries": 202,
+    "wins": 51,
+    "poles": 32,
+    "podiums": 106,
+    "fastest_laps": 41,
+    "points": 798.5,
+    "titles": 4,
+    "title_seasons": [
+      "1985",
+      "1986",
+      "1989",
+      "1993"
+    ]
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 199.0,
+    "entries": 202.0,
+    "wins": 51.0,
+    "poles": 33.0,
+    "podiums": 106.0,
+    "fastest_laps": 41.0,
+    "points": 768.5,
+    "titles": 4.0
+  },
+  "wikidata": {
+    "qid": "Q10494",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q10494.json",
+    "retrieved_at": "2026-12-03T09:26:29Z",
+    "label_en": "Alain Prost",
+    "birth_date": "1955-02-24",
+    "death_date": null,
+    "birth_place_qid": "Q471422",
+    "death_place_qid": null,
+    "nationality_qid": "Q142",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 198,
+      "wikipedia_infobox": 199
+    },
+    {
+      "field": "poles",
+      "archive": 32,
+      "wikipedia_infobox": 33
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1980",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "8"
+      ],
+      "starts": 11,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 5.0
+    },
+    {
+      "season": "1981",
+      "constructor_id": "renault",
+      "constructor": "Renault",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "15"
+      ],
+      "starts": 15,
+      "wins": 3,
+      "poles": 2,
+      "podiums": 6,
+      "points": 43.0
+    },
+    {
+      "season": "1982",
+      "constructor_id": "renault",
+      "constructor": "Renault",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "15"
+      ],
+      "starts": 16,
+      "wins": 2,
+      "poles": 5,
+      "podiums": 4,
+      "points": 34.0
+    },
+    {
+      "season": "1983",
+      "constructor_id": "renault",
+      "constructor": "Renault",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "15"
+      ],
+      "starts": 15,
+      "wins": 4,
+      "poles": 3,
+      "podiums": 7,
+      "points": 57.0
+    },
+    {
+      "season": "1984",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "7"
+      ],
+      "starts": 16,
+      "wins": 7,
+      "poles": 3,
+      "podiums": 9,
+      "points": 71.5
+    },
+    {
+      "season": "1985",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "2"
+      ],
+      "starts": 16,
+      "wins": 5,
+      "poles": 1,
+      "podiums": 11,
+      "points": 76.0
+    },
+    {
+      "season": "1986",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "1"
+      ],
+      "starts": 16,
+      "wins": 4,
+      "poles": 1,
+      "podiums": 11,
+      "points": 74.0
+    },
+    {
+      "season": "1987",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "1"
+      ],
+      "starts": 16,
+      "wins": 3,
+      "poles": 0,
+      "podiums": 7,
+      "points": 46.0
+    },
+    {
+      "season": "1988",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "11"
+      ],
+      "starts": 16,
+      "wins": 7,
+      "poles": 2,
+      "podiums": 14,
+      "points": 105.0
+    },
+    {
+      "season": "1989",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "2"
+      ],
+      "starts": 15,
+      "wins": 4,
+      "poles": 2,
+      "podiums": 11,
+      "points": 81.0
+    },
+    {
+      "season": "1990",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "1"
+      ],
+      "starts": 16,
+      "wins": 5,
+      "poles": 0,
+      "podiums": 9,
+      "points": 73.0
+    },
+    {
+      "season": "1991",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "27"
+      ],
+      "starts": 14,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 5,
+      "points": 34.0
+    },
+    {
+      "season": "1993",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "2"
+      ],
+      "starts": 16,
+      "wins": 7,
+      "poles": 13,
+      "podiums": 12,
+      "points": 99.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Alain_Prost",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:26:26Z"
+}

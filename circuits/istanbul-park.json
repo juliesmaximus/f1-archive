@@ -1,0 +1,169 @@
+{
+  "circuit_id": "istanbul",
+  "slug": "istanbul-park",
+  "name": "Istanbul Park",
+  "location": {
+    "lat": "40.9517",
+    "long": "29.405",
+    "locality": "Istanbul",
+    "country": "Turkey"
+  },
+  "length_wikipedia": "5.338 km (3.317 mi)",
+  "turns_wikipedia": "14",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2005–present)",
+      "length": "5.338 km (3.317 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Intermediate Circuit (2005–present)",
+      "length": "3.925 km (2.439 mi)",
+      "turns": "13"
+    },
+    {
+      "layout_name": "Rallycross Circuit (2014–present)",
+      "length": "1.346 km (0.836 mi)",
+      "turns": "14"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 40.9517,
+    "lon": 29.405
+  },
+  "coordinates_wikipedia": {
+    "lat": 40.95167,
+    "lon": 29.405
+  },
+  "coordinates_wikidata": {
+    "lat": 40.951666666667,
+    "lon": 29.405
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172743",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172743.json",
+    "retrieved_at": "2026-12-03T08:39:27Z",
+    "label_en": "Istanbul Park",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "2005-01-01",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 40.951666666667,
+      "lon": 29.405
+    },
+    "length": "5.338"
+  },
+  "races_hosted": 9,
+  "first_race": {
+    "season": "2005",
+    "round": 14,
+    "race_name": "Turkish Grand Prix",
+    "date": "2005-08-21",
+    "winners": [
+      "Kimi Räikkönen"
+    ]
+  },
+  "last_race": {
+    "season": "2021",
+    "round": 16,
+    "race_name": "Turkish Grand Prix",
+    "date": "2021-10-10",
+    "winners": [
+      "Valtteri Bottas"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "2005",
+      "round": 14,
+      "race_name": "Turkish Grand Prix",
+      "date": "2005-08-21",
+      "winners": [
+        "Kimi Räikkönen"
+      ]
+    },
+    {
+      "season": "2006",
+      "round": 14,
+      "race_name": "Turkish Grand Prix",
+      "date": "2006-08-27",
+      "winners": [
+        "Felipe Massa"
+      ]
+    },
+    {
+      "season": "2007",
+      "round": 12,
+      "race_name": "Turkish Grand Prix",
+      "date": "2007-08-26",
+      "winners": [
+        "Felipe Massa"
+      ]
+    },
+    {
+      "season": "2008",
+      "round": 5,
+      "race_name": "Turkish Grand Prix",
+      "date": "2008-05-11",
+      "winners": [
+        "Felipe Massa"
+      ]
+    },
+    {
+      "season": "2009",
+      "round": 7,
+      "race_name": "Turkish Grand Prix",
+      "date": "2009-06-07",
+      "winners": [
+        "Jenson Button"
+      ]
+    },
+    {
+      "season": "2010",
+      "round": 7,
+      "race_name": "Turkish Grand Prix",
+      "date": "2010-05-30",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2011",
+      "round": 4,
+      "race_name": "Turkish Grand Prix",
+      "date": "2011-05-08",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2020",
+      "round": 14,
+      "race_name": "Turkish Grand Prix",
+      "date": "2020-11-15",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2021",
+      "round": 16,
+      "race_name": "Turkish Grand Prix",
+      "date": "2021-10-10",
+      "winners": [
+        "Valtteri Bottas"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Istanbul_Park",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:23Z",
+  "verified": true
+}

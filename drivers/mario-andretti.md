@@ -45,3 +45,16 @@ In 1978, Andretti became the second American to win the Formula One World Driver
 - Formula1.com Driver Hall of Fame: Mario Andretti
 - Jolpica-F1 Ergast API Career Records
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 128 / 128
+- **World Titles**: 1 (1978)
+- **Wins**: 12 | **Poles**: 18 | **Podiums**: 19 | **Fastest Laps**: 10
+- **Archive Summed Points**: 180.0
+- **Birth**: 1940-02-28 (Mario Gabriele Andretti  February 28, 1940  Montona , Istria, Kingdom of Italy) | **Death**: Living / N/A
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Mario_Andretti
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q171312.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

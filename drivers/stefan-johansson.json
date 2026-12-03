@@ -1,0 +1,310 @@
+{
+  "driver_id": "johansson",
+  "slug": "stefan-johansson",
+  "name": "Stefan Johansson",
+  "nationality": "Swedish",
+  "birth_date": "1956-09-08",
+  "birth_place": "Växjö , Sweden",
+  "birth_info_wikipedia": "Stefan Nils Edwin Johansson ( 1956-09-08 ) 8 September 1956 (age 70) Växjö , Sweden",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "10",
+    "19",
+    "2",
+    "20",
+    "26",
+    "28",
+    "3",
+    "36",
+    "4",
+    "40"
+  ],
+  "archive_totals": {
+    "starts": 79,
+    "entries": 79,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 12,
+    "fastest_laps": 0,
+    "points": 88.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 79.0,
+    "entries": 103.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 12.0,
+    "fastest_laps": 0.0,
+    "points": 88.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q171474",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171474.json",
+    "retrieved_at": "2026-12-03T09:13:29Z",
+    "label_en": "Stefan Johansson",
+    "birth_date": "1956-09-08",
+    "death_date": null,
+    "birth_place_qid": "Q26152",
+    "death_place_qid": null,
+    "nationality_qid": "Q34",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [],
+  "verified": true,
+  "career_stints": [
+    {
+      "season": "1983",
+      "constructor_id": "spirit",
+      "constructor": "Spirit",
+      "round_range": "R9-R14",
+      "rounds": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "40"
+      ],
+      "starts": 6,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1984",
+      "constructor_id": "tyrrell",
+      "constructor": "Tyrrell",
+      "round_range": "R10-R13",
+      "rounds": [
+        10,
+        11,
+        13
+      ],
+      "numbers": [
+        "3"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1984",
+      "constructor_id": "toleman",
+      "constructor": "Toleman",
+      "round_range": "R14-R16",
+      "rounds": [
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "19",
+        "20"
+      ],
+      "starts": 3,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1985",
+      "constructor_id": "tyrrell",
+      "constructor": "Tyrrell",
+      "round_range": "R1",
+      "rounds": [
+        1
+      ],
+      "numbers": [
+        "4"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1985",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R2-R16",
+      "rounds": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "28"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 2,
+      "points": 26.0
+    },
+    {
+      "season": "1986",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "28"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 4,
+      "points": 23.0
+    },
+    {
+      "season": "1987",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "2"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 5,
+      "points": 30.0
+    },
+    {
+      "season": "1988",
+      "constructor_id": "ligier",
+      "constructor": "Ligier",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        13,
+        14,
+        16
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 10,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1989",
+      "constructor_id": "onyx",
+      "constructor": "Onyx",
+      "round_range": "R4-R13",
+      "rounds": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13
+      ],
+      "numbers": [
+        "36"
+      ],
+      "starts": 8,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 6.0
+    },
+    {
+      "season": "1991",
+      "constructor_id": "footwork",
+      "constructor": "Footwork",
+      "round_range": "R5",
+      "rounds": [
+        5
+      ],
+      "numbers": [
+        "10"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Stefan_Johansson",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:13:26Z"
+}

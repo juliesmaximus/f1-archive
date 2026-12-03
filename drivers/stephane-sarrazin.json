@@ -1,0 +1,89 @@
+{
+  "driver_id": "sarrazin",
+  "slug": "stephane-sarrazin",
+  "name": "Stéphane Sarrazin",
+  "nationality": "French",
+  "birth_date": "1974-11-02",
+  "birth_place": "Barjac , Gard , France",
+  "birth_info_wikipedia": "Stéphane Jean-Marc Sarrazin ( 1975-11-02 ) 2 November 1975 (age 51) Barjac , Gard , France",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "20"
+  ],
+  "archive_totals": {
+    "starts": 1,
+    "entries": 1,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 51.0,
+    "entries": 1.0,
+    "wins": 3.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q173317",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173317.json",
+    "retrieved_at": "2026-12-03T09:29:44Z",
+    "label_en": "Stéphane Sarrazin",
+    "birth_date": "1974-11-02",
+    "death_date": null,
+    "birth_place_qid": "Q193183",
+    "death_place_qid": null,
+    "nationality_qid": "Q142",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 51
+    },
+    {
+      "field": "wins",
+      "archive": 0,
+      "wikipedia_infobox": 3
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1999",
+      "constructor_id": "minardi",
+      "constructor": "Minardi",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "20"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/St%C3%A9phane_Sarrazin",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:29:42Z"
+}

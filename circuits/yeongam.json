@@ -1,0 +1,124 @@
+{
+  "circuit_id": "yeongam",
+  "slug": "yeongam",
+  "name": "Korean International Circuit",
+  "location": {
+    "lat": "34.7333",
+    "long": "126.417",
+    "locality": "Yeongam County",
+    "country": "Korea"
+  },
+  "length_wikipedia": "5.615 km (3.489 mi)",
+  "turns_wikipedia": "18",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2010–present)",
+      "length": "5.615 km (3.489 mi)",
+      "turns": "18"
+    },
+    {
+      "layout_name": "National Circuit (2010–present)",
+      "length": "3.045 km (1.892 mi)",
+      "turns": "11"
+    },
+    {
+      "layout_name": "Short Grand Prix Circuit (2019–present)",
+      "length": "3.312 km (2.058 mi)",
+      "turns": "13"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 34.7333,
+    "lon": 126.417
+  },
+  "coordinates_wikipedia": {
+    "lat": 34.733,
+    "lon": 126.417
+  },
+  "coordinates_wikidata": {
+    "lat": 34.73333,
+    "lon": 126.41667
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q171385",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171385.json",
+    "retrieved_at": "2026-12-03T08:41:43Z",
+    "label_en": "Korean International Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 34.73333,
+      "lon": 126.41667
+    },
+    "length": null
+  },
+  "races_hosted": 4,
+  "first_race": {
+    "season": "2010",
+    "round": 17,
+    "race_name": "Korean Grand Prix",
+    "date": "2010-10-24",
+    "winners": [
+      "Fernando Alonso"
+    ]
+  },
+  "last_race": {
+    "season": "2013",
+    "round": 14,
+    "race_name": "Korean Grand Prix",
+    "date": "2013-10-06",
+    "winners": [
+      "Sebastian Vettel"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "2010",
+      "round": 17,
+      "race_name": "Korean Grand Prix",
+      "date": "2010-10-24",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2011",
+      "round": 16,
+      "race_name": "Korean Grand Prix",
+      "date": "2011-10-16",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2012",
+      "round": 16,
+      "race_name": "Korean Grand Prix",
+      "date": "2012-10-14",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2013",
+      "round": 14,
+      "race_name": "Korean Grand Prix",
+      "date": "2013-10-06",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Korea_International_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:41:40Z",
+  "verified": true
+}

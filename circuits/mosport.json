@@ -1,0 +1,163 @@
+{
+  "circuit_id": "mosport",
+  "slug": "mosport",
+  "name": "Mosport International Raceway",
+  "location": {
+    "lat": "44.0481",
+    "long": "-78.6756",
+    "locality": "Ontario",
+    "country": "Canada"
+  },
+  "length_wikipedia": "3.957 km (2.459 mi)",
+  "turns_wikipedia": "10",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Clockwise Grand Prix Circuit (1961–present)",
+      "surface": "Asphalt",
+      "length": "3.957 km (2.459 mi)",
+      "turns": "10"
+    },
+    {
+      "layout_name": "Driver Development Centre Advanced Course (2014–present)",
+      "surface": "Asphalt",
+      "length": "2.880 km (1.790 mi)",
+      "turns": "20"
+    },
+    {
+      "layout_name": "Driver Development Centre Intermediate Course (2014–present)",
+      "surface": "Asphalt",
+      "length": "0.805 km (0.500 mi)",
+      "turns": "12"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 44.0481,
+    "lon": -78.6756
+  },
+  "coordinates_wikipedia": {
+    "lat": 44.05,
+    "lon": -78.67778
+  },
+  "coordinates_wikidata": {
+    "lat": 44.05,
+    "lon": -78.677777777778
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q171570",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171570.json",
+    "retrieved_at": "2026-12-03T08:40:23Z",
+    "label_en": "Canadian Tire Motorsport Park",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1960-00-00",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 44.05,
+      "lon": -78.677777777778
+    },
+    "length": "3957"
+  },
+  "races_hosted": 8,
+  "first_race": {
+    "season": "1967",
+    "round": 8,
+    "race_name": "Canadian Grand Prix",
+    "date": "1967-08-27",
+    "winners": [
+      "Jack Brabham"
+    ]
+  },
+  "last_race": {
+    "season": "1977",
+    "round": 16,
+    "race_name": "Canadian Grand Prix",
+    "date": "1977-10-09",
+    "winners": [
+      "Jody Scheckter"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1967",
+      "round": 8,
+      "race_name": "Canadian Grand Prix",
+      "date": "1967-08-27",
+      "winners": [
+        "Jack Brabham"
+      ]
+    },
+    {
+      "season": "1969",
+      "round": 9,
+      "race_name": "Canadian Grand Prix",
+      "date": "1969-09-20",
+      "winners": [
+        "Jacky Ickx"
+      ]
+    },
+    {
+      "season": "1971",
+      "round": 10,
+      "race_name": "Canadian Grand Prix",
+      "date": "1971-09-19",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1972",
+      "round": 11,
+      "race_name": "Canadian Grand Prix",
+      "date": "1972-09-24",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1973",
+      "round": 14,
+      "race_name": "Canadian Grand Prix",
+      "date": "1973-09-23",
+      "winners": [
+        "Peter Revson"
+      ]
+    },
+    {
+      "season": "1974",
+      "round": 14,
+      "race_name": "Canadian Grand Prix",
+      "date": "1974-09-22",
+      "winners": [
+        "Emerson Fittipaldi"
+      ]
+    },
+    {
+      "season": "1976",
+      "round": 14,
+      "race_name": "Canadian Grand Prix",
+      "date": "1976-10-03",
+      "winners": [
+        "James Hunt"
+      ]
+    },
+    {
+      "season": "1977",
+      "round": 16,
+      "race_name": "Canadian Grand Prix",
+      "date": "1977-10-09",
+      "winners": [
+        "Jody Scheckter"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Canadian_Tire_Motorsport_Park",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:19Z",
+  "verified": true
+}

@@ -1,0 +1,151 @@
+{
+  "circuit_id": "detroit",
+  "slug": "detroit",
+  "name": "Detroit Street Circuit",
+  "location": {
+    "lat": "42.3298",
+    "long": "-83.0401",
+    "locality": "Detroit",
+    "country": "USA"
+  },
+  "length_wikipedia": "1.645 mi (2.647 km)",
+  "turns_wikipedia": "10",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2023–present)",
+      "length": "1.645 mi (2.647 km)",
+      "turns": "10"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1983–1991)",
+      "length": "2.500 mi (4.023 km)",
+      "turns": "22"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1982)",
+      "length": "2.590 mi (4.168 km)",
+      "turns": "24"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 42.3298,
+    "lon": -83.0401
+  },
+  "coordinates_wikipedia": {
+    "lat": 42.32975,
+    "lon": -83.040111
+  },
+  "coordinates_wikidata": {
+    "lat": 42.32975,
+    "lon": -83.04011111
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172887",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172887.json",
+    "retrieved_at": "2026-12-03T08:38:47Z",
+    "label_en": "Detroit street circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 42.32975,
+      "lon": -83.04011111
+    },
+    "length": "4.012"
+  },
+  "races_hosted": 7,
+  "first_race": {
+    "season": "1982",
+    "round": 7,
+    "race_name": "Detroit Grand Prix",
+    "date": "1982-06-06",
+    "winners": [
+      "John Watson"
+    ]
+  },
+  "last_race": {
+    "season": "1988",
+    "round": 6,
+    "race_name": "Detroit Grand Prix",
+    "date": "1988-06-19",
+    "winners": [
+      "Ayrton Senna"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1982",
+      "round": 7,
+      "race_name": "Detroit Grand Prix",
+      "date": "1982-06-06",
+      "winners": [
+        "John Watson"
+      ]
+    },
+    {
+      "season": "1983",
+      "round": 7,
+      "race_name": "Detroit Grand Prix",
+      "date": "1983-06-05",
+      "winners": [
+        "Michele Alboreto"
+      ]
+    },
+    {
+      "season": "1984",
+      "round": 8,
+      "race_name": "Detroit Grand Prix",
+      "date": "1984-06-24",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1985",
+      "round": 6,
+      "race_name": "Detroit Grand Prix",
+      "date": "1985-06-23",
+      "winners": [
+        "Keke Rosberg"
+      ]
+    },
+    {
+      "season": "1986",
+      "round": 7,
+      "race_name": "Detroit Grand Prix",
+      "date": "1986-06-22",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1987",
+      "round": 5,
+      "race_name": "Detroit Grand Prix",
+      "date": "1987-06-21",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1988",
+      "round": 6,
+      "race_name": "Detroit Grand Prix",
+      "date": "1988-06-19",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Detroit_street_circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:44Z",
+  "verified": true
+}

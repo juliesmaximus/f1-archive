@@ -1,0 +1,102 @@
+{
+  "driver_id": "garde",
+  "slug": "giedo-van-der-garde",
+  "name": "Giedo van der Garde",
+  "nationality": "Dutch",
+  "birth_date": "1985-04-25",
+  "birth_place": "Rhenen , Netherlands",
+  "birth_info_wikipedia": "Giedo Gijsbertus Gerrit van der Garde ( 1985-04-25 ) 25 April 1985 (age 41) Rhenen , Netherlands",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": "VDG",
+  "numbers_used": [
+    "21"
+  ],
+  "archive_totals": {
+    "starts": 19,
+    "entries": 19,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 27.0,
+    "entries": 19.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q453177",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q453177.json",
+    "retrieved_at": "2026-12-03T09:06:49Z",
+    "label_en": "Giedo van der Garde",
+    "birth_date": "1985-04-25",
+    "death_date": null,
+    "birth_place_qid": "Q10040",
+    "death_place_qid": null,
+    "nationality_qid": "Q29999",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 19,
+      "wikipedia_infobox": 27
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2013",
+      "constructor_id": "caterham",
+      "constructor": "Caterham",
+      "round_range": "R1-R19",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numbers": [
+        "21"
+      ],
+      "starts": 19,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Giedo_van_der_Garde",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:06:47Z"
+}

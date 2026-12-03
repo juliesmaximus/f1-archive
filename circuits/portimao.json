@@ -1,0 +1,106 @@
+{
+  "circuit_id": "portimao",
+  "slug": "portimao",
+  "name": "Autódromo Internacional do Algarve",
+  "location": {
+    "lat": "37.227",
+    "long": "-8.6267",
+    "locality": "Portimão",
+    "country": "Portugal"
+  },
+  "length_wikipedia": "4.653 km (2.891 mi)",
+  "turns_wikipedia": "15",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2008–present)",
+      "length": "4.653 km (2.891 mi)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "Motorcycling Circuit (2008–present)",
+      "length": "4.592 km (2.853 mi)",
+      "turns": "15"
+    },
+    {
+      "layout_name": "GP Circuit with Chicane (2008–2019)",
+      "length": "4.684 km (2.911 mi)",
+      "turns": "16"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 37.227,
+    "lon": -8.6267
+  },
+  "coordinates_wikipedia": {
+    "lat": 37.23194,
+    "lon": -8.63194
+  },
+  "coordinates_wikidata": {
+    "lat": 37.2294,
+    "lon": -8.63053
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q789427",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q789427.json",
+    "retrieved_at": "2026-12-03T08:40:47Z",
+    "label_en": "Autódromo Internacional do Algarve",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "2008-11-02",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 37.2294,
+      "lon": -8.63053
+    },
+    "length": "4653"
+  },
+  "races_hosted": 2,
+  "first_race": {
+    "season": "2020",
+    "round": 12,
+    "race_name": "Portuguese Grand Prix",
+    "date": "2020-10-25",
+    "winners": [
+      "Lewis Hamilton"
+    ]
+  },
+  "last_race": {
+    "season": "2021",
+    "round": 3,
+    "race_name": "Portuguese Grand Prix",
+    "date": "2021-05-02",
+    "winners": [
+      "Lewis Hamilton"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "2020",
+      "round": 12,
+      "race_name": "Portuguese Grand Prix",
+      "date": "2020-10-25",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2021",
+      "round": 3,
+      "race_name": "Portuguese Grand Prix",
+      "date": "2021-05-02",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Algarve_International_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:42Z",
+  "verified": true
+}

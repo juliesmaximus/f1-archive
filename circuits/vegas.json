@@ -1,0 +1,99 @@
+{
+  "circuit_id": "vegas",
+  "slug": "vegas",
+  "name": "Las Vegas Strip Street Circuit",
+  "location": {
+    "lat": "36.1147",
+    "long": "-115.173",
+    "locality": "Las Vegas",
+    "country": "USA"
+  },
+  "length_wikipedia": null,
+  "turns_wikipedia": null,
+  "lap_record_wikipedia": null,
+  "layout_versions": [],
+  "coordinates_archive": {
+    "lat": 36.1147,
+    "lon": -115.173
+  },
+  "coordinates_wikipedia": null,
+  "coordinates_wikidata": null,
+  "coordinates_agree": null,
+  "wikidata": {
+    "qid": "Q111443584",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q111443584.json",
+    "retrieved_at": "2026-12-03T08:41:31Z",
+    "label_en": "Las Vegas Grand Prix",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "races_hosted": 4,
+  "first_race": {
+    "season": "2023",
+    "round": 21,
+    "race_name": "Las Vegas Grand Prix",
+    "date": "2023-11-19",
+    "winners": [
+      "Max Verstappen"
+    ]
+  },
+  "last_race": {
+    "season": "2026",
+    "round": 21,
+    "race_name": "Las Vegas Grand Prix",
+    "date": "2026-11-22",
+    "winners": [
+      "Max Verstappen"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "2023",
+      "round": 21,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2023-11-19",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 22,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2024-11-23",
+      "winners": [
+        "George Russell"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 22,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2025-11-23",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 21,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "winners": [
+        "Max Verstappen"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Las_Vegas_Grand_Prix#Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:41:28Z",
+  "verified": true
+}

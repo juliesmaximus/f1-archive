@@ -1,0 +1,134 @@
+{
+  "circuit_id": "jeddah",
+  "slug": "jeddah",
+  "name": "Jeddah Corniche Circuit",
+  "location": {
+    "lat": "21.6319",
+    "long": "39.1044",
+    "locality": "Jeddah",
+    "country": "Saudi Arabia"
+  },
+  "length_wikipedia": "6.174 km (3.836 mi)",
+  "turns_wikipedia": "27",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2021–present)",
+      "surface": "Asphalt",
+      "length": "6.174 km (3.836 mi)",
+      "turns": "27"
+    },
+    {
+      "layout_name": "Formula E Circuit (2025–present)",
+      "length": "3.001 km (1.865 mi)",
+      "turns": "19"
+    },
+    {
+      "layout_name": "Short Circuit (2022–present)",
+      "length": "3.450 km (2.144 mi)",
+      "turns": "12"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 21.6319,
+    "lon": 39.1044
+  },
+  "coordinates_wikipedia": {
+    "lat": 21.63194,
+    "lon": 39.10444
+  },
+  "coordinates_wikidata": {
+    "lat": 21.631944444444443,
+    "lon": 39.10444444444445
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q102141307",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q102141307.json",
+    "retrieved_at": "2026-12-03T08:39:36Z",
+    "label_en": "Jeddah Corniche Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 21.631944444444443,
+      "lon": 39.10444444444445
+    },
+    "length": "6175"
+  },
+  "races_hosted": 5,
+  "first_race": {
+    "season": "2021",
+    "round": 21,
+    "race_name": "Saudi Arabian Grand Prix",
+    "date": "2021-12-05",
+    "winners": [
+      "Lewis Hamilton"
+    ]
+  },
+  "last_race": {
+    "season": "2025",
+    "round": 5,
+    "race_name": "Saudi Arabian Grand Prix",
+    "date": "2025-04-20",
+    "winners": [
+      "Oscar Piastri"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "2021",
+      "round": 21,
+      "race_name": "Saudi Arabian Grand Prix",
+      "date": "2021-12-05",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2022",
+      "round": 2,
+      "race_name": "Saudi Arabian Grand Prix",
+      "date": "2022-03-27",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2023",
+      "round": 2,
+      "race_name": "Saudi Arabian Grand Prix",
+      "date": "2023-03-19",
+      "winners": [
+        "Sergio Pérez"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 2,
+      "race_name": "Saudi Arabian Grand Prix",
+      "date": "2024-03-09",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 5,
+      "race_name": "Saudi Arabian Grand Prix",
+      "date": "2025-04-20",
+      "winners": [
+        "Oscar Piastri"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:32Z",
+  "verified": true
+}

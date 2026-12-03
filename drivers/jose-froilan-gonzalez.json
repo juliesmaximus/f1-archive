@@ -1,0 +1,303 @@
+{
+  "driver_id": "gonzalez",
+  "slug": "jose-froilan-gonzalez",
+  "name": "José Froilán González",
+  "nationality": "Argentine",
+  "birth_date": "1922-10-05",
+  "birth_place": "Arrecifes , Argentina",
+  "birth_info_wikipedia": "( 1922-10-05 ) 5 October 1922 Arrecifes , Argentina",
+  "death_date": "2013-06-15",
+  "death_place": "Buenos Aires , Argentina",
+  "death_info_wikipedia": "15 June 2013 (2013-06-15) (aged 90) Buenos Aires , Argentina",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "1",
+    "10",
+    "12",
+    "14",
+    "16",
+    "18",
+    "2",
+    "20",
+    "24",
+    "26",
+    "32",
+    "36",
+    "38",
+    "4",
+    "42",
+    "6",
+    "74",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 26,
+    "entries": 29,
+    "wins": 2,
+    "poles": 3,
+    "podiums": 15,
+    "fastest_laps": 7,
+    "points": 77.64,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": null,
+    "entries": 26.0,
+    "wins": 2.0,
+    "poles": 3.0,
+    "podiums": 15.0,
+    "fastest_laps": 6.0,
+    "points": 72.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q171447",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171447.json",
+    "retrieved_at": "2026-12-03T09:08:24Z",
+    "label_en": "José Froilán González",
+    "birth_date": "1922-10-05",
+    "death_date": "2013-06-15",
+    "birth_place_qid": "Q2706121",
+    "death_place_qid": "Q2706121",
+    "nationality_qid": "Q414",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "fastest_laps",
+      "archive": 7,
+      "wikipedia_infobox": 6
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1950",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R2-R6",
+      "rounds": [
+        2,
+        6
+      ],
+      "numbers": [
+        "2",
+        "36"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1951",
+      "constructor_id": "lago",
+      "constructor": "Talbot-Lago",
+      "round_range": "R1",
+      "rounds": [
+        1
+      ],
+      "numbers": [
+        "42"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1951",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R4-R8",
+      "rounds": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "numbers": [
+        "12",
+        "14",
+        "6",
+        "74"
+      ],
+      "starts": 5,
+      "wins": 1,
+      "poles": 1,
+      "podiums": 5,
+      "points": 27.0
+    },
+    {
+      "season": "1952",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R8",
+      "rounds": [
+        8
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 6.5
+    },
+    {
+      "season": "1953",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R1-R6",
+      "rounds": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "numbers": [
+        "14",
+        "16",
+        "2",
+        "20",
+        "24",
+        "4"
+      ],
+      "starts": 5,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 3,
+      "points": 14.5
+    },
+    {
+      "season": "1954",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R8",
+      "rounds": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "numbers": [
+        "1",
+        "10",
+        "12",
+        "2",
+        "20",
+        "32",
+        "38",
+        "6",
+        "9"
+      ],
+      "starts": 7,
+      "wins": 1,
+      "poles": 1,
+      "podiums": 5,
+      "points": 26.64
+    },
+    {
+      "season": "1955",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1",
+      "rounds": [
+        1
+      ],
+      "numbers": [
+        "12"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 1,
+      "podiums": 1,
+      "points": 2.0
+    },
+    {
+      "season": "1956",
+      "constructor_id": "maserati",
+      "constructor": "Maserati",
+      "round_range": "R1",
+      "rounds": [
+        1
+      ],
+      "numbers": [
+        "12"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1956",
+      "constructor_id": "vanwall",
+      "constructor": "Vanwall",
+      "round_range": "R6",
+      "rounds": [
+        6
+      ],
+      "numbers": [
+        "18"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1957",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1",
+      "rounds": [
+        1
+      ],
+      "numbers": [
+        "20"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "1960",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1",
+      "rounds": [
+        1
+      ],
+      "numbers": [
+        "32"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Froil%C3%A1n_Gonz%C3%A1lez",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:08:22Z"
+}

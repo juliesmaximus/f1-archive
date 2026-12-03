@@ -1,0 +1,147 @@
+{
+  "circuit_id": "anderstorp",
+  "slug": "anderstorp",
+  "name": "Scandinavian Raceway",
+  "location": {
+    "lat": "57.2653",
+    "long": "13.6042",
+    "locality": "Anderstorp",
+    "country": "Sweden"
+  },
+  "length_wikipedia": "4.025 km (2.501 mi)",
+  "turns_wikipedia": "8",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1998–present)",
+      "length": "4.025 km (2.501 mi)",
+      "turns": "8"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1978–1997)",
+      "length": "4.031 km (2.505 mi)",
+      "turns": "8"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1975–1977)",
+      "length": "4.018 km (2.497 mi)",
+      "turns": "8"
+    },
+    {
+      "layout_name": "Original Grand Prix Circuit (1968–1974)",
+      "length": "4.025 km (2.501 mi)",
+      "turns": "8"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 57.2653,
+    "lon": 13.6042
+  },
+  "coordinates_wikipedia": {
+    "lat": 57.26417,
+    "lon": 13.60139
+  },
+  "coordinates_wikidata": {
+    "lat": 57.264166666667,
+    "lon": 13.601388888889
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172894",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172894.json",
+    "retrieved_at": "2026-12-03T08:38:14Z",
+    "label_en": "Anderstorp Raceway",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1968-05-01",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 57.264166666667,
+      "lon": 13.601388888889
+    },
+    "length": "4.018"
+  },
+  "races_hosted": 6,
+  "first_race": {
+    "season": "1973",
+    "round": 7,
+    "race_name": "Swedish Grand Prix",
+    "date": "1973-06-17",
+    "winners": [
+      "Denny Hulme"
+    ]
+  },
+  "last_race": {
+    "season": "1978",
+    "round": 8,
+    "race_name": "Swedish Grand Prix",
+    "date": "1978-06-17",
+    "winners": [
+      "Niki Lauda"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1973",
+      "round": 7,
+      "race_name": "Swedish Grand Prix",
+      "date": "1973-06-17",
+      "winners": [
+        "Denny Hulme"
+      ]
+    },
+    {
+      "season": "1974",
+      "round": 7,
+      "race_name": "Swedish Grand Prix",
+      "date": "1974-06-09",
+      "winners": [
+        "Jody Scheckter"
+      ]
+    },
+    {
+      "season": "1975",
+      "round": 7,
+      "race_name": "Swedish Grand Prix",
+      "date": "1975-06-08",
+      "winners": [
+        "Niki Lauda"
+      ]
+    },
+    {
+      "season": "1976",
+      "round": 7,
+      "race_name": "Swedish Grand Prix",
+      "date": "1976-06-13",
+      "winners": [
+        "Jody Scheckter"
+      ]
+    },
+    {
+      "season": "1977",
+      "round": 8,
+      "race_name": "Swedish Grand Prix",
+      "date": "1977-06-19",
+      "winners": [
+        "Jacques Laffite"
+      ]
+    },
+    {
+      "season": "1978",
+      "round": 8,
+      "race_name": "Swedish Grand Prix",
+      "date": "1978-06-17",
+      "winners": [
+        "Niki Lauda"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Anderstorp_Raceway",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:10Z",
+  "verified": true
+}

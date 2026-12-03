@@ -1,0 +1,351 @@
+{
+  "circuit_id": "albert_park",
+  "slug": "albert-park",
+  "name": "Albert Park Grand Prix Circuit",
+  "location": {
+    "lat": "-37.8497",
+    "long": "144.968",
+    "locality": "Melbourne",
+    "country": "Australia"
+  },
+  "length_wikipedia": "5.278 km (3.280 mi)",
+  "turns_wikipedia": "14",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2021–present)",
+      "surface": "Asphalt",
+      "length": "5.278 km (3.280 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1996–2020)",
+      "surface": "Asphalt",
+      "length": "5.303 km (3.295 mi)",
+      "turns": "16"
+    },
+    {
+      "layout_name": "Original Circuit (1953–1958)",
+      "length": "5.027 km (3.124 mi)",
+      "turns": "9"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": -37.8497,
+    "lon": 144.968
+  },
+  "coordinates_wikipedia": {
+    "lat": -37.84972,
+    "lon": 144.96833
+  },
+  "coordinates_wikidata": {
+    "lat": -37.84972222222222,
+    "lon": 144.96833333333333
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q171288",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q171288.json",
+    "retrieved_at": "2026-12-03T08:38:09Z",
+    "label_en": "Albert Park Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1953-11-20",
+    "dissolved": null,
+    "coordinates": {
+      "lat": -37.84972222222222,
+      "lon": 144.96833333333333
+    },
+    "length": "5278"
+  },
+  "races_hosted": 29,
+  "first_race": {
+    "season": "1996",
+    "round": 1,
+    "race_name": "Australian Grand Prix",
+    "date": "1996-03-10",
+    "winners": [
+      "Damon Hill"
+    ]
+  },
+  "last_race": {
+    "season": "2026",
+    "round": 1,
+    "race_name": "Australian Grand Prix",
+    "date": "2026-03-08",
+    "winners": [
+      "George Russell"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1996",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "1996-03-10",
+      "winners": [
+        "Damon Hill"
+      ]
+    },
+    {
+      "season": "1997",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "1997-03-09",
+      "winners": [
+        "David Coulthard"
+      ]
+    },
+    {
+      "season": "1998",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "1998-03-08",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    },
+    {
+      "season": "1999",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "1999-03-07",
+      "winners": [
+        "Eddie Irvine"
+      ]
+    },
+    {
+      "season": "2000",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2000-03-12",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2001",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2001-03-04",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2002",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2002-03-03",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2003",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2003-03-09",
+      "winners": [
+        "David Coulthard"
+      ]
+    },
+    {
+      "season": "2004",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2004-03-07",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2005",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2005-03-06",
+      "winners": [
+        "Giancarlo Fisichella"
+      ]
+    },
+    {
+      "season": "2006",
+      "round": 3,
+      "race_name": "Australian Grand Prix",
+      "date": "2006-04-02",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2007",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2007-03-18",
+      "winners": [
+        "Kimi Räikkönen"
+      ]
+    },
+    {
+      "season": "2008",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2008-03-16",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2009",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2009-03-29",
+      "winners": [
+        "Jenson Button"
+      ]
+    },
+    {
+      "season": "2010",
+      "round": 2,
+      "race_name": "Australian Grand Prix",
+      "date": "2010-03-28",
+      "winners": [
+        "Jenson Button"
+      ]
+    },
+    {
+      "season": "2011",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2011-03-27",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2012",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2012-03-18",
+      "winners": [
+        "Jenson Button"
+      ]
+    },
+    {
+      "season": "2013",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2013-03-17",
+      "winners": [
+        "Kimi Räikkönen"
+      ]
+    },
+    {
+      "season": "2014",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2014-03-16",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2015",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2015-03-15",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2016",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2016-03-20",
+      "winners": [
+        "Nico Rosberg"
+      ]
+    },
+    {
+      "season": "2017",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2017-03-26",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2018",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2018-03-25",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2019",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2019-03-17",
+      "winners": [
+        "Valtteri Bottas"
+      ]
+    },
+    {
+      "season": "2022",
+      "round": 3,
+      "race_name": "Australian Grand Prix",
+      "date": "2022-04-10",
+      "winners": [
+        "Charles Leclerc"
+      ]
+    },
+    {
+      "season": "2023",
+      "round": 3,
+      "race_name": "Australian Grand Prix",
+      "date": "2023-04-02",
+      "winners": [
+        "Max Verstappen"
+      ]
+    },
+    {
+      "season": "2024",
+      "round": 3,
+      "race_name": "Australian Grand Prix",
+      "date": "2024-03-24",
+      "winners": [
+        "Carlos Sainz"
+      ]
+    },
+    {
+      "season": "2025",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2025-03-16",
+      "winners": [
+        "Lando Norris"
+      ]
+    },
+    {
+      "season": "2026",
+      "round": 1,
+      "race_name": "Australian Grand Prix",
+      "date": "2026-03-08",
+      "winners": [
+        "George Russell"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Albert_Park_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:03Z",
+  "verified": true
+}

@@ -1,0 +1,106 @@
+{
+  "circuit_id": "pedralbes",
+  "slug": "pedralbes",
+  "name": "Circuit de Pedralbes",
+  "location": {
+    "lat": "41.3903",
+    "long": "2.11667",
+    "locality": "Barcelona",
+    "country": "Spain"
+  },
+  "length_wikipedia": "6.333 km (3.935 mi)",
+  "turns_wikipedia": "6",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1954–1955)",
+      "length": "6.333 km (3.935 mi)",
+      "turns": "6"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1951)",
+      "length": "6.316 km (3.925 mi)",
+      "turns": "6"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1946–1950)",
+      "length": "4.465 km (2.774 mi)",
+      "turns": "4"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 41.3903,
+    "lon": 2.11667
+  },
+  "coordinates_wikipedia": {
+    "lat": 41.39028,
+    "lon": 2.11667
+  },
+  "coordinates_wikidata": {
+    "lat": 41.389659,
+    "lon": 2.119648
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172898",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172898.json",
+    "retrieved_at": "2026-12-03T08:40:37Z",
+    "label_en": "Pedralbes Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 41.389659,
+      "lon": 2.119648
+    },
+    "length": "6316"
+  },
+  "races_hosted": 2,
+  "first_race": {
+    "season": "1951",
+    "round": 8,
+    "race_name": "Spanish Grand Prix",
+    "date": "1951-10-28",
+    "winners": [
+      "Juan Fangio"
+    ]
+  },
+  "last_race": {
+    "season": "1954",
+    "round": 9,
+    "race_name": "Spanish Grand Prix",
+    "date": "1954-10-24",
+    "winners": [
+      "Mike Hawthorn"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1951",
+      "round": 8,
+      "race_name": "Spanish Grand Prix",
+      "date": "1951-10-28",
+      "winners": [
+        "Juan Fangio"
+      ]
+    },
+    {
+      "season": "1954",
+      "round": 9,
+      "race_name": "Spanish Grand Prix",
+      "date": "1954-10-24",
+      "winners": [
+        "Mike Hawthorn"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Pedralbes_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:33Z",
+  "verified": true
+}

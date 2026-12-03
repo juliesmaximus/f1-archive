@@ -1,0 +1,174 @@
+{
+  "circuit_id": "jarama",
+  "slug": "jarama",
+  "name": "Jarama",
+  "location": {
+    "lat": "40.6171",
+    "long": "-3.58558",
+    "locality": "Madrid",
+    "country": "Spain"
+  },
+  "length_wikipedia": "3.850 km (2.392 mi)",
+  "turns_wikipedia": "14",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1991–present)",
+      "length": "3.850 km (2.392 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Formula E Circuit (2026)",
+      "length": "3.934 km (2.444 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Grand Prix Circuit (1980–1990)",
+      "length": "3.314 km (2.059 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Original Grand Prix Circuit (1967–1979)",
+      "length": "3.404 km (2.115 mi)",
+      "turns": "15"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 40.6171,
+    "lon": -3.58558
+  },
+  "coordinates_wikipedia": {
+    "lat": 40.61722,
+    "lon": -3.58556
+  },
+  "coordinates_wikidata": {
+    "lat": 40.617111111111,
+    "lon": -3.5855833333333
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172897",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172897.json",
+    "retrieved_at": "2026-12-03T08:39:33Z",
+    "label_en": "Jarama Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 40.617111111111,
+      "lon": -3.5855833333333
+    },
+    "length": null
+  },
+  "races_hosted": 9,
+  "first_race": {
+    "season": "1968",
+    "round": 2,
+    "race_name": "Spanish Grand Prix",
+    "date": "1968-05-12",
+    "winners": [
+      "Graham Hill"
+    ]
+  },
+  "last_race": {
+    "season": "1981",
+    "round": 7,
+    "race_name": "Spanish Grand Prix",
+    "date": "1981-06-21",
+    "winners": [
+      "Gilles Villeneuve"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1968",
+      "round": 2,
+      "race_name": "Spanish Grand Prix",
+      "date": "1968-05-12",
+      "winners": [
+        "Graham Hill"
+      ]
+    },
+    {
+      "season": "1970",
+      "round": 2,
+      "race_name": "Spanish Grand Prix",
+      "date": "1970-04-19",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1972",
+      "round": 3,
+      "race_name": "Spanish Grand Prix",
+      "date": "1972-05-01",
+      "winners": [
+        "Emerson Fittipaldi"
+      ]
+    },
+    {
+      "season": "1974",
+      "round": 4,
+      "race_name": "Spanish Grand Prix",
+      "date": "1974-04-28",
+      "winners": [
+        "Niki Lauda"
+      ]
+    },
+    {
+      "season": "1976",
+      "round": 4,
+      "race_name": "Spanish Grand Prix",
+      "date": "1976-05-02",
+      "winners": [
+        "James Hunt"
+      ]
+    },
+    {
+      "season": "1977",
+      "round": 5,
+      "race_name": "Spanish Grand Prix",
+      "date": "1977-05-08",
+      "winners": [
+        "Mario Andretti"
+      ]
+    },
+    {
+      "season": "1978",
+      "round": 7,
+      "race_name": "Spanish Grand Prix",
+      "date": "1978-06-04",
+      "winners": [
+        "Mario Andretti"
+      ]
+    },
+    {
+      "season": "1979",
+      "round": 5,
+      "race_name": "Spanish Grand Prix",
+      "date": "1979-04-29",
+      "winners": [
+        "Patrick Depailler"
+      ]
+    },
+    {
+      "season": "1981",
+      "round": 7,
+      "race_name": "Spanish Grand Prix",
+      "date": "1981-06-21",
+      "winners": [
+        "Gilles Villeneuve"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Circuito_del_Jarama",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:30Z",
+  "verified": true
+}

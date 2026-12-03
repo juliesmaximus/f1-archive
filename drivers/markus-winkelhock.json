@@ -1,0 +1,84 @@
+{
+  "driver_id": "markus_winkelhock",
+  "slug": "markus-winkelhock",
+  "name": "Markus Winkelhock",
+  "nationality": "German",
+  "birth_date": "1980-06-13",
+  "birth_place": "Stuttgart , West Germany",
+  "birth_info_wikipedia": "( 1980-06-13 ) 13 June 1980 (age 46) Stuttgart , West Germany",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": "WIN",
+  "numbers_used": [
+    "21"
+  ],
+  "archive_totals": {
+    "starts": 1,
+    "entries": 1,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 0,
+    "fastest_laps": 0,
+    "points": 0.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 18.0,
+    "entries": 1.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 0.0,
+    "fastest_laps": 0.0,
+    "points": 0.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q75841",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q75841.json",
+    "retrieved_at": "2026-12-03T09:19:22Z",
+    "label_en": "Markus Winkelhock",
+    "birth_date": "1980-06-13",
+    "death_date": null,
+    "birth_place_qid": "Q1022",
+    "death_place_qid": null,
+    "nationality_qid": "Q183",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 1,
+      "wikipedia_infobox": 18
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "2007",
+      "constructor_id": "spyker",
+      "constructor": "Spyker",
+      "round_range": "R10",
+      "rounds": [
+        10
+      ],
+      "numbers": [
+        "21"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Markus_Winkelhock",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:19:03Z"
+}

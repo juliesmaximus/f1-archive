@@ -1,0 +1,190 @@
+{
+  "circuit_id": "adelaide",
+  "slug": "adelaide",
+  "name": "Adelaide Street Circuit",
+  "location": {
+    "lat": "-34.9272",
+    "long": "138.617",
+    "locality": "Adelaide",
+    "country": "Australia"
+  },
+  "length_wikipedia": "3.219 km (2.000 mi)",
+  "turns_wikipedia": "14",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Supercars Circuit (1999–2026)",
+      "length": "3.219 km (2.000 mi)",
+      "turns": "14"
+    },
+    {
+      "layout_name": "Formula One Grand Prix Circuit (1985–1995, 2000)",
+      "length": "3.780 km (2.349 mi)",
+      "turns": "16"
+    },
+    {
+      "layout_name": "MotoGP Circuit (2027)",
+      "length": "4.130 km (2.566 mi)"
+    },
+    {
+      "layout_name": "Supercars Circuit (2027)",
+      "length": "4.150 km (2.579 mi)"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": -34.9272,
+    "lon": 138.617
+  },
+  "coordinates_wikipedia": {
+    "lat": -34.93056,
+    "lon": 138.62056
+  },
+  "coordinates_wikidata": {
+    "lat": -34.930466,
+    "lon": 138.620609
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q83234",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q83234.json",
+    "retrieved_at": "2026-12-03T08:36:30Z",
+    "label_en": "Adelaide Street Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": -34.930466,
+      "lon": 138.620609
+    },
+    "length": "3.780"
+  },
+  "races_hosted": 11,
+  "first_race": {
+    "season": "1985",
+    "round": 16,
+    "race_name": "Australian Grand Prix",
+    "date": "1985-11-03",
+    "winners": [
+      "Keke Rosberg"
+    ]
+  },
+  "last_race": {
+    "season": "1995",
+    "round": 17,
+    "race_name": "Australian Grand Prix",
+    "date": "1995-11-12",
+    "winners": [
+      "Damon Hill"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1985",
+      "round": 16,
+      "race_name": "Australian Grand Prix",
+      "date": "1985-11-03",
+      "winners": [
+        "Keke Rosberg"
+      ]
+    },
+    {
+      "season": "1986",
+      "round": 16,
+      "race_name": "Australian Grand Prix",
+      "date": "1986-10-26",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1987",
+      "round": 16,
+      "race_name": "Australian Grand Prix",
+      "date": "1987-11-15",
+      "winners": [
+        "Gerhard Berger"
+      ]
+    },
+    {
+      "season": "1988",
+      "round": 16,
+      "race_name": "Australian Grand Prix",
+      "date": "1988-11-13",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1989",
+      "round": 16,
+      "race_name": "Australian Grand Prix",
+      "date": "1989-11-05",
+      "winners": [
+        "Thierry Boutsen"
+      ]
+    },
+    {
+      "season": "1990",
+      "round": 16,
+      "race_name": "Australian Grand Prix",
+      "date": "1990-11-04",
+      "winners": [
+        "Nelson Piquet"
+      ]
+    },
+    {
+      "season": "1991",
+      "round": 16,
+      "race_name": "Australian Grand Prix",
+      "date": "1991-11-03",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1992",
+      "round": 16,
+      "race_name": "Australian Grand Prix",
+      "date": "1992-11-08",
+      "winners": [
+        "Gerhard Berger"
+      ]
+    },
+    {
+      "season": "1993",
+      "round": 16,
+      "race_name": "Australian Grand Prix",
+      "date": "1993-11-07",
+      "winners": [
+        "Ayrton Senna"
+      ]
+    },
+    {
+      "season": "1994",
+      "round": 16,
+      "race_name": "Australian Grand Prix",
+      "date": "1994-11-13",
+      "winners": [
+        "Nigel Mansell"
+      ]
+    },
+    {
+      "season": "1995",
+      "round": 17,
+      "race_name": "Australian Grand Prix",
+      "date": "1995-11-12",
+      "winners": [
+        "Damon Hill"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Adelaide_Street_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:36:26Z",
+  "verified": true
+}

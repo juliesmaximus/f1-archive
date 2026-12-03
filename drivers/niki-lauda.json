@@ -1,0 +1,494 @@
+{
+  "driver_id": "lauda",
+  "slug": "niki-lauda",
+  "name": "Niki Lauda",
+  "nationality": "Austrian",
+  "birth_date": "1949-02-22",
+  "birth_place": "Vienna , Allied-occupied Austria",
+  "birth_info_wikipedia": "Andreas Nikolaus Lauda ( 1949-02-22 ) 22 February 1949 Vienna , Allied-occupied Austria",
+  "death_date": "2019-05-20",
+  "death_place": "Zürich , Switzerland",
+  "death_info_wikipedia": "20 May 2019 (2019-05-20) (aged 70) Zürich , Switzerland",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "1",
+    "11",
+    "12",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "21",
+    "23",
+    "24",
+    "26",
+    "34",
+    "4",
+    "5",
+    "8"
+  ],
+  "archive_totals": {
+    "starts": 170,
+    "entries": 173,
+    "wins": 25,
+    "poles": 24,
+    "podiums": 54,
+    "fastest_laps": 24,
+    "points": 420.5,
+    "titles": 3,
+    "title_seasons": [
+      "1975",
+      "1977",
+      "1984"
+    ]
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 171.0,
+    "entries": 177.0,
+    "wins": 25.0,
+    "poles": 24.0,
+    "podiums": 54.0,
+    "fastest_laps": 24.0,
+    "points": 420.5,
+    "titles": 3.0
+  },
+  "wikidata": {
+    "qid": "Q78489",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q78489.json",
+    "retrieved_at": "2026-12-03T09:16:26Z",
+    "label_en": "Niki pls",
+    "birth_date": "1949-02-22",
+    "death_date": "2019-05-20",
+    "birth_place_qid": "Q1741",
+    "death_place_qid": "Q72",
+    "nationality_qid": "Q40",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 170,
+      "wikipedia_infobox": 171
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1971",
+      "constructor_id": "march-ford",
+      "constructor": "March-Ford",
+      "round_range": "R8",
+      "rounds": [
+        8
+      ],
+      "numbers": [
+        "26"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1972",
+      "constructor_id": "march",
+      "constructor": "March",
+      "round_range": "R1-R12",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "numbers": [
+        "12",
+        "14",
+        "15",
+        "18",
+        "23",
+        "24",
+        "26",
+        "4",
+        "5"
+      ],
+      "starts": 12,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1973",
+      "constructor_id": "brm",
+      "constructor": "BRM",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "16",
+        "17",
+        "21",
+        "34"
+      ],
+      "starts": 14,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    },
+    {
+      "season": "1974",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "12"
+      ],
+      "starts": 15,
+      "wins": 2,
+      "poles": 9,
+      "podiums": 5,
+      "points": 38.0
+    },
+    {
+      "season": "1975",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "12"
+      ],
+      "starts": 14,
+      "wins": 5,
+      "poles": 9,
+      "podiums": 8,
+      "points": 64.5
+    },
+    {
+      "season": "1976",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "1"
+      ],
+      "starts": 13,
+      "wins": 5,
+      "poles": 3,
+      "podiums": 9,
+      "points": 68.0
+    },
+    {
+      "season": "1977",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "11"
+      ],
+      "starts": 15,
+      "wins": 3,
+      "poles": 2,
+      "podiums": 10,
+      "points": 72.0
+    },
+    {
+      "season": "1978",
+      "constructor_id": "brabham",
+      "constructor": "Brabham",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "1"
+      ],
+      "starts": 16,
+      "wins": 2,
+      "poles": 1,
+      "podiums": 7,
+      "points": 44.0
+    },
+    {
+      "season": "1979",
+      "constructor_id": "brabham-alfa_romeo",
+      "constructor": "Brabham-Alfa Romeo",
+      "round_range": "R1-R13",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "numbers": [
+        "5"
+      ],
+      "starts": 12,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 4.0
+    },
+    {
+      "season": "1979",
+      "constructor_id": "brabham-ford",
+      "constructor": "Brabham-Ford",
+      "round_range": "R14",
+      "rounds": [
+        14
+      ],
+      "numbers": [
+        "5"
+      ],
+      "starts": 0,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1982",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "8"
+      ],
+      "starts": 14,
+      "wins": 2,
+      "poles": 0,
+      "podiums": 3,
+      "points": 30.0
+    },
+    {
+      "season": "1983",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "8"
+      ],
+      "starts": 14,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 2,
+      "points": 12.0
+    },
+    {
+      "season": "1984",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "8"
+      ],
+      "starts": 16,
+      "wins": 5,
+      "poles": 0,
+      "podiums": 9,
+      "points": 72.0
+    },
+    {
+      "season": "1985",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        15,
+        16
+      ],
+      "numbers": [
+        "1"
+      ],
+      "starts": 14,
+      "wins": 1,
+      "poles": 0,
+      "podiums": 1,
+      "points": 14.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Niki_Lauda",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:15:58Z"
+}

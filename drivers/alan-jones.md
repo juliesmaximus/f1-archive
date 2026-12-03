@@ -44,3 +44,16 @@ Renowned for his uncompromisingly aggressive, wheel-to-wheel racecraft and physi
 - Formula1.com Driver Hall of Fame: Alan Jones
 - Jolpica-F1 Ergast API Driver Career Statistics
 
+---
+
+<!-- ARCHIVE_VERIFIED_STATS_START -->
+## Verified Archive Statistics
+- **Starts / Entries**: 116 / 117
+- **World Titles**: 1 (1980)
+- **Wins**: 12 | **Poles**: 6 | **Podiums**: 24 | **Fastest Laps**: 13
+- **Archive Summed Points**: 206.0
+- **Birth**: 1946-11-02 (Alan Stanley Jones  2 November 1946 Melbourne , Victoria, Australia) | **Death**: 2026-11-05
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Alan_Jones_(Formula_1)
+- **Wikidata (CC0)**: https://www.wikidata.org/wiki/Special:EntityData/Q172753.json
+- **Cross-check status**: Verified (matches Wikipedia infobox)
+<!-- ARCHIVE_VERIFIED_STATS_END -->

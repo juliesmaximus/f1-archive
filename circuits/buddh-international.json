@@ -1,0 +1,118 @@
+{
+  "circuit_id": "buddh",
+  "slug": "buddh-international",
+  "name": "Buddh International Circuit",
+  "location": {
+    "lat": "28.3487",
+    "long": "77.5331",
+    "locality": "Uttar Pradesh",
+    "country": "India"
+  },
+  "length_wikipedia": "5.125 km (3.185 mi)",
+  "turns_wikipedia": "16",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2011–present)",
+      "surface": "Asphalt concrete with Graywacke aggregate",
+      "length": "5.125 km (3.185 mi)",
+      "turns": "16"
+    },
+    {
+      "layout_name": "Motorcycle Circuit (2011–present)",
+      "surface": "Asphalt concrete with Graywacke aggregate",
+      "length": "5.010 km (3.113 mi)",
+      "turns": "13"
+    },
+    {
+      "layout_name": "Short Circuit (2011–present)",
+      "surface": "Asphalt concrete with Graywacke aggregate",
+      "length": "3.100 km (1.926 mi)",
+      "turns": "6"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 28.3487,
+    "lon": 77.5331
+  },
+  "coordinates_wikipedia": {
+    "lat": 28.35056,
+    "lon": 77.535
+  },
+  "coordinates_wikidata": {
+    "lat": 28.35055556,
+    "lon": 77.535
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172906",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172906.json",
+    "retrieved_at": "2026-12-03T08:38:36Z",
+    "label_en": "Buddh International Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 28.35055556,
+      "lon": 77.535
+    },
+    "length": "5137"
+  },
+  "races_hosted": 3,
+  "first_race": {
+    "season": "2011",
+    "round": 17,
+    "race_name": "Indian Grand Prix",
+    "date": "2011-10-30",
+    "winners": [
+      "Sebastian Vettel"
+    ]
+  },
+  "last_race": {
+    "season": "2013",
+    "round": 16,
+    "race_name": "Indian Grand Prix",
+    "date": "2013-10-27",
+    "winners": [
+      "Sebastian Vettel"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "2011",
+      "round": 17,
+      "race_name": "Indian Grand Prix",
+      "date": "2011-10-30",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2012",
+      "round": 17,
+      "race_name": "Indian Grand Prix",
+      "date": "2012-10-28",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2013",
+      "round": 16,
+      "race_name": "Indian Grand Prix",
+      "date": "2013-10-27",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Buddh_International_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:38:31Z",
+  "verified": true
+}

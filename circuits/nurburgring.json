@@ -1,0 +1,460 @@
+{
+  "circuit_id": "nurburgring",
+  "slug": "nurburgring",
+  "name": "Nürburgring",
+  "location": {
+    "lat": "50.3356",
+    "long": "6.9475",
+    "locality": "Nürburg",
+    "country": "Germany"
+  },
+  "length_wikipedia": "5.1480 km (3.1988 mi)",
+  "turns_wikipedia": "15",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Sprint Circuit (2002–present)",
+      "surface": "Asphalt",
+      "length": "3.629 km (2.255 mi)",
+      "turns": "12"
+    },
+    {
+      "layout_name": "Oldtimer Circuit (2002–present)",
+      "surface": "Asphalt",
+      "length": "4.569 km (2.839 mi)",
+      "turns": "12"
+    },
+    {
+      "layout_name": "24 Hours Circuit – Combined GP Circuit without Mercedes-Arena (2002–present)",
+      "surface": "Asphalt",
+      "length": "28.265 km (17.563 mi)",
+      "turns": "187"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 50.3356,
+    "lon": 6.9475
+  },
+  "coordinates_wikipedia": {
+    "lat": 50.33556,
+    "lon": 6.9475
+  },
+  "coordinates_wikidata": {
+    "lat": 50.335555555556,
+    "lon": 6.9475
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q152207",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q152207.json",
+    "retrieved_at": "2026-12-03T08:40:32Z",
+    "label_en": "Nürburgring",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": "1925-00-00",
+    "dissolved": null,
+    "coordinates": {
+      "lat": 50.335555555556,
+      "lon": 6.9475
+    },
+    "length": "5148"
+  },
+  "races_hosted": 41,
+  "first_race": {
+    "season": "1951",
+    "round": 6,
+    "race_name": "German Grand Prix",
+    "date": "1951-07-29",
+    "winners": [
+      "Alberto Ascari"
+    ]
+  },
+  "last_race": {
+    "season": "2020",
+    "round": 11,
+    "race_name": "Eifel Grand Prix",
+    "date": "2020-10-11",
+    "winners": [
+      "Lewis Hamilton"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1951",
+      "round": 6,
+      "race_name": "German Grand Prix",
+      "date": "1951-07-29",
+      "winners": [
+        "Alberto Ascari"
+      ]
+    },
+    {
+      "season": "1952",
+      "round": 6,
+      "race_name": "German Grand Prix",
+      "date": "1952-08-03",
+      "winners": [
+        "Alberto Ascari"
+      ]
+    },
+    {
+      "season": "1953",
+      "round": 7,
+      "race_name": "German Grand Prix",
+      "date": "1953-08-02",
+      "winners": [
+        "Nino Farina"
+      ]
+    },
+    {
+      "season": "1954",
+      "round": 6,
+      "race_name": "German Grand Prix",
+      "date": "1954-08-01",
+      "winners": [
+        "Juan Fangio"
+      ]
+    },
+    {
+      "season": "1956",
+      "round": 7,
+      "race_name": "German Grand Prix",
+      "date": "1956-08-05",
+      "winners": [
+        "Juan Fangio"
+      ]
+    },
+    {
+      "season": "1957",
+      "round": 6,
+      "race_name": "German Grand Prix",
+      "date": "1957-08-04",
+      "winners": [
+        "Juan Fangio"
+      ]
+    },
+    {
+      "season": "1958",
+      "round": 8,
+      "race_name": "German Grand Prix",
+      "date": "1958-08-03",
+      "winners": [
+        "Tony Brooks"
+      ]
+    },
+    {
+      "season": "1961",
+      "round": 6,
+      "race_name": "German Grand Prix",
+      "date": "1961-08-06",
+      "winners": [
+        "Stirling Moss"
+      ]
+    },
+    {
+      "season": "1962",
+      "round": 6,
+      "race_name": "German Grand Prix",
+      "date": "1962-08-05",
+      "winners": [
+        "Graham Hill"
+      ]
+    },
+    {
+      "season": "1963",
+      "round": 6,
+      "race_name": "German Grand Prix",
+      "date": "1963-08-04",
+      "winners": [
+        "John Surtees"
+      ]
+    },
+    {
+      "season": "1964",
+      "round": 6,
+      "race_name": "German Grand Prix",
+      "date": "1964-08-02",
+      "winners": [
+        "John Surtees"
+      ]
+    },
+    {
+      "season": "1965",
+      "round": 7,
+      "race_name": "German Grand Prix",
+      "date": "1965-08-01",
+      "winners": [
+        "Jim Clark"
+      ]
+    },
+    {
+      "season": "1966",
+      "round": 6,
+      "race_name": "German Grand Prix",
+      "date": "1966-08-07",
+      "winners": [
+        "Jack Brabham"
+      ]
+    },
+    {
+      "season": "1967",
+      "round": 7,
+      "race_name": "German Grand Prix",
+      "date": "1967-08-06",
+      "winners": [
+        "Denny Hulme"
+      ]
+    },
+    {
+      "season": "1968",
+      "round": 8,
+      "race_name": "German Grand Prix",
+      "date": "1968-08-04",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1969",
+      "round": 7,
+      "race_name": "German Grand Prix",
+      "date": "1969-08-03",
+      "winners": [
+        "Jacky Ickx"
+      ]
+    },
+    {
+      "season": "1971",
+      "round": 7,
+      "race_name": "German Grand Prix",
+      "date": "1971-08-01",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1972",
+      "round": 8,
+      "race_name": "German Grand Prix",
+      "date": "1972-07-30",
+      "winners": [
+        "Jacky Ickx"
+      ]
+    },
+    {
+      "season": "1973",
+      "round": 11,
+      "race_name": "German Grand Prix",
+      "date": "1973-08-05",
+      "winners": [
+        "Jackie Stewart"
+      ]
+    },
+    {
+      "season": "1974",
+      "round": 11,
+      "race_name": "German Grand Prix",
+      "date": "1974-08-04",
+      "winners": [
+        "Clay Regazzoni"
+      ]
+    },
+    {
+      "season": "1975",
+      "round": 11,
+      "race_name": "German Grand Prix",
+      "date": "1975-08-03",
+      "winners": [
+        "Carlos Reutemann"
+      ]
+    },
+    {
+      "season": "1976",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "1976-08-01",
+      "winners": [
+        "James Hunt"
+      ]
+    },
+    {
+      "season": "1984",
+      "round": 15,
+      "race_name": "European Grand Prix",
+      "date": "1984-10-07",
+      "winners": [
+        "Alain Prost"
+      ]
+    },
+    {
+      "season": "1985",
+      "round": 9,
+      "race_name": "German Grand Prix",
+      "date": "1985-08-04",
+      "winners": [
+        "Michele Alboreto"
+      ]
+    },
+    {
+      "season": "1995",
+      "round": 14,
+      "race_name": "European Grand Prix",
+      "date": "1995-10-01",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "1996",
+      "round": 4,
+      "race_name": "European Grand Prix",
+      "date": "1996-04-28",
+      "winners": [
+        "Jacques Villeneuve"
+      ]
+    },
+    {
+      "season": "1997",
+      "round": 15,
+      "race_name": "Luxembourg Grand Prix",
+      "date": "1997-09-28",
+      "winners": [
+        "Jacques Villeneuve"
+      ]
+    },
+    {
+      "season": "1998",
+      "round": 15,
+      "race_name": "Luxembourg Grand Prix",
+      "date": "1998-09-27",
+      "winners": [
+        "Mika Häkkinen"
+      ]
+    },
+    {
+      "season": "1999",
+      "round": 14,
+      "race_name": "European Grand Prix",
+      "date": "1999-09-26",
+      "winners": [
+        "Johnny Herbert"
+      ]
+    },
+    {
+      "season": "2000",
+      "round": 6,
+      "race_name": "European Grand Prix",
+      "date": "2000-05-21",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2001",
+      "round": 9,
+      "race_name": "European Grand Prix",
+      "date": "2001-06-24",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2002",
+      "round": 9,
+      "race_name": "European Grand Prix",
+      "date": "2002-06-23",
+      "winners": [
+        "Rubens Barrichello"
+      ]
+    },
+    {
+      "season": "2003",
+      "round": 9,
+      "race_name": "European Grand Prix",
+      "date": "2003-06-29",
+      "winners": [
+        "Ralf Schumacher"
+      ]
+    },
+    {
+      "season": "2004",
+      "round": 7,
+      "race_name": "European Grand Prix",
+      "date": "2004-05-30",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2005",
+      "round": 7,
+      "race_name": "European Grand Prix",
+      "date": "2005-05-29",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2006",
+      "round": 5,
+      "race_name": "European Grand Prix",
+      "date": "2006-05-07",
+      "winners": [
+        "Michael Schumacher"
+      ]
+    },
+    {
+      "season": "2007",
+      "round": 10,
+      "race_name": "European Grand Prix",
+      "date": "2007-07-22",
+      "winners": [
+        "Fernando Alonso"
+      ]
+    },
+    {
+      "season": "2009",
+      "round": 9,
+      "race_name": "German Grand Prix",
+      "date": "2009-07-12",
+      "winners": [
+        "Mark Webber"
+      ]
+    },
+    {
+      "season": "2011",
+      "round": 10,
+      "race_name": "German Grand Prix",
+      "date": "2011-07-24",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "season": "2013",
+      "round": 9,
+      "race_name": "German Grand Prix",
+      "date": "2013-07-07",
+      "winners": [
+        "Sebastian Vettel"
+      ]
+    },
+    {
+      "season": "2020",
+      "round": 11,
+      "race_name": "Eifel Grand Prix",
+      "date": "2020-10-11",
+      "winners": [
+        "Lewis Hamilton"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/N%C3%BCrburgring",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:40:27Z",
+  "verified": true
+}

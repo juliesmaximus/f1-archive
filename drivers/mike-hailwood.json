@@ -1,0 +1,289 @@
+{
+  "driver_id": "hailwood",
+  "slug": "mike-hailwood",
+  "name": "Mike Hailwood",
+  "nationality": "British",
+  "birth_date": "1940-04-02",
+  "birth_place": "Great Milton , Oxfordshire, England",
+  "birth_info_wikipedia": "Stanley Michael Bailey Hailwood ( 1940-04-02 ) 2 April 1940 Great Milton , Oxfordshire, England",
+  "death_date": "1981-03-23",
+  "death_place": "Birmingham , West Midlands, England",
+  "death_info_wikipedia": "23 March 1981 (1981-03-23) (aged 40) Birmingham , West Midlands, England",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "10",
+    "11",
+    "12",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "20",
+    "21",
+    "23",
+    "25",
+    "26",
+    "33",
+    "34",
+    "36",
+    "40",
+    "5",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 50,
+    "entries": 51,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 2,
+    "fastest_laps": 1,
+    "points": 29.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 152.0,
+    "entries": 50.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 2.0,
+    "fastest_laps": 1.0,
+    "points": 29.0,
+    "titles": 250.0
+  },
+  "wikidata": {
+    "qid": "Q173147",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173147.json",
+    "retrieved_at": "2026-12-03T09:10:04Z",
+    "label_en": "Mike Hailwood",
+    "birth_date": "1940-04-02",
+    "death_date": "1981-03-23",
+    "birth_place_qid": "Q2682575",
+    "death_place_qid": "Q23140",
+    "nationality_qid": "Q145",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 50,
+      "wikipedia_infobox": 152
+    },
+    {
+      "field": "titles",
+      "archive": 0,
+      "wikipedia_infobox": 250
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1963",
+      "constructor_id": "lotus-climax",
+      "constructor": "Lotus-Climax",
+      "round_range": "R5",
+      "rounds": [
+        5
+      ],
+      "numbers": [
+        "20"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1963",
+      "constructor_id": "lola",
+      "constructor": "Lola",
+      "round_range": "R7-R10",
+      "rounds": [
+        7,
+        10
+      ],
+      "numbers": [
+        "40"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1964",
+      "constructor_id": "lotus-brm",
+      "constructor": "Lotus-BRM",
+      "round_range": "R1-R10",
+      "rounds": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "numbers": [
+        "12",
+        "14",
+        "15",
+        "17",
+        "18",
+        "36",
+        "40"
+      ],
+      "starts": 9,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "1965",
+      "constructor_id": "lotus-brm",
+      "constructor": "Lotus-BRM",
+      "round_range": "R2",
+      "rounds": [
+        2
+      ],
+      "numbers": [
+        "16"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1971",
+      "constructor_id": "surtees",
+      "constructor": "Surtees",
+      "round_range": "R9-R11",
+      "rounds": [
+        9,
+        11
+      ],
+      "numbers": [
+        "20",
+        "9"
+      ],
+      "starts": 2,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "1972",
+      "constructor_id": "surtees",
+      "constructor": "Surtees",
+      "round_range": "R2-R12",
+      "rounds": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "numbers": [
+        "10",
+        "11",
+        "14",
+        "15",
+        "17",
+        "21",
+        "23",
+        "25",
+        "26",
+        "34"
+      ],
+      "starts": 10,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 13.0
+    },
+    {
+      "season": "1973",
+      "constructor_id": "surtees",
+      "constructor": "Surtees",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "10",
+        "23",
+        "26",
+        "5",
+        "9"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "1974",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R1-R11",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "numbers": [
+        "33"
+      ],
+      "starts": 11,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 12.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Mike_Hailwood",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:10:01Z"
+}

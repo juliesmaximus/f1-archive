@@ -1,0 +1,6 @@
+# Lesovsky
+
+- **Nationality**: American
+- **Constructors' Titles**: 0
+- **Wins**: 0 | **Poles**: 1 | **Podiums**: 1
+- **Source (CC BY-SA 4.0)**: https://en.wikipedia.org/wiki/Lesovsky

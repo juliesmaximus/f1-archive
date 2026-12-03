@@ -46,8 +46,10 @@ def extract_table_grid(table: Tag) -> tuple[list[str], list[list[list[str]]]]:
         for cell in tr.find_all(["th", "td"], recursive=False):
             while c_idx < len(grid[r_idx]) and grid[r_idx][c_idx] is not None:
                 c_idx += 1
-            rs = int(cell.get("rowspan") or 1)
-            cs = int(cell.get("colspan") or 1)
+            m_rs = re.match(r"\d+", str(cell.get("rowspan") or "1"))
+            m_cs = re.match(r"\d+", str(cell.get("colspan") or "1"))
+            rs = int(m_rs.group(0)) if m_rs else 1
+            cs = int(m_cs.group(0)) if m_cs else 1
             val = clean_cell_lines(cell)
             for dr in range(rs):
                 while len(grid) <= r_idx + dr:

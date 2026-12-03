@@ -1,0 +1,323 @@
+{
+  "driver_id": "rosa",
+  "slug": "pedro-de-la-rosa",
+  "name": "Pedro de la Rosa",
+  "nationality": "Spanish",
+  "birth_date": "1971-02-24",
+  "birth_place": "Barcelona , Catalonia, Spain",
+  "birth_info_wikipedia": "Pedro Martínez de la Rosa ( 1971-02-24 ) 24 February 1971 (age 55) Barcelona , Catalonia, Spain",
+  "death_date": null,
+  "death_place": null,
+  "death_info_wikipedia": null,
+  "permanent_number": null,
+  "code": "DLR",
+  "numbers_used": [
+    "10",
+    "14",
+    "17",
+    "18",
+    "19",
+    "22",
+    "4"
+  ],
+  "archive_totals": {
+    "starts": 103,
+    "entries": 106,
+    "wins": 0,
+    "poles": 0,
+    "podiums": 1,
+    "fastest_laps": 1,
+    "points": 35.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 104.0,
+    "entries": 107.0,
+    "wins": 0.0,
+    "poles": 0.0,
+    "podiums": 1.0,
+    "fastest_laps": 1.0,
+    "points": 35.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q82924",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q82924.json",
+    "retrieved_at": "2026-12-03T09:28:35Z",
+    "label_en": "Pedro de la Rosa",
+    "birth_date": "1971-02-24",
+    "death_date": null,
+    "birth_place_qid": "Q1492",
+    "death_place_qid": null,
+    "nationality_qid": "Q29",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 103,
+      "wikipedia_infobox": 104
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1999",
+      "constructor_id": "arrows",
+      "constructor": "Arrows",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "14"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 1.0
+    },
+    {
+      "season": "2000",
+      "constructor_id": "arrows",
+      "constructor": "Arrows",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "18"
+      ],
+      "starts": 16,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 2.0
+    },
+    {
+      "season": "2001",
+      "constructor_id": "jaguar",
+      "constructor": "Jaguar",
+      "round_range": "R5-R17",
+      "rounds": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "19"
+      ],
+      "starts": 13,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 3.0
+    },
+    {
+      "season": "2002",
+      "constructor_id": "jaguar",
+      "constructor": "Jaguar",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "17"
+      ],
+      "starts": 17,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "2005",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R3",
+      "rounds": [
+        3
+      ],
+      "numbers": [
+        "10"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 4.0
+    },
+    {
+      "season": "2006",
+      "constructor_id": "mclaren",
+      "constructor": "McLaren",
+      "round_range": "R11-R18",
+      "rounds": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "numbers": [
+        "4"
+      ],
+      "starts": 8,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 1,
+      "points": 19.0
+    },
+    {
+      "season": "2010",
+      "constructor_id": "sauber",
+      "constructor": "Sauber",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "22"
+      ],
+      "starts": 13,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 6.0
+    },
+    {
+      "season": "2011",
+      "constructor_id": "sauber",
+      "constructor": "Sauber",
+      "round_range": "R7",
+      "rounds": [
+        7
+      ],
+      "numbers": [
+        "17"
+      ],
+      "starts": 1,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    },
+    {
+      "season": "2012",
+      "constructor_id": "hrt",
+      "constructor": "HRT",
+      "round_range": "R2-R20",
+      "rounds": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "numbers": [
+        "22"
+      ],
+      "starts": 19,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Pedro_de_la_Rosa",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:28:33Z"
+}

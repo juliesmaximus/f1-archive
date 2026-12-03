@@ -1,0 +1,97 @@
+{
+  "circuit_id": "las_vegas",
+  "slug": "las-vegas",
+  "name": "Caesars Palace Grand Prix Circuit",
+  "location": {
+    "lat": "36.1162",
+    "long": "-115.174",
+    "locality": "Nevada",
+    "country": "USA"
+  },
+  "length_wikipedia": "3.853 mi (6.201 km)",
+  "turns_wikipedia": "17",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (2023–present)",
+      "surface": "Asphalt",
+      "length": "3.853 mi (6.201 km)",
+      "turns": "17"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": 36.1162,
+    "lon": -115.174
+  },
+  "coordinates_wikipedia": {
+    "lat": 36.10995,
+    "lon": -115.16217
+  },
+  "coordinates_wikidata": {
+    "lat": 36.11002777777778,
+    "lon": -115.16180555555556
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q113112116",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q113112116.json",
+    "retrieved_at": "2026-12-03T08:39:46Z",
+    "label_en": "Las Vegas Strip Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": 36.11002777777778,
+      "lon": -115.16180555555556
+    },
+    "length": null
+  },
+  "races_hosted": 2,
+  "first_race": {
+    "season": "1981",
+    "round": 15,
+    "race_name": "Caesars Palace Grand Prix",
+    "date": "1981-10-17",
+    "winners": [
+      "Alan Jones"
+    ]
+  },
+  "last_race": {
+    "season": "1982",
+    "round": 16,
+    "race_name": "Caesars Palace Grand Prix",
+    "date": "1982-09-25",
+    "winners": [
+      "Michele Alboreto"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1981",
+      "round": 15,
+      "race_name": "Caesars Palace Grand Prix",
+      "date": "1981-10-17",
+      "winners": [
+        "Alan Jones"
+      ]
+    },
+    {
+      "season": "1982",
+      "round": 16,
+      "race_name": "Caesars Palace Grand Prix",
+      "date": "1982-09-25",
+      "winners": [
+        "Michele Alboreto"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:41Z",
+  "verified": true
+}

@@ -1,0 +1,113 @@
+{
+  "circuit_id": "george",
+  "slug": "george",
+  "name": "Prince George Circuit",
+  "location": {
+    "lat": "-33.0486",
+    "long": "27.8736",
+    "locality": "Eastern Cape Province",
+    "country": "South Africa"
+  },
+  "length_wikipedia": "3.920 km (2.436 mi)",
+  "turns_wikipedia": "9",
+  "lap_record_wikipedia": null,
+  "layout_versions": [
+    {
+      "layout_name": "Grand Prix Circuit (1959–present)",
+      "length": "3.920 km (2.436 mi)",
+      "turns": "9"
+    },
+    {
+      "layout_name": "Modified Circuit (1936–1939)",
+      "length": "18.619 km (11.569 mi)"
+    },
+    {
+      "layout_name": "Original Circuit (1934)",
+      "length": "24.461 km (15.199 mi)"
+    }
+  ],
+  "coordinates_archive": {
+    "lat": -33.0486,
+    "lon": 27.8736
+  },
+  "coordinates_wikipedia": {
+    "lat": -33.04861,
+    "lon": 27.87361
+  },
+  "coordinates_wikidata": {
+    "lat": -33.048611111111,
+    "lon": 27.873611111111
+  },
+  "coordinates_agree": true,
+  "wikidata": {
+    "qid": "Q172865",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q172865.json",
+    "retrieved_at": "2026-12-03T08:39:09Z",
+    "label_en": "Prince George Circuit",
+    "birth_date": null,
+    "death_date": null,
+    "birth_place_qid": null,
+    "death_place_qid": null,
+    "nationality_qid": null,
+    "inception": null,
+    "dissolved": null,
+    "coordinates": {
+      "lat": -33.048611111111,
+      "lon": 27.873611111111
+    },
+    "length": "3920"
+  },
+  "races_hosted": 3,
+  "first_race": {
+    "season": "1962",
+    "round": 9,
+    "race_name": "South African Grand Prix",
+    "date": "1962-12-29",
+    "winners": [
+      "Graham Hill"
+    ]
+  },
+  "last_race": {
+    "season": "1965",
+    "round": 1,
+    "race_name": "South African Grand Prix",
+    "date": "1965-01-01",
+    "winners": [
+      "Jim Clark"
+    ]
+  },
+  "race_history": [
+    {
+      "season": "1962",
+      "round": 9,
+      "race_name": "South African Grand Prix",
+      "date": "1962-12-29",
+      "winners": [
+        "Graham Hill"
+      ]
+    },
+    {
+      "season": "1963",
+      "round": 10,
+      "race_name": "South African Grand Prix",
+      "date": "1963-12-28",
+      "winners": [
+        "Jim Clark"
+      ]
+    },
+    {
+      "season": "1965",
+      "round": 1,
+      "race_name": "South African Grand Prix",
+      "date": "1965-01-01",
+      "winners": [
+        "Jim Clark"
+      ]
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Prince_George_Circuit",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T08:39:04Z",
+  "verified": true
+}

@@ -1,0 +1,415 @@
+{
+  "driver_id": "regazzoni",
+  "slug": "clay-regazzoni",
+  "name": "Clay Regazzoni",
+  "nationality": "Swiss",
+  "birth_date": "1939-09-05",
+  "birth_place": "Mendrisio , Ticino , Switzerland",
+  "birth_info_wikipedia": "Gianclaudio Giuseppe Regazzoni ( 1939-09-05 ) 5 September 1939 Mendrisio , Ticino , Switzerland",
+  "death_date": "2006-12-15",
+  "death_place": "Fontevivo , Emilia-Romagna , Italy",
+  "death_info_wikipedia": "15 December 2006 (2006-12-15) (aged 67) Fontevivo , Emilia-Romagna , Italy",
+  "permanent_number": null,
+  "code": null,
+  "numbers_used": [
+    "11",
+    "14",
+    "15",
+    "17",
+    "19",
+    "2",
+    "22",
+    "26",
+    "27",
+    "28",
+    "3",
+    "30",
+    "32",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "archive_totals": {
+    "starts": 131,
+    "entries": 132,
+    "wins": 5,
+    "poles": 5,
+    "podiums": 28,
+    "fastest_laps": 14,
+    "points": 212.0,
+    "titles": 0,
+    "title_seasons": []
+  },
+  "wikipedia_infobox_totals": {
+    "starts": 132.0,
+    "entries": 139.0,
+    "wins": 5.0,
+    "poles": 5.0,
+    "podiums": 28.0,
+    "fastest_laps": 15.0,
+    "points": 209.0,
+    "titles": 0.0
+  },
+  "wikidata": {
+    "qid": "Q173284",
+    "source_url": "https://www.wikidata.org/wiki/Special:EntityData/Q173284.json",
+    "retrieved_at": "2026-12-03T09:27:30Z",
+    "label_en": "Clay Regazzoni",
+    "birth_date": "1939-09-05",
+    "death_date": "2006-12-15",
+    "birth_place_qid": "Q7024",
+    "death_place_qid": "Q100819",
+    "nationality_qid": "Q39",
+    "inception": null,
+    "dissolved": null,
+    "coordinates": null,
+    "length": null
+  },
+  "source_discrepancies": [
+    {
+      "field": "starts",
+      "archive": 131,
+      "wikipedia_infobox": 132
+    },
+    {
+      "field": "fastest_laps",
+      "archive": 14,
+      "wikipedia_infobox": 15
+    }
+  ],
+  "verified": false,
+  "career_stints": [
+    {
+      "season": "1970",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R5-R13",
+      "rounds": [
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "numbers": [
+        "15",
+        "19",
+        "26",
+        "27",
+        "4"
+      ],
+      "starts": 8,
+      "wins": 1,
+      "poles": 1,
+      "podiums": 4,
+      "points": 33.0
+    },
+    {
+      "season": "1971",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R11",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "numbers": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "starts": 11,
+      "wins": 0,
+      "poles": 1,
+      "podiums": 3,
+      "points": 13.0
+    },
+    {
+      "season": "1972",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R12",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "numbers": [
+        "11",
+        "19",
+        "30",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "starts": 10,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 2,
+      "points": 15.0
+    },
+    {
+      "season": "1973",
+      "constructor_id": "brm",
+      "constructor": "BRM",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15
+      ],
+      "numbers": [
+        "14",
+        "15",
+        "19",
+        "32"
+      ],
+      "starts": 14,
+      "wins": 0,
+      "poles": 1,
+      "podiums": 0,
+      "points": 2.0
+    },
+    {
+      "season": "1974",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "11"
+      ],
+      "starts": 15,
+      "wins": 1,
+      "poles": 1,
+      "podiums": 7,
+      "points": 52.0
+    },
+    {
+      "season": "1975",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R14",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numbers": [
+        "11"
+      ],
+      "starts": 13,
+      "wins": 1,
+      "poles": 0,
+      "podiums": 3,
+      "points": 25.0
+    },
+    {
+      "season": "1976",
+      "constructor_id": "ferrari",
+      "constructor": "Ferrari",
+      "round_range": "R1-R16",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numbers": [
+        "2"
+      ],
+      "starts": 15,
+      "wins": 1,
+      "poles": 1,
+      "podiums": 4,
+      "points": 31.0
+    },
+    {
+      "season": "1977",
+      "constructor_id": "ensign",
+      "constructor": "Ensign",
+      "round_range": "R1-R17",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "numbers": [
+        "22"
+      ],
+      "starts": 15,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 5.0
+    },
+    {
+      "season": "1978",
+      "constructor_id": "shadow",
+      "constructor": "Shadow",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        14,
+        15
+      ],
+      "numbers": [
+        "17"
+      ],
+      "starts": 11,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 4.0
+    },
+    {
+      "season": "1979",
+      "constructor_id": "williams",
+      "constructor": "Williams",
+      "round_range": "R1-R15",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbers": [
+        "28"
+      ],
+      "starts": 15,
+      "wins": 1,
+      "poles": 0,
+      "podiums": 5,
+      "points": 32.0
+    },
+    {
+      "season": "1980",
+      "constructor_id": "ensign",
+      "constructor": "Ensign",
+      "round_range": "R1-R4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "numbers": [
+        "14"
+      ],
+      "starts": 4,
+      "wins": 0,
+      "poles": 0,
+      "podiums": 0,
+      "points": 0.0
+    }
+  ],
+  "source_name": "Wikipedia + Wikidata",
+  "source_url": "https://en.wikipedia.org/wiki/Clay_Regazzoni",
+  "licence": "CC BY-SA 4.0 / CC0",
+  "retrieved_at": "2026-12-03T09:27:28Z"
+}
