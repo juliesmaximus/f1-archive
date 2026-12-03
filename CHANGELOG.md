@@ -52,3 +52,7 @@ All notable additions and modifications to existing repository files are recorde
   - Generated `audit/2026-12-03-pitstop-coverage.json` and `.md`, and updated `audit/gaps.json` (`before_missing: 311`, `after_missing: 1` across `2011–2026` completed rounds).
   - Added `scripts/derive/pit_stops.py` and wired it into `scripts/derive/build_all.py`, building deterministic `derived/pit_stops.json` (`300` complete rounds, `11,653` stops, `32` omitted rounds).
   - Updated `scripts/build_housekeeping_t8.py` to report dynamic `2011–2026` pit-stop coverage in `README.md`, updated `audit/changed-numbers.json` (`d6a1e25b` commit reference + Task B history), refreshed `MANIFEST.json`, and saved `audit/2026-12-03-after-task-B.txt`.
+- **Task E & Standing Loop (`2026-12-03 21:25 IST`)**:
+  - Updated `audit/changed-numbers.json` with `duelin_kv_2018_2025_affected` mapping all `14` `2018–2025` era stat updates (`d6a1e25b`) and Task B/C/D commit hashes (`12038e54`, `d6a1e25b`, `95c77b47`).
+  - Updated `scripts/update-latest.mjs` to invoke `scripts/build_entities_t4.py --recompute-all` and `scripts/build_housekeeping_t8.py` whenever new completed rounds are written.
+  - Added `scripts/monthly_audit.py` for monthly random `1950–2025` season winner/podium/points/pole verification logging into `VERIFICATION_LOG.md`, updated `docs/UPDATE.md`, and prepended top standing-loop status line to `audit/final-report.md`.

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T15:52:13Z",
+  "updated_at": "2026-12-03T15:55:03Z",
   "date": "2026-12-03",
   "changes": [
     {
@@ -1088,19 +1088,128 @@
       "task": "Task C (2014 season, round 19 — Abu Dhabi Grand Prix pit-lane start order)",
       "date": "2026-12-03",
       "stat_changes": [],
-      "note": "Populated starting_grid (20 entries including PL-1 Vettel #1 / grid 19 and PL-2 Ricciardo #3 / grid 20) in seasons/2014/races/abu-dhabi-grand-prix/grid.json and updated data/known-exceptions.json. Existing results.json values (19/20) and all driver/season statistical totals remained unchanged."
+      "note": "Populated starting_grid (20 entries including PL-1 Vettel #1 / grid 19 and PL-2 Ricciardo #3 / grid 20) in seasons/2014/races/abu-dhabi-grand-prix/grid.json and updated data/known-exceptions.json. Existing results.json values (19/20) and all driver/season statistical totals remained unchanged.",
+      "commit": "12038e54"
     },
     {
       "task": "Task D (314 external driver-count differences remediation)",
       "date": "2026-12-03",
       "stat_changes_count": 108,
-      "note": "Fixed shared-drive double counting on poles/fastest_laps/podiums, is_start DNS/Withdrew classification, official pole attribution (Indy 500 Day-1, 1985 Belgium, penalty-transferred P1 grid), and tied fastest laps (1960 Belgium, 1970 Austria)."
+      "note": "Fixed shared-drive double counting on poles/fastest_laps/podiums, is_start DNS/Withdrew classification, official pole attribution (Indy 500 Day-1, 1985 Belgium, penalty-transferred P1 grid), and tied fastest laps (1960 Belgium, 1970 Austria).",
+      "commit": "d6a1e25b"
     },
     {
       "task": "Task B (2011-2026 pit stops)",
       "date": "2026-12-03",
       "stat_changes": [],
-      "note": "Populated 331/332 completed rounds (300 two-source verified, 31 conflicted with both sources preserved, 1 no_source in 2021 Belgium, 13 truncated 2026 files repaired) and added derived/pit_stops.json. Zero driver/season race-point, start, win, pole, podium, or fastest-lap totals changed."
+      "note": "Populated 331/332 completed rounds (300 two-source verified, 31 conflicted with both sources preserved, 1 no_source in 2021 Belgium, 13 truncated 2026 files repaired) and added derived/pit_stops.json. Zero driver/season race-point, start, win, pole, podium, or fastest-lap totals changed.",
+      "commit": "95c77b47"
     }
-  ]
+  ],
+  "duelin_kv_2018_2025_affected": {
+    "source_of_truth": "derived/career_by_season.json & derived/teammate_duels.json",
+    "affected_driver_ids": [
+      "alonso",
+      "antonelli",
+      "hadjar",
+      "hamilton",
+      "kevin_magnussen",
+      "leclerc",
+      "max_verstappen",
+      "norris",
+      "raikkonen",
+      "russell",
+      "sainz",
+      "tsunoda",
+      "vandoorne"
+    ],
+    "kv_keys": {
+      "duelin_2018": [
+        "alonso",
+        "hamilton",
+        "kevin_magnussen",
+        "leclerc",
+        "max_verstappen",
+        "raikkonen",
+        "sainz",
+        "vandoorne"
+      ],
+      "duelin_2019": [
+        "hamilton",
+        "kevin_magnussen",
+        "leclerc",
+        "max_verstappen",
+        "norris",
+        "raikkonen",
+        "russell",
+        "sainz"
+      ],
+      "duelin_2020": [
+        "hamilton",
+        "kevin_magnussen",
+        "leclerc",
+        "max_verstappen",
+        "norris",
+        "raikkonen",
+        "russell",
+        "sainz"
+      ],
+      "duelin_2021": [
+        "alonso",
+        "hamilton",
+        "leclerc",
+        "max_verstappen",
+        "norris",
+        "raikkonen",
+        "russell",
+        "sainz",
+        "tsunoda"
+      ],
+      "duelin_2022": [
+        "alonso",
+        "hamilton",
+        "kevin_magnussen",
+        "leclerc",
+        "max_verstappen",
+        "norris",
+        "russell",
+        "sainz",
+        "tsunoda"
+      ],
+      "duelin_2023": [
+        "alonso",
+        "hamilton",
+        "kevin_magnussen",
+        "leclerc",
+        "max_verstappen",
+        "norris",
+        "russell",
+        "sainz",
+        "tsunoda"
+      ],
+      "duelin_2024": [
+        "alonso",
+        "hamilton",
+        "kevin_magnussen",
+        "leclerc",
+        "max_verstappen",
+        "norris",
+        "russell",
+        "sainz",
+        "tsunoda"
+      ],
+      "duelin_2025": [
+        "alonso",
+        "antonelli",
+        "hadjar",
+        "hamilton",
+        "leclerc",
+        "max_verstappen",
+        "norris",
+        "russell",
+        "sainz",
+        "tsunoda"
+      ]
+    }
+  }
 }

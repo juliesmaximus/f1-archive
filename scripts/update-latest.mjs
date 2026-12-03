@@ -359,11 +359,17 @@ export async function runUpdate(
     if (diffReport.updated_rounds.length > 0) {
       const t3 = spawnSync("python", ["scripts/build_standings_t3.py"], { cwd: repoRoot, encoding: "utf8" });
       if (t3.status !== 0) diffReport.mismatches.push({ stage: "standings", stderr: t3.stderr });
+      const t4 = spawnSync("python", ["scripts/build_entities_t4.py", "--recompute-all"], { cwd: repoRoot, encoding: "utf8" });
+      if (t4.status !== 0) diffReport.mismatches.push({ stage: "entities", stderr: t4.stderr });
     }
     const audit = spawnSync("python", ["scripts/audit.py"], { cwd: repoRoot, encoding: "utf8" });
     diffReport.audit_exit_code = audit.status ?? 1;
     const derive = spawnSync("python", ["scripts/derive/build_all.py"], { cwd: repoRoot, encoding: "utf8" });
     diffReport.derive_exit_code = derive.status ?? 1;
+    if (diffReport.updated_rounds.length > 0) {
+      const t8 = spawnSync("python", ["scripts/build_housekeeping_t8.py"], { cwd: repoRoot, encoding: "utf8" });
+      if (t8.status !== 0) diffReport.mismatches.push({ stage: "housekeeping", stderr: t8.stderr });
+    }
   }
 
   diffReport.exit_code =

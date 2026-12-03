@@ -43,3 +43,17 @@ To deploy on a Cloudflare Worker cron:
 - Podium (P1–P3) agrees between Wikipedia (`CC BY-SA 4.0`), Jolpica, and `formula1.com`.
 - Summed race + sprint points match championship standings with zero unexplained mismatches.
 - Fastest lap and qualifying `grid_basis` are present (`qualifying`, `practice`, or `other`).
+
+## 4. Standing Loop & Posting System Handoff (`Task E`)
+
+- **Post-Race Schedule (2026 & 2027 Calendars)**:
+  - Run every **Monday** and **Wednesday** after a race weekend at **06:00 UTC or later**:
+    1. `node scripts/update-latest.mjs` (fetches new completed rounds, updates standings, rebuilds career totals / `on-this-day.json`, derived tables, `MANIFEST.json`, and `README.md`).
+    2. `python scripts/audit.py` and `python -m unittest discover -s tests -p "test_*.py" -v` and `node --test tests/test_update_latest.mjs`.
+    3. If `audit.py` exits non-zero, do not publish a guess: log the mismatch in `audit/` and `data/known-exceptions.json`, commit only verified changes, and halt that round.
+- **Monthly Random Historical Verification (`1950–2025`)**:
+  - Run `python scripts/monthly_audit.py` (`--live` optional for live Jolpica cross-check) once per month; it selects a random season `1950–2025`, verifies winner, podium, points, and pole position across two sources, and appends the season and rounds covered to `VERIFICATION_LOG.md`.
+- **Cloudflare KV Handoff (`audit/changed-numbers.json`)**:
+  - Any task altering driver/season career statistics appends exact `{driver_id, driver_name, season, field, old_value, new_value, task, commit}` rows plus `duelin_kv_2018_2025_affected` (`duelin_2018`–`duelin_2025`: poles per driver, starts per driver, teammates per season) so the posting Worker owner knows whether any published post needs a correction.
+- **Standing Loop Report Line**:
+  - After every loop commit & push to `main`, prepend one status line at the top of `audit/final-report.md` with date, rounds updated, discrepancies found, and discrepancies resolved.

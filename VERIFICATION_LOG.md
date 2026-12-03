@@ -4447,3 +4447,10 @@ With the conclusion of the 2020s decade checkpoint:
   - Status breakdown: `300` `two_source_agreed` (`verified: true`), `31` `two_source_conflict` (both `PitStops` & `formula1_com_PitStops` stored), `1` `no_source` (`2021/belgian-grand-prix`), `1` upcoming (`2026/abu-dhabi-grand-prix`).
   - Repaired `13` previously `30`-row-truncated `2026` files (`2026` seasons rounds with `>30` stops).
   - `derived/pit_stops.json` built deterministically (`SHA-256: 1DEE65D2DC3773E3045EAF565BA9BBECFB65F21499E3F88D757966FD5FF32006`) over `300` complete agreed rounds (`11,653` stops; `32` conflicted/no-source rounds omitted; `14` blank-duration stops never averaged/estimated).
+---
+
+## Monthly Random Season Audit — 1960 Season (rounds 1 to 10)
+- **Audit Date:** 2026-12-03
+- **Scope:** 1960 season, rounds 1 to 10 (10 rounds); checks winner, podium, points structure (`standings_by_round.json`: True), and pole position across two sources (`live_jolpica_rounds_checked=0`).
+- **Discrepancies Found:** 0
+
