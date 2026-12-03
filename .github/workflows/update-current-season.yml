@@ -1,16 +1,16 @@
-name: Update current season from Jolpica
+# OBSOLETE: GitHub Actions billing is off and workflows are retired.
+# Replaced by scripts/update-latest.mjs (Cloudflare Worker / local Node). See docs/UPDATE.md.
+name: "[OBSOLETE] Update current season from Jolpica"
 
 on:
-  schedule:
-    # Every Monday at 06:00 UTC (after typical Jolpica Monday update)
-    - cron: '0 6 * * 1'
-  workflow_dispatch:  # Allow manual trigger
+  workflow_dispatch:  # Disabled via job condition below
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   update:
+    if: false
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

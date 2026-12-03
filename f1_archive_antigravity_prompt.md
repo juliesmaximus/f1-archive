@@ -27,12 +27,12 @@ Produce a complete, structured archive covering:
 
 DATA SOURCES AND UPDATE METHOD
 - Jolpica-F1 API (api.jolpi.ca/ergast/f1/) is the practical open source for structured historical and current data. It aims to update the Monday after each race weekend.
-- Open-source archives (F1DB, TracingInsights RaceData) use GitHub Actions to auto-update after races by pulling from Jolpica or similar.
+- Historical note [OBSOLETE — GitHub Actions retired; billing is off]: Open-source archives (F1DB, TracingInsights RaceData) used GitHub Actions to auto-update after races. Pole Formula uses `scripts/update-latest.mjs` (local Node or Cloudflare Worker cron) documented in `docs/UPDATE.md`.
 - Official formula1.com has no public structured API. Results pages are the authoritative source for verification.
 - For live timing and detailed telemetry, F1TV authentication is now required in many cases (as of October 2026).
 - Recommended update process after this initial build:
   1. Create a private GitHub repo named f1-archive with the structure below.
-  2. Add a GitHub Action that runs every Monday (or after each race) to pull the latest season from Jolpica and update the current year folder.
+  2. [OBSOLETE — GitHub Actions retired] Previously planned as a Monday GitHub Action; replaced by `node scripts/update-latest.mjs` (or a Cloudflare Worker cron running the same module — see `docs/UPDATE.md`).
   3. Manually verify any new record or standings claim against formula1.com before committing.
   4. Both you and Antigravity can then query the repo for verified numbers without relying on memory.
 
@@ -71,7 +71,7 @@ PROCESS
 5. When you finish a decade, pause and list any gaps or conflicts found so far.
 6. Do not stop until the structure above is populated for every season that has official results. If a season is incomplete in official records, note the gap explicitly.
 7. After the full archive is drafted, produce a separate “verification log” that lists every source used and the date it was accessed.
-8. Include a short note on how the archive should be updated going forward (GitHub Action + Jolpica + formula1.com verification).
+8. [OBSOLETE — GitHub Actions retired] Include a short note on how the archive should be updated going forward (`scripts/update-latest.mjs` + Wikipedia primary + Jolpica/formula1.com read-only verification — see `docs/UPDATE.md`).
 
 QUALITY BAR
 This must be usable as a reference textbook. A reader should be able to open any race file and see the verified result, the points awarded under that year’s system, and the source. A reader should be able to open any record and see the exact race where it was set. No unsubstantiated claims. No memory. No estimates.

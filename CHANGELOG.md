@@ -31,3 +31,7 @@ All notable additions and modifications to existing repository files are recorde
 - **T6 (`15:20 IST`)**:
   - Added `scripts/verify.py`, `docs/VERIFICATION.md`, `tests/test_wiki_parsers.py`, and frozen HTML fixtures in `fixtures/`.
   - Generated `audit/verify-2026-12-03.json`, `audit/open-issues.json`, and `audit/2026-12-03-after-T6.txt`.
+- **T7 (`15:23 IST`)**:
+  - Added `scripts/update-latest.mjs`, `docs/UPDATE.md`, and `tests/test_update_latest.mjs`.
+  - Marked GitHub Actions references obsolete in `UPDATE_GUIDE.md`, `f1_archive_antigravity_prompt.md`, and `.github/workflows/update-current-season.yml`.
+  - Generated `audit/update-2026-12-03.json` and `audit/2026-12-03-after-T7.txt`.

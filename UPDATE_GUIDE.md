@@ -1,6 +1,10 @@
 # F1 Archive Continuous Update & Verification Protocol
 
-This guide outlines the operational workflow for maintaining the `f1-archive` repository as the definitive, textbook-grade Formula 1 historical and statistical database.
+> **[OBSOLETE — GitHub Actions Retired]**  
+> GitHub Actions billing is off and `.github/workflows/` is retired. This document is preserved for historical reference only.  
+> See [docs/UPDATE.md](docs/UPDATE.md) for the active post-race update pipeline powered by `scripts/update-latest.mjs` (local Node / Cloudflare Worker cron).
+
+This guide outlines the former GitHub Actions operational workflow for maintaining `f1-archive`.
 
 ---
 
@@ -14,8 +18,8 @@ This guide outlines the operational workflow for maintaining the `f1-archive` re
                                       │
                                       ▼
                     ┌───────────────────────────────────┐
-                    │ GitHub Actions Workflow Runner    │
-                    │ (.github/workflows/update-f1.yml) │
+                    │ [OBSOLETE] GitHub Actions Runner  │
+                    │ Replaced by scripts/update-latest │
                     └─────────────────┬─────────────────┘
                                       │
                ┌──────────────────────┴──────────────────────┐
@@ -56,10 +60,10 @@ This guide outlines the operational workflow for maintaining the `f1-archive` re
 
 1. **Jolpica Ingestion**:
    - The Jolpica-F1 API updates its Ergast-compatible endpoint early on the Monday following each Grand Prix weekend (`https://api.jolpi.ca/ergast/f1/current/last/results.json`).
-   - The GitHub Action executes a synchronization script to download the race results, qualifying classification, sprint results (if applicable), and current championship standings.
+   - **[OBSOLETE — Replaced by `docs/UPDATE.md`]** The retired workflow previously executed a synchronization script; active updates run via `node scripts/update-latest.mjs` (Wikipedia CC BY-SA 4.0 primary + read-only Jolpica/`formula1.com` verification).
 
 2. **Official FIA / Formula1.com Verification**:
-   - The workflow cross-checks:
+   - The verification step cross-checks:
      - Winning time and gap deltas against the official **FIA Document Classification**.
      - Bonus points (fastest lap, sprint points) to ensure no post-race penalties (e.g. track limits, technical exclusions, restart time additions) alter the final result.
      - Fastest lap driver: confirms the driver was classified in the top 10 (for 2019–2024 regulations) or verifies that no bonus point was awarded (2025+).
