@@ -11,12 +11,12 @@ Verified motorsport statistical repository powering Pole Formula editorial, soci
 - **Grid & Basis Coverage (`grid.json`)**: 1171 / 1172
 - **Sprint Coverage**: 30 sprint weekends
 - **Fastest Lap Coverage**: 1170 / 1172
-- **Pit-Stop JSON Coverage**: 21 (remaining 2011–2026 cross-check counts documented in `audit/gaps.json`)
+- **Pit-Stop JSON Coverage (2011–2026)**: 331 / 333 race folders (300 two-source verified; remaining details in `audit/gaps.json`)
 - **Standings by Round**: 77 / 77 seasons
 - **Drivers**: 821 JSON / 821 Markdown pages
 - **Constructors**: 205 JSON / 206 Markdown pages
 - **Circuits**: 78 JSON / 80 Markdown pages
-- **Derived Tables (`derived/`)**: 7 tables + `on-this-day.json`
+- **Derived Tables (`derived/`)**: 8 tables + `on-this-day.json`
 
 ## Repository Structure
 

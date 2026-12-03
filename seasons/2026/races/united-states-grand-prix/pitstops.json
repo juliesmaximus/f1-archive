@@ -2,10 +2,21 @@
   "MRData": {
     "xmlns": "",
     "series": "f1",
-    "url": "https://api.jolpi.ca/ergast/f1/2026/18/pitstops.json",
-    "limit": "30",
+    "url": "https://api.jolpi.ca/ergast/f1/2026/18/pitstops.json?limit=100",
+    "limit": "100",
     "offset": "0",
     "total": "32",
+    "origin": "jolpica",
+    "source_name": "Jolpica-F1 + Formula1.com",
+    "source_url": "https://api.jolpi.ca/ergast/f1/2026/18/pitstops.json?limit=100",
+    "crosscheck_url": "https://www.formula1.com/en/results/2026/races/1297/united-states/pit-stop-summary",
+    "retrieved_at": "2026-12-03T15:46:33Z",
+    "crosscheck_retrieved_at": "2026-12-03T15:47:05Z",
+    "verified": true,
+    "two_source_agreement": true,
+    "complete_for_derived": true,
+    "conflict": false,
+    "conflict_note": null,
     "RaceTable": {
       "season": "2026",
       "round": "18",
@@ -27,7 +38,6 @@
             }
           },
           "date": "2026-10-25",
-          "time": "20:00:00Z",
           "PitStops": [
             {
               "driverId": "max_verstappen",
@@ -238,6 +248,20 @@
               "stop": "2",
               "time": "16:14:55",
               "duration": "23.824"
+            },
+            {
+              "driverId": "alonso",
+              "lap": "42",
+              "stop": "2",
+              "time": "16:16:22",
+              "duration": "40.424"
+            },
+            {
+              "driverId": "bortoleto",
+              "lap": "50",
+              "stop": "2",
+              "time": "16:29:44",
+              "duration": "23.974"
             }
           ]
         }

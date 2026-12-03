@@ -18,6 +18,7 @@ def main() -> int:
         ("streaks.py", []),
         ("career_by_season.py", []),
         ("records.py", []),
+        ("pit_stops.py", []),
         ("title_fight.py", ["--season", "2026"]),
     ]
     for name, extra in scripts:

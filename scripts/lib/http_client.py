@@ -31,6 +31,16 @@ _global_lock = threading.Lock()
 _host_locks: dict[str, threading.Lock] = {}
 _last_request_by_host: dict[str, float] = {}
 _robots_by_origin: dict[str, tuple[urllib.robotparser.RobotFileParser | None, float]] = {}
+_halted_hosts: dict[str, str] = {}
+
+
+class HostRateLimitedError(RuntimeError):
+    """Raised when a host responds with HTTP 429 and must be halted for the run."""
+
+
+def get_halted_hosts() -> dict[str, str]:
+    with _global_lock:
+        return dict(_halted_hosts)
 
 
 def _get_host_lock(host: str) -> threading.Lock:
@@ -112,6 +122,10 @@ def fetch_bytes(
             except Exception:
                 pass
 
+    with _global_lock:
+        if host in _halted_hosts:
+            raise HostRateLimitedError(f"Host {host} halted for this run: {_halted_hosts[host]}")
+
     rp, min_delay = _get_robots(origin, host)
     if rp is not None and not rp.can_fetch(USER_AGENT, url):
         raise PermissionError(f"Blocked by robots.txt for {USER_AGENT}: {url}")
@@ -124,6 +138,9 @@ def fetch_bytes(
     last_err: Exception | None = None
     for attempt in range(max_retries):
         with lock:
+            with _global_lock:
+                if host in _halted_hosts:
+                    raise HostRateLimitedError(f"Host {host} halted for this run: {_halted_hosts[host]}")
             _wait_for_host_unlocked(host, min_delay)
             req = urllib.request.Request(url, headers=headers)
             try:
@@ -144,7 +161,13 @@ def fetch_bytes(
                     return data, meta
             except urllib.error.HTTPError as e:
                 last_err = e
-                if e.code in (429, 500, 502, 503, 504):
+                if e.code == 429:
+                    msg = f"HTTP 429 received from {host} at {url}; stopping host for this run."
+                    with _global_lock:
+                        _halted_hosts[host] = msg
+                    print(f"[429 HALT] {msg}", flush=True)
+                    raise HostRateLimitedError(msg) from e
+                if e.code in (500, 502, 503, 504):
                     retry_after = e.headers.get("Retry-After")
                     wait_s = float(retry_after) if (retry_after and retry_after.isdigit()) else (min_delay * (2 ** (attempt + 1)))
                     time.sleep(min(wait_s, 60.0))

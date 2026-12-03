@@ -2,10 +2,21 @@
   "MRData": {
     "xmlns": "",
     "series": "f1",
-    "url": "https://api.jolpi.ca/ergast/f1/2026/20/pitstops.json",
-    "limit": "30",
+    "url": "https://api.jolpi.ca/ergast/f1/2026/20/pitstops.json?limit=100",
+    "limit": "100",
     "offset": "0",
     "total": "58",
+    "origin": "jolpica",
+    "source_name": "Jolpica-F1 + Formula1.com",
+    "source_url": "https://api.jolpi.ca/ergast/f1/2026/20/pitstops.json?limit=100",
+    "crosscheck_url": "https://www.formula1.com/en/results/2026/races/1299/brazil/pit-stop-summary",
+    "retrieved_at": "2026-12-03T15:46:39Z",
+    "crosscheck_retrieved_at": "2026-12-03T15:47:11Z",
+    "verified": false,
+    "two_source_agreement": false,
+    "complete_for_derived": false,
+    "conflict": true,
+    "conflict_note": "count mismatch: jolpica=58 vs formula1.com=57; in jolpica only (1): [('hadjar', '3', '62')]",
     "RaceTable": {
       "season": "2026",
       "round": "20",
@@ -18,16 +29,15 @@
           "Circuit": {
             "circuitId": "interlagos",
             "url": "https://en.wikipedia.org/wiki/Interlagos_Circuit",
-            "circuitName": "Aut\u00f3dromo Jos\u00e9 Carlos Pace",
+            "circuitName": "Autódromo José Carlos Pace",
             "Location": {
               "lat": "-23.7036",
               "long": "-46.6997",
-              "locality": "S\u00e3o Paulo",
+              "locality": "São Paulo",
               "country": "Brazil"
             }
           },
           "date": "2026-11-08",
-          "time": "17:00:00Z",
           "PitStops": [
             {
               "driverId": "hamilton",
@@ -238,6 +248,831 @@
               "stop": "2",
               "time": "15:06:26",
               "duration": "24.351"
+            },
+            {
+              "driverId": "lawson",
+              "lap": "48",
+              "stop": "2",
+              "time": "15:08:24",
+              "duration": "23.755"
+            },
+            {
+              "driverId": "norris",
+              "lap": "49",
+              "stop": "2",
+              "time": "15:08:56",
+              "duration": "23.957"
+            },
+            {
+              "driverId": "bearman",
+              "lap": "48",
+              "stop": "2",
+              "time": "15:09:28",
+              "duration": "27.554"
+            },
+            {
+              "driverId": "hadjar",
+              "lap": "50",
+              "stop": "2",
+              "time": "15:10:25",
+              "duration": "23.809"
+            },
+            {
+              "driverId": "rafael_camara",
+              "lap": "49",
+              "stop": "2",
+              "time": "15:11:13",
+              "duration": "24.409"
+            },
+            {
+              "driverId": "piastri",
+              "lap": "51",
+              "stop": "2",
+              "time": "15:11:52",
+              "duration": "23.938"
+            },
+            {
+              "driverId": "antonelli",
+              "lap": "53",
+              "stop": "2",
+              "time": "15:14:10",
+              "duration": "23.628"
+            },
+            {
+              "driverId": "colapinto",
+              "lap": "53",
+              "stop": "2",
+              "time": "15:15:26",
+              "duration": "23.652"
+            },
+            {
+              "driverId": "perez",
+              "lap": "59",
+              "stop": "2",
+              "time": "15:24:06",
+              "duration": "25.870"
+            },
+            {
+              "driverId": "rafael_camara",
+              "lap": "59",
+              "stop": "3",
+              "time": "15:24:31",
+              "duration": "25.332"
+            },
+            {
+              "driverId": "alonso",
+              "lap": "60",
+              "stop": "3",
+              "time": "15:24:36",
+              "duration": "23.892"
+            },
+            {
+              "driverId": "russell",
+              "lap": "61",
+              "stop": "2",
+              "time": "15:24:42",
+              "duration": "24.097"
+            },
+            {
+              "driverId": "albon",
+              "lap": "60",
+              "stop": "3",
+              "time": "15:24:46",
+              "duration": "24.294"
+            },
+            {
+              "driverId": "lawson",
+              "lap": "61",
+              "stop": "3",
+              "time": "15:25:08",
+              "duration": "24.739"
+            },
+            {
+              "driverId": "bortoleto",
+              "lap": "60",
+              "stop": "3",
+              "time": "15:25:13",
+              "duration": "24.183"
+            },
+            {
+              "driverId": "bearman",
+              "lap": "60",
+              "stop": "3",
+              "time": "15:25:14",
+              "duration": "25.357"
+            },
+            {
+              "driverId": "leclerc",
+              "lap": "61",
+              "stop": "2",
+              "time": "15:25:15",
+              "duration": "24.894"
+            },
+            {
+              "driverId": "hulkenberg",
+              "lap": "61",
+              "stop": "3",
+              "time": "15:25:31",
+              "duration": "35.299"
+            },
+            {
+              "driverId": "norris",
+              "lap": "62",
+              "stop": "3",
+              "time": "15:25:35",
+              "duration": "24.917"
+            },
+            {
+              "driverId": "arvid_lindblad",
+              "lap": "61",
+              "stop": "3",
+              "time": "15:25:40",
+              "duration": "24.585"
+            },
+            {
+              "driverId": "max_verstappen",
+              "lap": "62",
+              "stop": "3",
+              "time": "15:25:50",
+              "duration": "23.888"
+            },
+            {
+              "driverId": "hadjar",
+              "lap": "62",
+              "stop": "3",
+              "time": "15:26:00",
+              "duration": "23.957"
+            },
+            {
+              "driverId": "antonelli",
+              "lap": "62",
+              "stop": "3",
+              "time": "15:26:01",
+              "duration": "24.823"
+            },
+            {
+              "driverId": "colapinto",
+              "lap": "61",
+              "stop": "3",
+              "time": "15:26:07",
+              "duration": "26.632"
+            },
+            {
+              "driverId": "gasly",
+              "lap": "61",
+              "stop": "3",
+              "time": "15:26:09",
+              "duration": "31.118"
+            },
+            {
+              "driverId": "piastri",
+              "lap": "62",
+              "stop": "3",
+              "time": "15:26:26",
+              "duration": "24.695"
+            },
+            {
+              "driverId": "hamilton",
+              "lap": "62",
+              "stop": "3",
+              "time": "15:27:01",
+              "duration": "25.519"
+            },
+            {
+              "driverId": "sainz",
+              "lap": "61",
+              "stop": "3",
+              "time": "15:27:16",
+              "duration": "24.463"
+            }
+          ],
+          "formula1_com_PitStops": [
+            {
+              "driverId": "hamilton",
+              "number": "44",
+              "driverName": "Lewis Hamilton",
+              "team": "Ferrari",
+              "lap": "14",
+              "stop": "1",
+              "time": "14:24:17",
+              "duration": "24.394",
+              "total": "24.394"
+            },
+            {
+              "driverId": "sainz",
+              "number": "55",
+              "driverName": "Carlos Sainz",
+              "team": "Williams",
+              "lap": "14",
+              "stop": "1",
+              "time": "14:24:26",
+              "duration": "25.067",
+              "total": "25.067"
+            },
+            {
+              "driverId": "albon",
+              "number": "23",
+              "driverName": "Alexander Albon",
+              "team": "Williams",
+              "lap": "15",
+              "stop": "1",
+              "time": "14:25:39",
+              "duration": "24.448",
+              "total": "24.448"
+            },
+            {
+              "driverId": "perez",
+              "number": "11",
+              "driverName": "Sergio Perez",
+              "team": "Cadillac",
+              "lap": "15",
+              "stop": "1",
+              "time": "14:25:57",
+              "duration": "32.163",
+              "total": "32.163"
+            },
+            {
+              "driverId": "rafael_camara",
+              "number": "51",
+              "driverName": "Rafael Camara",
+              "team": "Haas F1 Team",
+              "lap": "15",
+              "stop": "1",
+              "time": "14:26:01",
+              "duration": "25.007",
+              "total": "25.007"
+            },
+            {
+              "driverId": "norris",
+              "number": "1",
+              "driverName": "Lando Norris",
+              "team": "McLaren",
+              "lap": "16",
+              "stop": "1",
+              "time": "14:26:38",
+              "duration": "23.995",
+              "total": "23.995"
+            },
+            {
+              "driverId": "russell",
+              "number": "63",
+              "driverName": "George Russell",
+              "team": "Mercedes",
+              "lap": "16",
+              "stop": "1",
+              "time": "14:26:41",
+              "duration": "24.990",
+              "total": "24.990"
+            },
+            {
+              "driverId": "hadjar",
+              "number": "6",
+              "driverName": "Isack Hadjar",
+              "team": "Red Bull Racing",
+              "lap": "16",
+              "stop": "1",
+              "time": "14:26:43",
+              "duration": "24.175",
+              "total": "24.175"
+            },
+            {
+              "driverId": "lawson",
+              "number": "30",
+              "driverName": "Liam Lawson",
+              "team": "Racing Bulls",
+              "lap": "16",
+              "stop": "1",
+              "time": "14:26:51",
+              "duration": "23.740",
+              "total": "23.740"
+            },
+            {
+              "driverId": "piastri",
+              "number": "81",
+              "driverName": "Oscar Piastri",
+              "team": "McLaren",
+              "lap": "16",
+              "stop": "1",
+              "time": "14:26:52",
+              "duration": "25.630",
+              "total": "25.630"
+            },
+            {
+              "driverId": "hulkenberg",
+              "number": "27",
+              "driverName": "Nico Hulkenberg",
+              "team": "Audi",
+              "lap": "16",
+              "stop": "1",
+              "time": "14:27:02",
+              "duration": "24.700",
+              "total": "24.700"
+            },
+            {
+              "driverId": "bearman",
+              "number": "87",
+              "driverName": "Oliver Bearman",
+              "team": "Haas F1 Team",
+              "lap": "16",
+              "stop": "1",
+              "time": "14:27:07",
+              "duration": "39.773",
+              "total": "39.773"
+            },
+            {
+              "driverId": "arvid_lindblad",
+              "number": "41",
+              "driverName": "Arvid Lindblad",
+              "team": "Racing Bulls",
+              "lap": "16",
+              "stop": "1",
+              "time": "14:27:09",
+              "duration": "23.919",
+              "total": "23.919"
+            },
+            {
+              "driverId": "leclerc",
+              "number": "16",
+              "driverName": "Charles Leclerc",
+              "team": "Ferrari",
+              "lap": "16",
+              "stop": "1",
+              "time": "14:27:10",
+              "duration": "24.818",
+              "total": "24.818"
+            },
+            {
+              "driverId": "stroll",
+              "number": "18",
+              "driverName": "Lance Stroll",
+              "team": "Aston Martin",
+              "lap": "16",
+              "stop": "1",
+              "time": "14:27:21",
+              "duration": "24.145",
+              "total": "24.145"
+            },
+            {
+              "driverId": "bortoleto",
+              "number": "5",
+              "driverName": "Gabriel Bortoleto",
+              "team": "Audi",
+              "lap": "16",
+              "stop": "1",
+              "time": "14:27:25",
+              "duration": "24.365",
+              "total": "24.365"
+            },
+            {
+              "driverId": "antonelli",
+              "number": "12",
+              "driverName": "Kimi Antonelli",
+              "team": "Mercedes",
+              "lap": "17",
+              "stop": "1",
+              "time": "14:27:58",
+              "duration": "24.458",
+              "total": "24.458"
+            },
+            {
+              "driverId": "max_verstappen",
+              "number": "3",
+              "driverName": "Max Verstappen",
+              "team": "Red Bull Racing",
+              "lap": "17",
+              "stop": "1",
+              "time": "14:28:10",
+              "duration": "23.745",
+              "total": "23.745"
+            },
+            {
+              "driverId": "alonso",
+              "number": "14",
+              "driverName": "Fernando Alonso",
+              "team": "Aston Martin",
+              "lap": "17",
+              "stop": "1",
+              "time": "14:28:38",
+              "duration": "24.080",
+              "total": "24.080"
+            },
+            {
+              "driverId": "gasly",
+              "number": "10",
+              "driverName": "Pierre Gasly",
+              "team": "Alpine",
+              "lap": "17",
+              "stop": "1",
+              "time": "14:28:39",
+              "duration": "24.684",
+              "total": "24.684"
+            },
+            {
+              "driverId": "colapinto",
+              "number": "43",
+              "driverName": "Franco Colapinto",
+              "team": "Alpine",
+              "lap": "17",
+              "stop": "1",
+              "time": "14:28:44",
+              "duration": "25.680",
+              "total": "25.680"
+            },
+            {
+              "driverId": "bortoleto",
+              "number": "5",
+              "driverName": "Gabriel Bortoleto",
+              "team": "Audi",
+              "lap": "32",
+              "stop": "2",
+              "time": "14:49:10",
+              "duration": "23.352",
+              "total": "47.717"
+            },
+            {
+              "driverId": "gasly",
+              "number": "10",
+              "driverName": "Pierre Gasly",
+              "team": "Alpine",
+              "lap": "37",
+              "stop": "2",
+              "time": "14:55:02",
+              "duration": "24.193",
+              "total": "48.877"
+            },
+            {
+              "driverId": "hamilton",
+              "number": "44",
+              "driverName": "Lewis Hamilton",
+              "team": "Ferrari",
+              "lap": "38",
+              "stop": "2",
+              "time": "14:56:04",
+              "duration": "24.581",
+              "total": "48.975"
+            },
+            {
+              "driverId": "albon",
+              "number": "23",
+              "driverName": "Alexander Albon",
+              "team": "Williams",
+              "lap": "42",
+              "stop": "2",
+              "time": "15:01:26",
+              "duration": "30.721",
+              "total": "55.169"
+            },
+            {
+              "driverId": "hulkenberg",
+              "number": "27",
+              "driverName": "Nico Hulkenberg",
+              "team": "Audi",
+              "lap": "44",
+              "stop": "2",
+              "time": "15:03:36",
+              "duration": "24.706",
+              "total": "49.406"
+            },
+            {
+              "driverId": "max_verstappen",
+              "number": "3",
+              "driverName": "Max Verstappen",
+              "team": "Red Bull Racing",
+              "lap": "45",
+              "stop": "2",
+              "time": "15:04:10",
+              "duration": "23.346",
+              "total": "47.091"
+            },
+            {
+              "driverId": "arvid_lindblad",
+              "number": "41",
+              "driverName": "Arvid Lindblad",
+              "team": "Racing Bulls",
+              "lap": "45",
+              "stop": "2",
+              "time": "15:04:52",
+              "duration": "24.795",
+              "total": "48.714"
+            },
+            {
+              "driverId": "sainz",
+              "number": "55",
+              "driverName": "Carlos Sainz",
+              "team": "Williams",
+              "lap": "45",
+              "stop": "2",
+              "time": "15:05:51",
+              "duration": "23.784",
+              "total": "48.851"
+            },
+            {
+              "driverId": "alonso",
+              "number": "14",
+              "driverName": "Fernando Alonso",
+              "team": "Aston Martin",
+              "lap": "46",
+              "stop": "2",
+              "time": "15:06:26",
+              "duration": "24.351",
+              "total": "48.431"
+            },
+            {
+              "driverId": "lawson",
+              "number": "30",
+              "driverName": "Liam Lawson",
+              "team": "Racing Bulls",
+              "lap": "48",
+              "stop": "2",
+              "time": "15:08:24",
+              "duration": "23.755",
+              "total": "47.495"
+            },
+            {
+              "driverId": "norris",
+              "number": "1",
+              "driverName": "Lando Norris",
+              "team": "McLaren",
+              "lap": "49",
+              "stop": "2",
+              "time": "15:08:56",
+              "duration": "23.957",
+              "total": "47.952"
+            },
+            {
+              "driverId": "bearman",
+              "number": "87",
+              "driverName": "Oliver Bearman",
+              "team": "Haas F1 Team",
+              "lap": "48",
+              "stop": "2",
+              "time": "15:09:28",
+              "duration": "27.554",
+              "total": "67.327"
+            },
+            {
+              "driverId": "hadjar",
+              "number": "6",
+              "driverName": "Isack Hadjar",
+              "team": "Red Bull Racing",
+              "lap": "50",
+              "stop": "2",
+              "time": "15:10:25",
+              "duration": "23.809",
+              "total": "47.984"
+            },
+            {
+              "driverId": "rafael_camara",
+              "number": "51",
+              "driverName": "Rafael Camara",
+              "team": "Haas F1 Team",
+              "lap": "49",
+              "stop": "2",
+              "time": "15:11:13",
+              "duration": "24.409",
+              "total": "49.416"
+            },
+            {
+              "driverId": "piastri",
+              "number": "81",
+              "driverName": "Oscar Piastri",
+              "team": "McLaren",
+              "lap": "51",
+              "stop": "2",
+              "time": "15:11:52",
+              "duration": "23.938",
+              "total": "49.568"
+            },
+            {
+              "driverId": "antonelli",
+              "number": "12",
+              "driverName": "Kimi Antonelli",
+              "team": "Mercedes",
+              "lap": "53",
+              "stop": "2",
+              "time": "15:14:10",
+              "duration": "23.628",
+              "total": "48.086"
+            },
+            {
+              "driverId": "colapinto",
+              "number": "43",
+              "driverName": "Franco Colapinto",
+              "team": "Alpine",
+              "lap": "53",
+              "stop": "2",
+              "time": "15:15:26",
+              "duration": "23.652",
+              "total": "49.332"
+            },
+            {
+              "driverId": "perez",
+              "number": "11",
+              "driverName": "Sergio Perez",
+              "team": "Cadillac",
+              "lap": "59",
+              "stop": "2",
+              "time": "15:24:06",
+              "duration": "25.870",
+              "total": "58.033"
+            },
+            {
+              "driverId": "rafael_camara",
+              "number": "51",
+              "driverName": "Rafael Camara",
+              "team": "Haas F1 Team",
+              "lap": "59",
+              "stop": "3",
+              "time": "15:24:31",
+              "duration": "25.332",
+              "total": "74.748"
+            },
+            {
+              "driverId": "alonso",
+              "number": "14",
+              "driverName": "Fernando Alonso",
+              "team": "Aston Martin",
+              "lap": "60",
+              "stop": "3",
+              "time": "15:24:36",
+              "duration": "23.892",
+              "total": "72.323"
+            },
+            {
+              "driverId": "russell",
+              "number": "63",
+              "driverName": "George Russell",
+              "team": "Mercedes",
+              "lap": "61",
+              "stop": "2",
+              "time": "15:24:42",
+              "duration": "24.097",
+              "total": "49.087"
+            },
+            {
+              "driverId": "albon",
+              "number": "23",
+              "driverName": "Alexander Albon",
+              "team": "Williams",
+              "lap": "60",
+              "stop": "3",
+              "time": "15:24:46",
+              "duration": "24.294",
+              "total": "79.463"
+            },
+            {
+              "driverId": "lawson",
+              "number": "30",
+              "driverName": "Liam Lawson",
+              "team": "Racing Bulls",
+              "lap": "61",
+              "stop": "3",
+              "time": "15:25:08",
+              "duration": "24.739",
+              "total": "72.234"
+            },
+            {
+              "driverId": "bortoleto",
+              "number": "5",
+              "driverName": "Gabriel Bortoleto",
+              "team": "Audi",
+              "lap": "60",
+              "stop": "3",
+              "time": "15:25:13",
+              "duration": "24.183",
+              "total": "71.900"
+            },
+            {
+              "driverId": "bearman",
+              "number": "87",
+              "driverName": "Oliver Bearman",
+              "team": "Haas F1 Team",
+              "lap": "60",
+              "stop": "3",
+              "time": "15:25:14",
+              "duration": "25.357",
+              "total": "92.684"
+            },
+            {
+              "driverId": "leclerc",
+              "number": "16",
+              "driverName": "Charles Leclerc",
+              "team": "Ferrari",
+              "lap": "61",
+              "stop": "2",
+              "time": "15:25:15",
+              "duration": "24.894",
+              "total": "49.712"
+            },
+            {
+              "driverId": "hulkenberg",
+              "number": "27",
+              "driverName": "Nico Hulkenberg",
+              "team": "Audi",
+              "lap": "61",
+              "stop": "3",
+              "time": "15:25:31",
+              "duration": "35.299",
+              "total": "84.705"
+            },
+            {
+              "driverId": "norris",
+              "number": "1",
+              "driverName": "Lando Norris",
+              "team": "McLaren",
+              "lap": "62",
+              "stop": "3",
+              "time": "15:25:35",
+              "duration": "24.917",
+              "total": "72.869"
+            },
+            {
+              "driverId": "arvid_lindblad",
+              "number": "41",
+              "driverName": "Arvid Lindblad",
+              "team": "Racing Bulls",
+              "lap": "61",
+              "stop": "3",
+              "time": "15:25:40",
+              "duration": "24.585",
+              "total": "73.299"
+            },
+            {
+              "driverId": "max_verstappen",
+              "number": "3",
+              "driverName": "Max Verstappen",
+              "team": "Red Bull Racing",
+              "lap": "62",
+              "stop": "3",
+              "time": "15:25:50",
+              "duration": "23.888",
+              "total": "70.979"
+            },
+            {
+              "driverId": "antonelli",
+              "number": "12",
+              "driverName": "Kimi Antonelli",
+              "team": "Mercedes",
+              "lap": "62",
+              "stop": "3",
+              "time": "15:26:01",
+              "duration": "24.823",
+              "total": "72.909"
+            },
+            {
+              "driverId": "colapinto",
+              "number": "43",
+              "driverName": "Franco Colapinto",
+              "team": "Alpine",
+              "lap": "61",
+              "stop": "3",
+              "time": "15:26:07",
+              "duration": "26.632",
+              "total": "75.964"
+            },
+            {
+              "driverId": "gasly",
+              "number": "10",
+              "driverName": "Pierre Gasly",
+              "team": "Alpine",
+              "lap": "61",
+              "stop": "3",
+              "time": "15:26:09",
+              "duration": "31.118",
+              "total": "79.995"
+            },
+            {
+              "driverId": "piastri",
+              "number": "81",
+              "driverName": "Oscar Piastri",
+              "team": "McLaren",
+              "lap": "62",
+              "stop": "3",
+              "time": "15:26:26",
+              "duration": "24.695",
+              "total": "74.263"
+            },
+            {
+              "driverId": "hamilton",
+              "number": "44",
+              "driverName": "Lewis Hamilton",
+              "team": "Ferrari",
+              "lap": "62",
+              "stop": "3",
+              "time": "15:27:01",
+              "duration": "25.519",
+              "total": "74.494"
+            },
+            {
+              "driverId": "sainz",
+              "number": "55",
+              "driverName": "Carlos Sainz",
+              "team": "Williams",
+              "lap": "61",
+              "stop": "3",
+              "time": "15:27:16",
+              "duration": "24.463",
+              "total": "73.314"
             }
           ]
         }

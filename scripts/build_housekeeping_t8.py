@@ -144,10 +144,14 @@ def update_readme() -> None:
     sprint_count = 0
     fl_count = 0
     pit_count = 0
+    pit_verified_count = 0
+    pit_2011_2026_races = 0
     sbr_count = sum(1 for y in seasons_dirs if (REPO_ROOT / "seasons" / y / "standings_by_round.json").exists())
 
     for rd in race_dirs:
         p = Path(rd)
+        if int(p.parent.parent.name) >= 2011:
+            pit_2011_2026_races += 1
         rf = p / "results.json"
         if rf.exists():
             d = json.loads(rf.read_text(encoding="utf-8"))
@@ -177,9 +181,12 @@ def update_readme() -> None:
         pf = p / "pitstops.json"
         if pf.exists():
             d = json.loads(pf.read_text(encoding="utf-8"))
-            ps = d.get("MRData", {}).get("RaceTable", {}).get("Races", [])
+            mr_p = d.get("MRData", {})
+            ps = mr_p.get("RaceTable", {}).get("Races", [])
             if ps and ps[0].get("PitStops"):
                 pit_count += 1
+                if mr_p.get("verified"):
+                    pit_verified_count += 1
 
     drv_json = len(list((REPO_ROOT / "drivers").glob("*.json")))
     drv_md = len(list((REPO_ROOT / "drivers").glob("*.md")))
@@ -203,7 +210,7 @@ def update_readme() -> None:
         f"- **Grid & Basis Coverage (`grid.json`)**: {grid_count} / {len(race_dirs)}",
         f"- **Sprint Coverage**: {sprint_count} sprint weekends",
         f"- **Fastest Lap Coverage**: {fl_count} / {len(race_dirs)}",
-        f"- **Pit-Stop JSON Coverage**: {pit_count} (remaining 2011–2026 cross-check counts documented in `audit/gaps.json`)",
+        f"- **Pit-Stop JSON Coverage (2011–2026)**: {pit_count} / {pit_2011_2026_races} race folders ({pit_verified_count} two-source verified; remaining details in `audit/gaps.json`)",
         f"- **Standings by Round**: {sbr_count} / {len(seasons_dirs)} seasons",
         f"- **Drivers**: {drv_json} JSON / {drv_md} Markdown pages",
         f"- **Constructors**: {con_json} JSON / {con_md} Markdown pages",

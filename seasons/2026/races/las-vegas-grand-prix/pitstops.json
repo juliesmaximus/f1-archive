@@ -2,10 +2,21 @@
   "MRData": {
     "xmlns": "",
     "series": "f1",
-    "url": "https://api.jolpi.ca/ergast/f1/2026/21/pitstops.json",
-    "limit": "30",
+    "url": "https://api.jolpi.ca/ergast/f1/2026/21/pitstops.json?limit=100",
+    "limit": "100",
     "offset": "0",
     "total": "23",
+    "origin": "jolpica",
+    "source_name": "Jolpica-F1 + Formula1.com",
+    "source_url": "https://api.jolpi.ca/ergast/f1/2026/21/pitstops.json?limit=100",
+    "crosscheck_url": "https://www.formula1.com/en/results/2026/races/1300/las-vegas/pit-stop-summary",
+    "retrieved_at": "2026-12-03T15:46:42Z",
+    "crosscheck_retrieved_at": "2026-12-03T15:47:14Z",
+    "verified": true,
+    "two_source_agreement": true,
+    "complete_for_derived": true,
+    "conflict": false,
+    "conflict_note": null,
     "RaceTable": {
       "season": "2026",
       "round": "21",
@@ -27,7 +38,6 @@
             }
           },
           "date": "2026-11-22",
-          "time": "04:00:00Z",
           "PitStops": [
             {
               "driverId": "rafael_camara",

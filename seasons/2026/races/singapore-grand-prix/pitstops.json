@@ -2,10 +2,21 @@
   "MRData": {
     "xmlns": "",
     "series": "f1",
-    "url": "https://api.jolpi.ca/ergast/f1/2026/17/pitstops.json",
-    "limit": "30",
+    "url": "https://api.jolpi.ca/ergast/f1/2026/17/pitstops.json?limit=100",
+    "limit": "100",
     "offset": "0",
     "total": "25",
+    "origin": "jolpica",
+    "source_name": "Jolpica-F1 + Formula1.com",
+    "source_url": "https://api.jolpi.ca/ergast/f1/2026/17/pitstops.json?limit=100",
+    "crosscheck_url": "https://www.formula1.com/en/results/2026/races/1296/singapore/pit-stop-summary",
+    "retrieved_at": "2026-12-03T15:46:30Z",
+    "crosscheck_retrieved_at": "2026-12-03T15:47:01Z",
+    "verified": true,
+    "two_source_agreement": true,
+    "complete_for_derived": true,
+    "conflict": false,
+    "conflict_note": null,
     "RaceTable": {
       "season": "2026",
       "round": "17",
@@ -27,7 +38,6 @@
             }
           },
           "date": "2026-10-11",
-          "time": "12:00:00Z",
           "PitStops": [
             {
               "driverId": "hamilton",

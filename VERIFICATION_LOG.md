@@ -4431,3 +4431,19 @@ With the conclusion of the 2020s decade checkpoint:
   2. Unified `compute_driver_is_start` and official pole attribution in `scripts/derive/common.py` (`1950–2026`).
   3. Scoped `parse_wiki_page_details` in `scripts/build_entities_t4.py` to `"Formula One"` infobox sections and deduplicated per-race shared-drive stats (`108` changed career totals logged in `audit/changed-numbers.json`).
 - **Result:** `20` explained external differences remain across all `821` drivers (`0` unexplained in `scripts/audit.py` and `scripts/verify.py`), all documented in `data/known-exceptions.json`.
+
+---
+
+## Task B Audit — 2011–2026 Seasons: Pit-Stop Coverage, Cross-Check & Derived Table
+- **Audit Date:** 2026-12-03
+- **Scope:** Seasons `2011–2026` (`332` completed rounds + `2026` round 23 upcoming Abu Dhabi Grand Prix; pre-2011 `1950–2010` excluded as pit-stop telemetry tables do not exist).
+- **Sources Checked & Observed Coverage:**
+  - `api.jolpi.ca` (`?limit=100` offset paging): `331/332` completed rounds (`2011–2026`; `2021` round 12 Belgium `0` stops). HTTP `429` count: `0`.
+  - `formula1.com` (`pit-stop-summary` pages): `331/332` completed rounds (`2011–2026`; `2021` round 12 Belgium empty). Fixed `2023` cancelled `emilia-romagna` link alignment (`21/22` agreed in `2023`, `1` conflict `2023` round 13 Dutch GP red-flag stops). HTTP `429` count: `0`.
+  - `fia.com/documents`: Not hosted `2011–2014`, `0` event lists `2015`, omitted `2016–2018` in season selector, no structured `/nojs/` pit-stop summary PDF tables in probed `2019–2026` events.
+  - Wikipedia race pages: `0/332` completed rounds carry structured lap-by-lap pit-stop tables.
+- **Outcome:**
+  - Missing completed rounds reduced from `311` (`310` across `2011–2025` + `1` in `2026` round 22 Qatar) down to `1` (`2021` round 12 Belgium, `no_source`: 1-lap Safety Car race with `0` pit stops).
+  - Status breakdown: `300` `two_source_agreed` (`verified: true`), `31` `two_source_conflict` (both `PitStops` & `formula1_com_PitStops` stored), `1` `no_source` (`2021/belgian-grand-prix`), `1` upcoming (`2026/abu-dhabi-grand-prix`).
+  - Repaired `13` previously `30`-row-truncated `2026` files (`2026` seasons rounds with `>30` stops).
+  - `derived/pit_stops.json` built deterministically (`SHA-256: 1DEE65D2DC3773E3045EAF565BA9BBECFB65F21499E3F88D757966FD5FF32006`) over `300` complete agreed rounds (`11,653` stops; `32` conflicted/no-source rounds omitted; `14` blank-duration stops never averaged/estimated).
