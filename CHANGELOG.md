@@ -38,3 +38,6 @@ All notable additions and modifications to existing repository files are recorde
 - **T8 (`15:26 IST`)**:
   - Added `scripts/build_housekeeping_t8.py` and generated `MANIFEST.json` (`9,617` JSON files) and script-computed `README.md`.
   - Saved `audit/2026-12-03-after-T8.txt` and `audit/final-report.md`.
+- **Task C (`2026-12-03 20:25 IST`)**:
+  - Updated `seasons/2014/races/abu-dhabi-grand-prix/grid.json` (`starting_grid` populated to 20 cars with `pit_lane_start_order` and all cross-check URLs) and `data/known-exceptions.json` for 2014 season, round 19.
+  - Added `audit/changed-numbers.json` (`Task E`), appended Task C verification entry in `VERIFICATION_LOG.md`, refreshed `MANIFEST.json`, and saved `audit/2026-12-03-after-task-C.txt`.

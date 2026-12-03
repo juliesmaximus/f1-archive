@@ -208,10 +208,43 @@
       "grid": "20"
     }
   ],
-  "starting_grid": [],
+  "starting_grid": [
+    {"grid": "1", "no": "6", "driver": "Nico Rosberg", "driverId": "rosberg", "constructor": "Mercedes", "start_location": "grid"},
+    {"grid": "2", "no": "44", "driver": "Lewis Hamilton", "driverId": "hamilton", "constructor": "Mercedes", "start_location": "grid"},
+    {"grid": "3", "no": "77", "driver": "Valtteri Bottas", "driverId": "bottas", "constructor": "Williams-Mercedes", "start_location": "grid"},
+    {"grid": "4", "no": "19", "driver": "Felipe Massa", "driverId": "massa", "constructor": "Williams-Mercedes", "start_location": "grid"},
+    {"grid": "5", "no": "26", "driver": "Daniil Kvyat", "driverId": "kvyat", "constructor": "Toro Rosso-Renault", "start_location": "grid"},
+    {"grid": "6", "no": "22", "driver": "Jenson Button", "driverId": "button", "constructor": "McLaren-Mercedes", "start_location": "grid"},
+    {"grid": "7", "no": "7", "driver": "Kimi Räikkönen", "driverId": "raikkonen", "constructor": "Ferrari", "start_location": "grid"},
+    {"grid": "8", "no": "14", "driver": "Fernando Alonso", "driverId": "alonso", "constructor": "Ferrari", "start_location": "grid"},
+    {"grid": "9", "no": "20", "driver": "Kevin Magnussen", "driverId": "kevin_magnussen", "constructor": "McLaren-Mercedes", "start_location": "grid"},
+    {"grid": "10", "no": "25", "driver": "Jean-Éric Vergne", "driverId": "vergne", "constructor": "Toro Rosso-Renault", "start_location": "grid"},
+    {"grid": "11", "no": "11", "driver": "Sergio Pérez", "driverId": "perez", "constructor": "Force India-Mercedes", "start_location": "grid"},
+    {"grid": "12", "no": "27", "driver": "Nico Hülkenberg", "driverId": "hulkenberg", "constructor": "Force India-Mercedes", "start_location": "grid"},
+    {"grid": "13", "no": "99", "driver": "Adrian Sutil", "driverId": "sutil", "constructor": "Sauber-Ferrari", "start_location": "grid"},
+    {"grid": "14", "no": "21", "driver": "Esteban Gutiérrez", "driverId": "gutierrez", "constructor": "Sauber-Ferrari", "start_location": "grid"},
+    {"grid": "15", "no": "13", "driver": "Pastor Maldonado", "driverId": "maldonado", "constructor": "Lotus-Renault", "start_location": "grid"},
+    {"grid": "16", "no": "10", "driver": "Kamui Kobayashi", "driverId": "kobayashi", "constructor": "Caterham-Renault", "start_location": "grid"},
+    {"grid": "17", "no": "46", "driver": "Will Stevens", "driverId": "stevens", "constructor": "Caterham-Renault", "start_location": "grid"},
+    {"grid": "18", "no": "8", "driver": "Romain Grosjean", "driverId": "grosjean", "constructor": "Lotus-Renault", "start_location": "grid", "note": "Qualified 16th/14th after Red Bull EX; demoted to 18th (20-place PU penalty)."},
+    {"grid": "19", "no": "1", "driver": "Sebastian Vettel", "driverId": "vettel", "constructor": "Red Bull Racing-Renault", "start_location": "pit_lane", "pit_lane_order": 1, "fp3_pos": "5", "fp3_time": "1:42.679", "note": "Excluded from qualifying (front wing flex) + parc ferme wing replacement; ordered ahead of Ricciardo by FP3 time (1:42.679 vs 1:42.773). Physical grid slot 19 vacant."},
+    {"grid": "20", "no": "3", "driver": "Daniel Ricciardo", "driverId": "ricciardo", "constructor": "Red Bull Racing-Renault", "start_location": "pit_lane", "pit_lane_order": 2, "fp3_pos": "7", "fp3_time": "1:42.773", "note": "Excluded from qualifying (front wing flex) + parc ferme wing replacement; ordered 20th/PL-2 by FP3 time (1:42.773). Crossed Lap 1 control line P17 ahead of Vettel P18. Physical grid slot 20 vacant."}
+  ],
+  "pit_lane_start_order": [
+    {"pit_lane_order": 1, "allocated_grid": "19", "no": "1", "driverId": "vettel", "driver": "Sebastian Vettel", "fp3_time": "1:42.679"},
+    {"pit_lane_order": 2, "allocated_grid": "20", "no": "3", "driverId": "ricciardo", "driver": "Daniel Ricciardo", "fp3_time": "1:42.773"}
+  ],
+  "verified": false,
+  "conflict_note": "Wikipedia Qualifying table ('Final grid': Vettel 19, Ricciardo 20), Jolpica results.json (19/20), and formula1.com FP3 ordering (Vettel 1:42.679 vs Ricciardo 1:42.773) align on 19 Vettel / 20 Ricciardo. Wikipedia Race table lists PL for both; formula1.com Starting Grid lists only 18 grid starters and omits both pit-lane cars; FIA documents portal (fia.com/documents) starts in 2015 and returns HTTP 500/404 for 2014 PDFs.",
+  "crosscheck_urls": [
+    "https://www.formula1.com/en/results/2014/races/916/abu-dhabi/starting-grid",
+    "https://www.formula1.com/en/results/2014/races/916/abu-dhabi/qualifying",
+    "https://www.formula1.com/en/results/2014/races/916/abu-dhabi/practice/3",
+    "https://www.formula1.com/en/results/2014/races/916/abu-dhabi/race-result"
+  ],
   "wikidata_qid": "Q15970330",
   "source_name": "Wikipedia",
   "source_url": "https://en.wikipedia.org/wiki/2014_Abu_Dhabi_Grand_Prix",
   "licence": "CC BY-SA 4.0",
-  "retrieved_at": "2026-12-02T17:34:55Z"
+  "retrieved_at": "2026-12-03T14:54:00Z"
 }

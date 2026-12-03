@@ -56,14 +56,22 @@
         "vettel": "19",
         "ricciardo": "20"
       },
+      "pit_lane_order": {
+        "PL-1": "vettel",
+        "PL-2": "ricciardo"
+      },
       "actual_start": "pit_lane",
       "verified": false,
-      "conflict_note": "Both Red Bull cars (Car #1 Sebastian Vettel, Car #3 Daniel Ricciardo) qualified 6th and 5th respectively, were excluded from qualifying for illegal front-wing flexibility, and broke parc ferme to replace wings, requiring both to start from the pit lane (PL). Formula1.com Starting Grid lists only 18 grid starters and omits both pit-lane cars; Wikipedia Qualifying table lists Final Grid 19 (Vettel) and 20 (Ricciardo) and Race table lists PL. FIA online documents portal starts at 2015, so 2014 FIA PDF is not hosted on fia.com/documents. Kept 19/20 order in results.json matching Wikipedia Final Grid column while flagging actual pit-lane start.",
+      "resolution_summary": "Populated all 20 starting_grid entries in seasons/2014/races/abu-dhabi-grand-prix/grid.json. Vettel (#1) and Ricciardo (#3) were excluded from qualifying (front wing flex) and broke parc ferme to fit compliant wings, starting from the pit lane with slots 19 and 20 left vacant. Wikipedia Qualifying ('Final grid': Vettel 19, Ricciardo 20), Jolpica results.json (19/20), and formula1.com FP3 times under 2014 Sporting Regs Art. 36.2(e) (Vettel 1:42.679 [P5] ahead of Ricciardo 1:42.773 [P7]) agree on Vettel 19 / Ricciardo 20 order, while formula1.com Starting Grid omits both pit-lane cars (lists 1-18 only) and fia.com/documents begins at 2015 (returns HTTP 500/404 for 2014 PDFs). Remains verified: false pending original 2014 FIA Final Starting Grid PDF.",
+      "conflict_note": "Both Red Bull cars (Car #1 Sebastian Vettel, Car #3 Daniel Ricciardo) qualified 6th and 5th respectively, were excluded from qualifying for illegal front-wing flexibility, and broke parc ferme to replace wings, requiring both to start from the pit lane (PL). Formula1.com Starting Grid lists only 18 grid starters and omits both pit-lane cars; Wikipedia Qualifying table lists Final Grid 19 (Vettel) and 20 (Ricciardo) and Race table lists PL; formula1.com FP3 confirms Vettel (1:42.679) ahead of Ricciardo (1:42.773). FIA online documents portal starts at 2015, so 2014 FIA PDF is not hosted on fia.com/documents.",
       "sources": [
         "https://en.wikipedia.org/wiki/2014_Abu_Dhabi_Grand_Prix",
-        "https://www.formula1.com/en/results/2014/races/916/abu-dhabi/starting-grid"
+        "https://www.formula1.com/en/results/2014/races/916/abu-dhabi/starting-grid",
+        "https://www.formula1.com/en/results/2014/races/916/abu-dhabi/qualifying",
+        "https://www.formula1.com/en/results/2014/races/916/abu-dhabi/practice/3",
+        "https://www.formula1.com/en/results/2014/races/916/abu-dhabi/race-result"
       ],
-      "retrieved_at": "2026-12-02T17:44:28Z"
+      "retrieved_at": "2026-12-03T14:54:00Z"
     },
     "2023/qatar-grand-prix": {
       "driver": "hulkenberg",

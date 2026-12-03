@@ -4407,3 +4407,15 @@ With the conclusion of the 2020s decade checkpoint:
   2. **Mandatory Young Driver Practice Rule:** 10 constructors fulfilled FIA Sporting Regulations young driver obligations by running rookie stand-ins (Vesti, Iwasa, Bearman, Lindblad, Hadjar, Minì, Fornaroli, Crawford, Browning, Slater). Scuderia Ferrari was the only team running its full primary race pairing.
   3. **World Drivers' Championship Match Point #1:** Andrea Kimi Antonelli holds a 123-point lead over George Russell (365 vs 242) and a 124-point lead over Lewis Hamilton (241). Antonelli guarantees the 2026 World Drivers' Championship if he finishes P9 (2 points) or better in Sunday's Grand Prix.
 - **Tooling Enhancements:** Upgraded `scripts/check_2026.py` to support dual-source validation across Jolpica and Formula1.com, validating all 18 completed rounds and tracking active session dossiers in `seasons/2026/races/`. Added automated verification step to `.github/workflows/update-current-season.yml`.
+
+---
+
+## Task C Audit — 2014 Season: Round 19 (Abu Dhabi Grand Prix Pit-Lane Start Order)
+- **Audit Date:** 2026-12-03
+- **Scope:** 2014 season, round 19 (`seasons/2014/races/abu-dhabi-grand-prix/grid.json`, `data/known-exceptions.json`).
+- **Sources Checked:**
+  - Wikipedia (`CC BY-SA 4.0`): `https://en.wikipedia.org/wiki/2014_Abu_Dhabi_Grand_Prix` (`Final grid`: Vettel `19`, Ricciardo `20`; Race table: `PL` for both).
+  - Formula1.com (read-only): `https://www.formula1.com/en/results/2014/races/916/abu-dhabi/starting-grid` (18 grid cars `1–18`), `.../qualifying` (`NC` Ricciardo `1:41.267`, Vettel `1:41.893`), `.../practice/3` (FP3 P5 Vettel `1:42.679` [+1.255s], P7 Ricciardo `1:42.773` [+1.349s]), `.../race-result` (Ricciardo 4th, Vettel 8th).
+  - FIA Documents Portal (read-only): `https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2014-2058` and `https://www.fia.com/events/fia-formula-one-world-championship/season-2014/2014-fia-formula-one-world-championship` returned HTTP `500` / `404` (`fia.com/documents` starts in 2015).
+  - Jolpica-F1 (read-only): `https://api.jolpi.ca/ergast/f1/2014/19/laps/1.json` (Ricciardo P17, Vettel P18 at end of Lap 1) and stored `results.json` (Vettel `grid: 19`, Ricciardo `grid: 20`).
+- **Resolution:** Populated `starting_grid` (all `20` starters) and `pit_lane_start_order` (`PL-1` Vettel `19`, `PL-2` Ricciardo `20`) in `grid.json`; recorded `verified: false` with full conflict note and URLs in `data/known-exceptions.json`.
