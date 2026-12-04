@@ -56,3 +56,9 @@ All notable additions and modifications to existing repository files are recorde
   - Updated `audit/changed-numbers.json` with `duelin_kv_2018_2025_affected` mapping all `14` `2018–2025` era stat updates (`d6a1e25b`) and Task B/C/D commit hashes (`12038e54`, `d6a1e25b`, `95c77b47`).
   - Updated `scripts/update-latest.mjs` to invoke `scripts/build_entities_t4.py --recompute-all` and `scripts/build_housekeeping_t8.py` whenever new completed rounds are written.
   - Added `scripts/monthly_audit.py` for monthly random `1950–2025` season winner/podium/points/pole verification logging into `VERIFICATION_LOG.md`, updated `docs/UPDATE.md`, and prepended top standing-loop status line to `audit/final-report.md`.
+
+## 2026-12-04
+- **Task A Pipeline Readiness (`15:12 IST`)**:
+  - Updated `scripts/update-latest.mjs` to map canonical `driverId` and `constructorId` slugs cleanly (avoiding split multi-word IDs such as `verstappen` vs `max_verstappen` or `red_bull`), write per-round `notes.md`, and invoke `scripts/fetch_parse_t2.py --seasons <season> --refresh-season-pages` plus `scripts/fetch_pitstops_b.py --seasons <season> --merge-existing` so future post-race runs populate `qualifying.json`, `grid.json`, `fastest_lap.json`, `penalties_and_status.json`, `pitstops.json`, `wikipedia_supplement.json`, and `wikidata_race.json` before standings, entities, derived tables, and housekeeping run.
+  - Added `--seasons`, `--refresh-season-pages`, and `--rebuild-gaps` options to `scripts/fetch_parse_t2.py` so seasonal post-race runs preserve `audit/gaps.json` pit-stop telemetry.
+  - Fixed `wikipedia_season.json` `rounds` dict lookup in `scripts/monthly_audit.py` (`1960` rounds 1–10, `2014` rounds 1–19, and `2024` rounds 1–24 checked with `0` discrepancies).

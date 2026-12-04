@@ -53,7 +53,12 @@ def audit_season(yr: str, live: bool = False) -> dict[str, Any]:
         if wiki_season_path.exists()
         else {}
     )
-    ws_rounds = {str(r.get("round", "")): r for r in wiki_season.get("races", [])}
+    raw_rounds = wiki_season.get("rounds") or {}
+    ws_rounds = (
+        {str(k): v for k, v in raw_rounds.items()}
+        if isinstance(raw_rounds, dict)
+        else {str(r.get("round", "")): r for r in raw_rounds}
+    )
 
     findings: list[dict[str, Any]] = []
     live_checked = 0

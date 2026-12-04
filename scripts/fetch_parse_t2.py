@@ -7,6 +7,7 @@ Strictly honours robots.txt and enforces >= 3.05s per host. Completely resumable
 
 from __future__ import annotations
 
+import argparse
 import collections
 import concurrent.futures
 import glob
@@ -45,14 +46,16 @@ def season_wiki_url(year: int) -> str:
     return f"https://en.wikipedia.org/wiki/{year}_Formula_One_World_Championship"
 
 
-def fetch_season_pages() -> dict[str, dict[str, Any]]:
-    """Fetch and parse all 77 Wikipedia season summary tables."""
+def fetch_season_pages(target_years: set[str] | None = None, refresh: bool = False) -> dict[str, dict[str, Any]]:
+    """Fetch and parse Wikipedia season summary tables."""
     season_summaries: dict[str, dict[str, Any]] = {}
     seasons_dir = REPO_ROOT / "seasons"
     years = sorted(d.name for d in seasons_dir.iterdir() if d.is_dir() and re.fullmatch(r"\d{4}", d.name))
+    if target_years:
+        years = [y for y in years if y in target_years]
     for yr in years:
         out_path = seasons_dir / yr / "wikipedia_season.json"
-        if out_path.exists():
+        if out_path.exists() and not refresh:
             season_summaries[yr] = json.loads(out_path.read_text(encoding="utf-8"))
             continue
         url = season_wiki_url(int(yr))
@@ -587,8 +590,15 @@ def process_pitstop_gaps_worker(pit_jobs: list[tuple[str, str, str]]) -> dict[st
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--seasons", default="", help="Comma-separated seasons to process (defaults to all)")
+    parser.add_argument("--refresh-season-pages", action="store_true", help="Re-fetch Wikipedia season pages for target seasons")
+    parser.add_argument("--rebuild-gaps", action="store_true", help="Rebuild audit/gaps.json pit_gaps legacy check")
+    args = parser.parse_args()
+    target_years = {s.strip() for s in args.seasons.split(",") if s.strip()} if args.seasons.strip() else None
+
     print("=== T2 Phase A: Season pages ===", flush=True)
-    season_summaries = fetch_season_pages()
+    season_summaries = fetch_season_pages(target_years=target_years, refresh=args.refresh_season_pages)
 
     race_files = sorted(glob.glob(str(REPO_ROOT / "seasons/*/races/*/results.json")))
     race_jobs: list[tuple[Path, dict, str]] = []
@@ -602,6 +612,8 @@ def main() -> int:
             continue
         r = races[0]
         season = r["season"]
+        if target_years and season not in target_years:
+            continue
         rnd = r["round"]
         url = r.get("url", "")
         if url.startswith("http://"):
@@ -662,19 +674,20 @@ def main() -> int:
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         f_wiki = pool.submit(run_wiki_races)
         f_wd = pool.submit(process_wikidata_worker, wd_queue)
-        f_pit = pool.submit(process_pitstop_gaps_worker, pit_jobs)
+        f_pit = pool.submit(process_pitstop_gaps_worker, pit_jobs) if args.rebuild_gaps else None
 
         wiki_done = f_wiki.result()
         wd_done = f_wd.result()
-        pit_gaps = f_pit.result()
+        pit_gaps = f_pit.result() if f_pit else {}
 
-    gaps_doc = {
-        "updated_at": utc_now(),
-        "pit_stops": dict(sorted(pit_gaps.items())),
-    }
-    (REPO_ROOT / "audit/gaps.json").write_text(
-        json.dumps(gaps_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
-    )
+    if args.rebuild_gaps:
+        gaps_doc = {
+            "updated_at": utc_now(),
+            "pit_stops": dict(sorted(pit_gaps.items())),
+        }
+        (REPO_ROOT / "audit/gaps.json").write_text(
+            json.dumps(gaps_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        )
     print(f"=== T2 Complete: wiki={wiki_done}, wikidata={wd_done}, pit_gaps={len(pit_gaps)} ===", flush=True)
     return 0
 

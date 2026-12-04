@@ -137,6 +137,12 @@ export class LocalFileStore {
     await fs.writeFile(abs, JSON.stringify(obj, null, 2) + "\n", "utf8");
   }
 
+  async writeText(relPath, text) {
+    const abs = path.join(this.rootDir, relPath);
+    await fs.mkdir(path.dirname(abs), { recursive: true });
+    await fs.writeFile(abs, text, "utf8");
+  }
+
   async listDirs(relPath) {
     const abs = path.join(this.rootDir, relPath);
     const entries = await fs.readdir(abs, { withFileTypes: true });
@@ -290,24 +296,36 @@ export async function runUpdate(
     }
 
     if (!dryRun && podiumMatch) {
-      // Build reusable CC BY-SA 4.0 results.json from Wikipedia row data (Jolpica was read-only cross-check only).
+      const jByName = new Map();
+      const jByNum = new Map();
+      for (const jr of jRows) {
+        const jName = normDriver(`${jr?.Driver?.givenName || ""} ${jr?.Driver?.familyName || ""}`);
+        if (jName) jByName.set(jName, jr);
+        if (jr?.number) jByNum.set(String(jr.number).trim(), jr);
+      }
+
+      // Build reusable CC BY-SA 4.0 results.json from Wikipedia row data (Jolpica was read-only cross-check only for ID alignment & podium agreement).
       const mappedResults = wikiRows.map((wr, idx) => {
         const parts = wr.driver.trim().split(/\s+/);
         const givenName = parts.length > 1 ? parts.slice(0, -1).join(" ") : "";
         const familyName = parts.length > 0 ? parts[parts.length - 1] : wr.driver;
+        const jMatch = jByName.get(normDriver(wr.driver)) || jByNum.get(String(wr.number).trim());
+        const canonicalDriverId = jMatch?.Driver?.driverId || slugify(familyName).replace(/-/g, "_");
+        const canonicalConstructorId = jMatch?.Constructor?.constructorId || slugify(wr.constructor).replace(/-/g, "_");
+        const canonicalConstructorName = jMatch?.Constructor?.name || wr.constructor;
         return {
           number: wr.number,
           position: String(idx + 1),
           positionText: wr.pos.toUpperCase() === "RET" ? "R" : wr.pos,
           points: wr.points || "0",
           Driver: {
-            driverId: slugify(familyName).replace(/-/g, "_"),
-            givenName,
-            familyName,
+            driverId: canonicalDriverId,
+            givenName: jMatch?.Driver?.givenName || givenName,
+            familyName: jMatch?.Driver?.familyName || familyName,
           },
           Constructor: {
-            constructorId: slugify(wr.constructor).replace(/-/g, "_"),
-            name: wr.constructor,
+            constructorId: canonicalConstructorId,
+            name: canonicalConstructorName,
           },
           grid: wr.grid.replace(/[^0-9]/g, "") || "0",
           laps: wr.laps,
@@ -346,8 +364,29 @@ export async function runUpdate(
         },
       };
       await store.writeJson(`seasons/${season}/races/${pr.slug}/results.json`, resDoc);
+      if (typeof store.writeText === "function") {
+        const podiumLines = mappedResults
+          .slice(0, 3)
+          .map((r, i) => `${i + 1}. ${r.Driver.givenName} ${r.Driver.familyName} (${r.Constructor.name})`)
+          .join("\n");
+        const noteBody = [
+          `# ${season} Round ${pr.round}: ${pr.raceName}`,
+          "",
+          `- **Date:** ${pr.date}`,
+          `- **Circuit:** ${pr.circuit?.circuitName || ""}`,
+          `- **Primary Source:** ${wikiUrl} (CC BY-SA 4.0)`,
+          `- **Cross-check Source:** ${jolpicaUrl} (read-only podium & count match)`,
+          `- **Retrieved (UTC):** ${nowUtc}`,
+          "",
+          "## Podium",
+          podiumLines,
+          "",
+        ].join("\n");
+        await store.writeText(`seasons/${season}/races/${pr.slug}/notes.md`, noteBody);
+      }
       diffReport.updated_rounds.push({
         round: pr.round,
+        slug: pr.slug,
         raceName: pr.raceName,
         rows: mappedResults.length,
         winner: wikiRows[0].driver,
@@ -357,6 +396,12 @@ export async function runUpdate(
 
   if (runLocalScripts && !dryRun) {
     if (diffReport.updated_rounds.length > 0) {
+      const t2 = spawnSync("python", ["scripts/fetch_parse_t2.py", "--seasons", season, "--refresh-season-pages"], { cwd: repoRoot, encoding: "utf8" });
+      if (t2.status !== 0) diffReport.mismatches.push({ stage: "fetch_parse_t2", stderr: t2.stderr });
+      if (Number(season) >= 2011) {
+        const tb = spawnSync("python", ["scripts/fetch_pitstops_b.py", "--seasons", season, "--merge-existing"], { cwd: repoRoot, encoding: "utf8" });
+        if (tb.status !== 0) diffReport.mismatches.push({ stage: "fetch_pitstops_b", stderr: tb.stderr });
+      }
       const t3 = spawnSync("python", ["scripts/build_standings_t3.py"], { cwd: repoRoot, encoding: "utf8" });
       if (t3.status !== 0) diffReport.mismatches.push({ stage: "standings", stderr: t3.stderr });
       const t4 = spawnSync("python", ["scripts/build_entities_t4.py", "--recompute-all"], { cwd: repoRoot, encoding: "utf8" });
